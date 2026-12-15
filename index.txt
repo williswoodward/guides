@@ -23,13 +23,42 @@ nav a:last-child{flex:1.55}
 .jump{outline:2px solid #289b85;outline-offset:-2px;background-color:#36a88a1c}
 @media(max-width:500px){#rows label{flex-wrap:wrap}#rows .name{flex:1 1 42%}}
 #rows .when{margin:0 0 0 .3em;padding:0;vertical-align:middle}#rows .when svg{width:1.1em;height:1.1em}#rows em{flex:none;white-space:nowrap}
+#syncrow{align-items:center;gap:4px}
+#logKill,#killClose{margin:0;width:auto;padding:4px 9px;font-weight:650}
+#logKill{font-size:13px;min-height:32px}
+#killBox{color:inherit;background:#faf9f3;border:1px solid #849d95;border-radius:14px;width:min(440px,94vw);padding:16px;max-height:85dvh}
+#killBox[open]{display:flex;flex-direction:column;gap:10px}
+#killBox::backdrop{background:#071e1db0}
+body:has(#killBox[open]){overflow:hidden}
+#killTitle{display:flex;align-items:center;gap:8px}
+#killClose{margin-left:auto;min-height:36px}
+#killQuery{width:100%;height:44px;font:inherit;background:transparent;color:inherit;border:1px solid #849d95;border-radius:6px;padding:8px}
+#killResults{overflow:auto;overscroll-behavior:contain;height:45dvh}
+#killResults label:has(:checked){opacity:1;text-decoration:none;background:#32987718}
+#killResults code,#killTotal{font-size:13px;opacity:.8}
+#killError{font-weight:600}
+#killError:empty{display:none}
+@media(prefers-color-scheme:dark){#killBox{background:#162523}}
 </style>
-<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><span id="medalCount"></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
+<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><span id="medalCount"></span><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
+<dialog id="killBox" aria-labelledby="killHeading">
+<div id="killTitle"><strong id="killHeading">Log a kill</strong><span id="killTotal"></span><button type="button" id="killClose">Done</button></div>
+<input id="killQuery" type="search" placeholder="Monster name or number" aria-label="Monster name or number" autocomplete="off" autofocus>
+<div id="killError" role="alert"></div><div id="killResults"></div></dialog>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
 const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('main + button'),statusLine=q('#status');
 const bestiaryIds=new Set(lists.bestiary.flatMap(row=>row.from));
+const beasts=lists.bestiary,byCheck=new Map();
+for(const row of beasts)for(const id of [row.id,...row.from])byCheck.set(id,row);
+function completed(id){const row=byCheck.get(id);return row?collected(row):saved.has(id)}
+function changesFor(id,done){
+ const row=byCheck.get(id);
+ if(!row)return [{id,done}];
+ if(done)return [{id:row.from[0]||row.id,done:true}];
+ return [...row.from,row.id].filter(key=>saved.has(key)).map(id=>({id,done:false}))
+}
 let saved=new Set(),busy=false,ready=false;
 let chapter;
 for(const p of pages){
@@ -62,7 +91,7 @@ function listCount(){
  const term=search.value.trim().toLowerCase().replace(/^#/,'');
  lists[mode].forEach((row,i)=>{
  const el=q('#rows').children[i],box=el.querySelector('input'),auto=linked(row);
- box.checked=collected(row);box.disabled=!ready||auto;
+ box.checked=collected(row);box.disabled=!ready||(auto&&mode!=='bestiary');
  el.querySelector('em').textContent=auto?'Guide':'';
  if(box.checked)n++;
  el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
@@ -74,17 +103,18 @@ const routeIds=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
 function updateOverall(){
  if(!ready)return;
  let done=0;
- for(const id of routeIds)if(saved.has(id))done++;
+ for(const id of routeIds)if(completed(id))done++;
  const pct=done===routeIds.size?100:Math.floor(100*done/Math.max(1,routeIds.size));
  q('#overall').textContent='Overall '+done+' / '+routeIds.size+' · '+pct+'%';
 }
 function count(){
+ if(killBox.open)refreshKills();
  if(ready)q('#medalCount').textContent=lists.medals.filter(collected).length+' medals';
  updateOverall();
  scheduleButtons();
  if(mode)return listCount();
  const boxes=[...main.querySelectorAll('input')];
- for(const b of boxes){b.checked=saved.has(b.id);b.disabled=!ready}
+ for(const b of boxes){b.checked=completed(b.id);b.disabled=!ready}
  const n=boxes.filter(b=>b.checked).length;
  q('output').textContent=n+' / '+boxes.length;
  q('progress').max=boxes.length;q('progress').value=n;
@@ -130,6 +160,7 @@ function route(){
  [search.value,missing.checked]=filters[mode]||['',false];
  search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster or number';
  q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.';
+ if(mode==='bestiary')q('#info').textContent='Check a monster here or use Log kill (B) on any page. Matching guide steps update automatically.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
@@ -167,7 +198,7 @@ function cursor(){
 }
 function findOpen(index,step){
  for(let i=step>0?Math.floor(index)+1:Math.ceil(index)-1;i>=0&&i<objectives.length;i+=step){
-  if(!saved.has(objectives[i].id))return i
+  if(!completed(objectives[i].id))return i
  }
  return -1
 }
@@ -199,7 +230,53 @@ window.addEventListener('scroll',()=>{
 },{passive:true});
 window.addEventListener('resize',scheduleButtons);
 main.addEventListener('toggle',scheduleButtons,true);
+const killBox=q('#killBox'),killQuery=q('#killQuery'),killResults=q('#killResults');
+function matchesKill(row,term){
+ const key=term.trim().toLowerCase().replace(/^#/,'').replaceAll('’',"'");
+ return /^\d+$/.test(key)?Number(row.id.split('.').pop())===Number(key):row.name.toLowerCase().replaceAll('’',"'").includes(key)
+}
+function refreshKills(){
+ q('#killTotal').textContent=beasts.filter(collected).length+' / '+beasts.length;
+ let visible=0;
+ for(const [index,row] of beasts.entries()){
+  const label=killResults.children[index];
+  label.hidden=!matchesKill(row,killQuery.value);
+  if(!label.hidden)visible++;
+  label.firstChild.checked=collected(row);
+  label.firstChild.disabled=!ready;
+ }
+ q('#killNone').hidden=visible>0
+}
+function openKills(){
+ if(killBox.open)return;
+ if(!killResults.children.length){
+  for(const [i,row] of beasts.entries()){
+   const label=document.createElement('label');
+   label.innerHTML='<input type="checkbox"><code></code><span></span>';
+   label.firstChild.dataset.key=row.id;
+   label.children[1].textContent='#'+String(i+1).padStart(3,'0');
+   label.lastChild.textContent=row.name;
+   killResults.append(label)
+  }
+  killResults.insertAdjacentHTML('beforeend','<p id="killNone">No matching monsters. Try part of the name.</p>')
+ }
+ killQuery.value='';killBox.showModal();refreshKills();killResults.scrollTop=0;killQuery.focus()
+}
+q('#logKill').onclick=openKills;
+q('#killClose').onclick=()=>killBox.close();
+killQuery.oninput=()=>{refreshKills();killResults.scrollTop=0};
+killQuery.onkeydown=e=>{
+ if(e.key!=='Enter'||e.isComposing||e.repeat)return;
+ const found=beasts.filter(row=>matchesKill(row,killQuery.value));
+ if(found.length===1&&ready&&!collected(found[0])){
+  killResults.children[beasts.indexOf(found[0])].firstChild.click();killQuery.select()
+ }
+};
 window.addEventListener('keydown',e=>{
+ if(killBox.open)return;
+ if(e.key.toLowerCase()==='b'&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.isComposing&&!e.target.isContentEditable&&!e.target.closest?.('select,textarea,input:not([type=checkbox]),[role=textbox]')){
+  e.preventDefault();openKills();return
+ }
  if(mode||!ready||e.defaultPrevented||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
  if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
  if(e.target.isContentEditable||e.target.closest?.('select,textarea,input:not([type=checkbox]),[role=textbox]'))return;
@@ -213,7 +290,7 @@ function syncState(state,label,warning=''){
  icon.title=label;
  icon.setAttribute('aria-label',label);
  icon.querySelector('path').setAttribute('d',state==='error'?'M12 7v6m0 3v.1':state==='pending'?'M12 7v5l3 2':'M7.5 12l3 3 6-6');
- statusLine.textContent=warning;
+ statusLine.textContent=warning;q('#killError').textContent=warning;
 }
 async function sync(){
  if(busy)return;busy=true;
@@ -230,10 +307,13 @@ async function sync(){
  }catch{syncState('error','Sync failed',queue.length?'Changes haven’t synced. Keep this page open while we retry.':'Sync unavailable. Retrying automatically…')}
  finally{busy=false}
 }
-main.onchange=q('#rows').onchange=e=>{
+killResults.onchange=main.onchange=q('#rows').onchange=e=>{
  const b=e.target,done=b.checked;
- if(!mode){anchor={index:objectives.findIndex(o=>o.id===b.id),y:window.scrollY};main.querySelector('.jump')?.classList.remove('jump')}
- queue.push({id:b.id,done});done?saved.add(b.id):saved.delete(b.id);count();sync()
+ if(!mode&&main.contains(b)){anchor={index:objectives.findIndex(o=>o.id===b.id),y:window.scrollY};main.querySelector('.jump')?.classList.remove('jump')}
+ for(const job of changesFor(b.dataset.key||b.id,done)){
+  queue.push(job);job.done?saved.add(job.id):saved.delete(job.id)
+ }
+ count();sync()
 };
 onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};
 route();sync();onfocus=sync;setInterval(()=>{if(!document.hidden||queue.length)sync()},20000)
