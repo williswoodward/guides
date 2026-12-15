@@ -7,7 +7,19 @@ export default {
   const url=new URL(req.url);
   const email=(await ctx.access?.getIdentity())?.email?.toLowerCase();
   if(!email)return new Response('Cloudflare Access login required',{status:403,headers});
-  if(url.pathname==='/'||url.pathname==='/dq3')
+  if(url.pathname==='/')return new Response(`<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guides · Game library</title>
+<script>if(['#pyramid','#aliahan'].includes(location.hash))location.replace('/dq3'+location.hash)</script>
+<style>
+body{max-width:700px;margin:8vh auto;padding:0 20px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}
+small{letter-spacing:.12em;font-weight:700}h1{margin:6px 0 24px}a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:inherit;text-decoration:none;padding:20px;border:1px solid #879a91;border-radius:12px}
+a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2em}span{font-size:14px}b{font-size:24px}
+@media(prefers-color-scheme:dark){body{background:#162523;color:#e2eee6}}
+</style><main><small>GUIDES</small><h1>Game library</h1>
+<a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+  if(url.pathname==='/dq3/')return Response.redirect(url.origin+'/dq3',302);
+  if(url.pathname==='/dq3')
    return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify(pages).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname!=='/progress')return new Response(null,{status:404});
   const db=env.DB;
