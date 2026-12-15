@@ -142,11 +142,12 @@ function draw(){
 }
 function navigate(){location.hash=menu.value}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
+const oldStops=new Map(pages.flatMap(p=>Object.entries(p.aliases||{}).map(([slug,id])=>[slug,{page:p.slug,id}])));
 function route(){
  anchor=null;
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
- const hash=location.hash.slice(1);
+ const requested=location.hash.slice(1),stop=oldStops.get(requested),hash=stop?.page||requested;
  mode=['bestiary','medals','friends'].includes(hash)?hash:'';
  locationKey=mode||(pages.some(p=>p.slug===hash)?hash:start);
  if(!mode)lastGuide=locationKey;
@@ -179,7 +180,12 @@ function route(){
  const index=pages.findIndex(p=>p.slug===locationKey);btn.hidden=index===pages.length-1;
  if(main.dataset.page!==String(index)){menu.selectedIndex=index;draw();main.dataset.page=index}
  }
- count();window.scrollTo(0,scrolls[locationKey]||0)
+ count();
+ const section=stop&&document.getElementById(stop.id)?.closest('details');
+ if(section){
+  section.open=true;
+  window.scrollBy(0,section.getBoundingClientRect().top-q('header').getBoundingClientRect().bottom-8);
+ }else window.scrollTo(0,scrolls[locationKey]||0)
 }
 window.onhashchange=route;
 search.oninput=missing.onchange=()=>{listCount();window.scrollTo(0,0)};
