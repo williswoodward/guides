@@ -5557,5 +5557,282 @@
       "<b>56 medals · 51 recruits · 84 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
       "Next · Pirates’ Den · Southern forest"
     ]
+  },
+  {
+    "slug": "pirates-forest",
+    "title": "Pirates’ Den · Southern forest",
+    "chapter": "Eastern continents & Grimland",
+    "lines": [
+      "#South of the hideout",
+      "Start in the morning for Baatholomewe. If it’s already late, rest until dawn and Zoom back to Pirates’ Den. Walk south from the entrance for the first sparkle.",
+      {
+        "id": "dq3.pirates-forest.1",
+        "text": "South of the den · Antidotal Herb, Seed of Life"
+      },
+      "#Northwest into the trees",
+      "Double back to the hideout, then walk northwest to the lone tree. Inside, take the chest and head toward the left exit.",
+      {
+        "id": "dq3.east.axe",
+        "spot": "Lone tree northwest of Pirates’ Den",
+        "text": "Chest · Battle-axe"
+      },
+      {
+        "id": "dq3.route.medals.57",
+        "text": "<b>Mini Medal #57</b> · Search the middle of the path just before the west exit",
+        "spot": "Lone tree northwest of Pirates’ Den"
+      },
+      "Leave the clearing and keep going northwest through the forest.",
+      {
+        "id": "dq3.pirates-forest.2",
+        "text": "Forest sparkle northwest of the lone tree · Strong Medicine ×2, Seed of Agility ×2"
+      },
+      "#North to the mountains",
+      "Turn northeast toward the bottom point of the mountain range. Watch for the boulder where the forest ends, just south of the mountain sparkle.",
+      {
+        "id": "dq3.route.friends.52",
+        "text": "Recruit · <b>Baatholomewe · Rampage</b> · Day · Approach Baatholomewe in the clearing",
+        "time": "day",
+        "spot": "Boulder at the north edge of the forest"
+      },
+      {
+        "id": "dq3.east.talisman",
+        "spot": "Boulder at the north edge of the forest",
+        "text": "Pot · Holy Talisman"
+      },
+      {
+        "id": "dq3.pirates-forest.3",
+        "text": "Walk north from the boulder to the forest edge at the foot of the mountains · Seed of Strength, Dazzle-me-not ×2, Seed of Defence"
+      },
+      "#Regional encounters",
+      "!When a Smackanape appears, switch off auto-battle. Leave one alive and defend until it calls an Elysium Bird. Defeat the bird before finishing the fight.",
+      {
+        "id": "dq3.route.bestiary.87",
+        "text": "Bestiary #087 · <b>Smackanape</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.94",
+        "text": "Bestiary #094 · <b>Elysium Bird</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.86",
+        "text": "Bestiary #086 · <b>Crone Ranger</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.72",
+        "text": "Bestiary #072 · <b>Voodoogooder</b>"
+      },
+      "#Departure audit",
+      "<b>57 medals · 52 recruits · 88 bestiary entries</b> if fully cleared. Battle-axe, Holy Talisman and Baatholomewe. Check for all four encounters during the next sweep as well.",
+      "Next · Eastern mountains & poison pools"
+    ]
+  },
+  {
+    "slug": "east-mountains",
+    "title": "Eastern mountains & poison pools",
+    "chapter": "Eastern continents & Grimland",
+    "lines": [
+      "#West side of the range",
+      "Start at the sparkle just north of Baatholomewe’s boulder. Round the lowest point of the mountains to the west.",
+      {
+        "id": "dq3.east-mountains.1",
+        "text": "West of the mountain tip · Seed of Wisdom, Seed of Agility"
+      },
+      "Walk northwest to the ring of rocks. Enter it, take the chest, then continue northwest outside.",
+      {
+        "id": "dq3.east-mountains.2",
+        "text": "Stone circle · Chest · 4,312 G"
+      },
+      {
+        "id": "dq3.east-mountains.3",
+        "text": "West of the range, northwest of the rocks · Sparring Suit, Chain Sickle, Strong Medicine ×3"
+      },
+      "#Around the north end",
+      "Keep the mountains on your right. Follow their western edge north, then turn east as the peaks end.",
+      {
+        "id": "dq3.east-mountains.4",
+        "text": "Northwest corner of the range · Seed of Defence, Moonwort Bulb ×2"
+      },
+      {
+        "id": "dq3.east-mountains.5",
+        "text": "North side of the range · Antidotal Herb ×3, Seed of Life, Seed of Defence ×2"
+      },
+      "#Two stops below the poison pools",
+      "Locate the purple patches on the region map. Use their southern edge as your reference and sweep from west to east without crossing the poison.",
+      {
+        "id": "dq3.east-mountains.6",
+        "text": "Forest clearing directly south of the pools · Iron Apron, Scale Shield, Thief’s Turban, Morning Star"
+      },
+      {
+        "id": "dq3.east-mountains.7",
+        "text": "Continue east until southeast of the pools · Medicinal Herb ×3, Steel Broadsword, Holy Water"
+      },
+      "Zoom to Fifer’s Spire for the next leg. Leave the tower and its nearby secret spot for the tower visit.",
+      "#Departure audit",
+      "<b>57 medals · 52 recruits · 88 bestiary entries</b> if fully cleared. Six sparkles and the stone circle. Finish any missing southern forest encounters before leaving.",
+      "Next · Eastern desert"
+    ]
+  },
+  {
+    "slug": "east-desert",
+    "title": "Eastern desert",
+    "chapter": "Eastern continents & Grimland",
+    "lines": [
+      "#From Fifer’s Spire to the sand",
+      "From the tower’s world map marker, locate the desert in the middle of the continent. Approach its northwest corner through the low hills.",
+      {
+        "id": "dq3.east-desert.1",
+        "text": "Low hills northwest of the sand · Scale Shield, Chain Whip, Wayfarer’s Clothes"
+      },
+      {
+        "id": "dq3.east-desert.2",
+        "text": "Turn southeast onto the sand · Angel Bell, Prayer Ring, Sandstorm Spear"
+      },
+      "#North into the forest",
+      "Walk north off the sand into the trees. Check the forest first, then use the central mountain range as your next landmark.",
+      {
+        "id": "dq3.east-desert.3",
+        "text": "Forest north of the desert · Medicinal Herb, Strong Medicine ×2, Seed of Life"
+      },
+      {
+        "id": "dq3.east-desert.4",
+        "text": "South side of the central mountains · Special Medicine, Dazzle-me-not ×4, 300 G"
+      },
+      "Zoom to Persistence. The river sparkles were covered on the sailing route.",
+      "#Departure audit",
+      "<b>57 medals · 52 recruits · 88 bestiary entries</b> if fully cleared. Sandstorm Spear and Prayer Ring.",
+      "Next · Persistence"
+    ]
+  },
+  {
+    "slug": "persistence-town",
+    "title": "Persistence",
+    "chapter": "Eastern continents & Grimland",
+    "lines": [
+      "#Inn to the southeast house",
+      {
+        "id": "dq3.persistence-town.1",
+        "text": "Inn · Hanging bag on the north wall · Rabbit Tail"
+      },
+      "Leave the inn and go to the southeast house. Check the pot outside before going in.",
+      {
+        "id": "dq3.persistence-town.2",
+        "text": "Outside pot · Coagulant"
+      },
+      {
+        "id": "dq3.persistence-town.3",
+        "text": "Inside pot · Care rivière"
+      },
+      "#Down the well",
+      "Return to the well. Climb down and check the drawer, then come back up and walk northeast to the rock beside the flowers.",
+      {
+        "id": "dq3.persistence-town.4",
+        "text": "Below the well · Drawer · Iron Helmet"
+      },
+      {
+        "id": "dq3.persistence-town.5",
+        "text": "Search the rock northeast of the well · <b>Lightning Staff</b>"
+      },
+      {
+        "id": "dq3.persistence-town.6",
+        "text": "Search the flowers just west of the eastern house · Special Medicine"
+      },
+      "#East house to north house",
+      "Enter the house beside the flowers. Check opposite corners of the barrel group.",
+      {
+        "id": "dq3.persistence-town.7",
+        "text": "Top-left barrel · Special Medicine"
+      },
+      {
+        "id": "dq3.persistence-town.8",
+        "text": "Bottom-right barrel · Musk"
+      },
+      "!Leave the horse on the east side for a night visit with Ra’s Mirror. Balam is deferred.",
+      "Walk to the northern house and check one pot on each side of the door, outside first.",
+      {
+        "id": "dq3.persistence-town.9",
+        "text": "Outside pot · Seed of Luck"
+      },
+      {
+        "id": "dq3.route.medals.58",
+        "text": "<b>Mini Medal #58</b> · Pot inside the northern house"
+      },
+      "#Outside town",
+      "Walk out onto the surrounding grassland for the two local entries. Zoom to Grimland when both are registered.",
+      {
+        "id": "dq3.route.bestiary.67",
+        "text": "Bestiary #067 · <b>Toxic Zombie</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.65",
+        "text": "Bestiary #065 · <b>Lump Shaman</b>"
+      },
+      "#Departure audit",
+      "<b>58 medals · 52 recruits · 90 bestiary entries</b> if fully cleared. Lightning Staff. New encounters · Toxic Zombie, Lump Shaman.",
+      "Next · Grimland"
+    ]
+  },
+  {
+    "slug": "grimland-town",
+    "title": "Grimland",
+    "chapter": "Eastern continents & Grimland",
+    "lines": [
+      "#West side of town",
+      "Enter Grimland and head for the southwest brazier. Work north along the west side from there.",
+      {
+        "id": "dq3.route.medals.59",
+        "text": "<b>Mini Medal #59</b> · Chest beside the southwest brazier"
+      },
+      {
+        "id": "dq3.grimland-town.1",
+        "text": "Chest west of the round pond · Battle Fork"
+      },
+      {
+        "id": "dq3.route.friends.53",
+        "text": "Recruit · <b>Ramsdale · Rampage</b> · Northwest corner of town"
+      },
+      "#Across to the northeast house",
+      "Head back toward the centre. Check the pot by the tree before continuing to the house in the northeast.",
+      {
+        "id": "dq3.grimland-town.2",
+        "text": "Pot by the tree just northwest of centre · 3,260 G"
+      },
+      {
+        "id": "dq3.route.medals.60",
+        "text": "<b>Mini Medal #60</b> · Search both drawers inside the northeast house"
+      },
+      {
+        "id": "dq3.grimland-town.3",
+        "text": "Other drawer · Top Hat"
+      },
+      "!The old man’s trade comes later with the Mod Rod. You’ve reached 60 medals if you’ve collected every one so far.",
+      "#Southeast corner",
+      "Head south from the house to the tree with a hanging bag.",
+      {
+        "id": "dq3.grimland-town.4",
+        "text": "Bag on the tree · Elfin Elixir"
+      },
+      {
+        "id": "dq3.grimland-town.5",
+        "text": "Chest in the southeast corner · Magic Armour"
+      },
+      "#Island circuit",
+      "Leave town on foot. Head west to the secret spot, then south to the southwest sparkle. Finish by following the south side around to the east.",
+      {
+        "id": "dq3.grimland-town.6",
+        "text": "West of town · Secret spot · 5,614 G"
+      },
+      {
+        "id": "dq3.grimland-town.7",
+        "text": "Southwest side of the island · Fur Hood, Leather Kilt, Oomph Powder ×2"
+      },
+      {
+        "id": "dq3.grimland-town.8",
+        "text": "East side of the island · Seed of Luck, Seed of Strength"
+      },
+      "Zoom to Fifer’s Spire for the next stretch.",
+      "#Departure audit",
+      "<b>60 medals · 53 recruits · 90 bestiary entries</b> if fully cleared. Ramsdale, Battle Fork and Magic Armour. The Mod Rod trade is still ahead.",
+      "Next · Fifer’s Spire · Approach"
+    ]
   }
 ]

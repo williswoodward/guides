@@ -400,22 +400,30 @@
     {
       "id": "dq3.medals.57",
       "name": "Pirates’ Den NW · Secret spot near west exit",
-      "from": []
+      "from": [
+        "dq3.route.medals.57"
+      ]
     },
     {
       "id": "dq3.medals.58",
       "name": "Persistence · North house pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.58"
+      ]
     },
     {
       "id": "dq3.medals.59",
       "name": "Grimland · Chest by SW torch",
-      "from": []
+      "from": [
+        "dq3.route.medals.59"
+      ]
     },
     {
       "id": "dq3.medals.60",
       "name": "Grimland · North building drawer",
-      "from": []
+      "from": [
+        "dq3.route.medals.60"
+      ]
     },
     {
       "id": "dq3.medals.61",
@@ -1120,7 +1128,9 @@
     {
       "id": "dq3.bestiary.65",
       "name": "Lump Shaman",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.65"
+      ]
     },
     {
       "id": "dq3.bestiary.66",
@@ -1132,7 +1142,9 @@
     {
       "id": "dq3.bestiary.67",
       "name": "Toxic Zombie",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.67"
+      ]
     },
     {
       "id": "dq3.bestiary.68",
@@ -1161,7 +1173,9 @@
     {
       "id": "dq3.bestiary.72",
       "name": "Voodoogooder",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.72"
+      ]
     },
     {
       "id": "dq3.bestiary.73",
@@ -1249,12 +1263,16 @@
     {
       "id": "dq3.bestiary.86",
       "name": "Crone Ranger",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.86"
+      ]
     },
     {
       "id": "dq3.bestiary.87",
       "name": "Smackanape",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.87"
+      ]
     },
     {
       "id": "dq3.bestiary.88",
@@ -1293,7 +1311,9 @@
     {
       "id": "dq3.bestiary.94",
       "name": "Elysium Bird",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.94"
+      ]
     },
     {
       "id": "dq3.bestiary.95",
@@ -2098,14 +2118,18 @@
       "id": "dq3.friend.52",
       "name": "Baatholomewe · Rampage",
       "place": "★ Pirates’ Den far north · Below mountains · Day",
-      "from": [],
+      "from": [
+        "dq3.route.friends.52"
+      ],
       "time": "day"
     },
     {
       "id": "dq3.friend.53",
       "name": "Ramsdale · Rampage",
       "place": "Grimland · NW",
-      "from": []
+      "from": [
+        "dq3.route.friends.53"
+      ]
     },
     {
       "id": "dq3.friend.54",
