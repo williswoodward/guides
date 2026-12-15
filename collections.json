@@ -1,119 +1,165 @@
 {
   "medals": [
     {
-      "id": "dq3.medals.1",
+      "id": "dq3.medal.manual.1",
       "name": "Aliahan Castle · SE room, left barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.1"
+      ]
     },
     {
-      "id": "dq3.medals.2",
+      "id": "dq3.medal.manual.2",
       "name": "Aliahan · East house upstairs, drawer at night",
-      "from": []
+      "from": [
+        "dq3.route.medals.2"
+      ]
     },
     {
-      "id": "dq3.medals.3",
+      "id": "dq3.medal.manual.3",
       "name": "Shrine of the Plains · Barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.3"
+      ]
     },
     {
-      "id": "dq3.medals.4",
+      "id": "dq3.medal.manual.4",
       "name": "Dreamer’s Tower · 2F south-central chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.4"
+      ]
     },
     {
-      "id": "dq3.medals.5",
+      "id": "dq3.medal.manual.5",
       "name": "Dreamer’s Tower · 3F south-central chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.5"
+      ]
     },
     {
-      "id": "dq3.medals.6",
+      "id": "dq3.medal.manual.6",
       "name": "Little Shrine · Pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.6"
+      ]
     },
     {
-      "id": "dq3.medals.7",
+      "id": "dq3.medal.manual.7",
       "name": "Romaria · West house, pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.7"
+      ]
     },
     {
-      "id": "dq3.medals.8",
+      "id": "dq3.medal.manual.8",
       "name": "Romaria Castle · SE courtyard fountain",
-      "from": []
+      "from": [
+        "dq3.route.medals.8"
+      ]
     },
     {
-      "id": "dq3.medals.9",
+      "id": "dq3.medal.manual.9",
       "name": "Romarian Outpost · Entrance pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.9"
+      ]
     },
     {
-      "id": "dq3.medals.10",
+      "id": "dq3.medal.manual.10",
       "name": "Romaria NE · Secret spot beyond the mountains to the east",
-      "from": []
+      "from": [
+        "dq3.route.medals.10"
+      ]
     },
     {
-      "id": "dq3.medals.11",
+      "id": "dq3.medal.manual.11",
       "name": "Khoryv · Bar rear entrance, barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.11"
+      ]
     },
     {
-      "id": "dq3.medals.12",
+      "id": "dq3.medal.manual.12",
       "name": "Khoryv · Easternmost grave",
-      "from": []
+      "from": [
+        "dq3.route.medals.12"
+      ]
     },
     {
-      "id": "dq3.medals.13",
+      "id": "dq3.medal.manual.13",
       "name": "Skyfell Tower · 4F left chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.13"
+      ]
     },
     {
-      "id": "dq3.medals.14",
+      "id": "dq3.medal.manual.14",
       "name": "Norvik · Inn upstairs, wall bag",
-      "from": []
+      "from": [
+        "dq3.route.medals.14"
+      ]
     },
     {
-      "id": "dq3.medals.15",
+      "id": "dq3.medal.manual.15",
       "name": "Faerie Village · Behind west boulder",
-      "from": []
+      "from": [
+        "dq3.route.medals.15"
+      ]
     },
     {
-      "id": "dq3.medals.16",
+      "id": "dq3.medal.manual.16",
       "name": "Faerie Village · Plant SE of item shop",
-      "from": []
+      "from": [
+        "dq3.route.medals.16"
+      ]
     },
     {
-      "id": "dq3.medals.17",
+      "id": "dq3.medal.manual.17",
       "name": "Underground Lake · B1 NE chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.17"
+      ]
     },
     {
-      "id": "dq3.medals.18",
+      "id": "dq3.medal.manual.18",
       "name": "Asham north · Secret spot on hill SE of bridge",
-      "from": []
+      "from": [
+        "dq3.route.medals.18"
+      ]
     },
     {
-      "id": "dq3.medals.19",
+      "id": "dq3.medal.manual.19",
       "name": "Nordy’s Grotto · Barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.19"
+      ]
     },
     {
-      "id": "dq3.medals.20",
+      "id": "dq3.medal.manual.20",
       "name": "Desert Shrine · NW pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.20"
+      ]
     },
     {
-      "id": "dq3.medals.21",
+      "id": "dq3.medal.manual.21",
       "name": "Ibis · SW graves, middle stone",
-      "from": []
+      "from": [
+        "dq3.route.medals.21"
+      ]
     },
     {
-      "id": "dq3.medals.22",
+      "id": "dq3.medal.manual.22",
       "name": "Ibis · Weapon shop, SE pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.22"
+      ]
     },
     {
-      "id": "dq3.medals.23",
+      "id": "dq3.medal.manual.23",
       "name": "Ibis Palace · Throne at night",
-      "from": []
+      "from": [
+        "dq3.route.medals.23"
+      ]
     },
     {
       "id": "dq3.medals.24",
@@ -559,122 +605,170 @@
     {
       "id": "dq3.bestiary.1",
       "name": "Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.1"
+      ]
     },
     {
       "id": "dq3.bestiary.2",
       "name": "Stark Raven",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.2"
+      ]
     },
     {
       "id": "dq3.bestiary.3",
       "name": "Bunicorn",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.3"
+      ]
     },
     {
       "id": "dq3.bestiary.4",
       "name": "Antnibbler",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.4"
+      ]
     },
     {
       "id": "dq3.bestiary.5",
       "name": "Batterfly",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.5"
+      ]
     },
     {
       "id": "dq3.bestiary.6",
       "name": "Toady",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.6"
+      ]
     },
     {
       "id": "dq3.bestiary.7",
       "name": "Bubble Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.7"
+      ]
     },
     {
       "id": "dq3.bestiary.8",
       "name": "Prestidigitator",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.8"
+      ]
     },
     {
       "id": "dq3.bestiary.9",
       "name": "Waspion",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.9"
+      ]
     },
     {
       "id": "dq3.bestiary.10",
       "name": "Healslime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.10"
+      ]
     },
     {
       "id": "dq3.bestiary.11",
       "name": "Spiked Hare",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.11"
+      ]
     },
     {
       "id": "dq3.bestiary.12",
       "name": "Antgobbler",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.12"
+      ]
     },
     {
       "id": "dq3.bestiary.13",
       "name": "Killerpillar",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.13"
+      ]
     },
     {
       "id": "dq3.bestiary.14",
       "name": "Toxic Toad",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.14"
+      ]
     },
     {
       "id": "dq3.bestiary.15",
       "name": "Vladdy",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.15"
+      ]
     },
     {
       "id": "dq3.bestiary.16",
       "name": "Putrefido",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.16"
+      ]
     },
     {
       "id": "dq3.bestiary.17",
       "name": "Scornet",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.17"
+      ]
     },
     {
       "id": "dq3.bestiary.18",
       "name": "Crabid",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.18"
+      ]
     },
     {
       "id": "dq3.bestiary.19",
       "name": "Restless Armour",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.19"
+      ]
     },
     {
       "id": "dq3.bestiary.20",
       "name": "Cumaulus",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.20"
+      ]
     },
     {
       "id": "dq3.bestiary.21",
       "name": "Funghoul",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.21"
+      ]
     },
     {
       "id": "dq3.bestiary.22",
       "name": "Illerpillar",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.22"
+      ]
     },
     {
       "id": "dq3.bestiary.23",
       "name": "Raven Lunatic",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.23"
+      ]
     },
     {
       "id": "dq3.bestiary.24",
       "name": "Bullmustiff",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.24"
+      ]
     },
     {
       "id": "dq3.bestiary.25",
@@ -686,32 +780,44 @@
     {
       "id": "dq3.bestiary.26",
       "name": "Morphean Mushroom",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.26"
+      ]
     },
     {
       "id": "dq3.bestiary.27",
       "name": "Drac The Vlad",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.27"
+      ]
     },
     {
       "id": "dq3.bestiary.28",
       "name": "Betterfly",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.28"
+      ]
     },
     {
       "id": "dq3.bestiary.29",
       "name": "Vampire Cat",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.29"
+      ]
     },
     {
       "id": "dq3.bestiary.30",
       "name": "Jackanape",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.30"
+      ]
     },
     {
       "id": "dq3.bestiary.31",
       "name": "Crabber Dabber Doo",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.31"
+      ]
     },
     {
       "id": "dq3.bestiary.32",
@@ -1295,12 +1401,16 @@
     {
       "id": "dq3.bestiary.145",
       "name": "Robbin’ ‘Ood",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.145"
+      ]
     },
     {
       "id": "dq3.bestiary.146",
       "name": "Robbin’ Oodlum",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.146"
+      ]
     },
     {
       "id": "dq3.bestiary.147",
@@ -1397,91 +1507,121 @@
       "id": "dq3.friend.1",
       "name": "Splatrick · Slime",
       "place": "Shrine of Promise · Story recruit",
-      "from": []
+      "from": [
+        "dq3.route.friends.1"
+      ]
     },
     {
       "id": "dq3.friend.2",
       "name": "Harry · Spiked Hare",
       "place": "Romaria · Fountain NE · Night",
-      "from": []
+      "from": [
+        "dq3.route.friends.2"
+      ]
     },
     {
       "id": "dq3.friend.3",
       "name": "Gobblebert · Antgobbler",
       "place": "★ Romaria north canyon",
-      "from": []
+      "from": [
+        "dq3.route.friends.3"
+      ]
     },
     {
       "id": "dq3.friend.4",
       "name": "Trixie · Prestidigitator",
       "place": "★ Khoryv west tree · Dusk",
-      "from": []
+      "from": [
+        "dq3.route.friends.4"
+      ]
     },
     {
       "id": "dq3.friend.5",
       "name": "Hornbert · Spiked Hare",
       "place": "★ South of Norvik–Faerie Village road · Day",
-      "from": []
+      "from": [
+        "dq3.route.friends.5"
+      ]
     },
     {
       "id": "dq3.friend.6",
       "name": "Cloud · Cumaulus",
       "place": "★ Snowy shore NE of Khoryv · Try night",
-      "from": []
+      "from": [
+        "dq3.route.friends.6"
+      ]
     },
     {
       "id": "dq3.friend.7",
       "name": "Healie · Healslime",
       "place": "Khoryv · Inn · Dusk",
-      "from": []
+      "from": [
+        "dq3.route.friends.7"
+      ]
     },
     {
       "id": "dq3.friend.8",
       "name": "Bub · Bubble Slime",
       "place": "Skyfell Tower · 2F east chest",
-      "from": []
+      "from": [
+        "dq3.route.friends.8"
+      ]
     },
     {
       "id": "dq3.friend.9",
       "name": "Edgar · Raven Lunatic",
       "place": "Faerie Village · SW · Night",
-      "from": []
+      "from": [
+        "dq3.route.friends.9"
+      ]
     },
     {
       "id": "dq3.friend.10",
       "name": "Antony · Antgobbler",
       "place": "Underground Lake · B2 east",
-      "from": []
+      "from": [
+        "dq3.route.friends.10"
+      ]
     },
     {
       "id": "dq3.friend.11",
       "name": "Arthur · Restless Armour",
       "place": "★ Far south of Asham · Try night",
-      "from": []
+      "from": [
+        "dq3.route.friends.11"
+      ]
     },
     {
       "id": "dq3.friend.12",
       "name": "Smiley · Bag O' Laughs",
       "place": "Asham · NW · Day",
-      "from": []
+      "from": [
+        "dq3.route.friends.12"
+      ]
     },
     {
       "id": "dq3.friend.13",
       "name": "Fixer · Healslime",
       "place": "★ Desert SW",
-      "from": []
+      "from": [
+        "dq3.route.friends.13"
+      ]
     },
     {
       "id": "dq3.friend.14",
       "name": "Mumsy · Mummy",
       "place": "Ibis · Church · Night",
-      "from": []
+      "from": [
+        "dq3.route.friends.14"
+      ]
     },
     {
       "id": "dq3.friend.15",
       "name": "Anjellica · Bubble Slime",
       "place": "Ibis Palace · 2F west · Night",
-      "from": []
+      "from": [
+        "dq3.route.friends.15"
+      ]
     },
     {
       "id": "dq3.friend.16",

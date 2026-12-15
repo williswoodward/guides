@@ -7,20 +7,23 @@ nav a:last-child{flex:1.55}
 #rows .name{min-width:0}
 #rows .place{display:block;font-size:14px;opacity:.86}
 @media(max-width:520px){nav{gap:2px}nav a{display:grid;align-items:center;line-height:1.15;font-size:13px;padding:6px 2px;min-height:44px}nav a:last-child{flex:1.2}}
-</style>
+.recruit{background:#9d70cb22;border-left:3px solid #a07bc6}optgroup{font-weight:700}option{font-weight:400}main p b{font-weight:650}</style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
-const {pages,lists}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
+const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
 let saved=new Set(),busy=false,ready=false;
-pages.forEach(p=>menu.add(new Option(p.title)));
-let mode='',locationKey='',lastGuide='pyramid';
+let chapter;
+for(const p of pages){
+ if(chapter?.label!==p.chapter){chapter=document.createElement('optgroup');chapter.label=p.chapter;menu.append(chapter)}
+ chapter.append(new Option(p.title,p.slug))
+}
+let mode='',locationKey='',lastGuide=start;
 const scrolls={},filters={},search=q('#tools input'),missing=q('#tools label input');
 history.scrollRestoration='manual';
 function linked(row){return row.from.some(id=>saved.has(id))}
-function initial(row){return row.id.startsWith('dq3.medals.')&&Number(row.id.split('.').pop())<=23}
-function collected(row){return linked(row)||(initial(row)?!saved.has(row.id):saved.has(row.id))}
+function collected(row){return linked(row)||saved.has(row.id)}
 function totals(n,max){q('output').textContent=n+' / '+max;q('progress').max=max;q('progress').value=n}
 function listCount(){
  let shown=0,n=0;
@@ -50,20 +53,20 @@ function draw(){
  if(typeof l==='string'&&l.startsWith('#')){
  group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
  const el=document.createElement(l.id?'label':'p');
- if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold'}
+ if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit'}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
  group.append(el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
- btn.hidden=false;btn.textContent=i?'← The Pyramid':'Next section · Aliahan Castle →';count()
+ btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
-function navigate(){location.hash=menu.selectedIndex?'aliahan':'pyramid'}
-menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex=1-menu.selectedIndex;navigate()};
+function navigate(){location.hash=menu.value}
+menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 function route(){
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
  const hash=location.hash.slice(1);
  mode=['bestiary','medals','friends'].includes(hash)?hash:'';
- locationKey=mode||(hash==='aliahan'?'aliahan':'pyramid');
+ locationKey=mode||(pages.some(p=>p.slug===hash)?hash:start);
  if(!mode)lastGuide=locationKey;
  q('#back').href='#'+lastGuide;
  for(const a of document.querySelectorAll('nav a')){
@@ -74,7 +77,7 @@ function route(){
  if(mode){
  [search.value,missing.checked]=filters[mode]||['',false];
  search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster or number';
- q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.'+(mode==='medals'?' #1–23 start checked through Ibis. Uncheck any you missed.':'');
+ q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
@@ -90,7 +93,7 @@ function route(){
  rows.append(label)
  });
  }else{
- const index=locationKey==='aliahan'?1:0;
+ const index=pages.findIndex(p=>p.slug===locationKey);btn.hidden=index===pages.length-1;
  if(main.dataset.page!==String(index)){menu.selectedIndex=index;draw();main.dataset.page=index}
  }
  count();window.scrollTo(0,scrolls[locationKey]||0)
@@ -114,7 +117,7 @@ async function sync(){
  finally{busy=false}
 }
 main.onchange=q('#rows').onchange=e=>{
- const b=e.target,done=initial(b)?!b.checked:b.checked;
+ const b=e.target,done=b.checked;
  queue.push({id:b.id,done});done?saved.add(b.id):saved.delete(b.id);count();sync()
 };
 onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};

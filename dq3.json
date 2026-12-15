@@ -1,5 +1,1875 @@
 [
   {
+    "slug": "opening",
+    "title": "Opening & Hero’s home",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#The voice",
+      {
+        "id": "dq3.opening.1",
+        "text": "Answer the personality questions and finish the resulting scenario."
+      },
+      "!Your personality affects stat growth. After waking, check Misc. → Status before investing time in this save. Books change personality permanently.",
+      {
+        "id": "dq3.opening.2",
+        "text": "Confirm the Hero’s starting personality"
+      },
+      "#Home · Southwest Aliahan",
+      {
+        "id": "dq3.opening.3",
+        "text": "Upstairs bedroom drawer · Seed of Strength"
+      },
+      {
+        "id": "dq3.opening.4",
+        "text": "Upstairs dresser · 50 G"
+      },
+      {
+        "id": "dq3.opening.5",
+        "text": "Downstairs barrel · Medicinal Herb"
+      },
+      "Follow your mother north to the castle.",
+      "#Departure audit",
+      "<b>0 medals · 0 recruits · 0 bestiary entries</b> so far.",
+      "Next · Aliahan Castle"
+    ]
+  },
+  {
+    "slug": "castle",
+    "title": "Aliahan Castle",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Audience · 2F",
+      {
+        "id": "dq3.castle.1",
+        "text": "Meet the king and receive your starting supplies"
+      },
+      {
+        "id": "dq3.castle.2",
+        "text": "SW wardrobe · Wayfarer’s Clothes"
+      },
+      {
+        "id": "dq3.castle.3",
+        "text": "Throne room planter left of the king · Antidotal Herb"
+      },
+      "#1F · Courtyards",
+      "Work from the southwest across the north courtyard, then down the east side.",
+      {
+        "id": "dq3.castle.4",
+        "text": "SW table area · 7 G"
+      },
+      {
+        "id": "dq3.castle.5",
+        "text": "SW courtyard pot · Medicinal Herb"
+      },
+      {
+        "id": "dq3.castle.6",
+        "text": "North courtyard barrel · 9 G"
+      },
+      {
+        "id": "dq3.castle.7",
+        "text": "Behind the central northern statue · Seed of Magic"
+      },
+      {
+        "id": "dq3.castle.8",
+        "text": "NE room pot · 26 G"
+      },
+      "#Armoury & cells",
+      {
+        "id": "dq3.castle.9",
+        "text": "East armoury, NE barrel · Pot Lid"
+      },
+      {
+        "id": "dq3.castle.10",
+        "text": "East-side prison entrance, barrel below · Medicinal Herb"
+      },
+      "Return to the southeast room. Check both barrels together.",
+      {
+        "id": "dq3.route.medals.1",
+        "text": "<b>Mini Medal #1</b> · Left barrel"
+      },
+      {
+        "id": "dq3.castle.12",
+        "text": "Right barrel · 6 G"
+      },
+      "!Red doors need the Thief’s Key. Save the blue treasury for the Magic Key and the prisoner for the Ultimate Key.",
+      "#Departure audit",
+      "<b>1 medal · 0 recruits · 0 bestiary entries</b> so far.",
+      "Next · Aliahan"
+    ]
+  },
+  {
+    "slug": "town",
+    "title": "Aliahan",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Castle bridge & west side",
+      {
+        "id": "dq3.town.1",
+        "text": "West exterior of castle · Hidden Medicinal Herb"
+      },
+      {
+        "id": "dq3.town.2",
+        "text": "East end of north bridge, barrel · Holy Water"
+      },
+      {
+        "id": "dq3.town.3",
+        "text": "Pot immediately south · Medicinal Herb"
+      },
+      {
+        "id": "dq3.town.4",
+        "text": "NW building, hidden chest on its right · Dragon Scale"
+      },
+      {
+        "id": "dq3.town.5",
+        "text": "Item shop, barrel on left · 31 G"
+      },
+      {
+        "id": "dq3.town.6",
+        "text": "Adjacent pot · Chimaera Wing"
+      },
+      "#Patty’s Place · Northeast",
+      "Register custom companions upstairs before recruiting downstairs. A Thief helps locate treasure, a Monster Wrangler simplifies recruitment and a Priest provides recovery.",
+      {
+        "id": "dq3.town.7",
+        "text": "Recruit three companions"
+      },
+      {
+        "id": "dq3.town.8",
+        "text": "Upstairs jar · Seed of Life"
+      },
+      {
+        "id": "dq3.town.9",
+        "text": "Downstairs barrel · Chimaera Wing"
+      },
+      "!Optional · The chest holds any DLC or preorder bonuses attached to your account.",
+      {
+        "id": "dq3.town.10",
+        "text": "Outside stairs, right of the table below · Training Togs"
+      },
+      "#Inn & eastern streets",
+      {
+        "id": "dq3.town.11",
+        "text": "Inn 1F, bag in SW room · Medicinal Herb"
+      },
+      {
+        "id": "dq3.town.12",
+        "text": "Inn 2F, west bag · 12 G"
+      },
+      {
+        "id": "dq3.town.13",
+        "text": "NW cabinet · Leather Hat"
+      },
+      {
+        "id": "dq3.town.14",
+        "text": "SE pots · 6 G"
+      },
+      {
+        "id": "dq3.town.15",
+        "text": "SE pots · Medicinal Herb"
+      },
+      {
+        "id": "dq3.town.16",
+        "text": "Church flower bed · Antidotal Herb"
+      },
+      {
+        "id": "dq3.town.17",
+        "text": "SE bench near well · Holy Water"
+      },
+      "The well leads to Mini Medal Manor. Return as you reach reward thresholds.",
+      "#East house · Night",
+      "Pass time outside or rest until night. Return to the eastern residence.",
+      {
+        "id": "dq3.town.18",
+        "text": "Downstairs · Magic Water"
+      },
+      {
+        "id": "dq3.route.medals.2",
+        "text": "<b>Mini Medal #2</b> · Upstairs drawer"
+      },
+      "!The equipment and gold in your own house are tracked under Opening.",
+      "#Departure audit",
+      "<b>2 medals · 0 recruits · 0 bestiary entries</b> so far.",
+      "Next · Aliahan Island"
+    ]
+  },
+  {
+    "slug": "island",
+    "title": "Aliahan Island",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Shiny spots · Western circuit",
+      "Start outside Aliahan. Cross the western bridge and work along the sand before turning north toward Reeve.",
+      {
+        "id": "dq3.island.1",
+        "text": "Town exit · Medicinal Herb, Antidotal Herb, Seed of Stamina"
+      },
+      {
+        "id": "dq3.island.2",
+        "text": "SW of town · Cypress Stick, Holy Water ×2"
+      },
+      {
+        "id": "dq3.island.3",
+        "text": "Across bridge · Dazzle-me-not ×3, Medicinal Herb ×2, Seed of Strength"
+      },
+      {
+        "id": "dq3.island.4",
+        "text": "Farther west · Oaken Club, Pot Lid, 43 G"
+      },
+      {
+        "id": "dq3.island.5",
+        "text": "Western sand · Training Togs, Leather Hat, Copper Sword"
+      },
+      {
+        "id": "dq3.island.6",
+        "text": "Far west · Antidotal Herb ×3, Seed of Magic, Dazzle-me-not"
+      },
+      {
+        "id": "dq3.island.7",
+        "text": "North of western peaks · Chimaera Wing, Strong Medicine, Seed of Luck ×2"
+      },
+      {
+        "id": "dq3.island.8",
+        "text": "★ Tree west of Reeve · Divine Dagger"
+      },
+      "#Eastern circuit",
+      "Loop east via the hill, then south past the lake. If you’re underlevelled, combine this leg with the trip to the Path of Promise.",
+      {
+        "id": "dq3.island.9",
+        "text": "NE hill · Chimaera Wing, Coagulant"
+      },
+      {
+        "id": "dq3.island.10",
+        "text": "★ Tree south of NE hill, eastern barrels · 90 G"
+      },
+      {
+        "id": "dq3.island.11",
+        "text": "Same clearing · Wizard’s Staff"
+      },
+      {
+        "id": "dq3.island.12",
+        "text": "Lake’s east shore · Seed of Agility, Antidotal Herb ×3, Seed of Strength"
+      },
+      {
+        "id": "dq3.island.13",
+        "text": "Far SE · Holy Water ×2, Tangleweb"
+      },
+      "#First encounters",
+      {
+        "id": "dq3.route.bestiary.1",
+        "text": "Bestiary #001 · <b>Slime</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.2",
+        "text": "Bestiary #002 · <b>Stark Raven</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.3",
+        "text": "Bestiary #003 · <b>Bunicorn</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.5",
+        "text": "Bestiary #005 · <b>Batterfly</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.4",
+        "text": "Bestiary #004 · <b>Antnibbler</b> · West mountains or north coast"
+      },
+      {
+        "id": "dq3.route.bestiary.6",
+        "text": "Bestiary #006 · <b>Toady</b> · NE"
+      },
+      {
+        "id": "dq3.route.bestiary.7",
+        "text": "Bestiary #007 · <b>Bubble Slime</b> · NE"
+      },
+      {
+        "id": "dq3.route.bestiary.8",
+        "text": "Bestiary #008 · <b>Prestidigitator</b> · NE"
+      },
+      {
+        "id": "dq3.route.bestiary.9",
+        "text": "Bestiary #009 · <b>Waspion</b> · NE"
+      },
+      {
+        "id": "dq3.route.bestiary.10",
+        "text": "Bestiary #010 · <b>Healslime</b> · NE"
+      },
+      {
+        "id": "dq3.route.bestiary.11",
+        "text": "Bestiary #011 · <b>Spiked Hare</b> · Rare in the east, also in the Path of Promise"
+      },
+      "#Departure audit",
+      "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far. New encounters · Slime, Stark Raven, Bunicorn, Batterfly, Antnibbler, Toady, Bubble Slime, Prestidigitator, Waspion, Healslime, Spiked Hare.",
+      "Next · Reeve"
+    ]
+  },
+  {
+    "slug": "reeve",
+    "title": "Reeve",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#South & centre",
+      {
+        "id": "dq3.reeve.1",
+        "text": "SE hayfield, NW corner · Medicinal Herb"
+      },
+      {
+        "id": "dq3.reeve.2",
+        "text": "Move the SE boulder and search underneath · 210 G"
+      },
+      {
+        "id": "dq3.reeve.3",
+        "text": "Central weathervane barrel · 33 G"
+      },
+      {
+        "id": "dq3.reeve.4",
+        "text": "Weapon shop barrel · Oaken Club"
+      },
+      {
+        "id": "dq3.reeve.5",
+        "text": "Upper inn pot · Antidotal Herb"
+      },
+      {
+        "id": "dq3.reeve.6",
+        "text": "Church pot · Holy Water"
+      },
+      "#North houses",
+      {
+        "id": "dq3.reeve.7",
+        "text": "NE house, exterior pot · Seed of Stamina"
+      },
+      {
+        "id": "dq3.reeve.8",
+        "text": "North house shelf · Diary of a Hardman"
+      },
+      {
+        "id": "dq3.reeve.9",
+        "text": "Ask the northern resident about the <b>Thief’s Key</b>"
+      },
+      "!Return for the locked inn room and NE house after the tower. The boy by the horse needs Ra’s Mirror at night.",
+      "#Departure audit",
+      "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Shrine of the Plains"
+    ]
+  },
+  {
+    "slug": "plains",
+    "title": "Shrine of the Plains",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "From Reeve go south into the forest to find the shrine.",
+      "Both the shrine and Promontory Passage connect to the tower basement. Sweep the shrine first, then use the coastal passage for the full treasure route.",
+      {
+        "id": "dq3.route.medals.3",
+        "text": "<b>Mini Medal #3</b> · West barrel"
+      },
+      {
+        "id": "dq3.plains.2",
+        "text": "North-central pot · 12 G"
+      },
+      "#Departure audit",
+      "<b>3 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Promontory Passage"
+    ]
+  },
+  {
+    "slug": "promontory",
+    "title": "Promontory Passage",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Coastal route",
+      "From the sign west of Aliahan’s bridge, follow the coastline south to the tip of the promontory.",
+      "Follow the underground route toward the tower. Use the map landmarks for these side branches, reversing the order if entering from the tower.",
+      {
+        "id": "dq3.promontory.1",
+        "text": "North centre · Seed of Defence"
+      },
+      {
+        "id": "dq3.promontory.2",
+        "text": "NE branch · Wayfarer’s Clothes"
+      },
+      {
+        "id": "dq3.promontory.3",
+        "text": "Centre · Medicinal Herb"
+      },
+      {
+        "id": "dq3.promontory.4",
+        "text": "South centre · 76 G"
+      },
+      "Continue to Dreamer’s Tower B1. No new enemies on this stretch.",
+      "#Departure audit",
+      "<b>3 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Dreamer’s Tower"
+    ]
+  },
+  {
+    "slug": "dreamers",
+    "title": "Dreamer’s Tower",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#B1 & 1F",
+      "Take the central stairs up. The locked basement cache is easier to clear on your way back.",
+      {
+        "id": "dq3.dreamers.1",
+        "text": "1F south exit · Search the exterior for Shell Armour, then re-enter"
+      },
+      {
+        "id": "dq3.dreamers.2",
+        "text": "Pot above the inn stairs · Antidotal Herb"
+      },
+      {
+        "id": "dq3.dreamers.3",
+        "text": "NW chest · Chimaera Wing"
+      },
+      "Return to the inn landmark and head east to ascend.",
+      "#2F · Boomerang detour",
+      {
+        "id": "dq3.dreamers.4",
+        "text": "NE stairs to isolated chest · Boomerang"
+      },
+      "!Return down the same stairs. Equip the Boomerang for clearing groups and head west.",
+      {
+        "id": "dq3.dreamers.5",
+        "text": "NW chest · Leather Shield"
+      },
+      "Back at the 2F arrival point, go south and turn left at the bottom.",
+      {
+        "id": "dq3.route.medals.4",
+        "text": "<b>Mini Medal #4</b> · South-central chest"
+      },
+      "#3F & 4F",
+      "Take the SW stairs from 2F. On 3F check the room right of the spiral stairs before climbing them.",
+      {
+        "id": "dq3.route.medals.5",
+        "text": "<b>Mini Medal #5</b> · South-central chest"
+      },
+      {
+        "id": "dq3.dreamers.8",
+        "text": "4F old man · <b>Thief’s Key</b>"
+      },
+      {
+        "id": "dq3.dreamers.9",
+        "text": "Chest · Chimaera Wing"
+      },
+      {
+        "id": "dq3.dreamers.10",
+        "text": "Bookshelf · The Girl’s Own Annual"
+      },
+      "#B1 · Red door",
+      "Return to B1 and head to the northern end. Open the room on the right, then unlock the one on the left.",
+      {
+        "id": "dq3.dreamers.11",
+        "text": "NE chest · 113 G"
+      },
+      {
+        "id": "dq3.dreamers.12",
+        "text": "NW red door · Hardwood Headwear"
+      },
+      {
+        "id": "dq3.dreamers.13",
+        "text": "Second chest · Seed of Agility"
+      },
+      {
+        "id": "dq3.dreamers.14",
+        "text": "Castle dungeon, pot NE of the tower stairs · Strong Medicine"
+      },
+      "!The disguised visitor near the inn is a later Ra’s Mirror recruit.",
+      "#Departure audit",
+      "<b>5 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Aliahan Castle · Red doors"
+    ]
+  },
+  {
+    "slug": "castle-red",
+    "title": "Aliahan Castle · Red doors",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Thief’s Key sweep",
+      "Coming from the tower passage, clear the east side first. Cross to the west rooms before leaving.",
+      {
+        "id": "dq3.castle-red.1",
+        "text": "East courtyard barrel · Seed of Defence"
+      },
+      {
+        "id": "dq3.castle-red.2",
+        "text": "SE room pot · Musk"
+      },
+      {
+        "id": "dq3.castle-red.3",
+        "text": "SW kitchen, right barrel · Unsealant"
+      },
+      {
+        "id": "dq3.castle-red.4",
+        "text": "NW dresser · Rousing Ring"
+      },
+      "#Departure audit",
+      "<b>5 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Reeve · Red doors"
+    ]
+  },
+  {
+    "slug": "reeve-red",
+    "title": "Reeve · Red doors",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Inn & northeast house",
+      {
+        "id": "dq3.reeve-red.1",
+        "text": "Locked inn room pot · Seed of Magic"
+      },
+      {
+        "id": "dq3.reeve-red.2",
+        "text": "NE house, downstairs pot · Seed of Wisdom"
+      },
+      {
+        "id": "dq3.reeve-red.3",
+        "text": "Upstairs drawer · Leather Hat"
+      },
+      {
+        "id": "dq3.reeve-red.4",
+        "text": "Speak with the old man for the <b>Wrecking Ball</b>"
+      },
+      "#Departure audit",
+      "<b>5 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Little Shrine"
+    ]
+  },
+  {
+    "slug": "little",
+    "title": "Little Shrine",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "Head east of Aliahan toward the lake on the southeast side of the island.",
+      "On the way to the eastern lake, unlock the shrine with the Thief’s Key. Search both pots.",
+      {
+        "id": "dq3.route.medals.6",
+        "text": "<b>Mini Medal #6</b> · Pot behind the old man"
+      },
+      {
+        "id": "dq3.little.2",
+        "text": "Other pot · Chimaera Wing"
+      },
+      "#Departure audit",
+      "<b>6 medals · 0 recruits · 11 bestiary entries</b> so far.",
+      "Next · Path of Promise"
+    ]
+  },
+  {
+    "slug": "path",
+    "title": "Path of Promise",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#B1 · Sealed passage",
+      {
+        "id": "dq3.path.1",
+        "text": "Use the <b>Wrecking Ball</b> at the blocking wall"
+      },
+      {
+        "id": "dq3.path.2",
+        "text": "Receive the World Map"
+      },
+      "#B2 · First branches",
+      {
+        "id": "dq3.path.3",
+        "text": "Central pickup · Rabbit Tail"
+      },
+      {
+        "id": "dq3.path.4",
+        "text": "Right branch from the tail · Rousing Ring"
+      },
+      "#B3 · Pit detour",
+      "Drop through a pit for the isolated lower chamber. The main route requires returning upstairs.",
+      {
+        "id": "dq3.path.5",
+        "text": "West pot · 32 G"
+      },
+      {
+        "id": "dq3.path.6",
+        "text": "East pot · Magic Water"
+      },
+      {
+        "id": "dq3.path.7",
+        "text": "South chest · Chain Sickle"
+      },
+      "#B2 · Beyond the pits",
+      "Climb back to B2. Follow the intact ledges around the pits and clear the northeast spur before the southwest pair.",
+      {
+        "id": "dq3.path.8",
+        "text": "NE dead-end barrel · Cower Ring (cursed)"
+      },
+      {
+        "id": "dq3.path.9",
+        "text": "SW upper branch · 143 G"
+      },
+      {
+        "id": "dq3.path.10",
+        "text": "Search the ground directly south on the lower branch · Seed of Life"
+      },
+      "#B3 · Three doors",
+      "Descend by stairs this time. Clear the right and middle doors before taking the left one.",
+      {
+        "id": "dq3.path.11",
+        "text": "Right room · Tortoise Shell"
+      },
+      {
+        "id": "dq3.path.12",
+        "text": "Centre room · 17 G"
+      },
+      {
+        "id": "dq3.path.13",
+        "text": "Centre room · Seed of Wisdom"
+      },
+      {
+        "id": "dq3.path.14",
+        "text": "Left room · Take the teleportal"
+      },
+      {
+        "id": "dq3.route.bestiary.12",
+        "text": "Bestiary #012 · <b>Antgobbler</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.13",
+        "text": "Bestiary #013 · <b>Killerpillar</b>"
+      },
+      "!Return to the man by the pits with Ra’s Mirror.",
+      "#Departure audit",
+      "<b>6 medals · 0 recruits · 13 bestiary entries</b> so far. New encounters · Antgobbler, Killerpillar.",
+      "Next · Shrine of Promise"
+    ]
+  },
+  {
+    "slug": "promise",
+    "title": "Shrine of Promise",
+    "chapter": "Aliahan & the Path of Promise",
+    "lines": [
+      "#Arrival",
+      {
+        "id": "dq3.promise.1",
+        "text": "East pot on 1F · 162 G"
+      },
+      {
+        "id": "dq3.promise.2",
+        "text": "Far SW ground · Hidden Boomerang"
+      },
+      {
+        "id": "dq3.route.friends.1",
+        "text": "Recruit · <b>Splatrick · Slime</b> · Meet Monty on the story route"
+      },
+      "Continue north to Romaria. Friendly monster names depend on recruitment order. Match the species and location when checking your roster.",
+      "#Departure audit",
+      "<b>6 medals · 1 recruit · 13 bestiary entries</b> so far. Recruits here · Splatrick.",
+      "Next · Romaria"
+    ]
+  },
+  {
+    "slug": "romaria",
+    "title": "Romaria",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#Shops & west house",
+      {
+        "id": "dq3.romaria.1",
+        "text": "Weapon shop, south pot · 43 G"
+      },
+      {
+        "id": "dq3.romaria.2",
+        "text": "Item shop, west exterior barrel · Medicinal Herb"
+      },
+      {
+        "id": "dq3.romaria.3",
+        "text": "Inside, west pot · Medicinal Herb"
+      },
+      {
+        "id": "dq3.romaria.4",
+        "text": "West house garden pot · 113 G"
+      },
+      {
+        "id": "dq3.route.medals.7",
+        "text": "<b>Mini Medal #7</b> · West house interior pot"
+      },
+      {
+        "id": "dq3.romaria.6",
+        "text": "Same room, drawer · Turban"
+      },
+      "#Monster Arena",
+      {
+        "id": "dq3.romaria.7",
+        "text": "Arena barrel · Seed of Defence"
+      },
+      {
+        "id": "dq3.romaria.8",
+        "text": "NE stands pot · 135 G"
+      },
+      "!Ranks 1–2 are here. Wait for a full team. The crown return is a good time to enter. Rank 3 starts in Ibis.",
+      "#Plaza, inn & church",
+      {
+        "id": "dq3.romaria.9",
+        "text": "Barrel east of central plaza · Chimaera Wing"
+      },
+      {
+        "id": "dq3.romaria.10",
+        "text": "SE fountain, east barrel · Seed of Luck"
+      },
+      {
+        "id": "dq3.romaria.11",
+        "text": "Inn downstairs drawer · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.romaria.12",
+        "text": "Inn upstairs drawer · Leather Armour"
+      },
+      {
+        "id": "dq3.romaria.13",
+        "text": "Church drawer · Restless Heart"
+      },
+      {
+        "id": "dq3.romaria.14",
+        "text": "Church shelf · The Eureka Moment"
+      },
+      {
+        "id": "dq3.romaria.15",
+        "text": "Right torch outside castle · Primm’s Primer"
+      },
+      "#Night circuit",
+      {
+        "id": "dq3.romaria.16",
+        "text": "NE of church, dog’s daytime spot · Cypress Stick"
+      },
+      {
+        "id": "dq3.route.friends.2",
+        "text": "Recruit · <b>Harry · Spiked Hare</b> · NE of main fountain · Night"
+      },
+      "#Departure audit",
+      "<b>7 medals · 2 recruits · 13 bestiary entries</b> so far. Recruits here · Harry.",
+      "Next · Romaria Castle"
+    ]
+  },
+  {
+    "slug": "romaria-castle",
+    "title": "Romaria Castle",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#1F · Southeast to northwest",
+      {
+        "id": "dq3.romaria-castle.1",
+        "text": "SE room pot · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.route.medals.8",
+        "text": "<b>Mini Medal #8</b> · SE courtyard fountain"
+      },
+      {
+        "id": "dq3.romaria-castle.3",
+        "text": "NE courtyard pot · 26 G"
+      },
+      {
+        "id": "dq3.romaria-castle.4",
+        "text": "NE room pot · 52 G"
+      },
+      "Take the NE tower detour and return to the courtyard.",
+      {
+        "id": "dq3.romaria-castle.5",
+        "text": "Tower shelf · Would I Lie to You"
+      },
+      {
+        "id": "dq3.romaria-castle.6",
+        "text": "Tower drawer · Leather Cape"
+      },
+      {
+        "id": "dq3.romaria-castle.7",
+        "text": "NW courtyard pot · Chimaera Wing"
+      },
+      {
+        "id": "dq3.romaria-castle.8",
+        "text": "NW barrel · Seed of Agility"
+      },
+      "#2F · Royal audience",
+      {
+        "id": "dq3.romaria-castle.9",
+        "text": "SW pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.romaria-castle.10",
+        "text": "SE pot · 14 G"
+      },
+      {
+        "id": "dq3.romaria-castle.11",
+        "text": "NE flowerpot · Unsealant"
+      },
+      {
+        "id": "dq3.romaria-castle.12",
+        "text": "Hear the king’s request for the crown"
+      },
+      "!Save the rear door for the Magic Key and the west tower’s locked room for the Ultimate Key.",
+      "#Departure audit",
+      "<b>8 medals · 2 recruits · 13 bestiary entries</b> so far.",
+      "Next · Romaria region"
+    ]
+  },
+  {
+    "slug": "romaria-fields",
+    "title": "Romaria region",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "Start west of Romaria for the outpost, then return past town to the canyon leading north.",
+      {
+        "id": "dq3.route.bestiary.14",
+        "text": "Bestiary #014 · <b>Toxic Toad</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.16",
+        "text": "Bestiary #016 · <b>Putrefido</b>"
+      },
+      "#Departure audit",
+      "<b>8 medals · 2 recruits · 15 bestiary entries</b> so far. New encounters · Toxic Toad, Putrefido.",
+      "Next · Romarian Outpost"
+    ]
+  },
+  {
+    "slug": "outpost",
+    "title": "Romarian Outpost",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "Go west from Romaria toward the Portoga crossing.",
+      {
+        "id": "dq3.route.medals.9",
+        "text": "<b>Mini Medal #9</b> · Pot at the entrance"
+      },
+      {
+        "id": "dq3.outpost.2",
+        "text": "South boulder · Special Medicine"
+      },
+      "!Return to the surface. The way through to Portoga requires the Magic Key. The metal slime is a later Ultimate Key recruit.",
+      "#Departure audit",
+      "<b>9 medals · 2 recruits · 15 bestiary entries</b> so far.",
+      "Next · Romarian Road"
+    ]
+  },
+  {
+    "slug": "road",
+    "title": "Romarian Road",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "From Romaria follow the canyon north to the checkpoint.",
+      {
+        "id": "dq3.road.1",
+        "text": "Meet the Knight Commander"
+      },
+      {
+        "id": "dq3.road.2",
+        "text": "NW barrel · Holy Water"
+      },
+      "Proceed north into the canyon and keep the eastern bridge for later.",
+      "#Departure audit",
+      "<b>9 medals · 2 recruits · 15 bestiary entries</b> so far.",
+      "Next · Khoryv & Norvik region"
+    ]
+  },
+  {
+    "slug": "northlands",
+    "title": "Khoryv & Norvik region",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#Canyon · Shiny spots and secret clearings",
+      "Start north of Romarian Road. Stay on this side of the eastern bridge until Norvik is awake. ★ marks a secret spot.",
+      {
+        "id": "dq3.northlands.1",
+        "text": "North of road · Antidotal Herb ×2, Moonwort Bulb ×3"
+      },
+      {
+        "id": "dq3.northlands.2",
+        "text": "★ Northern boulder · Full Moon Ring"
+      },
+      {
+        "id": "dq3.northlands.3",
+        "text": "Same clearing · Strong Medicine"
+      },
+      {
+        "id": "dq3.northlands.4",
+        "text": "Canyon · Seed of Luck, Medicinal Herb ×2, Strong Medicine"
+      },
+      {
+        "id": "dq3.northlands.5",
+        "text": "★ Canyon tree · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.route.friends.3",
+        "text": "Recruit · <b>Gobblebert · Antgobbler</b> · Canyon tree clearing"
+      },
+      {
+        "id": "dq3.northlands.7",
+        "text": "NE of road, above east bridge · Copper Sword ×2, Leather Armour ×2, Scale Shield"
+      },
+      {
+        "id": "dq3.route.medals.10",
+        "text": "<b>Mini Medal #10</b> · ★ Tree beyond the eastern canyon mountains"
+      },
+      {
+        "id": "dq3.northlands.9",
+        "text": "Same clearing · 1,020 G"
+      },
+      {
+        "id": "dq3.route.bestiary.19",
+        "text": "Bestiary #019 · <b>Restless Armour</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.15",
+        "text": "Bestiary #015 · <b>Vladdy</b>"
+      },
+      "#Khoryv · West peninsula and Skyfell",
+      "Use Khoryv as your landmark. Start west with daylight left for the dusk recruit. Look for the lone tree at the very end of the peninsula.",
+      {
+        "id": "dq3.northlands.12",
+        "text": "Forest beyond west mountain · Unsealant ×2, Strong Medicine ×2, Chimaera Wing"
+      },
+      {
+        "id": "dq3.northlands.13",
+        "text": "Peninsula woods · Iron Apron, Turban, Seed of Agility ×2"
+      },
+      {
+        "id": "dq3.northlands.14",
+        "text": "★ Peninsula tree · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.route.friends.4",
+        "text": "Recruit · <b>Trixie · Prestidigitator</b> · Same tree · Dusk"
+      },
+      {
+        "id": "dq3.route.bestiary.18",
+        "text": "Bestiary #018 · <b>Crabid</b> · West of Khoryv"
+      },
+      "Circle from far south of Skyfell Tower back toward the tower.",
+      {
+        "id": "dq3.northlands.17",
+        "text": "Far south · Chimaera Wing ×2, Seed of Magic, Seed of Strength ×2"
+      },
+      {
+        "id": "dq3.northlands.18",
+        "text": "★ Tree SW of tower · Slime Earrings"
+      },
+      {
+        "id": "dq3.northlands.19",
+        "text": "Same clearing · Torc of Truth"
+      },
+      {
+        "id": "dq3.northlands.20",
+        "text": "SW of tower · Tangleweb, Dazzle-me-not ×3, Moonwort Bulb"
+      },
+      {
+        "id": "dq3.northlands.21",
+        "text": "North of tower · Antidotal Herb ×4, Medicinal Herb ×3"
+      },
+      "#Northern sweep · Snow coast",
+      "Return to Khoryv. Follow the east forest around the mountains to the snow, then turn west toward Norvik.",
+      {
+        "id": "dq3.northlands.22",
+        "text": "East of Khoryv · 244 G, Antidotal Herb ×4, Hardwood Headwear"
+      },
+      {
+        "id": "dq3.northlands.23",
+        "text": "NE woods beyond peaks · Seed of Wisdom ×2, Seed of Stamina ×3"
+      },
+      {
+        "id": "dq3.northlands.24",
+        "text": "Far NE snowy peninsula · Leather Cape, Iron Lance, Yggdrasil Leaf"
+      },
+      {
+        "id": "dq3.northlands.25",
+        "text": "★ North coast, western rock · Rabbit Tail"
+      },
+      {
+        "id": "dq3.route.friends.6",
+        "text": "Recruit · <b>Cloud · Cumaulus</b> · Same clearing · Try night"
+      },
+      {
+        "id": "dq3.northlands.27",
+        "text": "North of Khoryv · Wayfarer’s Clothes, Feathered Cap, Coagulant ×3"
+      },
+      {
+        "id": "dq3.route.bestiary.17",
+        "text": "Bestiary #017 · <b>Scornet</b> · North of Khoryv"
+      },
+      {
+        "id": "dq3.route.bestiary.20",
+        "text": "Bestiary #020 · <b>Cumaulus</b> · North of Khoryv"
+      },
+      {
+        "id": "dq3.route.bestiary.22",
+        "text": "Bestiary #022 · <b>Illerpillar</b> · North of Khoryv"
+      },
+      {
+        "id": "dq3.route.bestiary.23",
+        "text": "Bestiary #023 · <b>Raven Lunatic</b> · North of Khoryv"
+      },
+      {
+        "id": "dq3.route.bestiary.24",
+        "text": "Bestiary #024 · <b>Bullmustiff</b> · North of Khoryv"
+      },
+      {
+        "id": "dq3.pyramid.48",
+        "text": "Bestiary #025 · <b>Shade</b> · North of Khoryv"
+      },
+      "#Norvik to Faerie Village · Day",
+      {
+        "id": "dq3.northlands.34",
+        "text": "West of Norvik · 374 G, Hardwood Headwear, Holy Water ×3"
+      },
+      {
+        "id": "dq3.northlands.35",
+        "text": "South of the route between settlements · Moonwort Bulb ×2, Seed of Life"
+      },
+      {
+        "id": "dq3.northlands.36",
+        "text": "★ Isolated tree between the settlements · Musk"
+      },
+      {
+        "id": "dq3.route.friends.5",
+        "text": "Recruit · <b>Hornbert · Spiked Hare</b> · Same clearing · Day"
+      },
+      {
+        "id": "dq3.northlands.38",
+        "text": "SE of Faerie Village · Seed of Wisdom, Dazzle-me-not ×3"
+      },
+      "!Some distant spots require flight. Visit the towns to unlock quick returns. The next town checklist is Khoryv.",
+      "#Departure audit",
+      "<b>10 medals · 6 recruits · 24 bestiary entries</b> so far. Recruits here · Gobblebert, Trixie, Cloud, Hornbert. New encounters · Restless Armour, Vladdy, Crabid, Scornet, Cumaulus, Illerpillar, Raven Lunatic, Bullmustiff, Shade.",
+      "Next · Khoryv"
+    ]
+  },
+  {
+    "slug": "khoryv",
+    "title": "Khoryv",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#Inn & item shop",
+      {
+        "id": "dq3.khoryv.1",
+        "text": "Inn barrel outside · 56 G"
+      },
+      {
+        "id": "dq3.khoryv.2",
+        "text": "Left guest room drawer · Plain Clothes"
+      },
+      {
+        "id": "dq3.khoryv.3",
+        "text": "Right guest room drawer · Necklace of Immunity"
+      },
+      {
+        "id": "dq3.khoryv.4",
+        "text": "Item shop drawer · Boxer Shorts"
+      },
+      "#Bar & cemetery",
+      {
+        "id": "dq3.khoryv.5",
+        "text": "Pot right of bar entrance · Magic Water"
+      },
+      {
+        "id": "dq3.khoryv.6",
+        "text": "Main bar barrel · Musk"
+      },
+      "Leave the bar and use its separate rear entrance.",
+      {
+        "id": "dq3.route.medals.11",
+        "text": "<b>Mini Medal #11</b> · Back room barrel"
+      },
+      {
+        "id": "dq3.khoryv.8",
+        "text": "Back room drawer · Fur Hood"
+      },
+      {
+        "id": "dq3.route.medals.12",
+        "text": "<b>Mini Medal #12</b> · Rightmost grave"
+      },
+      "#Dusk into night",
+      {
+        "id": "dq3.route.friends.7",
+        "text": "Recruit · <b>Healie · Healslime</b> · By the inn · Dusk"
+      },
+      "Night shop stock worth considering for metal hunting and sleep resistance.",
+      {
+        "id": "dq3.khoryv.11",
+        "text": "Optional purchase · Poison Needle"
+      },
+      {
+        "id": "dq3.khoryv.12",
+        "text": "Optional purchase · Rousing Ring"
+      },
+      "#Departure audit",
+      "<b>12 medals · 7 recruits · 24 bestiary entries</b> so far. Recruits here · Healie.",
+      "Next · Skyfell Tower"
+    ]
+  },
+  {
+    "slug": "skyfell",
+    "title": "Skyfell Tower",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "Cross the bridge west of Khoryv. This crown quest is optional for progression but includes a medal, a recruit and two boss entries.",
+      "#1F & 2F",
+      {
+        "id": "dq3.skyfell.1",
+        "text": "Right branch from south entrance · Chain Sickle"
+      },
+      {
+        "id": "dq3.skyfell.2",
+        "text": "North barrel by masked NPC · Magic Water"
+      },
+      {
+        "id": "dq3.skyfell.3",
+        "text": "2F east statue chest · Wizard’s Staff"
+      },
+      {
+        "id": "dq3.route.friends.8",
+        "text": "Recruit · <b>Bub · Bubble Slime</b> · Behind broken pillar by east statue"
+      },
+      {
+        "id": "dq3.skyfell.5",
+        "text": "North room, western barrels · Seed of Defence"
+      },
+      {
+        "id": "dq3.skyfell.6",
+        "text": "Second barrel · 48 G"
+      },
+      {
+        "id": "dq3.route.bestiary.21",
+        "text": "Bestiary #021 · <b>Funghoul</b> · 2F"
+      },
+      "#3F & 4F",
+      {
+        "id": "dq3.skyfell.8",
+        "text": "3F east room, lower-left chest · Bronze Shield"
+      },
+      {
+        "id": "dq3.skyfell.9",
+        "text": "SW knight’s room, pot · 1 G"
+      },
+      {
+        "id": "dq3.skyfell.10",
+        "text": "Adjacent pot · Strong Medicine"
+      },
+      {
+        "id": "dq3.skyfell.11",
+        "text": "4F west side of central structure · Musk"
+      },
+      {
+        "id": "dq3.skyfell.12",
+        "text": "SE exterior pot · 33 G"
+      },
+      "Inside the fourth floor, check both sides before climbing.",
+      {
+        "id": "dq3.skyfell.13",
+        "text": "Left pot · Magic Water"
+      },
+      {
+        "id": "dq3.route.medals.13",
+        "text": "<b>Mini Medal #13</b> · Left chest"
+      },
+      {
+        "id": "dq3.skyfell.15",
+        "text": "Right chest · Prayer Ring"
+      },
+      "#5F & 6F · Pursuit",
+      {
+        "id": "dq3.skyfell.16",
+        "text": "Follow the fleeing gang upstairs and trigger the trapdoor"
+      },
+      "Climb back to 6F after the fall. Empty both chests before following the gang off the tower.",
+      {
+        "id": "dq3.skyfell.17",
+        "text": "Left chest · Skull Ring"
+      },
+      {
+        "id": "dq3.skyfell.18",
+        "text": "Right chest · Ruby Wristband"
+      },
+      "!Heal first. Jump from the right (east) ledge on 6F to land at the 4F confrontation. Thin the gang with group attacks before focusing the leader.",
+      {
+        "id": "dq3.route.bestiary.146",
+        "text": "Bestiary #146 · <b>Robbin’ Oodlum</b> · Boss group · Defeat the henchmen"
+      },
+      {
+        "id": "dq3.route.bestiary.145",
+        "text": "Bestiary #145 · <b>Robbin’ ‘Ood</b> · Boss · Defeat the leader"
+      },
+      {
+        "id": "dq3.skyfell.21",
+        "text": "Recover the <b>King’s Crown</b> after the fight"
+      },
+      "#Departure audit",
+      "<b>13 medals · 8 recruits · 27 bestiary entries</b> so far. Recruits here · Bub. New encounters · Funghoul, Robbin’ Oodlum, Robbin’ ‘Ood.",
+      "Next · Romaria · Crown return"
+    ]
+  },
+  {
+    "slug": "crown",
+    "title": "Romaria · Crown return",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#Castle and arena",
+      {
+        "id": "dq3.crown.1",
+        "text": "Return the crown to the king"
+      },
+      "Choose Yes when offered the throne for the Steam achievement.",
+      {
+        "id": "dq3.crown.2",
+        "text": "Become ruler · <b>Regal Ruler</b>"
+      },
+      {
+        "id": "dq3.crown.3",
+        "text": "Find the former king in the Monster Arena and give the throne back"
+      },
+      "#Optional · Arena",
+      "Enter with three recruits. Try Healie for healing alongside two attackers. Recruiting more monsters of a species strengthens that line.",
+      {
+        "id": "dq3.crown.4",
+        "text": "Rank 1 · 800 G, Bronze Shield, Strong Medicine ×3, Magic Water ×3"
+      },
+      {
+        "id": "dq3.crown.5",
+        "text": "Rank 2 · 1,600 G, Cloak of Evasion, Seed of Strength ×3, Seed of Stamina ×3"
+      },
+      "#Departure audit",
+      "<b>13 medals · 8 recruits · 27 bestiary entries</b> so far.",
+      "Next · Norvik"
+    ]
+  },
+  {
+    "slug": "norvik",
+    "title": "Norvik",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#East entrance & shops",
+      {
+        "id": "dq3.norvik.1",
+        "text": "SE tree by short wall · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.norvik.2",
+        "text": "East barrel outside NE house · Special Medicine"
+      },
+      {
+        "id": "dq3.norvik.3",
+        "text": "Inside NE house, pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.norvik.4",
+        "text": "South of shop, wooden spike · 143 G"
+      },
+      {
+        "id": "dq3.norvik.5",
+        "text": "Item shop pot · 22 G"
+      },
+      "#Inn",
+      {
+        "id": "dq3.norvik.6",
+        "text": "West exterior barrel · Coagulant"
+      },
+      {
+        "id": "dq3.norvik.7",
+        "text": "Upstairs left drawers · Wizard’s Staff"
+      },
+      {
+        "id": "dq3.norvik.8",
+        "text": "Upstairs right drawers · Leather Kilt"
+      },
+      {
+        "id": "dq3.norvik.9",
+        "text": "Upstairs pot · 47 G"
+      },
+      {
+        "id": "dq3.route.medals.14",
+        "text": "<b>Mini Medal #14</b> · Upstairs wall bag"
+      },
+      "#Southwest house",
+      {
+        "id": "dq3.norvik.11",
+        "text": "Ask the awake man about the <b>Dreamstone</b>"
+      },
+      {
+        "id": "dq3.norvik.12",
+        "text": "Downstairs pot · Seed of Agility"
+      },
+      {
+        "id": "dq3.norvik.13",
+        "text": "Shelf · The Saddest Story Ever Told"
+      },
+      {
+        "id": "dq3.norvik.14",
+        "text": "Upstairs chest · Sage’s Elixir"
+      },
+      "!The man west of the inn is a later Ra’s Mirror recruit. Head west toward the village in the woods.",
+      "#Departure audit",
+      "<b>14 medals · 8 recruits · 27 bestiary entries</b> so far.",
+      "Next · Faerie Village"
+    ]
+  },
+  {
+    "slug": "faerie",
+    "title": "Faerie Village",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#Village circuit",
+      {
+        "id": "dq3.faerie.1",
+        "text": "East entrance pot · 66 G"
+      },
+      {
+        "id": "dq3.faerie.2",
+        "text": "Flower left of castle · Seed of Magic"
+      },
+      {
+        "id": "dq3.faerie.3",
+        "text": "Speak to the Faerie Queen about the stolen <b>Dreamstone</b>"
+      },
+      {
+        "id": "dq3.route.medals.15",
+        "text": "<b>Mini Medal #15</b> · Behind the boulder on the west side"
+      },
+      {
+        "id": "dq3.faerie.5",
+        "text": "Pot beside item shop · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.faerie.6",
+        "text": "Pot SE of shop · Antidotal Herb"
+      },
+      {
+        "id": "dq3.route.medals.16",
+        "text": "<b>Mini Medal #16</b> · Plant just south of that second pot"
+      },
+      "#After dark",
+      {
+        "id": "dq3.route.friends.9",
+        "text": "Recruit · <b>Edgar · Raven Lunatic</b> · SW village edge · Night"
+      },
+      "Leave for the Underground Lake south of the village. Save the restricted shop for a later disguise.",
+      "#Departure audit",
+      "<b>16 medals · 9 recruits · 27 bestiary entries</b> so far. Recruits here · Edgar.",
+      "Next · Underground Lake"
+    ]
+  },
+  {
+    "slug": "lake",
+    "title": "Underground Lake",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      "#B1 · Two ways down",
+      {
+        "id": "dq3.lake.1",
+        "text": "First fork, left dead end · 239 G"
+      },
+      {
+        "id": "dq3.route.medals.17",
+        "text": "<b>Mini Medal #17</b> · North branch at second fork, NE chest"
+      },
+      "Take the middle southern descent first. This B2 pocket is a detour.",
+      "#B2 · East pocket",
+      {
+        "id": "dq3.lake.3",
+        "text": "Chest against the water on the west edge · Cloak of Evasion"
+      },
+      {
+        "id": "dq3.route.friends.10",
+        "text": "Recruit · <b>Antony · Antgobbler</b> · Near the cloak chest"
+      },
+      "Retrace to B1. Take the leftmost descent for the main B2 section.",
+      "#B2 · West and healing spring",
+      "!The north spiral at the first junction leads to free healing. At the northern fork clear both arms, then take the SW exit.",
+      {
+        "id": "dq3.lake.5",
+        "text": "Right branch · Care rivière"
+      },
+      {
+        "id": "dq3.lake.6",
+        "text": "Left branch · Iron Lance"
+      },
+      "#B3 · Northern detour to B4",
+      "From the four-way fork go north and descend for one chest. Return to the same intersection.",
+      {
+        "id": "dq3.lake.7",
+        "text": "B4 north chest · Steel Broadsword"
+      },
+      "#B3 · Southern sweep",
+      "Go south from the crossroads and take the right-hand spur first. Return west after the pair.",
+      {
+        "id": "dq3.lake.8",
+        "text": "East chest · Silver Rosary"
+      },
+      {
+        "id": "dq3.lake.9",
+        "text": "Second east chest · Snooze Stick"
+      },
+      {
+        "id": "dq3.lake.10",
+        "text": "SW dead end · 621 G"
+      },
+      {
+        "id": "dq3.lake.11",
+        "text": "Chest east of that dead end · Chimaera Wing"
+      },
+      "#B4 · Southern descent",
+      {
+        "id": "dq3.lake.12",
+        "text": "Follow the south exit to the end for the <b>Dreamstone</b> and letter"
+      },
+      {
+        "id": "dq3.route.bestiary.26",
+        "text": "Bestiary #026 · <b>Morphean Mushroom</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.27",
+        "text": "Bestiary #027 · <b>Drac The Vlad</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.28",
+        "text": "Bestiary #028 · <b>Betterfly</b>"
+      },
+      "Use Evac or Zoom for the return to the Faerie Queen.",
+      "#Departure audit",
+      "<b>17 medals · 10 recruits · 30 bestiary entries</b> so far. Recruits here · Antony. New encounters · Morphean Mushroom, Drac The Vlad, Betterfly.",
+      "Next · Faerie Village · Return"
+    ]
+  },
+  {
+    "slug": "wakey",
+    "title": "Faerie Village · Return",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      {
+        "id": "dq3.wakey.1",
+        "text": "Give the <b>Dreamstone</b> and letter to the queen for <b>Wakey Dust</b>"
+      },
+      "#Departure audit",
+      "<b>17 medals · 10 recruits · 30 bestiary entries</b> so far.",
+      "Next · Norvik · Return"
+    ]
+  },
+  {
+    "slug": "awaken",
+    "title": "Norvik · Return",
+    "chapter": "Romaria & the Underground Lake",
+    "lines": [
+      {
+        "id": "dq3.awaken.1",
+        "text": "Use <b>Wakey Dust</b> in town to lift the sleeping curse"
+      },
+      "Head back toward Romarian Road and cross the eastern bridge for Asham.",
+      "#Departure audit",
+      "<b>17 medals · 10 recruits · 30 bestiary entries</b> so far.",
+      "Next · Asham region"
+    ]
+  },
+  {
+    "slug": "asham-fields",
+    "title": "Asham region",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#East of the bridge",
+      "Cross east, then turn south. The brown hill holds both a sparkle and a separate clearing.",
+      {
+        "id": "dq3.asham-fields.1",
+        "text": "South of bridge · Seeds of Magic and Life, Unsealant ×2"
+      },
+      {
+        "id": "dq3.asham-fields.2",
+        "text": "Hill SE of bridge · Chain Mail, Holy Water ×3, Thorn Whip"
+      },
+      {
+        "id": "dq3.asham-fields.3",
+        "text": "★ Hill NW of Asham · Dragon Scale"
+      },
+      {
+        "id": "dq3.route.medals.18",
+        "text": "<b>Mini Medal #18</b> · In the same clearing"
+      },
+      {
+        "id": "dq3.asham-fields.5",
+        "text": "Same clearing · Seed of Defence"
+      },
+      {
+        "id": "dq3.asham-fields.6",
+        "text": "NW of town · Feathered Cap ×2, Turban ×4, Silk Robe"
+      },
+      "#Southern circuit",
+      {
+        "id": "dq3.asham-fields.7",
+        "text": "SW grassland · Chimaera Wing, Leather Cape, Silver Rosary"
+      },
+      {
+        "id": "dq3.asham-fields.8",
+        "text": "SW woods · Antidotal Herb ×4, Seed of Strength"
+      },
+      {
+        "id": "dq3.asham-fields.9",
+        "text": "Far south · Boxer Shorts ×2, Iron Claws, Training Togs"
+      },
+      {
+        "id": "dq3.route.friends.11",
+        "text": "Recruit · <b>Arthur · Restless Armour</b> · ★ Southern peninsula · Night"
+      },
+      "Return toward Asham. Continue east to the grotto before shopping.",
+      {
+        "id": "dq3.asham-fields.11",
+        "text": "SW of Nordy’s Grotto · Tangleweb, Medicinal Herb ×2"
+      },
+      {
+        "id": "dq3.route.bestiary.29",
+        "text": "Bestiary #029 · <b>Vampire Cat</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.30",
+        "text": "Bestiary #030 · <b>Jackanape</b>"
+      },
+      "#Departure audit",
+      "<b>18 medals · 11 recruits · 32 bestiary entries</b> so far. Recruits here · Arthur. New encounters · Vampire Cat, Jackanape.",
+      "Next · Nordy’s Grotto"
+    ]
+  },
+  {
+    "slug": "nordy",
+    "title": "Nordy’s Grotto",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#Entrance and well",
+      {
+        "id": "dq3.route.medals.19",
+        "text": "<b>Mini Medal #19</b> · Barrel"
+      },
+      {
+        "id": "dq3.nordy.2",
+        "text": "First chest · Oaken Club"
+      },
+      {
+        "id": "dq3.nordy.3",
+        "text": "Second chest · Training Togs"
+      },
+      {
+        "id": "dq3.nordy.4",
+        "text": "Well, eastern side · Seed of Life"
+      },
+      {
+        "id": "dq3.nordy.5",
+        "text": "Well, SW · Special Medicine"
+      },
+      "!Return with the Royal Missive from Portoga for the route through the mountains.",
+      "#Departure audit",
+      "<b>19 medals · 11 recruits · 32 bestiary entries</b> so far.",
+      "Next · Asham"
+    ]
+  },
+  {
+    "slug": "asham",
+    "title": "Asham",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#Day · Northwest and shops",
+      {
+        "id": "dq3.route.friends.12",
+        "text": "Recruit · <b>Smiley · Bag O' Laughs</b> · NW streets · Day"
+      },
+      {
+        "id": "dq3.asham.2",
+        "text": "West weapon shop, outside barrel · Musk"
+      },
+      "!Optional achievement · Save first. At the NW merchant refuse the inflated price three times before buying.",
+      {
+        "id": "dq3.asham.3",
+        "text": "Buy one item from the haggler · <b>Rip-Off Merchant</b>"
+      },
+      "#Inn and east side",
+      {
+        "id": "dq3.asham.4",
+        "text": "Inn entrance pot · Seed of Luck"
+      },
+      {
+        "id": "dq3.asham.5",
+        "text": "Downstairs west cabinet · Tough Guy Tattoo"
+      },
+      {
+        "id": "dq3.asham.6",
+        "text": "Downstairs SE pot · Coagulant"
+      },
+      {
+        "id": "dq3.asham.7",
+        "text": "Alley between north and NE buildings · Seed of Stamina in barrel"
+      },
+      {
+        "id": "dq3.asham.8",
+        "text": "East house pot · 28 G"
+      },
+      {
+        "id": "dq3.asham.9",
+        "text": "East exit pot · 7 G"
+      },
+      "#Night · Centre",
+      "Put a male character first and speak to the woman outside the central building. Accept the invitations and check the cabinet before leaving.",
+      {
+        "id": "dq3.asham.10",
+        "text": "Optional · Complete the puff-puff scene · <b>Puffection</b>"
+      },
+      {
+        "id": "dq3.asham.11",
+        "text": "Cabinet after the scene · Leg Warmers"
+      },
+      "!Leave the dance hall back room and locked NW building for the Magic Key tour.",
+      "#Departure audit",
+      "<b>19 medals · 12 recruits · 32 bestiary entries</b> so far. Recruits here · Smiley.",
+      "Next · Ibis desert"
+    ]
+  },
+  {
+    "slug": "desert",
+    "title": "Ibis desert",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#Northeast approach",
+      "Leave Asham southwest toward the sand. Ibis is in the southwest, the Pyramid in the northwest and the shrine by the southeastern swamp.",
+      {
+        "id": "dq3.desert.1",
+        "text": "Grass NE of desert · Unsealant ×2, Antidotal Herb ×4, Special Medicine"
+      },
+      {
+        "id": "dq3.desert.2",
+        "text": "★ NE oasis · Prayer Ring"
+      },
+      {
+        "id": "dq3.desert.3",
+        "text": "Same oasis · 338 G"
+      },
+      {
+        "id": "dq3.desert.4",
+        "text": "Same oasis · Seed of Defence"
+      },
+      {
+        "id": "dq3.desert.5",
+        "text": "NE of Pyramid · Copper Sword ×3, Scale Shield ×2, Leather Armour ×2"
+      },
+      "#West & central dunes",
+      {
+        "id": "dq3.desert.6",
+        "text": "West-central sparkle · Leather Cape, Scholar’s Cap, Wizard’s Staff"
+      },
+      {
+        "id": "dq3.desert.7",
+        "text": "Central cache · Gold Chain, Ruby Wristband, Primm’s Primer, Loving Living, 774 G, Garish Garb"
+      },
+      {
+        "id": "dq3.desert.8",
+        "text": "★ SW oasis · Oomph Powder"
+      },
+      {
+        "id": "dq3.route.friends.13",
+        "text": "Recruit · <b>Fixer · Healslime</b> · Same oasis · Dusk"
+      },
+      "#East toward Desert Shrine",
+      {
+        "id": "dq3.desert.10",
+        "text": "East desert NE of Ibis · 343 G, 228 G, 520 G"
+      },
+      {
+        "id": "dq3.desert.11",
+        "text": "SW of poison swamp · Chimaera Wing ×2, Seed of Wisdom, Musk"
+      },
+      {
+        "id": "dq3.desert.12",
+        "text": "North of shrine · Seed of Strength, Moonwort Bulb ×2"
+      },
+      {
+        "id": "dq3.route.bestiary.31",
+        "text": "Bestiary #031 · <b>Crabber Dabber Doo</b>"
+      },
+      {
+        "id": "dq3.pyramid.49",
+        "text": "Bestiary #032 · <b>Mummy Boy</b>"
+      },
+      {
+        "id": "dq3.pyramid.50",
+        "text": "Bestiary #033 · <b>Grillerpillar</b>"
+      },
+      "#Departure audit",
+      "<b>19 medals · 13 recruits · 35 bestiary entries</b> so far. Recruits here · Fixer. New encounters · Crabber Dabber Doo, Mummy Boy, Grillerpillar.",
+      "Next · Desert Shrine"
+    ]
+  },
+  {
+    "slug": "desert-shrine",
+    "title": "Desert Shrine",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "Enter the shrine by the purple swamp. Check the west side before crossing to the shelves.",
+      {
+        "id": "dq3.desert-shrine.1",
+        "text": "West drawer · 108 G"
+      },
+      {
+        "id": "dq3.route.medals.20",
+        "text": "<b>Mini Medal #20</b> · NW pot"
+      },
+      {
+        "id": "dq3.desert-shrine.3",
+        "text": "NE shelf · The Girl’s Own Annual"
+      },
+      {
+        "id": "dq3.desert-shrine.4",
+        "text": "Hear the clue about the Magic Key"
+      },
+      "#Departure audit",
+      "<b>20 medals · 13 recruits · 35 bestiary entries</b> so far.",
+      "Next · Ibis"
+    ]
+  },
+  {
+    "slug": "ibis",
+    "title": "Ibis",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#West residential district",
+      {
+        "id": "dq3.route.medals.21",
+        "text": "<b>Mini Medal #21</b> · Middle stone in the SW cemetery group"
+      },
+      {
+        "id": "dq3.ibis.2",
+        "text": "West building wall bag · Magic Water"
+      },
+      {
+        "id": "dq3.ibis.3",
+        "text": "Same building, far SW statue · Gold Chain"
+      },
+      {
+        "id": "dq3.ibis.4",
+        "text": "Upstairs cabinet · Boxer Shorts"
+      },
+      {
+        "id": "dq3.ibis.5",
+        "text": "NW building, outside pot · 14 G"
+      },
+      "#Well & shopping streets",
+      {
+        "id": "dq3.ibis.6",
+        "text": "Cacti NW of well · Care rivière"
+      },
+      {
+        "id": "dq3.ibis.7",
+        "text": "Chest down the well · Prayer Ring"
+      },
+      {
+        "id": "dq3.ibis.8",
+        "text": "Inn cabinet · Leather Dress"
+      },
+      {
+        "id": "dq3.ibis.9",
+        "text": "Weapon shop, outside pot · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.route.medals.22",
+        "text": "<b>Mini Medal #22</b> · Inside weapon shop, SE pot"
+      },
+      {
+        "id": "dq3.ibis.11",
+        "text": "Barrel by eastern item shop · Chimaera Wing"
+      },
+      "#Monster Arena",
+      {
+        "id": "dq3.ibis.12",
+        "text": "SE pot behind Monty · Antidotal Herb"
+      },
+      {
+        "id": "dq3.ibis.13",
+        "text": "NW spectator barrel · Bronze Knife"
+      },
+      "!Optional · Ranks 3 and 4 follow the Romaria tournaments. You can return with stronger recruits.",
+      {
+        "id": "dq3.ibis.14",
+        "text": "Rank 3 · 2,400 G, Beastly Bullwhip, Musk ×3, Oomph Powder ×3"
+      },
+      {
+        "id": "dq3.ibis.15",
+        "text": "Rank 4 · 4,000 G, Somatic Staff, Seed of Defence ×3, Seed of Magic ×3"
+      },
+      "#Night · Centre and church",
+      "Visit the palace for the daytime audience first if it’s still light. After dark, enter the previously closed central house.",
+      {
+        "id": "dq3.ibis.16",
+        "text": "Downstairs wall bag · Seed of Life"
+      },
+      {
+        "id": "dq3.ibis.17",
+        "text": "Upstairs · The Eureka Moment"
+      },
+      {
+        "id": "dq3.route.friends.14",
+        "text": "Recruit · <b>Mumsy · Mummy</b> · Near church · Night"
+      },
+      "Continue into the palace while it’s dark for the throne and western 2F recruit.",
+      "#Departure audit",
+      "<b>22 medals · 14 recruits · 35 bestiary entries</b> so far. Recruits here · Mumsy.",
+      "Next · Ibis Palace"
+    ]
+  },
+  {
+    "slug": "ibis-palace",
+    "title": "Ibis Palace",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "lines": [
+      "#Surroundings · Side entrances",
+      "Before the main doors, explore the isolated right side near the southern entrance. Then wrap around to the northwest beyond the columns.",
+      {
+        "id": "dq3.ibis-palace.1",
+        "text": "Right side near entrance · Turban"
+      },
+      {
+        "id": "dq3.ibis-palace.2",
+        "text": "NW small doorway · Follow the passage for the <b>Meteorite Bracer</b>"
+      },
+      "!Either answer to the skeleton works. Give the bracer to someone who needs to act early.",
+      "#1F · Palace rooms",
+      {
+        "id": "dq3.ibis-palace.3",
+        "text": "SW pot · Unsealant"
+      },
+      {
+        "id": "dq3.ibis-palace.4",
+        "text": "West pot · 38 G"
+      },
+      {
+        "id": "dq3.ibis-palace.5",
+        "text": "NE room drawers · Leap Before You Look"
+      },
+      {
+        "id": "dq3.ibis-palace.6",
+        "text": "SE room bookshelf · Fail Is a Four-Letter Word"
+      },
+      "#2F · Audience and evening sweep",
+      {
+        "id": "dq3.ibis-palace.7",
+        "text": "Day · Meet the queen in the throne room"
+      },
+      {
+        "id": "dq3.ibis-palace.8",
+        "text": "Room behind throne, plant just east of north · Special Medicine"
+      },
+      {
+        "id": "dq3.ibis-palace.9",
+        "text": "Listen to the children’s rhyme for the Pyramid switches"
+      },
+      "At night check the western wing and the vacant throne together.",
+      {
+        "id": "dq3.route.friends.15",
+        "text": "Recruit · <b>Anjellica · Bubble Slime</b> · 2F west side · Night"
+      },
+      {
+        "id": "dq3.route.medals.23",
+        "text": "<b>Mini Medal #23</b> · Search the empty throne at night"
+      },
+      "!The treasury and queen’s private chambers require the Magic Key. Return at night during the key tour. The Pyramid lies north across the desert.",
+      "#Departure audit",
+      "<b>23 medals · 15 recruits · 35 bestiary entries</b> so far. Recruits here · Anjellica.",
+      "Next · The Pyramid"
+    ]
+  },
+  {
     "title": "The Pyramid",
     "lines": [
       "Starting count · 23 medals from Ibis Palace. Story steps are marked. Other rows cover full completion, including the optional claws run.",
@@ -203,7 +2073,7 @@
         "text": "Escape alive with the claws · <b>Finders Keepers</b> achievement"
       },
       "#Bestiary audit",
-      "The chest encounter and both boss species are tracked above. Confirm these seven in Defeated Monsters. No extra grinding needed for entries you already have.",
+      "The chest encounter and both boss species are tracked above. Confirm the four new entries below. Shade, Mummy Boy and Grillerpillar are tracked earlier. No extra grinding needed for entries you already have.",
       {
         "id": "dq3.pyramid.44",
         "text": "Overtoad"
@@ -220,23 +2090,13 @@
         "id": "dq3.pyramid.47",
         "text": "Bag o’ Laughs"
       },
-      {
-        "id": "dq3.pyramid.48",
-        "text": "Shade"
-      },
-      {
-        "id": "dq3.pyramid.49",
-        "text": "Mummy Boy"
-      },
-      {
-        "id": "dq3.pyramid.50",
-        "text": "Grillerpillar"
-      },
       "#Pyramid audit",
       "<b>25 cumulative medals</b> · #24 west chest, #25 summit. Two empty chests, three trapped chests, 14 guarded rewards, Magic Key, Prayer Ring, suit and Golden Claws. No separate shiny or secret spots inside.",
       "!<b>Friendly monsters · 0 now.</b> Defer <b>Shellvey (Imp)</b> until Ra’s Mirror. Return to the girl in northwest 3F with the mirror. No time restriction listed.",
       "Next · Zoom to Aliahan for the castle treasury."
-    ]
+    ],
+    "slug": "pyramid",
+    "chapter": "Asham, Ibis & the Pyramid"
   },
   {
     "title": "Aliahan Castle",
@@ -271,6 +2131,8 @@
       "#Return visit audit",
       "<b>25 cumulative medals</b> · Six treasury chests. No new monster recruits or battles on this stop. Other locked areas can wait for the Ultimate Key.",
       "Next · Zoom to Romaria for the castle’s rear door."
-    ]
+    ],
+    "slug": "aliahan",
+    "chapter": "Magic Key tour"
   }
 ]

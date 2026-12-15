@@ -1,3 +1,5 @@
+import priorRoute from './seed-ibis.json';
+const marker='migration.dq3.ibis.v1';
 import lists from './collections.json';
 import pages from './dq3.json';
 import html from './index.txt';
@@ -23,11 +25,19 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
 </style><main><small>GUIDES</small><h1>Game library</h1>
 <a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname==='/dq3/')return Response.redirect(url.origin+'/dq3',302);
+  const start=email===env.IBIS_PLAYER_EMAIL?.trim().toLowerCase()?'pyramid':'opening';
   if(url.pathname==='/dq3')
-   return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify({pages,lists}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+   return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify({pages,lists,start}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname!=='/progress')return new Response(null,{status:404});
   const db=env.DB;
   await db.prepare('CREATE TABLE IF NOT EXISTS progress (player TEXT, objective TEXT, PRIMARY KEY(player,objective))').run();
+  // An immutable snapshot and marker in one statement prevent rechecking later edits.
+  if(start==='pyramid' && !await db.prepare('SELECT 1 FROM progress WHERE player=? AND objective=?').bind(email,marker).first()){
+   await db.prepare(`INSERT OR IGNORE INTO progress(player,objective)
+    SELECT ?,value FROM json_each(?) WHERE NOT EXISTS
+    (SELECT 1 FROM progress WHERE player=? AND objective=?)`)
+    .bind(email,JSON.stringify([...priorRoute,marker]),email,marker).run();
+  }
   if(req.method==='PUT'){
    if(req.headers.get('Origin')!==url.origin || req.headers.get('Content-Type')!=='application/json')return new Response(null,{status:403});
    const {id,done}=await req.json().catch(()=>null)||{};
@@ -37,6 +47,6 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
    }else await db.prepare(done?'INSERT OR IGNORE INTO progress VALUES (?,?)':'DELETE FROM progress WHERE player=? AND objective=?').bind(email,id).run();
   }else if(req.method!=='GET')return new Response(null,{status:405});
   const rows=await db.prepare('SELECT objective FROM progress WHERE player=?').bind(email).all();
-  return Response.json([...new Set(rows.results.map(r=>chestIds.includes(r.objective)?chestIds[0]:r.objective))],{headers});
+  return Response.json([...new Set(rows.results.map(r=>chestIds.includes(r.objective)?chestIds[0]:r.objective).filter(id=>ids.has(id)))],{headers});
  }
 };
