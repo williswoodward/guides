@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guides · Dragon Quest III</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:0 16px 40px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}header{position:sticky;top:0;z-index:10;background:#faf9f3;padding:14px 0 10px;border-bottom:1px solid #ced6cd}main{isolation:isolate;padding-top:4px}small{letter-spacing:.1em;font-weight:700;font-size:11px}output,summary span{float:right;font-size:13px}select,button{font:inherit;color:inherit;border:1px solid #bbc9bf;border-radius:6px;background:transparent;padding:9px;max-width:100%}select{width:100%;margin:6px 0;font-weight:600}progress{width:100%;accent-color:#107564;height:10px}details{border-top:1px solid #cad6cd;margin-top:12px}summary{cursor:pointer;font-weight:700;padding:12px 0}p{margin:8px 0;font-size:15px}label{cursor:pointer;display:flex;align-items:center;gap:12px;min-height:44px;padding:6px;border-bottom:1px solid #82908533}input{width:21px;height:21px;flex:none;accent-color:#137263}label:has(:checked){opacity:.6;text-decoration:line-through}.gold{background:#ffbd292b}.tip{border-left:3px solid #d69236;padding-left:10px}button{cursor:pointer;background:#17594d;color:white;width:100%;margin-top:16px}#syncrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:12px}#overall{font-weight:650;font-variant-numeric:tabular-nums}a{color:inherit} @media(prefers-color-scheme:dark){body,header{background:#162523;color:#e2eee6}select{background:#162523}}
+*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:0 16px 40px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}header{position:sticky;top:0;z-index:10;background:#faf9f3;padding:14px 0 10px;border-bottom:1px solid #ced6cd}main{isolation:isolate;padding-top:4px}small{letter-spacing:.1em;font-weight:700;font-size:11px}output,summary span{float:right;font-size:13px}select,button{font:inherit;color:inherit;border:1px solid #bbc9bf;border-radius:6px;background:transparent;padding:9px;max-width:100%}select{width:100%;margin:6px 0;font-weight:600}progress{width:100%;accent-color:#107564;height:10px}details{border-top:1px solid #cad6cd;margin-top:12px}summary{cursor:pointer;font-weight:700;padding:12px 0}p{margin:8px 0;font-size:15px}label{cursor:pointer;display:flex;align-items:center;gap:12px;min-height:44px;padding:6px;border-bottom:1px solid #82908533}input{width:21px;height:21px;flex:none;accent-color:#137263}label:has(:checked){opacity:.6;text-decoration:line-through}.gold{background:#ffbd292b}.tip{border-left:3px solid #d69236;padding-left:10px}button{cursor:pointer;background:#17594d;color:white;width:100%;margin-top:16px}#syncIcon{display:inline-block;margin-left:6px;vertical-align:middle;color:#22745c;opacity:.8;line-height:0}#syncIcon svg{width:16px;height:16px}#syncIcon[data-state=pending]{color:inherit;opacity:.55}#syncIcon[data-state=error],#status:not(:empty){color:#a23516;opacity:1}#status:not(:empty){clear:both;font:600 13px/1.4 system-ui;padding:4px 0}@media(prefers-color-scheme:dark){#syncIcon{color:#85d7b4}#syncIcon[data-state=error],#status:not(:empty){color:#ffb398}}#syncrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:12px}#overall{font-weight:650;font-variant-numeric:tabular-nums}a{color:inherit} @media(prefers-color-scheme:dark){body,header{background:#162523;color:#e2eee6}select{background:#162523}}
 nav{display:flex;gap:4px;margin:6px 0}nav a{flex:1;text-align:center;text-decoration:none;border-radius:6px;padding:9px 0;font-size:14px;font-weight:600}nav a[aria-current]{background:#176859;color:white}nav a:hover{box-shadow:inset 0 0 0 1px #719b90}
 [hidden]{display:none!important}#tools{display:flex;align-items:center;gap:10px}#tools input[type=search]{flex:1;min-width:0;height:40px;width:auto;font:inherit;padding:6px;background:transparent;color:inherit;border:1px solid #849d95;border-radius:6px}#tools label{font-size:14px;opacity:1;text-decoration:none}#rows label{gap:8px}#rows label:has(:checked){opacity:1;text-decoration:none;background:#32987710}#rows label:has(:checked) .name{opacity:.7}#rows em{margin-left:auto;font:12px system-ui}#rows code{font-size:13px;opacity:.75}#rows input:disabled:checked{opacity:1}#info{font-size:14px}nav a:focus-visible{outline:2px solid currentColor}
 nav a:last-child{flex:1.55}
@@ -24,7 +24,7 @@ nav a:last-child{flex:1.55}
 @media(max-width:500px){#rows label{flex-wrap:wrap}#rows .name{flex:1 1 42%}}
 #rows .when{margin:0 0 0 .3em;padding:0;vertical-align:middle}#rows .when svg{width:1.1em;height:1.1em}#rows em{flex:none;white-space:nowrap}
 </style>
-<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><div id="status" role="status">Loading saves…</div><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
+<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><span id="medalCount"></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
@@ -78,6 +78,7 @@ function updateOverall(){
  q('#overall').textContent='Overall '+done+' / '+routeIds.size+' · '+pct+'%';
 }
 function count(){
+ if(ready)q('#medalCount').textContent=lists.medals.filter(collected).length+' medals';
  updateOverall();
  scheduleButtons();
  if(mode)return listCount();
@@ -204,19 +205,28 @@ window.addEventListener('keydown',e=>{
  e.preventDefault();if(!e.repeat)jump(e.key==='ArrowLeft'?-1:1)
 });
 const queue=[];
+function syncState(state,label,warning=''){
+ const icon=q('#syncIcon');
+ if(icon.dataset.state===state&&statusLine.textContent===warning)return;
+ icon.dataset.state=state;
+ icon.title=label;
+ icon.setAttribute('aria-label',label);
+ icon.querySelector('path').setAttribute('d',state==='error'?'M12 7v6m0 3v.1':state==='pending'?'M12 7v5l3 2':'M7.5 12l3 3 6-6');
+ statusLine.textContent=warning;
+}
 async function sync(){
  if(busy)return;busy=true;
  try{
  do{
- const job=queue[0];if(job)statusLine.textContent='Saving…';
+ const job=queue[0];if(job&&!statusLine.textContent)syncState('pending','Saving');
  const r=await fetch('/progress',job?{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(job)}:{});
  if(!r.ok)throw Error();
  saved=new Set(await r.json());if(job)queue.shift();
  for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
  ready=true;count()
  }while(queue.length);
- statusLine.textContent='Synced · '+(lists.medals.filter(collected).length)+' medals';
- }catch{statusLine.textContent=queue.length?'Unsaved changes · keep open, retrying…':'Sync unavailable · retrying…'}
+ syncState('ok','Synced');
+ }catch{syncState('error','Sync failed',queue.length?'Changes haven’t synced. Keep this page open while we retry.':'Sync unavailable. Retrying automatically…')}
  finally{busy=false}
 }
 main.onchange=q('#rows').onchange=e=>{
