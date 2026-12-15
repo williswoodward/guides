@@ -2831,27 +2831,27 @@
         "id": "dq3.route.bestiary.59",
         "text": "Bestiary #059 · <b>Whackanape</b>"
       },
-      "#Tower approach and eastern lake",
+      "#Tower approach to Mur",
       {
         "id": "dq3.abbey-fields.5",
         "text": "North of abbey toward the tower · Medicinal Herb ×4, Antidotal Herb ×5, Black Pyjamas"
       },
-      "Use the lake NE of the abbey as a landmark. Sweep its western shore and southern edge. Save the eastern peninsula for the trip to Wayfarer’s Inn.",
+      "Find Mur on the coast by the snow, east of the tower. Aim for the sparkle SW of Mur.",
       {
         "id": "dq3.abbey-fields.6",
-        "text": "West of lake · Seed of Life ×2, Seed of Agility"
+        "text": "SW of Mur · Seed of Life ×2, Seed of Agility"
       },
       {
         "id": "dq3.abbey-fields.7",
-        "text": "SW bank · Boomerang ×2, Musk ×2, Diary of a Hardman"
+        "text": "Walk east from the seeds · Boomerang ×2, Musk ×2, Diary of a Hardman"
       },
       {
         "id": "dq3.abbey-fields.8",
         "text": "Staff of Sentencing",
-        "spot": "South of the lake"
+        "spot": "Secret spot directly south of the boomerangs"
       },
       "#Northern snowfields",
-      "Follow the land around the water toward Mur on the coast. Mur is east of the tower, by the snow. Register the village for Zoom and see the arrival scene. If the river blocks a direct crossing, stay on land around the lake. Exact bends on this overland leg are unverified.",
+      "Head north to Mur. Enter the village to register Zoom before exploring the snowfields.",
       {
         "id": "dq3.abbey-fields.9",
         "text": "Grassy peninsula far north of Mur · Tangleweb ×3, Antidotal Herb ×2, Seed of Wisdom ×2"
