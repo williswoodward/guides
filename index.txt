@@ -22,6 +22,7 @@ nav a:last-child{flex:1.55}
 .when svg{width:19px;height:19px}
 .jump{outline:2px solid #289b85;outline-offset:-2px;background-color:#36a88a1c}
 @media(max-width:500px){#rows label{flex-wrap:wrap}#rows .name{flex:1 1 42%}}
+#rows .when{margin:0 0 0 .3em;padding:0;vertical-align:middle}#rows .when svg{width:1.1em;height:1.1em}#rows em{flex:none;white-space:nowrap}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="status" role="status">Loading saves…</div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -130,7 +131,7 @@ function route(){
   const place=document.createElement('span');place.className='place';place.textContent=row.place;
   label.querySelector('.name').append(place)
  }
- addTime(label,row.time);rows.append(label)
+ addTime(label.querySelector(".place") || label.querySelector(".name"),row.time);rows.append(label)
  });
  }else{
  const index=pages.findIndex(p=>p.slug===locationKey);btn.hidden=index===pages.length-1;
