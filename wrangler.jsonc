@@ -1,0 +1,14 @@
+{
+  "name": "guides",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "guides-db",
+      "database_id": "129e352a-3664-4595-a6bb-7b4bdefafe82"
+    }
+  ]
+}

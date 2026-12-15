@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guides · Dragon Quest III</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:0 16px 40px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}header{position:sticky;top:0;background:#faf9f3;padding:14px 0 6px;border-bottom:1px solid #ced6cd}small{letter-spacing:.1em;font-weight:700;font-size:11px}output,summary span{float:right;font-size:13px}select,button{font:inherit;color:inherit;border:1px solid #bbc9bf;border-radius:6px;background:transparent;padding:9px;max-width:100%}select{width:100%;margin:6px 0;font-weight:600}progress{width:100%;accent-color:#107564;height:10px}details{border-top:1px solid #cad6cd;margin-top:12px}summary{cursor:pointer;font-weight:700;padding:12px 0}p{margin:8px 0;font-size:15px}label{cursor:pointer;display:flex;align-items:center;gap:12px;min-height:44px;padding:6px;border-bottom:1px solid #82908533}input{width:21px;height:21px;flex:none;accent-color:#137263}label:has(:checked){opacity:.6;text-decoration:line-through}.gold{background:#ffbd292b}.tip{border-left:3px solid #d69236;padding-left:10px}button{cursor:pointer;background:#17594d;color:white;width:100%;margin-top:16px}#status{font-size:13px}a{color:inherit} @media(prefers-color-scheme:dark){body,header{background:#162523;color:#e2eee6}select{background:#162523}}
+</style>
+<header><output></output><small>GUIDES / DQ III HD-2D</small><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
+<main></main><button hidden></button>
+<footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a></p></footer>
+<script>
+const pages=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
+let saved=new Set(),busy=false,ready=false;
+pages.forEach(p=>menu.add(new Option(p.title)));
+function count(){
+ const boxes=[...main.querySelectorAll('input')];
+ for(const b of boxes){b.checked=saved.has(b.id);b.disabled=!ready}
+ const n=boxes.filter(b=>b.checked).length;
+ q('output').textContent=n+' / '+boxes.length;
+ q('progress').max=boxes.length;q('progress').value=n;
+ for(const d of main.querySelectorAll('details'))if(d.querySelector('input'))d.querySelector('summary span').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length||'';
+}
+function draw(){
+ const i=menu.selectedIndex;main.replaceChildren();let group=main;
+ for(const l of pages[i].lines){
+ if(typeof l==='string'&&l.startsWith('#')){
+ group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
+ const el=document.createElement(l.id?'label':'p');
+ if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold'}
+ else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
+ group.append(el)}
+ for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
+ btn.hidden=false;btn.textContent=i?'← The Pyramid':'Next section · Aliahan Castle →';count()
+}
+function navigate(){location.hash=menu.selectedIndex?'aliahan':'pyramid';draw();window.scrollTo(0,0)}
+menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex=1-menu.selectedIndex;navigate()};
+onhashchange=()=>{menu.selectedIndex=location.hash==='#aliahan'?1:0;draw()};
+const queue=[];
+async function sync(){
+ if(busy)return;busy=true;
+ try{
+ do{
+ const job=queue[0];if(job)statusLine.textContent='Saving…';
+ const r=await fetch('/progress',job?{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(job)}:{});
+ if(!r.ok)throw Error();
+ saved=new Set(await r.json());if(job)queue.shift();
+ for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
+ ready=true;count()
+ }while(queue.length);
+ statusLine.textContent='Synced · '+(23+pages[0].lines.filter(l=>l.id&&l.text.includes('Mini Medal')&&saved.has(l.id)).length)+' medals';
+ }catch{statusLine.textContent=queue.length?'Unsaved changes · keep open, retrying…':'Sync unavailable · retrying…'}
+ finally{busy=false}
+}
+main.onchange=e=>{const b=e.target;queue.push({id:b.id,done:b.checked});b.checked?saved.add(b.id):saved.delete(b.id);count();sync()};
+onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};
+onhashchange();sync();onfocus=sync;setInterval(()=>{if(!document.hidden||queue.length)sync()},20000)
+</script></html>

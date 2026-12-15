@@ -1,0 +1,282 @@
+[
+  {
+    "title": "The Pyramid",
+    "lines": [
+      "Starting count · 23 medals from Ibis Palace. Story steps are marked. Other rows cover full completion, including the optional claws run.",
+      "!When a <b>Mummy</b> appears, switch to manual tactics. Leave one alive and defend until it calls a <b>Walking Corpse</b>. Kill the summon before the Mummy. Mummy Boys are a different enemy.",
+      "#1F · Main entrance",
+      "From Ibis head north through the desert. Use the front door. Skirt the grey scales of justice at both crossroads. Save the drop for your second trip. Spells work above ground.",
+      "At the first scales, sweep west, then cross back around the edge to the east.",
+      {
+        "id": "dq3.pyramid.1",
+        "text": "West dead end · empty chest counts for Nose for Treasure"
+      },
+      {
+        "id": "dq3.pyramid.2",
+        "text": "East dead end · Magic Water"
+      },
+      {
+        "id": "dq3.pyramid.3",
+        "text": "Back on the main passage, pot just north of the scales · 128 G"
+      },
+      "At the second scales, go west. Heal before each lower chest. Peep can identify the traps.",
+      {
+        "id": "dq3.pyramid.4",
+        "text": "Lower pair · defeat the first <b>Cannibox</b>"
+      },
+      {
+        "id": "dq3.pyramid.5",
+        "text": "Lower pair · defeat the second <b>Cannibox</b>"
+      },
+      {
+        "id": "dq3.pyramid.6",
+        "text": "Top chest · Unsealant"
+      },
+      "Return to the second scales and take the north dead end.",
+      {
+        "id": "dq3.pyramid.7",
+        "text": "Pot · Coagulant"
+      },
+      "Back at the same junction, take the east arm to the stairs up.",
+      "#2F · West loop",
+      {
+        "id": "dq3.pyramid.8",
+        "text": "North side · Holy Water in a pot"
+      },
+      "Head south from the northeast stairs. Turn west at the first junction and check just southwest of the floor’s centre on the way across.",
+      {
+        "id": "dq3.pyramid.9",
+        "text": "Central pot · 244 G"
+      },
+      "At the west end take the south branch first.",
+      {
+        "id": "dq3.pyramid.10",
+        "text": "Southwest dead end · <b>Seed of Wisdom</b>"
+      },
+      "Reverse direction and follow the opposite branch north. The northwest stairs go <b>down</b> to isolated treasure. Take them now.",
+      "#1F · Sealed-off wing",
+      {
+        "id": "dq3.pyramid.11",
+        "text": "West passage · <b>Mini Medal #24</b> in the end chest"
+      },
+      "Return past the stairs and clear the two eastern pairs from north to south.",
+      {
+        "id": "dq3.pyramid.12",
+        "text": "Northeast pair · empty chest"
+      },
+      {
+        "id": "dq3.pyramid.13",
+        "text": "Northeast pair · <b>Knuckledusters</b>"
+      },
+      {
+        "id": "dq3.pyramid.14",
+        "text": "Southeast pair · defeat the third <b>Cannibox</b>"
+      },
+      {
+        "id": "dq3.pyramid.15",
+        "text": "Southeast pair · <b>Prayer Ring</b> for MP recovery"
+      },
+      "#2F · South stairs",
+      "Go back up the same stairs. Return south to the west junction, then east to the first crossroads. Turn south. At the next split check west before going east.",
+      {
+        "id": "dq3.pyramid.16",
+        "text": "Pot west of the 3F stairs · <b>Seed of Luck</b>"
+      },
+      "#3F · Stone door",
+      "Take the south stairs up. Stay on the south side for both switches. The two inner buttons are traps.",
+      {
+        "id": "dq3.pyramid.17",
+        "text": "Story · Southeast chamber, press the <b>right</b> button of the pair"
+      },
+      {
+        "id": "dq3.pyramid.18",
+        "text": "Story · Cross west to the southwest chamber, press the <b>left</b> button of the pair"
+      },
+      "!Return to the middle and face north. Heal and restore MP before crossing the yellow line. Equip Torcs of Truth against sleep if available.",
+      "Lightning hits the group. Focus one healer at a time. Kabuff helps against physical hits, but keep HP high for Swoosh. Fizzle can limit spells. Use Dazzle-me-not if blinded.",
+      {
+        "id": "dq3.pyramid.19",
+        "text": "Story · Defeat both <b>Kylla</b> before they can keep healing the boss"
+      },
+      {
+        "id": "dq3.pyramid.20",
+        "text": "Story · Defeat <b>Ripper of the Rift</b> · Ripper Ripped achievement"
+      },
+      {
+        "id": "dq3.pyramid.21",
+        "text": "Beyond the boss · Banishing Bell"
+      },
+      {
+        "id": "dq3.pyramid.22",
+        "text": "Story · Take the <b>Magic Key</b> from the other chest"
+      },
+      "Use the northwest stairs up. The girl in this corner is a later recruit.",
+      "#4F · Treasury",
+      "Open the blue door. Each chest starts a fight. Sweep one side away from the entrance and the other back toward the southeast exit. Check by reward as you go. Exact chest positions are unverified.",
+      {
+        "id": "dq3.pyramid.23",
+        "text": "Chimaera Wing"
+      },
+      {
+        "id": "dq3.pyramid.24",
+        "text": "Oomph Powder"
+      },
+      {
+        "id": "dq3.pyramid.25",
+        "text": "567 G"
+      },
+      {
+        "id": "dq3.pyramid.26",
+        "text": "Ten Ton Toupee · cursed, leave unequipped"
+      },
+      {
+        "id": "dq3.pyramid.27",
+        "text": "348 G"
+      },
+      {
+        "id": "dq3.pyramid.28",
+        "text": "Special Medicine"
+      },
+      {
+        "id": "dq3.pyramid.29",
+        "text": "<b>Holy Lance</b>"
+      },
+      {
+        "id": "dq3.pyramid.30",
+        "text": "<b>Elfin Elixir</b>"
+      },
+      {
+        "id": "dq3.pyramid.31",
+        "text": "<b>Magical Skirt</b>"
+      },
+      {
+        "id": "dq3.pyramid.32",
+        "text": "1,120 G"
+      },
+      {
+        "id": "dq3.pyramid.33",
+        "text": "<b>Seed of Agility</b>"
+      },
+      {
+        "id": "dq3.pyramid.34",
+        "text": "<b>Yggdrasil Leaf</b>"
+      },
+      {
+        "id": "dq3.pyramid.35",
+        "text": "710 G"
+      },
+      {
+        "id": "dq3.pyramid.36",
+        "text": "<b>Seed of Strength</b>"
+      },
+      "#5F · Roof access",
+      "Take the southeast stairs up. Go north through the blue door.",
+      {
+        "id": "dq3.pyramid.37",
+        "text": "Northwest chest · <b>Fizzle-retardant Suit</b>"
+      },
+      "Take the stairs east of the chest to the summit. Walk carefully along the left side.",
+      {
+        "id": "dq3.pyramid.38",
+        "text": "Roof · search the ground near the <b>northwest edge</b> for <b>Mini Medal #25</b>"
+      },
+      "Drop off the roof to get outside. Rest and save in Ibis before the optional challenge.",
+      "#B1 · Final sweep",
+      "!Both basements block spells. Give each character healing items before dropping in. A Monster Wrangler’s healing abilities still work. Take the claws only after both pots.",
+      "Re-enter by the front door and walk directly onto the first scales. From the landing, clear the northeast room first, then work back toward the northwest.",
+      {
+        "id": "dq3.pyramid.39",
+        "text": "Northeast room pot · <b>Poison Needle</b>"
+      },
+      {
+        "id": "dq3.pyramid.40",
+        "text": "Central room pot · 52 G"
+      },
+      {
+        "id": "dq3.pyramid.41",
+        "text": "Northwest chamber · examine the sparkle by the broken left statue to reveal stairs"
+      },
+      "#B2 · Optional Golden Claws challenge",
+      "Descend, open the blue door to the south and follow the single passage to the coffin. Heal now.",
+      {
+        "id": "dq3.pyramid.42",
+        "text": "Examine the sarcophagus and answer Yes for the <b>Golden Claws</b>"
+      },
+      "!Expect fights every few steps even with the claws in the bag. Evac, Zoom and Padfoot won’t get you out. Heal between fights.",
+      "Retrace the corridor to the stairs. From B1’s northwest room go south into the southwest room, then west and south to the exterior stairs. Skip the central pit room.",
+      {
+        "id": "dq3.pyramid.43",
+        "text": "Escape alive with the claws · <b>Finders Keepers</b> achievement"
+      },
+      "#Bestiary audit",
+      "The three Cannibox fights and both boss species are tracked above. Confirm these seven in Defeated Monsters. No extra grinding needed for entries you already have.",
+      {
+        "id": "dq3.pyramid.44",
+        "text": "Overtoad"
+      },
+      {
+        "id": "dq3.pyramid.45",
+        "text": "Mummy"
+      },
+      {
+        "id": "dq3.pyramid.46",
+        "text": "<b>Walking Corpse</b> · summoned by Mummy"
+      },
+      {
+        "id": "dq3.pyramid.47",
+        "text": "Bag o’ Laughs"
+      },
+      {
+        "id": "dq3.pyramid.48",
+        "text": "Shade"
+      },
+      {
+        "id": "dq3.pyramid.49",
+        "text": "Mummy Boy"
+      },
+      {
+        "id": "dq3.pyramid.50",
+        "text": "Grillerpillar"
+      },
+      "#Pyramid audit",
+      "<b>25 cumulative medals</b> · #24 west chest, #25 summit. Two empty chests, three Canniboxes, 14 guarded rewards, Magic Key, Prayer Ring, suit and Golden Claws. No separate shiny or secret spots inside.",
+      "!<b>Friendly monsters · 0 now.</b> Defer <b>Shellvey (Imp)</b> until Ra’s Mirror. Return to the girl in northwest 3F with the mirror. No time restriction listed.",
+      "Next · Zoom to Aliahan for the castle treasury."
+    ]
+  },
+  {
+    "title": "Aliahan Castle",
+    "lines": [
+      "Magic Key tour · 1 of 4. Aliahan Castle → Romaria Castle → Asham → Ibis Palace at night. This keeps the medal sequence intact and leaves the night-only palace for last.",
+      "#Aliahan Castle · 1F",
+      "From Aliahan town enter the castle to the north. Stay on the ground floor and head to the northwest blue door. Open it with the Magic Key. Clear all six chests by reward.",
+      {
+        "id": "dq3.aliahan.51",
+        "text": "<b>Seed of Agility</b>"
+      },
+      {
+        "id": "dq3.aliahan.52",
+        "text": "<b>Seed of Strength</b>"
+      },
+      {
+        "id": "dq3.aliahan.53",
+        "text": "<b>Rune Staff</b>"
+      },
+      {
+        "id": "dq3.aliahan.54",
+        "text": "<b>Mighty Armlet</b> · Paragon personality in the primary accessory slot"
+      },
+      {
+        "id": "dq3.aliahan.55",
+        "text": "Ring of Clarity"
+      },
+      {
+        "id": "dq3.aliahan.56",
+        "text": "Aerofoil Earrings"
+      },
+      "#Return visit audit",
+      "<b>25 cumulative medals</b> · Six treasury chests. No new monster recruits or battles on this stop. Other locked areas can wait for the Ultimate Key.",
+      "Next · Zoom to Romaria for the castle’s rear door."
+    ]
+  }
+]
