@@ -449,32 +449,44 @@
     {
       "id": "dq3.medals.64",
       "name": "Orochi’s Lair · B2 west chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.64"
+      ]
     },
     {
       "id": "dq3.medals.65",
       "name": "Wayfarer’s Chapel NW · Secret spot, NE tree",
-      "from": []
+      "from": [
+        "dq3.route.medals.65"
+      ]
     },
     {
       "id": "dq3.medals.66",
       "name": "Manoza · NE cemetery, NE stone",
-      "from": []
+      "from": [
+        "dq3.route.medals.66"
+      ]
     },
     {
       "id": "dq3.medals.67",
       "name": "Manoza Castle · Kitchen barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.67"
+      ]
     },
     {
       "id": "dq3.medals.68",
       "name": "Manoza · Prison pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.68"
+      ]
     },
     {
       "id": "dq3.medals.69",
       "name": "Manoza Cave · B2 chest room",
-      "from": []
+      "from": [
+        "dq3.route.medals.69"
+      ]
     },
     {
       "id": "dq3.medals.70",
@@ -1235,12 +1247,16 @@
     {
       "id": "dq3.bestiary.80",
       "name": "Mimic",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.80"
+      ]
     },
     {
       "id": "dq3.bestiary.81",
       "name": "Magmalice",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.81"
+      ]
     },
     {
       "id": "dq3.bestiary.82",
@@ -1287,17 +1303,23 @@
     {
       "id": "dq3.bestiary.88",
       "name": "Ursa Major",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.88"
+      ]
     },
     {
       "id": "dq3.bestiary.89",
       "name": "Shadow",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.89"
+      ]
     },
     {
       "id": "dq3.bestiary.90",
       "name": "Skeleton Swordsman",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.90"
+      ]
     },
     {
       "id": "dq3.bestiary.91",
@@ -1634,12 +1656,16 @@
     {
       "id": "dq3.bestiary.153",
       "name": "Orochi",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.153"
+      ]
     },
     {
       "id": "dq3.bestiary.154",
       "name": "Boss Troll",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.154"
+      ]
     },
     {
       "id": "dq3.bestiary.155",
@@ -2191,26 +2217,35 @@
       "id": "dq3.friend.59",
       "name": "Alice · Magmalice",
       "place": "Orochi’s Lair · South dead end",
-      "from": []
+      "from": [
+        "dq3.route.friends.59"
+      ]
     },
     {
       "id": "dq3.friend.60",
       "name": "Youdoo · Heedoo Voodoo",
       "place": "★ Wayfarer’s Chapel NW · Dusk",
-      "from": [],
+      "from": [
+        "dq3.route.friends.60"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.61",
       "name": "Lucy · Minidemon",
       "place": "Manoza Castle · Roof",
-      "from": []
+      "from": [
+        "dq3.route.friends.61"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.62",
       "name": "Rocky · Rockbomb",
       "place": "Manoza Cave · B2",
-      "from": []
+      "from": [
+        "dq3.route.friends.62"
+      ]
     },
     {
       "id": "dq3.friend.63",
@@ -2279,7 +2314,9 @@
       "id": "dq3.friend.73",
       "name": "Imhopep · Mummy",
       "place": "Manoza · Cemetery man · Night · Ra’s Mirror",
-      "from": [],
+      "from": [
+        "dq3.route.friends.73"
+      ],
       "time": "night"
     },
     {

@@ -6116,5 +6116,546 @@
       "<b>63 medals · 58 recruits · 94 bestiary entries</b> if fully cleared. Blue Orb and Spirit Bracer. Madvlad and Chiromancer registered.",
       "Next · Orochi’s Lair"
     ]
+  },
+  {
+    "slug": "orochi-lair",
+    "title": "Orochi’s Lair",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#B1 · First two forks",
+      "Zoom to Jipang. Walk east into the volcano.",
+      {
+        "id": "dq3.orochi-lair.2",
+        "text": "First fork · Go south to the Black Pyjamas chest"
+      },
+      {
+        "id": "dq3.orochi-lair.3",
+        "text": "Return to the main path. At the four-way junction, go east for Magic Water"
+      },
+      "#South passage",
+      "Return to the junction and go south. Take the shorter right branch.",
+      {
+        "id": "dq3.orochi-lair.6",
+        "text": "Dead-end chest · Light Shield"
+      },
+      "Backtrack and follow the longer branch south. Turn east at the fork near the stairs.",
+      {
+        "id": "dq3.route.friends.59",
+        "text": "Recruit · <b>Alice · Magmalice</b> · End of the east branch"
+      },
+      {
+        "id": "dq3.orochi-lair.9",
+        "text": "Return to the stairs. Cross the bridge opposite them · Mask of Implacability"
+      },
+      "!The mask is cursed. Leave it unequipped.",
+      {
+        "id": "dq3.route.bestiary.81",
+        "text": "Bestiary #081 · <b>Magmalice</b>"
+      },
+      "#B2 · West chest",
+      "Descend the stairs. Walk north to the three-way junction.",
+      {
+        "id": "dq3.route.medals.64",
+        "text": "<b>Mini Medal #64</b> · West branch · Chest"
+      },
+      "Return to the junction. Go east and stop before Orochi.",
+      "#Departure audit",
+      "<b>64 medals · 59 recruits · 95 bestiary entries</b> if fully cleared. Five chests and Alice. Defeat a wild Magmalice separately.",
+      "Next · Jipang · Purple Orb"
+    ]
+  },
+  {
+    "slug": "orochi-purple",
+    "title": "Jipang · Purple Orb",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#First fight · Lair",
+      "!Equip fire protection and Full Moon Rings. Give Moonwort Bulbs to multiple characters so someone can cure paralysis if your healer is hit.",
+      "Use Insulatle if available. Keep the party healed against fire breath. Dazzle helps against physical attacks.",
+      {
+        "id": "dq3.orochi-purple.3",
+        "text": "Defeat Orochi in the lair · Orochi’s Sword"
+      },
+      {
+        "id": "dq3.route.bestiary.153",
+        "text": "Bestiary #153 · <b>Orochi</b>"
+      },
+      "#Rematch · Palace",
+      "Follow Orochi through the portal. Heal and save before speaking to the wounded ruler in Jipang.",
+      {
+        "id": "dq3.orochi-purple.7",
+        "text": "Refuse to keep the secret and defeat Orochi again"
+      },
+      {
+        "id": "dq3.orochi-purple.8",
+        "text": "Collect the <b>Purple Orb</b> after the rematch"
+      },
+      {
+        "id": "dq3.orochi-purple.9",
+        "text": "Finish the palace scene · Dieamend, Yggdrasil Leaf and Agility Ring"
+      },
+      "Zoom to the town named after your Merchant.",
+      "#Departure audit",
+      "<b>64 medals · 59 recruits · 96 bestiary entries</b> if fully cleared. Purple Orb and Orochi’s Sword. Both battles share one Bestiary entry.",
+      "Next · Merchantburg · Inn expansion"
+    ]
+  },
+  {
+    "slug": "merchantburg-inn",
+    "title": "Merchantburg · Inn expansion",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Inn and shop",
+      "Look for the inn in the NE. If it hasn’t opened, Zoom to Aliahan and back. If the town is still at the shop stage, leave these checks for the next visit.",
+      {
+        "id": "dq3.merchantburg-inn.2",
+        "text": "NE inn · Wall bag right of the innkeeper · 675 G"
+      },
+      {
+        "id": "dq3.merchantburg-inn.3",
+        "text": "SW shop · Upstairs pot · 434 G"
+      },
+      "Check the ground beside the lamp east of the church while you’re here.",
+      "#Set up the dusk recruit",
+      "Rest at an inn until dusk. Zoom to Teleportal Shrine and take the east portal to Wayfarer’s Chapel.",
+      "#Departure audit",
+      "<b>64 medals · 59 recruits · 96 bestiary entries</b> if fully cleared. Inn and shop loot if available. The Yellow Orb comes later.",
+      "Next · Wayfarer’s Chapel · Dusk"
+    ]
+  },
+  {
+    "slug": "manoza-approach",
+    "title": "Wayfarer’s Chapel · Dusk",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Chapel to the NW clearing",
+      {
+        "id": "dq3.manoza-approach.1",
+        "text": "Barrel left of the red carpet · 120 G"
+      },
+      "Exit the chapel. Walk west to the first sparkle, then NW toward the water.",
+      {
+        "id": "dq3.manoza-approach.3",
+        "text": "West of the chapel · Dazzle-me-not, Medicinal Herb ×2"
+      },
+      {
+        "id": "dq3.manoza-approach.4",
+        "text": "NW dead end by the water · Medicinal Herb, Seed of Strength, Seed of Luck ×2"
+      },
+      "Enter the nearby secret spot before nightfall.",
+      {
+        "id": "dq3.route.friends.60",
+        "text": "Recruit · <b>Youdoo · Heedoo Voodoo</b> · Dusk · Approach Youdoo first",
+        "time": "dusk"
+      },
+      {
+        "id": "dq3.route.medals.65",
+        "text": "<b>Mini Medal #65</b> · Search at the NE tree"
+      },
+      {
+        "id": "dq3.manoza-approach.8",
+        "text": "Same clearing · Magic Water"
+      },
+      "!If it’s already night, rest until dusk and return through the chapel. The Night Light skips dusk.",
+      "#Around the mountain",
+      "Follow the mountain counterclockwise toward Manoza. Watch for Ursa Major on this walk or on the later cave trip.",
+      {
+        "id": "dq3.route.bestiary.88",
+        "text": "Bestiary #088 · <b>Ursa Major</b>"
+      },
+      {
+        "id": "dq3.manoza-approach.13",
+        "text": "Enter Manoza, watch the funeral, then exit and re-enter"
+      },
+      "#Departure audit",
+      "<b>65 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Youdoo and Ursa Major. Manoza registered for Zoom.",
+      "Next · Manoza · Town"
+    ]
+  },
+  {
+    "slug": "manoza-town",
+    "title": "Manoza · Town",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Inn to cemetery",
+      {
+        "id": "dq3.manoza-town.1",
+        "text": "Inn · Left drawer on the north wall · Boxer Shorts"
+      },
+      {
+        "id": "dq3.manoza-town.2",
+        "text": "Inn · Wall bag · 912 G"
+      },
+      "Rest until morning. Leave the inn and turn right.",
+      {
+        "id": "dq3.manoza-town.4",
+        "text": "Barrel outside the inn · Seed of Magic"
+      },
+      "Walk NE to the cemetery. Search the ground at each stone.",
+      {
+        "id": "dq3.manoza-town.6",
+        "text": "West gravestone · Steel Broadsword"
+      },
+      {
+        "id": "dq3.manoza-town.7",
+        "text": "Centre gravestone · The Girl’s Own Annual"
+      },
+      {
+        "id": "dq3.route.medals.66",
+        "text": "<b>Mini Medal #66</b> · NE gravestone"
+      },
+      "#North and east houses",
+      {
+        "id": "dq3.manoza-town.10",
+        "text": "North building · 1F pot · Dieamend"
+      },
+      {
+        "id": "dq3.manoza-town.11",
+        "text": "NE house · Pot outside the door · 23 G"
+      },
+      {
+        "id": "dq3.manoza-town.12",
+        "text": "Inside · Pot by the entrance · Seed of Strength"
+      },
+      {
+        "id": "dq3.manoza-town.13",
+        "text": "Inside · Hanging bag · Sage’s Elixir"
+      },
+      "#Arena to weapon shop",
+      "Follow the arena’s east wall behind the tree.",
+      {
+        "id": "dq3.manoza-town.16",
+        "text": "Outside barrel · Seed of Agility"
+      },
+      {
+        "id": "dq3.manoza-town.17",
+        "text": "East of the lobby · Barrel · Seed of Wisdom"
+      },
+      {
+        "id": "dq3.manoza-town.18",
+        "text": "Second barrel · Magic Water"
+      },
+      {
+        "id": "dq3.manoza-town.19",
+        "text": "NW stands · Pot · 140 G"
+      },
+      "Go SE to the weapon shop. Stay on 1F.",
+      {
+        "id": "dq3.manoza-town.21",
+        "text": "SW wall bag · Holy Water"
+      },
+      {
+        "id": "dq3.manoza-town.22",
+        "text": "North of the bag · Red door room, NE drawer · Spiked Steel Whip"
+      },
+      "Walk west toward the castle. Pass the gate and turn left.",
+      {
+        "id": "dq3.manoza-town.24",
+        "text": "West end of the path · Search the south edge of the tree’s circular base · Seed of Agility"
+      },
+      "Walk back east across the courtyard. Unlock the side entrance.",
+      "#Departure audit",
+      "<b>66 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Cemetery, arena, shops and castle grounds cleared.",
+      "Next · Manoza Castle · Rooftop"
+    ]
+  },
+  {
+    "slug": "manoza-castle",
+    "title": "Manoza Castle · Rooftop",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Kitchen to north garden",
+      "Enter by day. Leave the throne room until after the roof.",
+      {
+        "id": "dq3.route.medals.67",
+        "text": "<b>Mini Medal #67</b> · Kitchen on your left · NW barrel"
+      },
+      {
+        "id": "dq3.manoza-castle.3",
+        "text": "Cross to the west side · Lower of the two red doors · Pot · 610 G"
+      },
+      {
+        "id": "dq3.manoza-castle.4",
+        "text": "North garden · Search the south edge of the raised NE planter · Prayer Ring"
+      },
+      "#East tower",
+      "Leave the garden. Climb the stairs on your right.",
+      {
+        "id": "dq3.manoza-castle.7",
+        "text": "East tower · First pot · Magic Water"
+      },
+      {
+        "id": "dq3.manoza-castle.8",
+        "text": "Second pot · Strong Medicine"
+      },
+      "Climb again. Step off the SW corner of the tower onto the roof and walk west.",
+      {
+        "id": "dq3.route.friends.61",
+        "text": "Recruit · <b>Lucy · Minidemon</b> · Day · West side of the roof",
+        "time": "day"
+      },
+      "#King’s bedroom",
+      "Enter the nearby door to the right. Search north of the bed.",
+      {
+        "id": "dq3.manoza-castle.13",
+        "text": "Bookshelf · Would I Lie to You?"
+      },
+      {
+        "id": "dq3.manoza-castle.14",
+        "text": "Drawer · Oaken Club"
+      },
+      "Drop through either window north of the bed into the garden. Return to 1F and go to the throne room.",
+      {
+        "id": "dq3.manoza-castle.16",
+        "text": "Speak to the king to enter the prison"
+      },
+      "#Departure audit",
+      "<b>67 medals · 61 recruits · 97 bestiary entries</b> if fully cleared. Lucy and the bedroom loot. Remember the east tower route for the night visit.",
+      "Next · Manoza · Prison and southern hills"
+    ]
+  },
+  {
+    "slug": "manoza-jail",
+    "title": "Manoza · Prison and southern hills",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Prison",
+      "Unlock your cell with the Ultimate Key. Enter the cell directly north.",
+      {
+        "id": "dq3.route.medals.68",
+        "text": "<b>Mini Medal #68</b> · Pot in the cell north of yours"
+      },
+      "Take the SE stairs down.",
+      {
+        "id": "dq3.manoza-jail.4",
+        "text": "Speak to the real king about Ra’s Mirror"
+      },
+      {
+        "id": "dq3.manoza-jail.5",
+        "text": "Search the floor immediately right of the king · Dieamend"
+      },
+      {
+        "id": "dq3.manoza-jail.6",
+        "text": "Opposite cell · NW pot · Fading Jenny"
+      },
+      "Exit east and follow the passage to the cemetery.",
+      "#SW clearing",
+      "Leave town. Walk SW to the secret spot.",
+      {
+        "id": "dq3.manoza-jail.10",
+        "text": "SW clearing · 1,151 G"
+      },
+      {
+        "id": "dq3.manoza-jail.11",
+        "text": "SW clearing · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.manoza-jail.12",
+        "text": "SW clearing · Restless Heart"
+      },
+      "#South hills to the cave",
+      "Walk east through the low hills south of town.",
+      {
+        "id": "dq3.manoza-jail.15",
+        "text": "Low hills · Antidotal Herb ×3, Unsealant"
+      },
+      {
+        "id": "dq3.manoza-jail.16",
+        "text": "SE of town · Poison swamp · Magical Robes, Staff of Sentencing"
+      },
+      {
+        "id": "dq3.manoza-jail.17",
+        "text": "Go north to the sparkle directly east of town · Seed of Agility ×2, Seed of Wisdom, Tangleweb ×3"
+      },
+      "Return to the swamp. Enter Manoza Cave SE of town.",
+      "#Departure audit",
+      "<b>68 medals · 61 recruits · 97 bestiary entries</b> if fully cleared. Real king found. Three sparkles and the SW clearing.",
+      "Next · Manoza Cave · Chest trails"
+    ]
+  },
+  {
+    "slug": "manoza-cave",
+    "title": "Manoza Cave · Chest trails",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#B1",
+      {
+        "id": "dq3.manoza-cave.1",
+        "text": "SW chest · Magic Water"
+      },
+      {
+        "id": "dq3.manoza-cave.2",
+        "text": "North chest · Full Moon Ring"
+      },
+      {
+        "id": "dq3.route.bestiary.89",
+        "text": "Bestiary #089 · <b>Shadow</b>"
+      },
+      "#B2 · First nine chests",
+      "Descend to B2. Leave the hole south of the stairs for the return trip. Follow the chest trail from the entrance.",
+      "!Give each character a Dieamend if available. Mimics can cause instant death. Use Peep to check a chest if you lose count.",
+      {
+        "id": "dq3.manoza-cave.7",
+        "text": "1 · Mimic"
+      },
+      {
+        "id": "dq3.route.bestiary.80",
+        "text": "Bestiary #080 · <b>Mimic</b>"
+      },
+      {
+        "id": "dq3.manoza-cave.9",
+        "text": "2 · Leather Hat"
+      },
+      {
+        "id": "dq3.manoza-cave.10",
+        "text": "3 · Chimaera Wing"
+      },
+      {
+        "id": "dq3.manoza-cave.11",
+        "text": "4 · Ice Shield"
+      },
+      {
+        "id": "dq3.manoza-cave.12",
+        "text": "5 · Antidotal Herb"
+      },
+      {
+        "id": "dq3.manoza-cave.13",
+        "text": "6 · Mimic"
+      },
+      {
+        "id": "dq3.manoza-cave.14",
+        "text": "7 · 1,084 G"
+      },
+      {
+        "id": "dq3.route.medals.69",
+        "text": "<b>Mini Medal #69</b> · Chest 8 · Immediately after the gold"
+      },
+      {
+        "id": "dq3.manoza-cave.16",
+        "text": "9 · Mimic"
+      },
+      "#Four dead ends",
+      "Check each corner, returning to the junction after each chest.",
+      {
+        "id": "dq3.manoza-cave.19",
+        "text": "NW · Mimic"
+      },
+      {
+        "id": "dq3.manoza-cave.20",
+        "text": "NE · Mimic"
+      },
+      {
+        "id": "dq3.manoza-cave.21",
+        "text": "SW · Mimic"
+      },
+      {
+        "id": "dq3.manoza-cave.22",
+        "text": "SE · Iron Mask"
+      },
+      {
+        "id": "dq3.route.friends.62",
+        "text": "Recruit · <b>Rocky · Rockbomb</b> · B2 · Where the path splits north and south"
+      },
+      "#Departure audit",
+      "<b>69 medals · 62 recruits · 99 bestiary entries</b> if fully cleared. 15 chests so far, including six Mimics. Rocky, Shadow and Mimic.",
+      "Next · Manoza Cave · Ra’s Mirror"
+    ]
+  },
+  {
+    "slug": "manoza-mirror",
+    "title": "Manoza Cave · Ra’s Mirror",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#B2 · South trail",
+      "Follow the southern path and count from the first chest.",
+      {
+        "id": "dq3.manoza-mirror.2",
+        "text": "1 · Mimic"
+      },
+      {
+        "id": "dq3.manoza-mirror.3",
+        "text": "2 · 7,921 G"
+      },
+      {
+        "id": "dq3.manoza-mirror.4",
+        "text": "3 · Agility Ring"
+      },
+      {
+        "id": "dq3.manoza-mirror.5",
+        "text": "4 · Mimic"
+      },
+      {
+        "id": "dq3.manoza-mirror.6",
+        "text": "5 · Zombiesbane"
+      },
+      "#SE cluster",
+      {
+        "id": "dq3.manoza-mirror.8",
+        "text": "First chest · Mimic"
+      },
+      {
+        "id": "dq3.manoza-mirror.9",
+        "text": "Second chest · Mimic"
+      },
+      {
+        "id": "dq3.manoza-mirror.10",
+        "text": "NE chest · Yggdrasil Leaf"
+      },
+      "#B3 · Outer passage",
+      "Take the stairs down before using the hole. Walk west.",
+      {
+        "id": "dq3.manoza-mirror.13",
+        "text": "West chest · Cat Suit"
+      },
+      {
+        "id": "dq3.route.bestiary.90",
+        "text": "Bestiary #090 · <b>Skeleton Swordsman</b>"
+      },
+      "#B3 · Central island",
+      "Evac and re-enter. Take the stairs from B1 to B2, then walk directly south from the landing.",
+      {
+        "id": "dq3.manoza-mirror.17",
+        "text": "Drop through the hole · Open the island chest for <b>Ra’s Mirror</b>"
+      },
+      "Evac and Zoom to Manoza. Rest until night.",
+      "#Departure audit",
+      "<b>69 medals · 62 recruits · 100 bestiary entries</b> if fully cleared. 25 cave chests including ten Mimics. Ra’s Mirror and Skeleton Swordsman.",
+      "Next · Manoza · Boss Troll"
+    ]
+  },
+  {
+    "slug": "manoza-troll",
+    "title": "Manoza · Boss Troll",
+    "chapter": "Orochi & Ra’s Mirror",
+    "lines": [
+      "#Night · Cemetery",
+      "Go to the NE cemetery first. Use Ra’s Mirror on the man in the NW corner.",
+      {
+        "id": "dq3.route.friends.73",
+        "text": "Recruit · <b>Imhopep · Mummy</b> · Night · Disguised as the man in the cemetery",
+        "time": "night"
+      },
+      "#Back to the bedroom",
+      "Use the castle’s east side door. Climb the NE tower twice, drop off its SW corner and cross the roof to the bedroom.",
+      "!Equip Rings of Clarity against confusion. Heal and save before approaching the bed.",
+      {
+        "id": "dq3.manoza-troll.6",
+        "text": "Use Ra’s Mirror on the sleeping king"
+      },
+      "Open with Kabuff and Dazzle. Reapply Kabuff after Kasap or a buff removal. Keep your healer ready for heavy physical hits.",
+      {
+        "id": "dq3.route.bestiary.154",
+        "text": "Bestiary #154 · <b>Boss Troll</b>"
+      },
+      {
+        "id": "dq3.manoza-troll.9",
+        "text": "Finish the scene · <b>Mod Rod</b>, Mighty Armlet and Elfin Elixir"
+      },
+      "!Keep the Mod Rod for the Faerie Village shop before trading it in Grimland.",
+      "Zoom to Persistence at night for the next disguised recruit.",
+      "#Departure audit",
+      "<b>69 medals · 63 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod and Imhopep. The cemetery recruit is already counted for the mirror tour.",
+      "Next · Ra’s Mirror · Disguised monsters"
+    ]
   }
 ]
