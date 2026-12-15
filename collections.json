@@ -428,17 +428,23 @@
     {
       "id": "dq3.medals.61",
       "name": "Fifer’s Spire NW · Secret spot, NW boulder",
-      "from": []
+      "from": [
+        "dq3.route.medals.61"
+      ]
     },
     {
       "id": "dq3.medals.62",
       "name": "Fifer’s Spire · 3F final chests",
-      "from": []
+      "from": [
+        "dq3.route.medals.62"
+      ]
     },
     {
       "id": "dq3.medals.63",
       "name": "Gaia’s Navel · Chest past Blue Orb",
-      "from": []
+      "from": [
+        "dq3.route.medals.63"
+      ]
     },
     {
       "id": "dq3.medals.64",
@@ -1163,12 +1169,16 @@
     {
       "id": "dq3.bestiary.70",
       "name": "Hoodlum",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.70"
+      ]
     },
     {
       "id": "dq3.bestiary.71",
       "name": "Lethal Armour",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.71"
+      ]
     },
     {
       "id": "dq3.bestiary.72",
@@ -1610,12 +1620,16 @@
     {
       "id": "dq3.bestiary.151",
       "name": "Madvlad",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.151"
+      ]
     },
     {
       "id": "dq3.bestiary.152",
       "name": "Chiromancer",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.152"
+      ]
     },
     {
       "id": "dq3.bestiary.153",
@@ -2135,31 +2149,43 @@
       "id": "dq3.friend.54",
       "name": "Hoodwink · Hoodlum",
       "place": "★ NE continent · Oasis by NW lake",
-      "from": []
+      "from": [
+        "dq3.route.friends.54"
+      ]
     },
     {
       "id": "dq3.friend.55",
       "name": "Manny · Lump Shaman",
       "place": "Eastern continents · South of land bridge",
-      "from": []
+      "from": [
+        "dq3.route.friends.55"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.56",
       "name": "Yum-yum · Cannibox",
       "place": "Fifer’s Spire · Final area",
-      "from": []
+      "from": [
+        "dq3.route.friends.56"
+      ]
     },
     {
       "id": "dq3.friend.57",
       "name": "Croaker · Overtoad",
       "place": "★ Gaia’s Navel west · Solo trial",
-      "from": []
+      "from": [
+        "dq3.route.friends.57"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.58",
       "name": "Bedivere · Restless Armour",
       "place": "Gaia’s Navel · B1 side passage · Musk",
-      "from": []
+      "from": [
+        "dq3.route.friends.58"
+      ]
     },
     {
       "id": "dq3.friend.59",

@@ -5837,5 +5837,284 @@
       "<b>60 medals · 53 recruits · 90 bestiary entries</b> if fully cleared. Ramsdale, Battle Fork and Magic Armour. The Mod Rod trade is still ahead.",
       "Next · Fifer’s Spire · Approach"
     ]
+  },
+  {
+    "slug": "fifer-approach",
+    "title": "Fifer’s Spire · Approach",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#NW from the tower",
+      "Zoom to Fifer’s Spire. Walk NW from the entrance.",
+      {
+        "id": "dq3.fifer-approach.2",
+        "text": "NW of tower · Dieamend, Medicinal Herb ×3, Moonwort Bulb ×2"
+      },
+      {
+        "id": "dq3.fifer-approach.3",
+        "text": "Nearby clearing · Central pot · Chimaera Wing"
+      },
+      {
+        "id": "dq3.fifer-approach.4",
+        "text": "Search under the tree NW of the pot · 2,834 G"
+      },
+      "#NW lake",
+      "Continue toward the NW corner of the continent.",
+      {
+        "id": "dq3.fifer-approach.7",
+        "text": "Forest NW of the last mountain · Seed of Luck ×2, Seed of Strength ×2"
+      },
+      "Enter the trees on the west bank of the lake. Use Padfoot before approaching the monster.",
+      {
+        "id": "dq3.fifer-approach.9",
+        "text": "Search the point of land jutting into the lake · Iron Axe"
+      },
+      {
+        "id": "dq3.route.medals.61",
+        "text": "<b>Mini Medal #61</b> · Search the NW boulder"
+      },
+      {
+        "id": "dq3.route.friends.54",
+        "text": "Recruit · <b>Hoodwink · Hoodlum</b> · NE corner · Use Padfoot or a Monster Wrangler"
+      },
+      "#Night · Land bridge",
+      "Zoom back to the tower. Use the Night Light outside. Walk SE to the narrow strip joining the continents. Enter the clearing just south of it where the mountains meet the water.",
+      {
+        "id": "dq3.route.friends.55",
+        "text": "Recruit · <b>Manny · Lump Shaman</b> · Night · Inside the clearing",
+        "time": "night"
+      },
+      {
+        "id": "dq3.fifer-approach.15",
+        "text": "Same clearing · Being a Better Person"
+      },
+      "Zoom back to Fifer’s Spire and enter.",
+      "#Departure audit",
+      "<b>61 medals · 55 recruits · 90 bestiary entries</b> if fully cleared. Hoodwink and Manny.",
+      "Next · Fifer’s Spire · Lower floors"
+    ]
+  },
+  {
+    "slug": "fifer-lower",
+    "title": "Fifer’s Spire · Lower floors",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#1F · Inner ring",
+      "Go through the north red door. Follow the inner ring NW.",
+      {
+        "id": "dq3.fifer-lower.2",
+        "text": "NW chest · Doh-hican"
+      },
+      "#2F · Two detours",
+      "Take the SW stairs up. Return to 1F after each chest.",
+      {
+        "id": "dq3.fifer-lower.5",
+        "text": "2F north chest · Iron Claws"
+      },
+      {
+        "id": "dq3.fifer-lower.6",
+        "text": "Back on 1F, take the NW stairs up · 2F east chest · Edged Boomerang"
+      },
+      "Return to 1F. Take the remaining route up through 2F to 3F.",
+      "#3F to 4F",
+      "Leave the isolated central platform for the drop from 5F. Climb to 4F. Go west past the first stairs, then turn south.",
+      {
+        "id": "dq3.fifer-lower.10",
+        "text": "Descend the south stairs to 3F · Chest · Hen’s Tooth"
+      },
+      "Return to 4F. Go east past the dead-end stairs, then north to 5F.",
+      "#Tower encounters",
+      {
+        "id": "dq3.route.bestiary.70",
+        "text": "Bestiary #070 · <b>Hoodlum</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.71",
+        "text": "Bestiary #071 · <b>Lethal Armour</b>"
+      },
+      "#Departure audit",
+      "<b>61 medals · 55 recruits · 92 bestiary entries</b> if fully cleared. Four chests. Check for Hoodlum and Lethal Armour as you climb.",
+      "Next · Fifer’s Spire · Rope drop"
+    ]
+  },
+  {
+    "slug": "fifer-ropes",
+    "title": "Fifer’s Spire · Rope drop",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#5F · West to east",
+      "Start at the west rope. Retrace your steps after opening each chest.",
+      {
+        "id": "dq3.fifer-ropes.2",
+        "text": "West rope · Swallowtail"
+      },
+      {
+        "id": "dq3.fifer-ropes.3",
+        "text": "Second rope · Seed of Defence"
+      },
+      {
+        "id": "dq3.fifer-ropes.4",
+        "text": "Third rope · Cannibox battle"
+      },
+      "#Drop to 3F",
+      "Return to the middle of the ropes by the flag. Step off toward the centre of the tower.",
+      "!Aim for the isolated platform with four treasure chests. If you miss, climb back to 5F.",
+      {
+        "id": "dq3.route.friends.56",
+        "text": "Recruit · <b>Yum-yum · Cannibox</b> · Approach the friendly Cannibox on the platform"
+      },
+      {
+        "id": "dq3.route.medals.62",
+        "text": "<b>Mini Medal #62</b> · One of the four platform chests"
+      },
+      {
+        "id": "dq3.fifer-ropes.10",
+        "text": "Platform chest · Agility Gilet"
+      },
+      {
+        "id": "dq3.fifer-ropes.11",
+        "text": "Platform chest · Thief’s Turban"
+      },
+      {
+        "id": "dq3.fifer-ropes.12",
+        "text": "Platform chest · <b>Echo Flute</b>"
+      },
+      "Evac out and Zoom to Lanson. Rest until morning.",
+      "#Departure audit",
+      "<b>62 medals · 56 recruits · 92 bestiary entries</b> if fully cleared. Echo Flute and Yum-yum.",
+      "Next · Lanson · Solo trial"
+    ]
+  },
+  {
+    "slug": "lanson-trial",
+    "title": "Lanson · Solo trial",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#North sanctuary",
+      "Put the Hero first. Give them Musk, healing items and MP recovery items.",
+      "Unlock the north building. Cast Padfoot with your Thief just before speaking to the priest, then accept the trial.",
+      {
+        "id": "dq3.lanson-trial.3",
+        "text": "East chest beyond the priest · Prayer Ring"
+      },
+      "#Outside the cave",
+      "Walk toward Gaia’s Navel. Check NE of the entrance, then continue west past the cave.",
+      {
+        "id": "dq3.lanson-trial.6",
+        "text": "NE of the cave · Iron Lance, Chain Mail"
+      },
+      "Enter the clearing west of the cave by day.",
+      {
+        "id": "dq3.route.friends.57",
+        "text": "Recruit · <b>Croaker · Overtoad</b> · Day · Approach with Padfoot or a Monster Wrangler",
+        "time": "day"
+      },
+      {
+        "id": "dq3.lanson-trial.9",
+        "text": "Chest west of Croaker · Dragon Shield"
+      },
+      "!If Croaker flees, finish the trial first. Return by day with a Monster Wrangler or Thief leading and revisit only this clearing.",
+      "Walk east to the cave entrance.",
+      "#Departure audit",
+      "<b>62 medals · 57 recruits · 92 bestiary entries</b> if fully cleared. Prayer Ring and Dragon Shield. Croaker counts toward this total.",
+      "Next · Gaia’s Navel · Upper floors"
+    ]
+  },
+  {
+    "slug": "gaia-upper",
+    "title": "Gaia’s Navel · Upper floors",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#B1 · First fork",
+      "Use Musk and take the right branch.",
+      {
+        "id": "dq3.route.friends.58",
+        "text": "Recruit · <b>Bedivere · Restless Armour</b> · Side passage · Approach with Musk"
+      },
+      "Return to the fork. Enter the rectangular hall and visit its four corner rooms.",
+      {
+        "id": "dq3.gaia-upper.4",
+        "text": "NE chest · Seed of Life"
+      },
+      {
+        "id": "dq3.gaia-upper.5",
+        "text": "NW chest · Prayer Ring"
+      },
+      {
+        "id": "dq3.gaia-upper.6",
+        "text": "SW chest · Cannibox battle"
+      },
+      {
+        "id": "dq3.gaia-upper.7",
+        "text": "SE chest · Seed of Wisdom"
+      },
+      "#B2 · Southeast stairs",
+      "Descend to B2 and go to the SE staircase.",
+      {
+        "id": "dq3.gaia-upper.10",
+        "text": "Pot SE of the stairs · Banishing Bell"
+      },
+      {
+        "id": "dq3.gaia-upper.11",
+        "text": "Climb the SE stairs and follow the passage to the chest · Earthenwear"
+      },
+      "#B2 · West side",
+      "Return to B2. Walk west to the SW staircase.",
+      {
+        "id": "dq3.gaia-upper.14",
+        "text": "Pot just NE of the SW stairs · Musk"
+      },
+      {
+        "id": "dq3.gaia-upper.15",
+        "text": "Walk north to the central pot · Fading Jenny"
+      },
+      {
+        "id": "dq3.gaia-upper.16",
+        "text": "Climb the NW stairs and follow the passage to the chest · 3,640 G"
+      },
+      "Return to B2. Walk east and descend the NE stairs.",
+      "#Departure audit",
+      "<b>62 medals · 58 recruits · 92 bestiary entries</b> if fully cleared. Bedivere, Earthenwear and 3,640 G.",
+      "Next · Gaia’s Navel · Blue Orb"
+    ]
+  },
+  {
+    "slug": "gaia-blue",
+    "title": "Gaia’s Navel · Blue Orb",
+    "chapter": "Fifer’s Spire & the Blue Orb",
+    "lines": [
+      "#B3 · Orb chamber",
+      "Skip the south branch at the first fork. Follow the other passage toward the orb. Stop before approaching it.",
+      "!Restore HP and MP. Equip spell protection against fire and wind. Magic Shield, Asbestos Earrings and Aerofoil Earrings are useful here.",
+      "#Solo boss fight",
+      "Attack Madvlad first with Lightning Slash or Zap. Take out replacements quickly to protect your MP. Heal early while fighting alone.",
+      {
+        "id": "dq3.route.bestiary.151",
+        "text": "Bestiary #151 · <b>Madvlad</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.152",
+        "text": "Bestiary #152 · <b>Chiromancer</b>"
+      },
+      {
+        "id": "dq3.gaia-blue.7",
+        "text": "Collect the <b>Blue Orb</b> after the fight"
+      },
+      "#Beyond the orb",
+      "Walk past the orb and open both chests before leaving.",
+      {
+        "id": "dq3.route.medals.63",
+        "text": "<b>Mini Medal #63</b> · Chest beyond the Blue Orb"
+      },
+      {
+        "id": "dq3.gaia-blue.11",
+        "text": "Other chest · Spirit Bracer"
+      },
+      "Leave the blue wall crystal for later. Return to Lanson and reunite with your party.",
+      "!If Croaker is still unchecked, revisit the clearing west of the cave by day with your Monster Wrangler leading.",
+      "Zoom to Jipang. Walk east to Orochi’s Lair.",
+      "#Departure audit",
+      "<b>63 medals · 58 recruits · 94 bestiary entries</b> if fully cleared. Blue Orb and Spirit Bracer. Madvlad and Chiromancer registered.",
+      "Next · Orochi’s Lair"
+    ]
   }
 ]
