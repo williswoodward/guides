@@ -45,6 +45,18 @@ body:has(#killBox[open]){overflow:hidden}
 #killError{font-weight:600}
 #killError:empty{display:none}
 @media(prefers-color-scheme:dark){#killBox{background:#162523}}
+.short-label{display:none}
+@media(max-width:580px){
+ nav a{flex:1;white-space:nowrap;font-size:12px;min-height:40px;padding:6px 2px}nav a:last-child{flex:1}
+ nav .wide-label{display:none}nav .short-label{display:inline}
+ #syncrow{grid-template-columns:auto minmax(0,1fr) auto;gap:4px;font-size:11px}
+ #collectionCounts{flex-direction:row;gap:4px;white-space:nowrap}
+ #medalCount:not(:empty)::after{display:inline;content:"·";margin-left:4px}
+ #syncrow #overall{grid-column:auto;max-width:none;text-align:right;white-space:nowrap;font-size:11px}
+ #logKill{font-size:11px;padding:4px 6px;white-space:nowrap}
+}
+@media(max-width:580px){#overall{font-size:0!important}#overall::after{content:attr(data-compact);font-size:11px}}
+@media(max-width:370px){#collectionCounts{flex-direction:column;gap:0}#medalCount:not(:empty)::after{display:none}}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -111,7 +123,7 @@ function updateOverall(){
  let done=0;
  for(const id of routeIds)if(completed(id))done++;
  const pct=done===routeIds.size?100:Math.floor(100*done/Math.max(1,routeIds.size));
- q('#overall').textContent='Overall '+done+' / '+routeIds.size+' · '+pct+'%';
+ q('#overall').textContent='Overall '+done+'/'+routeIds.size+' · '+pct+'%'; q('#overall').dataset.compact=done+'/'+routeIds.size+' · '+pct+'%';
 }
 function count(){
  if(killBox.open)refreshKills();
