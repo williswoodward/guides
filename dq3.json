@@ -2560,7 +2560,7 @@
         "id": "dq3.olivia.1",
         "text": "NW wall bag · Prayer Ring"
       },
-      "!Leave the teleportal area for the Ultimate Key. Head back out and follow the coast southeast toward the upper lake.",
+      "!Leave the teleportal area for the Ultimate Key. Exit the inn and head south toward the first of the two lakes. Check the ground east of your path on the way down.",
       "#Departure audit",
       "<b>30 medals · 18 recruits · 48 bestiary entries</b> so far. Prayer Ring.",
       "Next · Baharata lakes & desert"
@@ -2571,38 +2571,41 @@
     "title": "Baharata lakes & desert",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Upper lake",
+      "#South from the inn",
+      "Olivia’s Promontory is the inn you just left. Look southeast of the inn, north of Nordy’s Grotto. Stay on land.",
       {
         "id": "dq3.baharata-lakes.1",
-        "text": "Coast SE of the promontory · Moonwort Bulb ×4, Seed of Strength ×2, Seed of Luck"
+        "text": "Sparkle north of Nordy’s Grotto, east of the route up to the inn · Moonwort Bulb ×4, Seed of Strength ×2, Seed of Luck"
       },
+      "#First lake · northeast corner",
+      "Continue south to the first lake. At its top-right corner, collect both the outdoor sparkle and the nearby secret spot before heading west.",
       {
         "id": "dq3.baharata-lakes.2",
-        "text": "Rocky edge NE of upper lake · Leather Armour and gold (422 G in RPG Site, 442 G in a video walkthrough)"
+        "text": "Sparkle by the rocks · Leather Armour and 422 G"
       },
       {
         "id": "dq3.baharata-lakes.3",
         "text": "Magic Water",
-        "spot": "Clearing NE of the upper lake"
+        "spot": "Clearing northeast of the first lake"
       },
       {
         "id": "dq3.baharata-lakes.4",
         "text": "Angel Bell",
-        "spot": "Clearing NE of the upper lake"
+        "spot": "Clearing northeast of the first lake"
       },
       "#Western shore",
-      "From the clearing swing around the north end of the lake and turn south along its western bank.",
+      "Walk west across the top of the first lake. At its northwest corner, turn south and keep the water on your left.",
       {
         "id": "dq3.baharata-lakes.5",
         "text": "NW lakeshore · Iron Apron, Boxer Shorts, Turban"
       },
       {
         "id": "dq3.baharata-lakes.6",
-        "text": "Dry ground west of the gap between lakes · Dazzle-me-not ×2, Angel Bell ×3"
+        "text": "Continue south past the first lake · Sparkle west of the gap between the lakes · Dazzle-me-not ×2, Angel Bell ×3"
       },
       {
         "id": "dq3.baharata-lakes.7",
-        "text": "North-central sand · Seed of Defence, Seed of Agility ×2"
+        "text": "Head south into the desert · Sparkle near the middle of its northern edge · Seed of Defence, Seed of Agility ×2"
       },
       "South of the sparkle, check all five pots in the desert clearing. Two are empty. Their order is unverified.",
       {
