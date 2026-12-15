@@ -371,22 +371,30 @@
     {
       "id": "dq3.medals.53",
       "name": "Shrine of the Everbird · Ladder base, NE",
-      "from": []
+      "from": [
+        "dq3.route.medals.53"
+      ]
     },
     {
       "id": "dq3.medals.54",
       "name": "Lozamii · North flower bed",
-      "from": []
+      "from": [
+        "dq3.route.medals.54"
+      ]
     },
     {
       "id": "dq3.medals.55",
       "name": "Pirates’ Den · North room barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.55"
+      ]
     },
     {
       "id": "dq3.medals.56",
       "name": "Pirates’ Den · Daytime, east basement cell",
-      "from": [],
+      "from": [
+        "dq3.route.medals.56"
+      ],
       "time": "day"
     },
     {
@@ -1266,12 +1274,16 @@
     {
       "id": "dq3.bestiary.91",
       "name": "Firn Fiend",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.91"
+      ]
     },
     {
       "id": "dq3.bestiary.92",
       "name": "Boreal Serpent",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.92"
+      ]
     },
     {
       "id": "dq3.bestiary.93",
@@ -1564,12 +1576,16 @@
     {
       "id": "dq3.bestiary.149",
       "name": "Phantasm",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.149"
+      ]
     },
     {
       "id": "dq3.bestiary.150",
       "name": "Dying Fire",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.150"
+      ]
     },
     {
       "id": "dq3.bestiary.151",
@@ -2055,21 +2071,27 @@
       "id": "dq3.friend.49",
       "name": "Turgon · Wyrtle",
       "place": "Lozamii · NW island · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.49"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.50",
       "name": "Pinchy · Handsome Crab",
       "place": "Lozamii · East island · Dusk",
-      "from": [],
+      "from": [
+        "dq3.route.friends.50"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.51",
       "name": "Prongley · Imp",
       "place": "Pirates’ Den · NW room · Day",
-      "from": [],
+      "from": [
+        "dq3.route.friends.51"
+      ],
       "time": "day"
     },
     {

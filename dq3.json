@@ -5323,5 +5323,239 @@
       "<b>52 medals · 48 recruits · 80 bestiary entries</b> if fully cleared. First shop. Yellow Orb deferred.",
       "Next · Theddon at night · Green Orb"
     ]
+  },
+  {
+    "slug": "theddon-green",
+    "title": "Theddon at night · Green Orb",
+    "chapter": "Green & Red Orbs",
+    "lines": [
+      "#Northern jail",
+      "Zoom to Theddon. If the streets are empty, step outside, use the Night Light and re-enter. Walk north to the locked jail. The basement with the coffins was on the earlier visit.",
+      "!Heal and save before talking to the prisoner. Give each party member a Dieamend for Whack. Keep someone ready to wake your healer.",
+      {
+        "id": "dq3.theddon-green.1",
+        "text": "Open the jail with the Ultimate Key and speak to the prisoner at night"
+      },
+      "#Dying Fires & Phantasms",
+      "Use Magic Barrier if available. Focus single-target attacks on the Phantasms first to stop Spooky Aura from weakening your spell defence. Use group attacks to wear down the Dying Fires together.",
+      "!A surviving Dying Fire can call for help. When several are low, have your attackers use group damage in the same round. Keep enough HP to survive another Swoosh.",
+      {
+        "id": "dq3.route.bestiary.149",
+        "text": "Bestiary #149 · <b>Phantasm</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.150",
+        "text": "Bestiary #150 · <b>Dying Fire</b>"
+      },
+      {
+        "id": "dq3.theddon-green.2",
+        "text": "Speak to the prisoner again after the battle · <b>Green Orb</b>"
+      },
+      "Zoom to the Shrine of the Everbird, registered on the southern sea circuit.",
+      "#Departure audit",
+      "<b>52 medals · 48 recruits · 82 bestiary entries</b> if fully cleared. Green Orb. New encounters · Phantasm, Dying Fire.",
+      "Next · Shrine of the Everbird"
+    ]
+  },
+  {
+    "slug": "everbird-land",
+    "title": "Shrine of the Everbird",
+    "chapter": "Green & Red Orbs",
+    "lines": [
+      "#At the foot of the ladder",
+      "Enter the shrine. Before climbing, walk into the top-right corner of the room.",
+      {
+        "id": "dq3.route.medals.53",
+        "text": "<b>Mini Medal #53</b> · Search the floor northeast of the ladder’s base"
+      },
+      {
+        "id": "dq3.everbird-land.1",
+        "text": "Climb the ladder and watch the scene"
+      },
+      "You can place the Green Orb in its matching slot now or bring all six back together.",
+      "#Ice island · Clockwise from the shrine",
+      "Leave the shrine on foot. Keep the ship where it is. Start southwest of the building and work up the west side.",
+      {
+        "id": "dq3.everbird-land.2",
+        "text": "Southwest of the shrine · Dieamend ×2"
+      },
+      "Turn north and enter the cluster of ice rocks on land. Frosty’s iceberg was offshore.",
+      {
+        "id": "dq3.everbird-land.ice1",
+        "spot": "Ice rocks · West side of the island",
+        "text": "Anti-freeze Earrings"
+      },
+      {
+        "id": "dq3.everbird-land.ice2",
+        "spot": "Ice rocks · West side of the island",
+        "text": "Chimaera Wing"
+      },
+      {
+        "id": "dq3.everbird-land.ice3",
+        "spot": "Ice rocks · West side of the island",
+        "text": "Divine Dagger"
+      },
+      {
+        "id": "dq3.everbird-land.3",
+        "text": "Leave the rocks and follow the north shore east · Fur Vest, Fur Hood"
+      },
+      "#Island encounters",
+      {
+        "id": "dq3.route.bestiary.91",
+        "text": "Bestiary #091 · <b>Firn Fiend</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.92",
+        "text": "Bestiary #092 · <b>Boreal Serpent</b>"
+      },
+      "Rest at an inn until dusk, then Zoom directly to Lozamii. Save the Night Light until after Pinchy.",
+      "#Departure audit",
+      "<b>53 medals · 48 recruits · 84 bestiary entries</b> if fully cleared. Shrine visited. New encounters · Firn Fiend, Boreal Serpent.",
+      "Next · Lozamii"
+    ]
+  },
+  {
+    "slug": "lozamii",
+    "title": "Lozamii",
+    "chapter": "Green & Red Orbs",
+    "lines": [
+      "#Dusk · Southeast house",
+      "Cross the bridges to the southeast house. Stay outside and circle to the top-left corner of its outer wall.",
+      {
+        "id": "dq3.route.friends.50",
+        "text": "Recruit · <b>Pinchy · Handsome Crab</b> · Dusk · Outside the northwest corner of the southeast house",
+        "time": "dusk"
+      },
+      "#Inside the southeast house",
+      {
+        "id": "dq3.lozamii.1",
+        "text": "Northwest drawer · Scholar’s Cap"
+      },
+      "Search the shelves in the northeast corner. Keep going after finding the books.",
+      {
+        "id": "dq3.lozamii.2",
+        "text": "NE bookshelves · The Champion’s Code"
+      },
+      {
+        "id": "dq3.lozamii.3",
+        "text": "NE bookshelves · Fail is a Four-Letter Word"
+      },
+      {
+        "id": "dq3.lozamii.4",
+        "text": "NE bookshelves · 10,000 G"
+      },
+      {
+        "id": "dq3.lozamii.5",
+        "text": "NE bookshelves · Leap before You Look"
+      },
+      {
+        "id": "dq3.lozamii.6",
+        "text": "NE bookshelves · Pot Lid"
+      },
+      "#North house",
+      "Take the bridges north to the house beside the flower bed. Search the shelves inside, then step out to the right.",
+      {
+        "id": "dq3.lozamii.7",
+        "text": "Bookshelf · Silver Platter"
+      },
+      {
+        "id": "dq3.lozamii.8",
+        "text": "Bookshelf · Loving Living: A Grinner’s Guide"
+      },
+      {
+        "id": "dq3.route.medals.54",
+        "text": "<b>Mini Medal #54</b> · Search the centre of the flower bed just right of the north house"
+      },
+      "#Night · Northwest grave",
+      "If it’s still dusk, leave town, use the Night Light on the world map and re-enter. Cross to the northwest island.",
+      {
+        "id": "dq3.lozamii.9",
+        "text": "In front of the gravestone · Seed of Luck"
+      },
+      {
+        "id": "dq3.route.friends.49",
+        "text": "Recruit · <b>Turgon · Wyrtle</b> · Night · Walk behind the same gravestone",
+        "time": "night"
+      },
+      "!With 50 recruits, Monster Wranglers can learn Wild Side. Check your abilities after the next level up.",
+      "Rest until morning and Zoom to Pirates’ Den.",
+      "#Departure audit",
+      "<b>54 medals · 50 recruits · 84 bestiary entries</b> if fully cleared. 10,000 G. Recruits · Pinchy, Turgon.",
+      "Next · Pirates’ Den · Red Orb"
+    ]
+  },
+  {
+    "slug": "pirates-red",
+    "title": "Pirates’ Den · Red Orb",
+    "chapter": "Green & Red Orbs",
+    "lines": [
+      "#Day · Entrance to the storeroom",
+      "Visit while the pirates are away. Start with the pair of barrels just northwest of the entrance.",
+      {
+        "id": "dq3.pirates-red.1",
+        "text": "Entrance barrels · Seed of Strength"
+      },
+      {
+        "id": "dq3.pirates-red.2",
+        "text": "Entrance barrels · 319 G"
+      },
+      "Enter the hideout. Go east of the pond into the kitchen, then take the room immediately north.",
+      {
+        "id": "dq3.pirates-red.3",
+        "text": "Kitchen · Southeast barrel · Oomph Powder"
+      },
+      {
+        "id": "dq3.pirates-red.4",
+        "text": "Room north of kitchen · Bag by the bed · Dummy"
+      },
+      "Head to the north storeroom with three pots and three barrels.",
+      {
+        "id": "dq3.pirates-red.5",
+        "text": "North room · Pot · 629 G"
+      },
+      {
+        "id": "dq3.pirates-red.6",
+        "text": "North room · Pot · Seed of Stamina"
+      },
+      {
+        "id": "dq3.route.medals.55",
+        "text": "<b>Mini Medal #55</b> · North room · Centre barrel"
+      },
+      "#Northwest bedroom to the jail",
+      "Go west through the red door to the bedroom.",
+      {
+        "id": "dq3.route.friends.51",
+        "text": "Recruit · <b>Prongley · Imp</b> · Day · Beside the bed in the northwest corner",
+        "time": "day"
+      },
+      {
+        "id": "dq3.pirates-red.7",
+        "text": "Northeast drawer · Leg Warmers"
+      },
+      "Return to the pond. Take the red door closest to the water and descend to the jail. Unlock the right-hand cell.",
+      {
+        "id": "dq3.route.medals.56",
+        "text": "<b>Mini Medal #56</b> · Day · Search the floor in the top-right corner of the east cell",
+        "time": "day"
+      },
+      "#Outside · Hidden stairs",
+      "Backtrack upstairs and leave the building. Walk around the outside to the northeast statue. Interact with it to reveal the way down.",
+      {
+        "id": "dq3.pirates-red.8",
+        "text": "Hidden basement · Chest · Phantom Mask"
+      },
+      {
+        "id": "dq3.pirates-red.9",
+        "text": "Hidden basement · Chest · Skull Ring"
+      },
+      {
+        "id": "dq3.pirates-red.10",
+        "text": "Examine the red glow · <b>Red Orb</b>"
+      },
+      "Return outside and leave the den on foot. The next sweep starts just south of the hideout.",
+      "#Departure audit",
+      "<b>56 medals · 51 recruits · 84 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
+      "Next · Pirates’ Den · Southern forest"
+    ]
   }
 ]
