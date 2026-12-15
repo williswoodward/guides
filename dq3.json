@@ -2720,12 +2720,13 @@
     "title": "Eastern Baharata region",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Bridge and southern point",
-      "Cross the bridge east of Baharata. Sweep clockwise from the entry sparkle down to the palm before heading up the eastern cliff.",
+      "#Baharata bridge to the lone palm",
+      "Cross the bridge just east of Baharata and stop on the far bank. Look southeast of town for the lone palm tree that marks Allan’s secret spot. Use the palm to line yourself up instead of walking straight east across the region.",
       {
         "id": "dq3.baharata-east.1",
-        "text": "East of bridge · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic"
+        "text": "On the world map north of the lone palm · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic"
       },
+      "If you missed the pickup, start at the palm and walk north until you see the glint on the ground. After collecting it, turn south and enter the palm clearing by day.",
       {
         "id": "dq3.route.friends.20",
         "time": "day",
@@ -2737,11 +2738,13 @@
         "text": "Bag on tree east of Allan · 1,399 G",
         "spot": "Palm SE of Baharata"
       },
-      "#East cliff to the northern crossing",
+      "#Southern tip to the eastern cliff",
+      "Leave Allan’s clearing and continue south until the land ends.",
       {
         "id": "dq3.baharata-east.4",
         "text": "Southern tip · Antidotal Herb ×2, Seed of Stamina, Seed of Wisdom ×2"
       },
+      "Turn back north along the eastern cliff, keeping the edge on your right. Follow it out to the easternmost dead end.",
       {
         "id": "dq3.baharata-east.5",
         "text": "Eastern dead end · 772 G, Divine Dagger ×2, Magical Skirt"
