@@ -8,6 +8,8 @@ for(const row of Object.values(lists).flat())ids.add(row.id);
 // Older guides recorded each of the three chest encounters separately.
 const chestIds=['dq3.pyramid.4','dq3.pyramid.5','dq3.pyramid.14'];
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
+const bookIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#087565"/><path fill="#fff9df" d="M4 8Q10 6 15 10V26Q10 22 4 24ZM28 8Q22 6 17 10V26Q22 22 28 24Z"/><path fill="#ffb426" d="M20 4H26V18L23 15L20 18Z"/></svg>';
+const favicon = '<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,' + encodeURIComponent(bookIcon) + '">';
 export default {
  async fetch(req,env,ctx){
   const url=new URL(req.url);
@@ -16,6 +18,7 @@ export default {
   if(url.pathname==='/')return new Response(`<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guides · Game library</title>
+${favicon}
 <script>if(['#pyramid','#aliahan'].includes(location.hash))location.replace('/dq3'+location.hash)</script>
 <style>
 body{max-width:700px;margin:8vh auto;padding:0 20px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}
@@ -27,7 +30,7 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
   if(url.pathname==='/dq3/')return Response.redirect(url.origin+'/dq3',302);
   const start=email===env.IBIS_PLAYER_EMAIL?.trim().toLowerCase()?'pyramid':'opening';
   if(url.pathname==='/dq3')
-   return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify({pages,lists,start}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+   return new Response(html.replace('</title>', '</title>' + favicon).replace('/*GUIDE*/',()=>JSON.stringify({pages,lists,start}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname!=='/progress')return new Response(null,{status:404});
   const db=env.DB;
   await db.prepare('CREATE TABLE IF NOT EXISTS progress (player TEXT, objective TEXT, PRIMARY KEY(player,objective))').run();
