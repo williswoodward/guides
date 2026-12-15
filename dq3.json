@@ -3074,11 +3074,12 @@
       },
       "!Secret spot #25 on this island holds Merida, disguised as a woman. Wait for Ra’s Mirror. No other reward requires landing inside that clearing now.",
       "#Southern and eastern islands",
-      "Drop south to the lower island. Turn east for the island with two sparkles, then sail to the mountain-backed beach west of Asham.",
+      "Sail south to the next island.",
       {
         "id": "dq3.romaria-gulf.7",
         "text": "Southern island · Wayfarer’s Clothes, Pot Lid, Cower Ring (cursed)"
       },
+      "Sail east to the island with two sparkles.",
       {
         "id": "dq3.romaria-gulf.8",
         "text": "Eastern island · Oaken Club ×2, Cypress Stick"
@@ -3087,10 +3088,11 @@
         "id": "dq3.romaria-gulf.9",
         "text": "Same island, other sparkle · Plain Clothes ×2, Antidotal Herb, Poison Needle"
       },
-      "#Asham beach",
+      "#Beach below the mountains",
+      "From the two-sparkle island, sail toward the east shore of the gulf. Land on the strip of sand between the water and the mountains.",
       {
         "id": "dq3.romaria-gulf.10",
-        "text": "Western beach · Leather Kilt, Thorn Whip, Restless Heart"
+        "text": "First beach sparkle · Leather Kilt, Thorn Whip, Restless Heart"
       },
       {
         "id": "dq3.romaria-gulf.11",
@@ -3099,13 +3101,13 @@
       {
         "id": "dq3.route.friends.29",
         "text": "Recruit · <b>Jellie · Man O' War</b> · Check the clearing in daylight",
-        "spot": "26 · Isolated beach west of Asham",
+        "spot": "26 · Beach below the mountains",
         "time": "day"
       },
       {
         "id": "dq3.romaria-gulf.13",
         "text": "Barrel · Special Medicine",
-        "spot": "26 · Isolated beach west of Asham"
+        "spot": "26 · Beach below the mountains"
       },
       "#New sea encounters",
       {
