@@ -286,8 +286,10 @@
     },
     {
       "id": "dq3.medals.41",
-      "name": "Persistence west · Isolated beach secret spot",
-      "from": []
+      "name": "West of Persistence · Middle barrel in secret spot #49 beside the beach sparkle",
+      "from": [
+        "dq3.route.medals.41"
+      ]
     },
     {
       "id": "dq3.medals.42",
@@ -969,37 +971,51 @@
     {
       "id": "dq3.bestiary.48",
       "name": "Seaslime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.48"
+      ]
     },
     {
       "id": "dq3.bestiary.49",
       "name": "Man o’ War",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.49"
+      ]
     },
     {
       "id": "dq3.bestiary.50",
       "name": "Merman",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.50"
+      ]
     },
     {
       "id": "dq3.bestiary.51",
       "name": "King Squid",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.51"
+      ]
     },
     {
       "id": "dq3.bestiary.52",
       "name": "Handsome Crab",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.52"
+      ]
     },
     {
       "id": "dq3.bestiary.53",
       "name": "Mermaniac",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.53"
+      ]
     },
     {
       "id": "dq3.bestiary.54",
       "name": "Hades Condor",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.54"
+      ]
     },
     {
       "id": "dq3.bestiary.55",
@@ -1011,12 +1027,16 @@
     {
       "id": "dq3.bestiary.56",
       "name": "Wyrtle",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.56"
+      ]
     },
     {
       "id": "dq3.bestiary.57",
       "name": "Squidzilla",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.57"
+      ]
     },
     {
       "id": "dq3.bestiary.58",
@@ -1161,12 +1181,16 @@
     {
       "id": "dq3.bestiary.82",
       "name": "Rampage",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.82"
+      ]
     },
     {
       "id": "dq3.bestiary.83",
       "name": "Crone",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.83"
+      ]
     },
     {
       "id": "dq3.bestiary.84",
@@ -1178,7 +1202,9 @@
     {
       "id": "dq3.bestiary.85",
       "name": "Infernal Armour",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.85"
+      ]
     },
     {
       "id": "dq3.bestiary.86",
@@ -1813,73 +1839,97 @@
     {
       "id": "dq3.friend.28",
       "name": "Schroominger · Mushroom Mage",
-      "place": "★ Portoga Lighthouse SW · Ship",
-      "from": []
+      "place": "★ Portoga Lighthouse SW · Ship · Dusk or night",
+      "from": [
+        "dq3.route.friends.28"
+      ],
+      "time": "dusk or night"
     },
     {
       "id": "dq3.friend.29",
       "name": "Jellie · Man O' War",
-      "place": "★ Beach west of Asham · Ship",
-      "from": []
+      "place": "★ Beach west of Asham · Ship · Day",
+      "from": [
+        "dq3.route.friends.29"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.30",
       "name": "Snapper · Handsome Crab",
-      "place": "★ NW continent · Iceberg east of mountain ring · Ship",
-      "from": []
+      "place": "★ NW continent · Iceberg east of mountain ring · Ship · Dusk or night",
+      "from": [
+        "dq3.route.friends.30"
+      ],
+      "time": "dusk or night"
     },
     {
       "id": "dq3.friend.31",
       "name": "Schwimmer · Seaslime",
-      "place": "★ Edina NW · Sea rocks · Ship",
-      "from": []
+      "place": "★ Edina NW · Sea rocks · Ship · Musk",
+      "from": [
+        "dq3.route.friends.31"
+      ]
     },
     {
       "id": "dq3.friend.32",
       "name": "Joe · Whackanape",
-      "place": "★ Wayfarer Shrine north · Ship",
-      "from": []
+      "place": "★ Wayfarer Shrine north · Ship · Day",
+      "from": [
+        "dq3.route.friends.32"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.33",
       "name": "Frosty · Firn Fiend",
-      "place": "★ SW ice island · Western iceberg · Dusk · Ship",
-      "from": [],
-      "time": "dusk"
+      "place": "★ SW ice island · Western iceberg · Ship · Dusk or night",
+      "from": [
+        "dq3.route.friends.33"
+      ],
+      "time": "dusk or night"
     },
     {
       "id": "dq3.friend.34",
       "name": "Healiza · Healslime",
-      "place": "★ Rocks SE of Lanson’s continent · Dusk · Ship",
-      "from": [],
-      "time": "dusk"
+      "place": "★ Rocks SE of Lanson’s continent · Ship · Try dusk",
+      "from": [
+        "dq3.route.friends.34"
+      ]
     },
     {
       "id": "dq3.friend.35",
       "name": "Sting · Man O' War",
       "place": "★ Reeve north · Sea rocks · Dusk · Ship",
-      "from": [],
+      "from": [
+        "dq3.route.friends.35"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.36",
       "name": "Hel · Walking Corpse",
       "place": "★ NE continent · Inlet maze, poison marsh · Night · Ship",
-      "from": [],
+      "from": [
+        "dq3.route.friends.36"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.37",
       "name": "Zippy · Wyrtle",
-      "place": "★ Eastern sea · Rocks between continents · Ship",
-      "from": []
+      "place": "★ Eastern sea · Rocks between continents · Ship · Try night",
+      "from": [
+        "dq3.route.friends.37"
+      ]
     },
     {
       "id": "dq3.friend.38",
       "name": "Mercurio · Mermaniac",
-      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Night · Ship",
-      "from": [],
-      "time": "night"
+      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Ship · Musk · Try night",
+      "from": [
+        "dq3.route.friends.38"
+      ]
     },
     {
       "id": "dq3.friend.39",
