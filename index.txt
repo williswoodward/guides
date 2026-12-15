@@ -7,7 +7,13 @@ nav a:last-child{flex:1.55}
 #rows .name{min-width:0}
 #rows .place{display:block;font-size:14px;opacity:.86}
 @media(max-width:520px){nav{gap:2px}nav a{display:grid;align-items:center;line-height:1.15;font-size:13px;padding:6px 2px;min-height:44px}nav a:last-child{flex:1.2}}
-.recruit{background:#9d70cb22;border-left:3px solid #a07bc6}optgroup{font-weight:700}option{font-weight:400}main p b{font-weight:650}</style>
+.recruit{background:#9d70cb22;border-left:3px solid #a07bc6}optgroup{font-weight:700}option{font-weight:400}main p b{font-weight:650}
+.spot{margin:14px 0 16px;min-inline-size:0;border:0;padding:0}
+.spot legend{padding:0;font-weight:650}
+.spot legend::before{content:'★';color:#aa7005;margin-right:7px}
+.spot-items{margin:5px 0 0 8px;border-inline-start:2px solid #bd953c77;padding-inline-start:14px}
+@media(prefers-color-scheme:dark){.spot legend::before{color:#f1c662}}
+</style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
@@ -48,14 +54,22 @@ function count(){
  for(const d of main.querySelectorAll('details'))if(d.querySelector('input'))d.querySelector('summary span').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length||'';
 }
 function draw(){
- const i=menu.selectedIndex;main.replaceChildren();let group=main;
+ const i=menu.selectedIndex;main.replaceChildren();let group=main,branch,spot;
  for(const l of pages[i].lines){
+ if(!l.spot){branch=null;spot=null}
+ else if(l.spot!==spot){
+  spot=l.spot;
+  const tree=document.createElement('fieldset'),title=document.createElement('legend');
+  title.textContent=spot;tree.className='spot';
+  branch=document.createElement('div');branch.className='spot-items';
+  tree.append(title,branch);group.append(tree);
+ }
  if(typeof l==='string'&&l.startsWith('#')){
  group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit'}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
- group.append(el)}
+ (branch||group).append(el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }

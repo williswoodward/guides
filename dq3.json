@@ -229,7 +229,8 @@
       },
       {
         "id": "dq3.island.8",
-        "text": "★ Tree west of Reeve · Divine Dagger"
+        "text": "Divine Dagger",
+        "spot": "Tree west of Reeve"
       },
       "#Eastern circuit",
       "Loop east via the hill, then south past the lake. If you’re underlevelled, combine this leg with the trip to the Path of Promise.",
@@ -239,11 +240,13 @@
       },
       {
         "id": "dq3.island.10",
-        "text": "★ Tree south of NE hill, eastern barrels · 90 G"
+        "text": "90 G",
+        "spot": "Tree south of the NE hill · East barrels"
       },
       {
         "id": "dq3.island.11",
-        "text": "Same clearing · Wizard’s Staff"
+        "text": "Wizard’s Staff",
+        "spot": "Tree south of the NE hill · East barrels"
       },
       {
         "id": "dq3.island.12",
@@ -878,11 +881,13 @@
       },
       {
         "id": "dq3.northlands.2",
-        "text": "★ Northern boulder · Full Moon Ring"
+        "text": "Full Moon Ring",
+        "spot": "Northern boulder"
       },
       {
         "id": "dq3.northlands.3",
-        "text": "Same clearing · Strong Medicine"
+        "text": "Strong Medicine",
+        "spot": "Northern boulder"
       },
       {
         "id": "dq3.northlands.4",
@@ -890,11 +895,13 @@
       },
       {
         "id": "dq3.northlands.5",
-        "text": "★ Canyon tree · Dazzle-me-not"
+        "text": "Dazzle-me-not",
+        "spot": "Canyon tree"
       },
       {
         "id": "dq3.route.friends.3",
-        "text": "Recruit · <b>Gobblebert · Antgobbler</b> · Canyon tree clearing"
+        "text": "Recruit · <b>Gobblebert · Antgobbler</b>",
+        "spot": "Canyon tree"
       },
       {
         "id": "dq3.northlands.7",
@@ -902,11 +909,13 @@
       },
       {
         "id": "dq3.route.medals.10",
-        "text": "<b>Mini Medal #10</b> · ★ Tree beyond the eastern canyon mountains"
+        "text": "<b>Mini Medal #10</b>",
+        "spot": "Tree beyond the eastern canyon mountains"
       },
       {
         "id": "dq3.northlands.9",
-        "text": "Same clearing · 1,020 G"
+        "text": "1,020 G",
+        "spot": "Tree beyond the eastern canyon mountains"
       },
       {
         "id": "dq3.route.bestiary.19",
@@ -928,11 +937,13 @@
       },
       {
         "id": "dq3.northlands.14",
-        "text": "★ Peninsula tree · Sage’s Elixir"
+        "text": "Sage’s Elixir",
+        "spot": "Peninsula tree"
       },
       {
         "id": "dq3.route.friends.4",
-        "text": "Recruit · <b>Trixie · Prestidigitator</b> · Same tree · Dusk"
+        "text": "Recruit · <b>Trixie · Prestidigitator</b> · Dusk",
+        "spot": "Peninsula tree"
       },
       {
         "id": "dq3.route.bestiary.18",
@@ -945,11 +956,13 @@
       },
       {
         "id": "dq3.northlands.18",
-        "text": "★ Tree SW of tower · Slime Earrings"
+        "text": "Slime Earrings",
+        "spot": "Tree SW of Skyfell Tower"
       },
       {
         "id": "dq3.northlands.19",
-        "text": "Same clearing · Torc of Truth"
+        "text": "Torc of Truth",
+        "spot": "Tree SW of Skyfell Tower"
       },
       {
         "id": "dq3.northlands.20",
@@ -975,11 +988,13 @@
       },
       {
         "id": "dq3.northlands.25",
-        "text": "★ North coast, western rock · Rabbit Tail"
+        "text": "Rabbit Tail",
+        "spot": "North coast · Western rock"
       },
       {
         "id": "dq3.route.friends.6",
-        "text": "Recruit · <b>Cloud · Cumaulus</b> · Same clearing · Try night"
+        "text": "Recruit · <b>Cloud · Cumaulus</b> · Try night",
+        "spot": "North coast · Western rock"
       },
       {
         "id": "dq3.northlands.27",
@@ -1020,11 +1035,13 @@
       },
       {
         "id": "dq3.northlands.36",
-        "text": "★ Isolated tree between the settlements · Musk"
+        "text": "Musk",
+        "spot": "Tree between Norvik and Faerie Village"
       },
       {
         "id": "dq3.route.friends.5",
-        "text": "Recruit · <b>Hornbert · Spiked Hare</b> · Same clearing · Day"
+        "text": "Recruit · <b>Hornbert · Spiked Hare</b> · Day",
+        "spot": "Tree between Norvik and Faerie Village"
       },
       {
         "id": "dq3.northlands.38",
@@ -1477,15 +1494,18 @@
       },
       {
         "id": "dq3.asham-fields.3",
-        "text": "★ Hill NW of Asham · Dragon Scale"
+        "text": "Dragon Scale",
+        "spot": "Hill NW of Asham"
       },
       {
         "id": "dq3.route.medals.18",
-        "text": "<b>Mini Medal #18</b> · In the same clearing"
+        "text": "<b>Mini Medal #18</b>",
+        "spot": "Hill NW of Asham"
       },
       {
         "id": "dq3.asham-fields.5",
-        "text": "Same clearing · Seed of Defence"
+        "text": "Seed of Defence",
+        "spot": "Hill NW of Asham"
       },
       {
         "id": "dq3.asham-fields.6",
@@ -1506,7 +1526,8 @@
       },
       {
         "id": "dq3.route.friends.11",
-        "text": "Recruit · <b>Arthur · Restless Armour</b> · ★ Southern peninsula · Night"
+        "text": "Recruit · <b>Arthur · Restless Armour</b> · Night",
+        "spot": "Southern peninsula"
       },
       "Return toward Asham. Continue east to the grotto before shopping.",
       {
@@ -1631,15 +1652,18 @@
       },
       {
         "id": "dq3.desert.2",
-        "text": "★ NE oasis · Prayer Ring"
+        "text": "Prayer Ring",
+        "spot": "NE oasis"
       },
       {
         "id": "dq3.desert.3",
-        "text": "Same oasis · 338 G"
+        "text": "338 G",
+        "spot": "NE oasis"
       },
       {
         "id": "dq3.desert.4",
-        "text": "Same oasis · Seed of Defence"
+        "text": "Seed of Defence",
+        "spot": "NE oasis"
       },
       {
         "id": "dq3.desert.5",
@@ -1656,11 +1680,13 @@
       },
       {
         "id": "dq3.desert.8",
-        "text": "★ SW oasis · Oomph Powder"
+        "text": "Oomph Powder",
+        "spot": "SW oasis"
       },
       {
         "id": "dq3.route.friends.13",
-        "text": "Recruit · <b>Fixer · Healslime</b> · Same oasis · Dusk"
+        "text": "Recruit · <b>Fixer · Healslime</b> · Dusk",
+        "spot": "SW oasis"
       },
       "#East toward Desert Shrine",
       {
