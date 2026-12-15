@@ -491,207 +491,289 @@
     {
       "id": "dq3.medals.70",
       "name": "Ghost Ship · B1 treasury, north barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.70"
+      ]
     },
     {
       "id": "dq3.medals.71",
       "name": "Shrine of Shackles · NW pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.71"
+      ]
     },
     {
       "id": "dq3.medals.72",
       "name": "Maw of the Necrogond · L2 pit room, central boulder",
-      "from": []
+      "from": [
+        "dq3.route.medals.72"
+      ]
     },
     {
       "id": "dq3.medals.73",
       "name": "Necrogond Shrine · Behind man",
-      "from": []
+      "from": [
+        "dq3.route.medals.73"
+      ]
     },
     {
       "id": "dq3.medals.74",
       "name": "Aliahan west · Everbird secret spot, south of east boulder",
-      "from": []
+      "from": [
+        "dq3.route.medals.74"
+      ]
     },
     {
       "id": "dq3.medals.75",
       "name": "Manoza west · Everbird secret spot, east rock",
-      "from": []
+      "from": [
+        "dq3.route.medals.75"
+      ]
     },
     {
       "id": "dq3.medals.76",
       "name": "Persistence north · Everbird secret spot, SE of bag",
-      "from": []
+      "from": [
+        "dq3.route.medals.76"
+      ]
     },
     {
       "id": "dq3.medals.77",
       "name": "Forest continent SW · Secret spot, SE rock",
-      "from": []
+      "from": [
+        "dq3.route.medals.77"
+      ]
     },
     {
       "id": "dq3.medals.78",
       "name": "Baramos’s Lair · B1 NE prison cell",
-      "from": []
+      "from": [
+        "dq3.route.medals.78"
+      ]
     },
     {
       "id": "dq3.medals.79",
       "name": "Baramos’s Lair · Throne skeleton",
-      "from": []
+      "from": [
+        "dq3.route.medals.79"
+      ]
     },
     {
       "id": "dq3.medals.80",
       "name": "Castle of the Dragon Queen · Rear central stained glass",
-      "from": []
+      "from": [
+        "dq3.route.medals.80"
+      ]
     },
     {
       "id": "dq3.medals.81",
       "name": "West Tantegel Harbor · North pier end",
-      "from": []
+      "from": [
+        "dq3.route.medals.81"
+      ]
     },
     {
       "id": "dq3.medals.82",
       "name": "Tantegel NW · Forest secret spot, central tree",
-      "from": []
+      "from": [
+        "dq3.route.medals.82"
+      ]
     },
     {
       "id": "dq3.medals.83",
       "name": "Galen’s House · Drawer",
-      "from": []
+      "from": [
+        "dq3.route.medals.83"
+      ]
     },
     {
       "id": "dq3.medals.84",
       "name": "Tantegel · Left of castle arch",
-      "from": []
+      "from": [
+        "dq3.route.medals.84"
+      ]
     },
     {
       "id": "dq3.medals.85",
       "name": "Tantegel Castle · NE dining room barrel",
-      "from": []
+      "from": [
+        "dq3.route.medals.85"
+      ]
     },
     {
       "id": "dq3.medals.86",
       "name": "Alefgard north · NW island secret spot, NW rocks",
-      "from": []
+      "from": [
+        "dq3.route.medals.86"
+      ]
     },
     {
       "id": "dq3.medals.87",
       "name": "Alefgard inner sea · SE dead-end secret spot",
-      "from": []
+      "from": [
+        "dq3.route.medals.87"
+      ]
     },
     {
       "id": "dq3.medals.88",
       "name": "Sanctum island SW · Sea secret spot",
-      "from": []
+      "from": [
+        "dq3.route.medals.88"
+      ]
     },
     {
       "id": "dq3.medals.89",
       "name": "Craggy Cave · B2 SE chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.89"
+      ]
     },
     {
       "id": "dq3.medals.90",
       "name": "Damdara · East stable",
-      "from": []
+      "from": [
+        "dq3.route.medals.90"
+      ]
     },
     {
       "id": "dq3.medals.91",
       "name": "Cantlin · NW corner",
-      "from": []
+      "from": [
+        "dq3.route.medals.91"
+      ]
     },
     {
       "id": "dq3.medals.92",
       "name": "Shrine of the Spirit · Carpet centre",
-      "from": []
+      "from": [
+        "dq3.route.medals.92"
+      ]
     },
     {
       "id": "dq3.medals.93",
       "name": "Cantlin north · Desert secret spot, SE",
-      "from": []
+      "from": [
+        "dq3.route.medals.93"
+      ]
     },
     {
       "id": "dq3.medals.94",
       "name": "Rimuldar NW · Tree secret spot",
-      "from": []
+      "from": [
+        "dq3.route.medals.94"
+      ]
     },
     {
       "id": "dq3.medals.95",
       "name": "Rimuldar · Rear entrance cell",
-      "from": []
+      "from": [
+        "dq3.route.medals.95"
+      ]
     },
     {
       "id": "dq3.medals.96",
       "name": "Kol · Hot spring water entrance",
-      "from": []
+      "from": [
+        "dq3.route.medals.96"
+      ]
     },
     {
       "id": "dq3.medals.97",
       "name": "Quagmire Cave · Southern dead end",
-      "from": []
+      "from": [
+        "dq3.route.medals.97"
+      ]
     },
     {
       "id": "dq3.medals.98",
       "name": "Tower of Rubiss · 3F central rubble",
-      "from": []
+      "from": [
+        "dq3.route.medals.98"
+      ]
     },
     {
       "id": "dq3.medals.99",
       "name": "Sanctum · Left of priest",
-      "from": []
+      "from": [
+        "dq3.route.medals.99"
+      ]
     },
     {
       "id": "dq3.medals.100",
       "name": "Talontear Tunnel · B3 NE chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.100"
+      ]
     },
     {
       "id": "dq3.medals.101",
       "name": "Zoma’s Citadel · 1F before throne",
-      "from": []
+      "from": [
+        "dq3.route.medals.101"
+      ]
     },
     {
       "id": "dq3.medals.102",
       "name": "Zoma’s Citadel · B4 treasury",
-      "from": []
+      "from": [
+        "dq3.route.medals.102"
+      ]
     },
     {
       "id": "dq3.medals.103",
       "name": "Postgame · Room 4, Pyramid SW chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.103"
+      ]
     },
     {
       "id": "dq3.medals.104",
       "name": "Postgame · Room 6, Underground Lake NE passage",
-      "from": []
+      "from": [
+        "dq3.route.medals.104"
+      ]
     },
     {
       "id": "dq3.medals.105",
       "name": "Postgame · Room 8, jail NW cell pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.105"
+      ]
     },
     {
       "id": "dq3.medals.106",
       "name": "Cloudsgate Citadel · Lower floor pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.106"
+      ]
     },
     {
       "id": "dq3.medals.107",
       "name": "Citadel Tower · 2F left chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.107"
+      ]
     },
     {
       "id": "dq3.medals.108",
       "name": "Citadel Tower · 4F south chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.108"
+      ]
     },
     {
       "id": "dq3.medals.109",
       "name": "Temple of Trials · NW trial, warp south of four chests",
-      "from": []
+      "from": [
+        "dq3.route.medals.109"
+      ]
     },
     {
       "id": "dq3.medals.110",
       "name": "Temple of Trials · NE trial",
-      "from": []
+      "from": [
+        "dq3.route.medals.110"
+      ]
     }
   ],
   "bestiary": [
@@ -1216,12 +1298,16 @@
     {
       "id": "dq3.bestiary.75",
       "name": "Heavy Hood",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.75"
+      ]
     },
     {
       "id": "dq3.bestiary.76",
       "name": "Rockbomb",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.76"
+      ]
     },
     {
       "id": "dq3.bestiary.77",
@@ -1338,7 +1424,9 @@
     {
       "id": "dq3.bestiary.93",
       "name": "Minidemon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.93"
+      ]
     },
     {
       "id": "dq3.bestiary.94",
@@ -1350,252 +1438,352 @@
     {
       "id": "dq3.bestiary.95",
       "name": "Wyrtoise",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.95"
+      ]
     },
     {
       "id": "dq3.bestiary.96",
       "name": "Troll",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.96"
+      ]
     },
     {
       "id": "dq3.bestiary.97",
       "name": "Freezing Fog",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.97"
+      ]
     },
     {
       "id": "dq3.bestiary.98",
       "name": "Goodybag",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.98"
+      ]
     },
     {
       "id": "dq3.bestiary.99",
       "name": "Armful",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.99"
+      ]
     },
     {
       "id": "dq3.bestiary.100",
       "name": "Silhouette",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.100"
+      ]
     },
     {
       "id": "dq3.bestiary.101",
       "name": "Infanticore",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.101"
+      ]
     },
     {
       "id": "dq3.bestiary.102",
       "name": "Leger-de-man",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.102"
+      ]
     },
     {
       "id": "dq3.bestiary.103",
       "name": "Living Statue",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.103"
+      ]
     },
     {
       "id": "dq3.bestiary.104",
       "name": "Merking",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.104"
+      ]
     },
     {
       "id": "dq3.bestiary.105",
       "name": "Tentacular",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.105"
+      ]
     },
     {
       "id": "dq3.bestiary.106",
       "name": "Infernal Serpent",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.106"
+      ]
     },
     {
       "id": "dq3.bestiary.107",
       "name": "She-Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.107"
+      ]
     },
     {
       "id": "dq3.bestiary.108",
       "name": "Muddy Hand",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.108"
+      ]
     },
     {
       "id": "dq3.bestiary.109",
       "name": "Ghoul",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.109"
+      ]
     },
     {
       "id": "dq3.bestiary.110",
       "name": "Hocus-Poker",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.110"
+      ]
     },
     {
       "id": "dq3.bestiary.111",
       "name": "Flying Flayer",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.111"
+      ]
     },
     {
       "id": "dq3.bestiary.112",
       "name": "Hydra",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.112"
+      ]
     },
     {
       "id": "dq3.bestiary.113",
       "name": "Great Troll",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.113"
+      ]
     },
     {
       "id": "dq3.bestiary.114",
       "name": "Ursa Mega",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.114"
+      ]
     },
     {
       "id": "dq3.bestiary.115",
       "name": "Umbra",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.115"
+      ]
     },
     {
       "id": "dq3.bestiary.116",
       "name": "Chimaera",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.116"
+      ]
     },
     {
       "id": "dq3.bestiary.117",
       "name": "Troobloovoodoo",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.117"
+      ]
     },
     {
       "id": "dq3.bestiary.118",
       "name": "Skelegon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.118"
+      ]
     },
     {
       "id": "dq3.bestiary.119",
       "name": "Hocus Chimaera",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.119"
+      ]
     },
     {
       "id": "dq3.bestiary.120",
       "name": "Manticore",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.120"
+      ]
     },
     {
       "id": "dq3.bestiary.121",
       "name": "Gold Golem",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.121"
+      ]
     },
     {
       "id": "dq3.bestiary.122",
       "name": "Green Dragon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.122"
+      ]
     },
     {
       "id": "dq3.bestiary.123",
       "name": "Stone Guardian",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.123"
+      ]
     },
     {
       "id": "dq3.bestiary.124",
       "name": "Soaring Scourger",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.124"
+      ]
     },
     {
       "id": "dq3.bestiary.125",
       "name": "Dragon Zombie",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.125"
+      ]
     },
     {
       "id": "dq3.bestiary.126",
       "name": "Franticore",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.126"
+      ]
     },
     {
       "id": "dq3.bestiary.127",
       "name": "One-Man Army",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.127"
+      ]
     },
     {
       "id": "dq3.bestiary.128",
       "name": "Metal Chimaera",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.128"
+      ]
     },
     {
       "id": "dq3.bestiary.129",
       "name": "Abracadabrer",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.129"
+      ]
     },
     {
       "id": "dq3.bestiary.130",
       "name": "King Crab",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.130"
+      ]
     },
     {
       "id": "dq3.bestiary.131",
       "name": "Terror Troll",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.131"
+      ]
     },
     {
       "id": "dq3.bestiary.132",
       "name": "Grievous Bodily Arm",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.132"
+      ]
     },
     {
       "id": "dq3.bestiary.133",
       "name": "Baramonster",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.133"
+      ]
     },
     {
       "id": "dq3.bestiary.134",
       "name": "Phoenix",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.134"
+      ]
     },
     {
       "id": "dq3.bestiary.135",
       "name": "Great Keeper",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.135"
+      ]
     },
     {
       "id": "dq3.bestiary.136",
       "name": "Golden Gloom",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.136"
+      ]
     },
     {
       "id": "dq3.bestiary.137",
       "name": "Iron Knight",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.137"
+      ]
     },
     {
       "id": "dq3.bestiary.138",
       "name": "Pandora’s Box",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.138"
+      ]
     },
     {
       "id": "dq3.bestiary.139",
       "name": "Ursa Argentum",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.139"
+      ]
     },
     {
       "id": "dq3.bestiary.140",
       "name": "Steely Statue",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.140"
+      ]
     },
     {
       "id": "dq3.bestiary.141",
       "name": "Hardy Hand",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.141"
+      ]
     },
     {
       "id": "dq3.bestiary.142",
       "name": "Arcticore",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.142"
+      ]
     },
     {
       "id": "dq3.bestiary.143",
       "name": "Blue Dragon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.143"
+      ]
     },
     {
       "id": "dq3.bestiary.144",
       "name": "Dread Dragon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.144"
+      ]
     },
     {
       "id": "dq3.bestiary.145",
@@ -1670,47 +1858,65 @@
     {
       "id": "dq3.bestiary.155",
       "name": "Garboyle",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.155"
+      ]
     },
     {
       "id": "dq3.bestiary.156",
       "name": "Baramos",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.156"
+      ]
     },
     {
       "id": "dq3.bestiary.157",
       "name": "Ashdemon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.157"
+      ]
     },
     {
       "id": "dq3.bestiary.158",
       "name": "King Hydra",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.158"
+      ]
     },
     {
       "id": "dq3.bestiary.159",
       "name": "Soul of Baramos",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.159"
+      ]
     },
     {
       "id": "dq3.bestiary.160",
       "name": "Bones of Baramos",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.160"
+      ]
     },
     {
       "id": "dq3.bestiary.161",
       "name": "Zoma",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.161"
+      ]
     },
     {
       "id": "dq3.bestiary.162",
       "name": "Xenlon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.162"
+      ]
     },
     {
       "id": "dq3.bestiary.163",
       "name": "Grand Dragon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.163"
+      ]
     }
   ],
   "friends": [
@@ -2251,63 +2457,83 @@
       "id": "dq3.friend.63",
       "name": "Balam · Minidemon",
       "place": "Persistence · East horse · Night · Ra’s Mirror",
-      "from": [],
+      "from": [
+        "dq3.route.friends.63"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.64",
       "name": "Chortley · Bag O' Laughs",
       "place": "Reeve · Boy by horse · Night · Ra’s Mirror",
-      "from": [],
+      "from": [
+        "dq3.route.friends.64"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.65",
       "name": "Blasty · Rockbomb",
       "place": "Norvik · Man west of inn · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.65"
+      ]
     },
     {
       "id": "dq3.friend.66",
       "name": "Hagatha · Crone Ranger",
       "place": "Dreamer’s Tower · Near inn · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.66"
+      ]
     },
     {
       "id": "dq3.friend.67",
       "name": "Maggie · Prestidigitator",
       "place": "Path of Promise · Man by pits · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.67"
+      ]
     },
     {
       "id": "dq3.friend.68",
       "name": "Shellvey · Imp",
       "place": "Pyramid · 3F NW girl · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.68"
+      ]
     },
     {
       "id": "dq3.friend.69",
       "name": "Merida · Mermaniac",
       "place": "★ Romaria west · Island woman · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.69"
+      ]
     },
     {
       "id": "dq3.friend.70",
       "name": "Silly · Silhouette",
       "place": "Teleportal Shrine · Priest · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.70"
+      ]
     },
     {
       "id": "dq3.friend.71",
       "name": "Damon · Imp",
       "place": "★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.71"
+      ]
     },
     {
       "id": "dq3.friend.72",
       "name": "Genghis · Lump Shaman",
       "place": "Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
-      "from": [],
+      "from": [
+        "dq3.route.friends.72"
+      ],
       "time": "night"
     },
     {
@@ -2323,295 +2549,394 @@
       "id": "dq3.friend.74",
       "name": "Tenda · Squidzilla",
       "place": "Ghost Ship · North",
-      "from": []
+      "from": [
+        "dq3.route.friends.74"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.75",
       "name": "Grim · Walking Corpse",
       "place": "Ghost Ship · B1 NE",
-      "from": []
+      "from": [
+        "dq3.route.friends.75"
+      ]
     },
     {
       "id": "dq3.friend.76",
       "name": "Bernie · Magmalice",
       "place": "Mt. Necrogond · Summit after Garboyle",
-      "from": []
+      "from": [
+        "dq3.route.friends.76"
+      ]
     },
     {
       "id": "dq3.friend.77",
       "name": "Trevor · Troll",
       "place": "Maw of the Necrogond · L2 east room",
-      "from": []
+      "from": [
+        "dq3.route.friends.77"
+      ]
     },
     {
       "id": "dq3.friend.78",
       "name": "Death · Mimic",
       "place": "Maw of the Necrogond · L3 southern dead end",
-      "from": []
+      "from": [
+        "dq3.route.friends.78"
+      ]
     },
     {
       "id": "dq3.friend.79",
       "name": "Oozey · Shell Slime",
       "place": "Necrogond Shrine · NE · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.79"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.80",
       "name": "Boris · Boreal Serpent",
       "place": "★ Khoryv NE · Everbird",
-      "from": []
+      "from": [
+        "dq3.route.friends.80"
+      ]
     },
     {
       "id": "dq3.friend.81",
       "name": "Famine · Mimic",
       "place": "★ Ibis east · Everbird",
-      "from": []
+      "from": [
+        "dq3.route.friends.81"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.82",
       "name": "Beaker · Elysium Bird",
       "place": "★ Aliahan island west · Everbird",
-      "from": []
+      "from": [
+        "dq3.route.friends.82"
+      ]
     },
     {
       "id": "dq3.friend.83",
       "name": "Galahad · Restless Armour",
       "place": "★ Persistence north · Everbird",
-      "from": []
+      "from": [
+        "dq3.route.friends.83"
+      ]
     },
     {
       "id": "dq3.friend.84",
       "name": "Jules · Goodybag",
       "place": "Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
-      "from": [],
+      "from": [
+        "dq3.route.friends.84"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.85",
       "name": "Hoodunnit · Hoodlum",
       "place": "★ Forest continent · Northern clearing · Everbird · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.85"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.86",
       "name": "Armstrong · Armful",
       "place": "Baramos’s Lair · NE waterside dead end · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.86"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.87",
       "name": "Bobo · Ursa Major",
       "place": "Castle of the Dragon Queen · West · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.87"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.88",
       "name": "Spellie · Prestidigitator",
       "place": "Castle of the Dragon Queen · East · Day",
-      "from": [],
+      "from": [
+        "dq3.route.friends.88"
+      ],
       "time": "day"
     },
     {
       "id": "dq3.friend.89",
       "name": "Meddie · Cureslime",
       "place": "Castle of the Dragon Queen · West · Dusk",
-      "from": [],
+      "from": [
+        "dq3.route.friends.89"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.90",
       "name": "Gootrude · Slime",
       "place": "★ Tantegel NE · Boulder",
-      "from": []
+      "from": [
+        "dq3.route.friends.90"
+      ]
     },
     {
       "id": "dq3.friend.91",
       "name": "Spiner · Shell Slime",
       "place": "Galen’s House · West lawn",
-      "from": []
+      "from": [
+        "dq3.route.friends.91"
+      ]
     },
     {
       "id": "dq3.friend.92",
       "name": "Shiela · She-Slime",
       "place": "Tantegel · Castle gardens behind palace",
-      "from": []
+      "from": [
+        "dq3.route.friends.92"
+      ]
     },
     {
       "id": "dq3.friend.93",
       "name": "Torgon · Wyrtoise",
       "place": "★ Alefgard · NW islet",
-      "from": []
+      "from": [
+        "dq3.route.friends.93"
+      ]
     },
     {
       "id": "dq3.friend.94",
       "name": "Cronus · Elysium Bird",
       "place": "Alefgard · Island between eastern continents",
-      "from": []
+      "from": [
+        "dq3.route.friends.94"
+      ]
     },
     {
       "id": "dq3.friend.95",
       "name": "Inky · Squidzilla",
       "place": "★ Alefgard · Inner sea SE rock",
-      "from": []
+      "from": [
+        "dq3.route.friends.95"
+      ]
     },
     {
       "id": "dq3.friend.96",
       "name": "Shelley · Seaslime",
       "place": "★ Alefgard · SW continent, western inlet",
-      "from": []
+      "from": [
+        "dq3.route.friends.96"
+      ]
     },
     {
       "id": "dq3.friend.97",
       "name": "Armadeus · Armful",
       "place": "Craggy Cave · B2 NW room",
-      "from": []
+      "from": [
+        "dq3.route.friends.97"
+      ]
     },
     {
       "id": "dq3.friend.98",
       "name": "Green Giant · Green Dragon",
       "place": "★ Craggy Cave SE · Peninsula",
-      "from": []
+      "from": [
+        "dq3.route.friends.98"
+      ]
     },
     {
       "id": "dq3.friend.99",
       "name": "Polly · Chimaera",
       "place": "★ Damdara SW · Desert",
-      "from": []
+      "from": [
+        "dq3.route.friends.99"
+      ]
     },
     {
       "id": "dq3.friend.100",
       "name": "Mike · Hocus-Poker",
       "place": "Damdara · SW woman · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.100"
+      ]
     },
     {
       "id": "dq3.friend.101",
       "name": "Lilith · Minidemon",
       "place": "Cantlin · Behind sign south of west building",
-      "from": []
+      "from": [
+        "dq3.route.friends.101"
+      ]
     },
     {
       "id": "dq3.friend.102",
       "name": "Goldirox · Gold Golem",
       "place": "★ Alefgard · Eastern continent, south plain",
-      "from": []
+      "from": [
+        "dq3.route.friends.102"
+      ]
     },
     {
       "id": "dq3.friend.103",
       "name": "Buddy · Chimaera",
       "place": "Rimuldar · NW",
-      "from": []
+      "from": [
+        "dq3.route.friends.103"
+      ]
     },
     {
       "id": "dq3.friend.104",
       "name": "Casper · Silhouette",
       "place": "Kol · Well",
-      "from": []
+      "from": [
+        "dq3.route.friends.104"
+      ]
     },
     {
       "id": "dq3.friend.105",
       "name": "Sabrina · Crone Ranger",
       "place": "Quagmire Cave · Man on east side · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.105"
+      ]
     },
     {
       "id": "dq3.friend.106",
       "name": "Triton · Mermaniac",
       "place": "Tower of Rubiss · NPC beyond SW locked door · Ra’s Mirror",
-      "from": []
+      "from": [
+        "dq3.route.friends.106"
+      ]
     },
     {
       "id": "dq3.friend.107",
       "name": "Slinky · Chimaera",
       "place": "Tower of Rubiss · 4F central room, upper route",
-      "from": []
+      "from": [
+        "dq3.route.friends.107"
+      ]
     },
     {
       "id": "dq3.friend.108",
       "name": "Abigoo · She-Slime",
       "place": "Sanctum · NW",
-      "from": []
+      "from": [
+        "dq3.route.friends.108"
+      ]
     },
     {
       "id": "dq3.friend.109",
       "name": "Pearl · Goodybag",
       "place": "Talontear Tunnel · NE",
-      "from": []
+      "from": [
+        "dq3.route.friends.109"
+      ]
     },
     {
       "id": "dq3.friend.110",
       "name": "Soaron · Infernal Serpent",
       "place": "★ Zoma’s Citadel vicinity",
-      "from": []
+      "from": [
+        "dq3.route.friends.110"
+      ]
     },
     {
       "id": "dq3.friend.111",
       "name": "Quicksilver · Liquid Metal Slime",
       "place": "Zoma’s Citadel · B3 pits",
-      "from": []
+      "from": [
+        "dq3.route.friends.111"
+      ]
     },
     {
       "id": "dq3.friend.112",
       "name": "Sky · Soaring Scourger",
       "place": "Zoma’s Citadel · B3 main route, SW dead end",
-      "from": []
+      "from": [
+        "dq3.route.friends.112"
+      ]
     },
     {
       "id": "dq3.friend.113",
       "name": "Alloy · Metal Slime",
       "place": "★ Heavens · Postgame overworld",
-      "from": []
+      "from": [
+        "dq3.route.friends.113"
+      ]
     },
     {
       "id": "dq3.friend.114",
       "name": "Scales · Green Dragon",
       "place": "Heavens · Level 3 north-central room",
-      "from": []
+      "from": [
+        "dq3.route.friends.114"
+      ]
     },
     {
       "id": "dq3.friend.115",
       "name": "Oozebeth · She-Slime",
       "place": "Heavens · Prison",
-      "from": []
+      "from": [
+        "dq3.route.friends.115"
+      ]
     },
     {
       "id": "dq3.friend.116",
       "name": "Mendy · Cureslime",
       "place": "Cloudsgate Citadel · SE fountain",
-      "from": []
+      "from": [
+        "dq3.route.friends.116"
+      ]
     },
     {
       "id": "dq3.friend.117",
       "name": "Frantico · Franticore",
       "place": "Citadel Tower · 4F",
-      "from": []
+      "from": [
+        "dq3.route.friends.117"
+      ]
     },
     {
       "id": "dq3.friend.118",
       "name": "Goobert · Slime",
       "place": "Temple of Trials · South",
-      "from": []
+      "from": [
+        "dq3.route.friends.118"
+      ]
     },
     {
       "id": "dq3.friend.119",
       "name": "Barry Moss · Baramonster",
       "place": "Temple of Trials · NW portal dungeon",
-      "from": []
+      "from": [
+        "dq3.route.friends.119"
+      ]
     },
     {
       "id": "dq3.friend.120",
       "name": "Goldie · Great Keeper",
       "place": "Temple of Trials · NE trial, NW corner",
-      "from": []
+      "from": [
+        "dq3.route.friends.120"
+      ]
     },
     {
       "id": "dq3.friend.121",
       "name": "Xenwrong · Xenlon",
       "place": "Temple of Trials · Final path",
-      "from": []
+      "from": [
+        "dq3.route.friends.121"
+      ]
     }
   ]
 }

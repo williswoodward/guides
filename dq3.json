@@ -6657,5 +6657,3430 @@
       "<b>69 medals · 63 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod and Imhopep. The cemetery recruit is already counted for the mirror tour.",
       "Next · Ra’s Mirror · Disguised monsters"
     ]
+  },
+  {
+    "slug": "mirror-tour",
+    "title": "Ra’s Mirror · Disguised monsters",
+    "chapter": "Ra’s Mirror & the Yellow Orb",
+    "lines": [
+      "#Night visits",
+      "Zoom to Persistence, Reeve and Pirates’ Den in order. Use the Night Light outside each town if needed. Talk to each target with Ra’s Mirror in the bag.",
+      {
+        "id": "dq3.route.friends.63",
+        "text": "Recruit · <b>Balam · Minidemon</b> · Persistence · East horse · Night · Ra’s Mirror",
+        "time": "night"
+      },
+      {
+        "id": "dq3.route.friends.64",
+        "text": "Recruit · <b>Chortley · Bag O' Laughs</b> · Reeve · Boy by horse · Night · Ra’s Mirror",
+        "time": "night"
+      },
+      {
+        "id": "dq3.route.friends.72",
+        "text": "Recruit · <b>Genghis · Lump Shaman</b> · Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
+        "time": "night"
+      },
+      "!Imhopep was on the Boss Troll page. If you missed him, visit the NW corner of Manoza cemetery at night.",
+      "#Towers and towns",
+      "Zoom to Norvik, then work south from Aliahan through the early dungeons.",
+      {
+        "id": "dq3.route.friends.65",
+        "text": "Recruit · <b>Blasty · Rockbomb</b> · Norvik · Man west of inn · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.route.friends.66",
+        "text": "Recruit · <b>Hagatha · Crone Ranger</b> · Dreamer’s Tower · Near inn · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.route.friends.67",
+        "text": "Recruit · <b>Maggie · Prestidigitator</b> · Path of Promise · Man by pits · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.route.friends.68",
+        "text": "Recruit · <b>Shellvey · Imp</b> · Pyramid · 3F NW girl · Ra’s Mirror"
+      },
+      "#Sea detours",
+      "Sail west from Romaria to the island. Zoom to Teleportal Shrine for the last pair.",
+      {
+        "id": "dq3.route.friends.69",
+        "text": "Recruit · <b>Merida · Mermaniac</b> · ★ Romaria west · Island woman · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.route.friends.70",
+        "text": "Recruit · <b>Silly · Silhouette</b> · Teleportal Shrine · Priest · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.route.friends.71",
+        "text": "Recruit · <b>Damon · Imp</b> · ★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror"
+      },
+      "!Before trading the Mod Rod, visit Faerie Village west of Norvik. Transform into a form the shopkeeper accepts. Stock up on Elfin Elixirs if affordable. You can win a replacement rod at the arena later.",
+      "#Departure audit",
+      "<b>69 medals · 73 recruits · 101 bestiary entries</b> if fully cleared.",
+      "Next · Merchantburg · Yellow Orb"
+    ]
+  },
+  {
+    "slug": "yellow-orb",
+    "title": "Merchantburg · Yellow Orb",
+    "chapter": "Ra’s Mirror & the Yellow Orb",
+    "lines": [
+      "#Cabaret stage",
+      "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the inn expansion page for earlier loot.",
+      {
+        "id": "dq3.yellow-orb.1",
+        "text": "SE cabaret · Drawers left of the stage · Rabbit Ears"
+      },
+      {
+        "id": "dq3.yellow-orb.2",
+        "text": "Garter"
+      },
+      "!Refuse the 50,000 G charge on the way out.",
+      {
+        "id": "dq3.yellow-orb.3",
+        "text": "NW mansion · Open both chests · Hen’s Tooth"
+      },
+      {
+        "id": "dq3.yellow-orb.4",
+        "text": "Primm’s Primer"
+      },
+      {
+        "id": "dq3.yellow-orb.5",
+        "text": "Talk to your Merchant"
+      },
+      "#Uprising",
+      "Leave town, use the Night Light and re-enter.",
+      {
+        "id": "dq3.yellow-orb.6",
+        "text": "SW corner · Listen to the three townspeople"
+      },
+      "Rest overnight. Zoom away and back. If the Merchant is still in office, visit the mansion again and repeat the night visit.",
+      {
+        "id": "dq3.yellow-orb.7",
+        "text": "SW jail · Speak to the Merchant"
+      },
+      {
+        "id": "dq3.yellow-orb.8",
+        "text": "NW mansion · Search behind the chair for the <b>Yellow Orb</b>"
+      },
+      "#Departure audit",
+      "<b>69 medals · 73 recruits · 101 bestiary entries</b> if fully cleared.",
+      "Next · Ghost Ship · Upper deck"
+    ]
+  },
+  {
+    "slug": "ghost-deck",
+    "title": "Ghost Ship · Upper deck",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#Grimland to Romaria",
+      {
+        "id": "dq3.ghost-deck.1",
+        "text": "Grimland · NE house · Trade the Mod Rod for the Boatman’s Bone"
+      },
+      "Zoom to Romaria. Use the Night Light and sail SE into the inland sea. Use the bone aboard your ship for a bearing. Sail into the Ghost Ship.",
+      "#North to south",
+      {
+        "id": "dq3.route.friends.74",
+        "text": "Recruit · <b>Tenda · Squidzilla</b> · Night · Ghost Ship · North",
+        "time": "night"
+      },
+      {
+        "id": "dq3.ghost-deck.2",
+        "text": "North barrel · Fading Jenny"
+      },
+      {
+        "id": "dq3.ghost-deck.3",
+        "text": "Upper SE pot · Boxer Shorts"
+      },
+      {
+        "id": "dq3.ghost-deck.4",
+        "text": "South exit · Right barrel · Silver Rosary"
+      },
+      "Talk to the Minidemon at the south end and win the fight.",
+      {
+        "id": "dq3.route.bestiary.93",
+        "text": "Bestiary #093 · <b>Minidemon</b>"
+      },
+      "#Departure audit",
+      "<b>69 medals · 74 recruits · 102 bestiary entries</b> if fully cleared.",
+      "Next · Ghost Ship · Hold"
+    ]
+  },
+  {
+    "slug": "ghost-hold",
+    "title": "Ghost Ship · Hold",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#B1",
+      "Descend below deck. Check the NE corner before entering the treasury.",
+      {
+        "id": "dq3.route.friends.75",
+        "text": "Recruit · <b>Grim · Walking Corpse</b> · Ghost Ship · B1 NE"
+      },
+      {
+        "id": "dq3.ghost-hold.1",
+        "text": "North centre · Drawer · Garter"
+      },
+      "#Treasury",
+      {
+        "id": "dq3.ghost-hold.2",
+        "text": "NW chest · Sizable Scissors"
+      },
+      {
+        "id": "dq3.ghost-hold.3",
+        "text": "North chest · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.ghost-hold.4",
+        "text": "NE chest · Cower Ring"
+      },
+      {
+        "id": "dq3.ghost-hold.5",
+        "text": "SE chest · Poison Needle"
+      },
+      {
+        "id": "dq3.ghost-hold.6",
+        "text": "SW chest · Mimic"
+      },
+      {
+        "id": "dq3.ghost-hold.7",
+        "text": "East pot · 3,190 G"
+      },
+      {
+        "id": "dq3.route.medals.70",
+        "text": "<b>Mini Medal #70</b> · Ghost Ship · B1 treasury, north barrel"
+      },
+      {
+        "id": "dq3.ghost-hold.8",
+        "text": "South end of the hold · Examine the glow for the <b>Lovers’ Locket</b>"
+      },
+      "#Departure audit",
+      "<b>70 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
+      "Next · Olivia’s passage & Shrine of Shackles"
+    ]
+  },
+  {
+    "slug": "shackles",
+    "title": "Olivia’s passage & Shrine of Shackles",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#West through the channel",
+      "Zoom to Olivia’s Promontory. Sail west into the current with the locket. Use it if prompted.",
+      {
+        "id": "dq3.shackles.1",
+        "text": "Water west of the shrine island · Iron Helmet ×2, Iron Mask, Raging Bull Helm"
+      },
+      "#River detour",
+      "Follow the river north of the shrine. Collect the four glints and retrace the river to the island.",
+      {
+        "id": "dq3.shackles.2",
+        "text": "First bend · Holy Talisman, Fading Jenny ×2"
+      },
+      {
+        "id": "dq3.shackles.3",
+        "text": "Upstream · Flametang Boomerang"
+      },
+      {
+        "id": "dq3.shackles.4",
+        "text": "Further upstream · Angel's Robe"
+      },
+      {
+        "id": "dq3.shackles.5",
+        "text": "Last glint · Sage’s Elixir ×2, Silver Tiara"
+      },
+      "#Shrine prison",
+      {
+        "id": "dq3.route.medals.71",
+        "text": "<b>Mini Medal #71</b> · Shrine of Shackles · NW pot"
+      },
+      {
+        "id": "dq3.shackles.6",
+        "text": "SW pot · 4 G"
+      },
+      {
+        "id": "dq3.shackles.7",
+        "text": "Speak to the SW spirit"
+      },
+      {
+        "id": "dq3.shackles.8",
+        "text": "SE pot · Weightlifter's Belt"
+      },
+      {
+        "id": "dq3.shackles.9",
+        "text": "Search the SE cell for the <b>Mountaincleaver</b>"
+      },
+      "#Departure audit",
+      "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
+      "Next · Mt. Necrogond · Garboyle"
+    ]
+  },
+  {
+    "slug": "volcano",
+    "title": "Mt. Necrogond · Garboyle",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#Summit",
+      "Zoom to Mt. Necrogond. Equip fire resistance. Climb directly to the crater.",
+      "!Heal before approaching the rim. Use Insulatle against breath, Magic Barrier against spells and keep a healer free each round.",
+      {
+        "id": "dq3.route.bestiary.155",
+        "text": "Bestiary #155 · <b>Garboyle</b>"
+      },
+      {
+        "id": "dq3.volcano.1",
+        "text": "Cast the Mountaincleaver into the crater to open the route south"
+      },
+      "Return to the summit after the eruption.",
+      {
+        "id": "dq3.route.friends.76",
+        "text": "Recruit · <b>Bernie · Magmalice</b> · Mt. Necrogond · Summit after Garboyle"
+      },
+      "#New path south",
+      {
+        "id": "dq3.volcano.2",
+        "text": "South of the volcano · Dazzle-me-not, Seed of Luck, Fading Jenny"
+      },
+      {
+        "id": "dq3.volcano.3",
+        "text": "Poison marsh · Antidotal Herb ×2, Tangleweb, Seed of Life"
+      },
+      {
+        "id": "dq3.route.bestiary.96",
+        "text": "Bestiary #096 · <b>Troll</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.97",
+        "text": "Bestiary #097 · <b>Freezing Fog</b>"
+      },
+      "Restock MP recovery items before entering the Maw.",
+      "#Departure audit",
+      "<b>71 medals · 76 recruits · 105 bestiary entries</b> if fully cleared.",
+      "Next · Maw of the Necrogond · First ascent"
+    ]
+  },
+  {
+    "slug": "maw-halls",
+    "title": "Maw of the Necrogond · First ascent",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#L1",
+      "Clear the branches before climbing. Return to the main junction after each dead end.",
+      {
+        "id": "dq3.maw-halls.1",
+        "text": "NE branch · Full Moon Ring"
+      },
+      {
+        "id": "dq3.maw-halls.2",
+        "text": "Centre branch · Thunderbolt Blade"
+      },
+      {
+        "id": "dq3.maw-halls.3",
+        "text": "NW branch · Sage's Elixir"
+      },
+      {
+        "id": "dq3.maw-halls.4",
+        "text": "West branch · Spiked Armour"
+      },
+      {
+        "id": "dq3.route.bestiary.100",
+        "text": "Bestiary #100 · <b>Silhouette</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.99",
+        "text": "Bestiary #099 · <b>Armful</b>"
+      },
+      "#L2",
+      {
+        "id": "dq3.maw-halls.5",
+        "text": "West pit chamber · South end · Angel Bell"
+      },
+      {
+        "id": "dq3.maw-halls.6",
+        "text": "East chamber · West chest · Mimic"
+      },
+      {
+        "id": "dq3.route.friends.77",
+        "text": "Recruit · <b>Trevor · Troll</b> · Maw of the Necrogond · L2 east room"
+      },
+      {
+        "id": "dq3.route.bestiary.101",
+        "text": "Bestiary #101 · <b>Infanticore</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.98",
+        "text": "Bestiary #098 · <b>Goodybag</b>"
+      },
+      "#L3",
+      {
+        "id": "dq3.maw-halls.7",
+        "text": "North branch · 3,024 G coins"
+      },
+      {
+        "id": "dq3.route.friends.78",
+        "text": "Recruit · <b>Death · Mimic</b> · Maw of the Necrogond · L3 southern dead end"
+      },
+      "Go to the centre dead end and drop into the pit.",
+      "#Departure audit",
+      "<b>71 medals · 78 recruits · 109 bestiary entries</b> if fully cleared.",
+      "Next · Maw of the Necrogond · Pit and rivers"
+    ]
+  },
+  {
+    "slug": "maw-rivers",
+    "title": "Maw of the Necrogond · Pit and rivers",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#L2 · Lower pit room",
+      {
+        "id": "dq3.maw-rivers.1",
+        "text": "NW rock · Assassin's Dagger"
+      },
+      {
+        "id": "dq3.route.medals.72",
+        "text": "<b>Mini Medal #72</b> · Search just SE of the big central rock, west of the eastern boulder"
+      },
+      {
+        "id": "dq3.maw-rivers.2",
+        "text": "South centre · Black Bandana"
+      },
+      {
+        "id": "dq3.maw-rivers.3",
+        "text": "South ladder to L3 · Chest · Mythril Helm"
+      },
+      "#L4 · River maze",
+      "Clear the west bank first. Return to the central river and work east.",
+      {
+        "id": "dq3.maw-rivers.4",
+        "text": "Long SW branch · Magical Robes"
+      },
+      {
+        "id": "dq3.maw-rivers.5",
+        "text": "NW corner · Magic Shield"
+      },
+      {
+        "id": "dq3.maw-rivers.6",
+        "text": "West of middle channel · Magic Water"
+      },
+      {
+        "id": "dq3.maw-rivers.7",
+        "text": "East of middle channel · Mimic"
+      },
+      {
+        "id": "dq3.maw-rivers.8",
+        "text": "NE dead end · Yggdrasil Leaf"
+      },
+      {
+        "id": "dq3.maw-rivers.9",
+        "text": "Easternmost channel · NE island · Thinking Cap"
+      },
+      {
+        "id": "dq3.route.bestiary.95",
+        "text": "Bestiary #095 · <b>Wyrtoise</b>"
+      },
+      "#Departure audit",
+      "<b>72 medals · 78 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Necrogond Shrine · Silver Orb"
+    ]
+  },
+  {
+    "slug": "silver-orb",
+    "title": "Necrogond Shrine · Silver Orb",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#Beyond the Maw",
+      {
+        "id": "dq3.silver-orb.1",
+        "text": "Outside the shrine · Banishing Bell, Dragontail Whip"
+      },
+      "Enter at night for Oozey.",
+      {
+        "id": "dq3.route.friends.79",
+        "text": "Recruit · <b>Oozey · Shell Slime</b> · Necrogond Shrine · NE · Night",
+        "time": "night"
+      },
+      {
+        "id": "dq3.silver-orb.2",
+        "text": "East barrel · Dragon Scale"
+      },
+      {
+        "id": "dq3.silver-orb.3",
+        "text": "Speak to the man for the <b>Silver Orb</b>"
+      },
+      {
+        "id": "dq3.route.medals.73",
+        "text": "<b>Mini Medal #73</b> · Necrogond Shrine · Behind man"
+      },
+      {
+        "id": "dq3.silver-orb.4",
+        "text": "Behind the man · Seed of Life"
+      },
+      {
+        "id": "dq3.silver-orb.5",
+        "text": "Seed of Magic"
+      },
+      "#Shrine of the Everbird",
+      "Zoom to the ice island. Climb the ladder and fill the remaining pedestals.",
+      {
+        "id": "dq3.silver-orb.6",
+        "text": "Confirm all six orbs are placed and awaken Ramia"
+      },
+      "#Departure audit",
+      "<b>73 medals · 79 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Ramia · Western mountains"
+    ]
+  },
+  {
+    "slug": "flight-west",
+    "title": "Ramia · Western mountains",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#Edina to Khoryv",
+      "Fly between the marked regions. Land on open ground and check the clearings on foot.",
+      {
+        "id": "dq3.flight-west.1",
+        "text": "N of Edina · Holy Lance, Sage's Elixir"
+      },
+      {
+        "id": "dq3.flight-west.2",
+        "text": "NE of Skyfell Tower · Antidotal Herb ×3, Moonwort Bulb, Seed of Strength"
+      },
+      {
+        "id": "dq3.flight-west.3",
+        "text": "E of Skyfell Tower · Coagulant, Unsealant, Special Medicine ×3"
+      },
+      {
+        "id": "dq3.flight-west.4",
+        "text": "NW of Portoga · Bronze Knife ×3, 1,560 G, Staff of Resurrection"
+      },
+      {
+        "id": "dq3.route.friends.80",
+        "text": "Recruit · <b>Boris · Boreal Serpent</b> · Snowy peninsula NE of Khoryv"
+      },
+      {
+        "id": "dq3.flight-west.5",
+        "text": "Same clearing · The Eureka Moment"
+      },
+      {
+        "id": "dq3.flight-west.6",
+        "text": "SE of Khoryv · Mountain gap · Antidotal Herb ×3, Moonwort Bulb, Dazzle-me-not"
+      },
+      {
+        "id": "dq3.flight-west.7",
+        "text": "Inside the gap · Words of Wisdom, 254 G"
+      },
+      "#Ibis to Necrogond",
+      {
+        "id": "dq3.flight-west.8",
+        "text": "Plateau E of Ibis · Seed of Luck ×2, Yggdrasil Leaf"
+      },
+      "Use the Night Light before entering the plateau clearing.",
+      {
+        "id": "dq3.route.friends.81",
+        "text": "Recruit · <b>Famine · Mimic</b> · Night · ★ Ibis east · Everbird",
+        "time": "night"
+      },
+      {
+        "id": "dq3.flight-west.9",
+        "text": "Plateau clearing · Seed of Luck"
+      },
+      {
+        "id": "dq3.flight-west.10",
+        "text": "5,000 G"
+      },
+      {
+        "id": "dq3.flight-west.11",
+        "text": "NW of Theddon · Moonwort Bulb, Medicinal Herb ×2, Seed of Strength"
+      },
+      {
+        "id": "dq3.flight-west.12",
+        "text": "SE of Theddon · 465 G, 845 G, Magical Robes"
+      },
+      {
+        "id": "dq3.flight-west.13",
+        "text": "SE of the Maw · Moonwort Bulb ×2, Seed of Stamina, Medicinal Herb ×2"
+      },
+      {
+        "id": "dq3.flight-west.14",
+        "text": "Nearby clearing · Stealth Suit, Thief's Turban"
+      },
+      "#Departure audit",
+      "<b>73 medals · 81 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Ramia · Eastern peaks and ice islands"
+    ]
+  },
+  {
+    "slug": "flight-east",
+    "title": "Ramia · Eastern peaks and ice islands",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#Baharata and Alltrades",
+      {
+        "id": "dq3.flight-east.1",
+        "text": "NW of Wayfarer’s Shrine · Moonwort Bulb ×3, Seed of Agility ×2"
+      },
+      {
+        "id": "dq3.flight-east.2",
+        "text": "SW of Baharata · Angel Bell ×2, Musk ×3"
+      },
+      {
+        "id": "dq3.flight-east.3",
+        "text": "NW of Baharata · Moonwort Bulb ×2, Antidotal Herb ×2, Seed of Stamina"
+      },
+      {
+        "id": "dq3.flight-east.4",
+        "text": "NW clearing · Leather Hat, Boxer Shorts, 347 G, Seed of Wisdom"
+      },
+      {
+        "id": "dq3.flight-east.5",
+        "text": "NE of central boulder · Thinking Cap"
+      },
+      {
+        "id": "dq3.flight-east.6",
+        "text": "E of Alltrades · Mountain gap · Seed of Strength, The Champion's Code"
+      },
+      {
+        "id": "dq3.flight-east.7",
+        "text": "Clearing E of Tower of Transcendence · 5,200 G, Staff of Resurrection, Elfin Elixir"
+      },
+      {
+        "id": "dq3.flight-east.8",
+        "text": "N of Mur · Antidotal Herb ×2, Seed of Life"
+      },
+      "#South polar flight",
+      {
+        "id": "dq3.flight-east.9",
+        "text": "W of Everbird shrine · Fading Jenny ×2, Seed of Wisdom"
+      },
+      {
+        "id": "dq3.flight-east.10",
+        "text": "E of Everbird shrine · Seed of Defence, Seed of Luck"
+      },
+      {
+        "id": "dq3.flight-east.11",
+        "text": "SW of Lanson · Antidotal Herb, Seed of Defence ×2"
+      },
+      "Land on the west plateau of Aliahan island.",
+      {
+        "id": "dq3.route.friends.82",
+        "text": "Recruit · <b>Beaker · Elysium Bird</b> · ★ Aliahan island west · Everbird"
+      },
+      {
+        "id": "dq3.flight-east.12",
+        "text": "Beaker’s clearing · Elevating Shoes"
+      },
+      {
+        "id": "dq3.route.medals.74",
+        "text": "<b>Mini Medal #74</b> · Aliahan west · Everbird secret spot, south of east boulder"
+      },
+      "#Departure audit",
+      "<b>74 medals · 82 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Ramia · Manoza to Grimland"
+    ]
+  },
+  {
+    "slug": "flight-manoza",
+    "title": "Ramia · Manoza to Grimland",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#Manoza circuit",
+      {
+        "id": "dq3.flight-manoza.1",
+        "text": "SE of Manoza · Full Plate Armour, Steel Broadsword, 2,214 G"
+      },
+      {
+        "id": "dq3.flight-manoza.2",
+        "text": "NW mountain gap · Fading Jenny, Medicinal Herb, Duplic Hat"
+      },
+      {
+        "id": "dq3.flight-manoza.3",
+        "text": "West clearing · Fading Jenny"
+      },
+      {
+        "id": "dq3.route.medals.75",
+        "text": "<b>Mini Medal #75</b> · Search below the eastern rock, beside the SE boulder"
+      },
+      {
+        "id": "dq3.flight-manoza.4",
+        "text": "NE desert beach across the ridge · Aerofoil Earrings, Seed of Agility"
+      },
+      {
+        "id": "dq3.flight-manoza.5",
+        "text": "E of Manoza Cave · Strong Medicine ×3, Seed of Stamina, Seed of Defence"
+      },
+      "#Northern flight",
+      "Land in the clearing north of Persistence.",
+      {
+        "id": "dq3.route.friends.83",
+        "text": "Recruit · <b>Galahad · Restless Armour</b> · ★ Persistence north · Everbird"
+      },
+      {
+        "id": "dq3.flight-manoza.6",
+        "text": "Same clearing · 4,423 G"
+      },
+      {
+        "id": "dq3.route.medals.76",
+        "text": "<b>Mini Medal #76</b> · Search beside the tree SE of the bag"
+      },
+      {
+        "id": "dq3.flight-manoza.7",
+        "text": "NW of Fifer’s Spire · Hill SW of lake · Seed of Stamina, Antidotal Herb ×2, Seed of Strength"
+      },
+      {
+        "id": "dq3.flight-manoza.8",
+        "text": "E of Grimland · Fur Hood, Leather Kilt, 600 G"
+      },
+      {
+        "id": "dq3.flight-manoza.9",
+        "text": "East clearing · Search NE edge of the SW rock · Blizzard Blade"
+      },
+      {
+        "id": "dq3.flight-manoza.10",
+        "text": "Mesa SW of Asham · Dieamend, 2 Seeds of Strength, 300 G"
+      },
+      "#Departure audit",
+      "<b>76 medals · 83 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Merchantburg · Final visit"
+    ]
+  },
+  {
+    "slug": "merchant-final",
+    "title": "Merchantburg · Final visit",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#After the uprising",
+      "Visit the NW house. Find your Merchant at Patty’s Place in Aliahan after the farewell.",
+      {
+        "id": "dq3.merchant-final.1",
+        "text": "Confirm the Merchant has returned to Patty’s roster"
+      },
+      {
+        "id": "dq3.merchant-final.2",
+        "text": "Inn · East room drawer · 853 G"
+      },
+      {
+        "id": "dq3.merchant-final.3",
+        "text": "SW building · Upstairs drawer · Gold Chain"
+      },
+      {
+        "id": "dq3.merchant-final.4",
+        "text": "SE building · Drawer · Dummy"
+      },
+      "Use the Night Light outside, then approach the fountain with Ra’s Mirror.",
+      {
+        "id": "dq3.route.friends.84",
+        "text": "Recruit · <b>Jules · Goodybag</b> · Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
+        "time": "night"
+      },
+      "!Save four Epic Aprons for the postgame. The town shop sells them.",
+      "#Departure audit",
+      "<b>76 medals · 84 recruits · 110 bestiary entries</b> if fully cleared.",
+      "Next · Dragon Queen’s mountain ring"
+    ]
+  },
+  {
+    "slug": "ring-mountains",
+    "title": "Dragon Queen’s mountain ring",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#Outside the clouds",
+      "Fly to the ring of peaks on the NW continent. Start SW and follow the west slope north. Leave the castle until after Baramos.",
+      {
+        "id": "dq3.ring-mountains.1",
+        "text": "SW coast · Medicinal Herb, Seed of Wisdom, Seed of Magic"
+      },
+      {
+        "id": "dq3.ring-mountains.2",
+        "text": "SW plateau · Special Medicine, Seed of Defence"
+      },
+      {
+        "id": "dq3.ring-mountains.3",
+        "text": "SW mountain rim · Strong Medicine, Special Medicine"
+      },
+      {
+        "id": "dq3.ring-mountains.4",
+        "text": "West clearing · Elfin Elixir, 3 G, Yggdrasil Leaf"
+      },
+      {
+        "id": "dq3.ring-mountains.5",
+        "text": "NW corner · Spirit Bracer, Dieamend"
+      },
+      {
+        "id": "dq3.ring-mountains.6",
+        "text": "NE snowfield · 132 G, 468 G, Cloak of Evasion"
+      },
+      {
+        "id": "dq3.route.bestiary.75",
+        "text": "Bestiary #075 · <b>Heavy Hood</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.76",
+        "text": "Bestiary #076 · <b>Rockbomb</b>"
+      },
+      "#Departure audit",
+      "<b>76 medals · 84 recruits · 112 bestiary entries</b> if fully cleared.",
+      "Next · Great Forest · Dwarf shrine"
+    ]
+  },
+  {
+    "slug": "great-forest",
+    "title": "Great Forest · Dwarf shrine",
+    "chapter": "Everbird world tour",
+    "lines": [
+      "#North edge",
+      "Fly east to the forest south of the Shrine of the Dwarf. Land on the NW mesa by day.",
+      {
+        "id": "dq3.great-forest.1",
+        "text": "NW mesa · Wayfarer's Clothes, Chimaera Wing ×2, Magic Water ×2"
+      },
+      {
+        "id": "dq3.great-forest.2",
+        "text": "NW woods · Abracadabracus, Epic Apron"
+      },
+      {
+        "id": "dq3.great-forest.3",
+        "text": "North woods · Moonwort Bulb, Medicinal Herb, Seed of Defence"
+      },
+      "Enter the boulder clearing just east of the north edge with Ra’s Mirror.",
+      {
+        "id": "dq3.route.friends.85",
+        "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · ★ Forest continent · Northern clearing · Everbird · Ra’s Mirror",
+        "time": "day"
+      },
+      {
+        "id": "dq3.great-forest.4",
+        "text": "North clearing · Seed of Defence"
+      },
+      {
+        "id": "dq3.great-forest.5",
+        "text": "8,088 G"
+      },
+      {
+        "id": "dq3.great-forest.6",
+        "text": "NE woods · Iron Armour, Iron Shield, Dieamend"
+      },
+      {
+        "id": "dq3.great-forest.7",
+        "text": "East woods · Unsealant ×3, Special Medicine"
+      },
+      "#Centre and south",
+      {
+        "id": "dq3.great-forest.8",
+        "text": "Centre · Search the tree inside four rocks for a Yggdrasil Leaf"
+      },
+      {
+        "id": "dq3.great-forest.9",
+        "text": "SE woods · Moonwort Bulb ×2, Seed of Wisdom, Strong Medicine"
+      },
+      {
+        "id": "dq3.great-forest.10",
+        "text": "Second SE sparkle · Seed of Stamina, Seed of Luck ×2"
+      },
+      {
+        "id": "dq3.great-forest.11",
+        "text": "SE peninsula · Medicinal Herb ×3, Dazzle-me-not ×2"
+      },
+      {
+        "id": "dq3.great-forest.12",
+        "text": "South edge just east of centre · Antidotal Herb ×3, Seed of Life ×2"
+      },
+      {
+        "id": "dq3.great-forest.13",
+        "text": "SW mesa · Full Moon Ring, Dragon Scale, Ruby Wristband"
+      },
+      {
+        "id": "dq3.great-forest.14",
+        "text": "SW tree surrounded by rocks · Aerofoil Earrings"
+      },
+      {
+        "id": "dq3.great-forest.15",
+        "text": "Tempest Shield"
+      },
+      {
+        "id": "dq3.route.medals.77",
+        "text": "<b>Mini Medal #77</b> · Search NE of the SE rock"
+      },
+      "#Departure audit",
+      "<b>77 medals · 85 recruits · 112 bestiary entries</b> if fully cleared.",
+      "Next · Baramos’s Lair · Jail and east tower"
+    ]
+  },
+  {
+    "slug": "baramos-east",
+    "title": "Baramos’s Lair · Jail and east tower",
+    "chapter": "Baramos & the descent",
+    "lines": [
+      "#Outer grounds · Night",
+      "Fly NW from Necrogond Shrine. Land outside and use the Night Light. Take the east exit from the grounds into B1.",
+      {
+        "id": "dq3.route.medals.78",
+        "text": "<b>Mini Medal #78</b> · NE cell · Search NW of the bed"
+      },
+      "Leave through the other door. Climb the stairs on the Entrance map.",
+      {
+        "id": "dq3.baramos-east.1",
+        "text": "NW corner · Prayer Ring"
+      },
+      "Return outdoors. Follow the water to the far NE dead end.",
+      {
+        "id": "dq3.route.friends.86",
+        "text": "Recruit · <b>Armstrong · Armful</b> · Night · NE waterfront · Bring a Monster Wrangler",
+        "time": "night"
+      },
+      {
+        "id": "dq3.baramos-east.2",
+        "text": "Search by the NE rocks · Flowing Dress"
+      },
+      "#East Tower",
+      "Climb the eastern entrance to the roof. Cross to the next stairs and descend into Central Tower.",
+      {
+        "id": "dq3.baramos-east.3",
+        "text": "Centre chest · Mimic"
+      },
+      {
+        "id": "dq3.route.bestiary.103",
+        "text": "Bestiary #103 · <b>Living Statue</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.102",
+        "text": "Bestiary #102 · <b>Leger-de-man</b>"
+      },
+      "#Departure audit",
+      "<b>78 medals · 86 recruits · 114 bestiary entries</b> if fully cleared.",
+      "Next · Baramos’s Lair · Throne room"
+    ]
+  },
+  {
+    "slug": "baramos-throne",
+    "title": "Baramos’s Lair · Throne room",
+    "chapter": "Baramos & the descent",
+    "lines": [
+      "#Waterfall detour",
+      "Use Safe Passage across the damage tiles. Take Central Tower’s SE exit and follow the roof east. Descend to South-East Tower.",
+      {
+        "id": "dq3.baramos-throne.1",
+        "text": "Behind the waterfall · Hapless Helm (cursed)"
+      },
+      {
+        "id": "dq3.baramos-throne.2",
+        "text": "Sage’s Elixir"
+      },
+      {
+        "id": "dq3.baramos-throne.3",
+        "text": "Headsman’s Axe"
+      },
+      "#B1 passage",
+      "Return to Central Tower. Take the SW exit.",
+      {
+        "id": "dq3.baramos-throne.4",
+        "text": "B1 chest · Mimic"
+      },
+      {
+        "id": "dq3.baramos-throne.5",
+        "text": "Go south into Central Tower · Dragon Mail"
+      },
+      "Backtrack to B1. Go east and climb. Cross the roof to the other half of South-East Tower.",
+      {
+        "id": "dq3.baramos-throne.6",
+        "text": "NE corner · Zombiesbane"
+      },
+      "Follow the corridor to the throne.",
+      {
+        "id": "dq3.route.medals.79",
+        "text": "<b>Mini Medal #79</b> · Baramos’s Lair · Throne skeleton"
+      },
+      "#Baramos",
+      "Go outside and follow the path east. Use the exit portal to rest if needed before the fight.",
+      "!Keep Insulatle up. Try Snooze to buy time, then concentrate damage to overcome regeneration. Reapply protection after a dispel.",
+      {
+        "id": "dq3.route.bestiary.156",
+        "text": "Bestiary #156 · <b>Baramos</b>"
+      },
+      "#Departure audit",
+      "<b>79 medals · 86 recruits · 115 bestiary entries</b> if fully cleared.",
+      "Next · Dragon Queen · Sphere of Light"
+    ]
+  },
+  {
+    "slug": "dragon-queen",
+    "title": "Dragon Queen · Sphere of Light",
+    "chapter": "Baramos & the descent",
+    "lines": [
+      "#Aliahan and Portoga",
+      {
+        "id": "dq3.dragon-queen.1",
+        "text": "Report to the king, speak to your mother and go downstairs"
+      },
+      {
+        "id": "dq3.dragon-queen.2",
+        "text": "Portoga · Speak to the couple on the SE pier for Siren’s Sword"
+      },
+      "#Castle in the mountain ring",
+      "Fly inside the cleared ring. Start by day on the east side of the entrance.",
+      {
+        "id": "dq3.route.friends.88",
+        "text": "Recruit · <b>Spellie · Prestidigitator</b> · Castle of the Dragon Queen · East · Day",
+        "time": "day"
+      },
+      {
+        "id": "dq3.dragon-queen.3",
+        "text": "Speak to the Dragon Queen for the <b>Sphere of Light</b>"
+      },
+      {
+        "id": "dq3.dragon-queen.4",
+        "text": "NE pillar · Care Ring"
+      },
+      {
+        "id": "dq3.route.medals.80",
+        "text": "<b>Mini Medal #80</b> · Castle of the Dragon Queen · Rear central stained glass"
+      },
+      "Return at dusk after resting at an inn. Leave the castle and use the Night Light for the last visit.",
+      {
+        "id": "dq3.route.friends.89",
+        "text": "Recruit · <b>Meddie · Cureslime</b> · Castle of the Dragon Queen · West · Dusk",
+        "time": "dusk"
+      },
+      {
+        "id": "dq3.route.friends.87",
+        "text": "Recruit · <b>Bobo · Ursa Major</b> · Castle of the Dragon Queen · West · Night",
+        "time": "night"
+      },
+      "#Pit of Giaga",
+      "Fly east of Baramos’s Lair. Enter the pit and follow the scene.",
+      {
+        "id": "dq3.dragon-queen.5",
+        "text": "Reach West Tantegel Harbour in Alefgard"
+      },
+      "#Departure audit",
+      "<b>80 medals · 89 recruits · 115 bestiary entries</b> if fully cleared.",
+      "Next · West Tantegel Harbour"
+    ]
+  },
+  {
+    "slug": "west-harbour",
+    "title": "West Tantegel Harbour",
+    "chapter": "Alefgard · Tantegel",
+    "lines": [
+      "#House to pier",
+      {
+        "id": "dq3.west-harbour.1",
+        "text": "Indoor drawer · Chain Mail"
+      },
+      {
+        "id": "dq3.west-harbour.2",
+        "text": "West lawn · Brown grass · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.route.medals.81",
+        "text": "<b>Mini Medal #81</b> · West Tantegel Harbor · North pier end"
+      },
+      "#NW forest",
+      "Walk west through the trees, then turn north across the bridge.",
+      {
+        "id": "dq3.west-harbour.3",
+        "text": "Woods far west of port · Tangleweb, Seed of Agility, Seed of Stamina"
+      },
+      {
+        "id": "dq3.west-harbour.4",
+        "text": "North end of bridge · Seed of Magic, Dazzle-me-not ×2"
+      },
+      {
+        "id": "dq3.west-harbour.5",
+        "text": "West forest · Strong Medicine ×2, Moonwort Bulb, Seed of Wisdom ×2"
+      },
+      {
+        "id": "dq3.west-harbour.6",
+        "text": "West slope of NW mountain · Steel Broadsword, Dragon Scale, Strong Medicine ×2"
+      },
+      "Enter the clearing at the north edge of the forest.",
+      {
+        "id": "dq3.west-harbour.7",
+        "text": "Forest clearing · Wizard’s Robe"
+      },
+      {
+        "id": "dq3.route.medals.82",
+        "text": "<b>Mini Medal #82</b> · Tantegel NW · Forest secret spot, central tree"
+      },
+      "#Field encounters",
+      "Leave a Muddy Hand alive to call a Stone Guardian. Another chance comes in Zoma’s Citadel.",
+      {
+        "id": "dq3.route.bestiary.107",
+        "text": "Bestiary #107 · <b>She-Slime</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.109",
+        "text": "Bestiary #109 · <b>Ghoul</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.108",
+        "text": "Bestiary #108 · <b>Muddy Hand</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.123",
+        "text": "Bestiary #123 · <b>Stone Guardian</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.106",
+        "text": "Bestiary #106 · <b>Infernal Serpent</b>"
+      },
+      "#Departure audit",
+      "<b>82 medals · 89 recruits · 120 bestiary entries</b> if fully cleared.",
+      "Next · Galen’s House & northern desert"
+    ]
+  },
+  {
+    "slug": "galen",
+    "title": "Galen’s House & northern desert",
+    "chapter": "Alefgard · Tantegel",
+    "lines": [
+      "#NW tip",
+      "Enter Galen’s House at the far NW point. Check the west lawn first.",
+      {
+        "id": "dq3.route.friends.91",
+        "text": "Recruit · <b>Spiner · Shell Slime</b> · Galen’s House · West lawn"
+      },
+      {
+        "id": "dq3.galen.1",
+        "text": "West barrel · Divine Dagger"
+      },
+      {
+        "id": "dq3.galen.2",
+        "text": "East pot · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.galen.3",
+        "text": "Indoor drawer · Doh-hican"
+      },
+      {
+        "id": "dq3.route.medals.83",
+        "text": "<b>Mini Medal #83</b> · Galen’s House · Drawer"
+      },
+      {
+        "id": "dq3.galen.4",
+        "text": "Basement · West side · Pick up Lyre of Ire"
+      },
+      {
+        "id": "dq3.galen.5",
+        "text": "Basement chest · Spiked Steel Whip"
+      },
+      "#Talontear shortcut for later",
+      "Walk east to the desert. Register the tunnel entrance, then step back out.",
+      {
+        "id": "dq3.galen.6",
+        "text": "NE woods just before desert · Cloak of Evasion, Feather Cap, Staff of Antimagic"
+      },
+      {
+        "id": "dq3.galen.7",
+        "text": "NE of tunnel at sand edge · Medicinal Herb ×2, Seed of Luck ×2"
+      },
+      {
+        "id": "dq3.galen.8",
+        "text": "SE of tunnel · Seed of Strength, Dieamend"
+      },
+      {
+        "id": "dq3.galen.9",
+        "text": "Central forest SE of tunnel · Chimaera Wing ×2, Holy Water ×2, Angel Bell"
+      },
+      {
+        "id": "dq3.galen.10",
+        "text": "South bank of small northern lake · Coagulant ×2, Magic Water ×3"
+      },
+      "Follow the road SE toward Tantegel.",
+      {
+        "id": "dq3.galen.11",
+        "text": "Outer NW road · Moonwort Bulb ×2, Antidotal Herb, Seed of Luck"
+      },
+      {
+        "id": "dq3.galen.12",
+        "text": "Inner NW road · Dazzle-me-not, Special Medicine"
+      },
+      {
+        "id": "dq3.galen.13",
+        "text": "North of town · Iron Lance, Iron Shield"
+      },
+      "#Departure audit",
+      "<b>83 medals · 90 recruits · 120 bestiary entries</b> if fully cleared.",
+      "Next · Tantegel · Eastern foothills"
+    ]
+  },
+  {
+    "slug": "tantegel-east",
+    "title": "Tantegel · Eastern foothills",
+    "chapter": "Alefgard · Tantegel",
+    "lines": [
+      "#From town to the NE point",
+      "Enter Tantegel to register Zoom. Leave town and follow the gap NE between the mountains.",
+      {
+        "id": "dq3.tantegel-east.1",
+        "text": "Mountain pass · Antidotal Herb ×3, Medicinal Herb, Seed of Defence"
+      },
+      {
+        "id": "dq3.route.friends.90",
+        "text": "Recruit · <b>Gootrude · Slime</b> · ★ Tantegel NE · Boulder"
+      },
+      {
+        "id": "dq3.tantegel-east.2",
+        "text": "Same boulder clearing · 2,211 G"
+      },
+      {
+        "id": "dq3.tantegel-east.3",
+        "text": "Poison marsh · Necklace of Immunity, Bronze Shield"
+      },
+      {
+        "id": "dq3.tantegel-east.4",
+        "text": "East slope · Seed of Agility, Seed of Strength"
+      },
+      {
+        "id": "dq3.tantegel-east.5",
+        "text": "Eastern forest · Hermes’ Hat, Swallowtail, Special Medicine ×2"
+      },
+      {
+        "id": "dq3.tantegel-east.6",
+        "text": "Far NE dead end · Seed of Stamina, Unsealant ×3"
+      },
+      "Zoom back to Tantegel.",
+      "#Departure audit",
+      "<b>83 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
+      "Next · Tantegel · Town"
+    ]
+  },
+  {
+    "slug": "tantegel",
+    "title": "Tantegel · Town",
+    "chapter": "Alefgard · Tantegel",
+    "lines": [
+      "#Shop and church",
+      {
+        "id": "dq3.tantegel.1",
+        "text": "Equipment shop · West chest · Slime Earrings"
+      },
+      {
+        "id": "dq3.tantegel.2",
+        "text": "Shop · East plant · Seed of Magic"
+      },
+      {
+        "id": "dq3.tantegel.3",
+        "text": "Church · Downstairs pot · Holy Water"
+      },
+      {
+        "id": "dq3.tantegel.4",
+        "text": "Upstairs pot · Boxer Shorts"
+      },
+      {
+        "id": "dq3.tantegel.5",
+        "text": "Speak to Robbin ’Ood upstairs"
+      },
+      {
+        "id": "dq3.tantegel.6",
+        "text": "NE house · Outside east pot · Magic Water"
+      },
+      {
+        "id": "dq3.tantegel.7",
+        "text": "Upstairs shelves · Loving Living: A Grinner’s Guide"
+      },
+      {
+        "id": "dq3.tantegel.8",
+        "text": "Second bookshelf · Tears before Bedtime"
+      },
+      "#Inn and SE house",
+      {
+        "id": "dq3.tantegel.9",
+        "text": "South barrel outside inn · 38 G"
+      },
+      {
+        "id": "dq3.tantegel.10",
+        "text": "Inn · Left barrel · Antidotal Herb"
+      },
+      {
+        "id": "dq3.tantegel.11",
+        "text": "Left room pot · Strong Medicine"
+      },
+      {
+        "id": "dq3.tantegel.12",
+        "text": "Right room bag · Seed of Luck"
+      },
+      {
+        "id": "dq3.tantegel.13",
+        "text": "SE building · Barrel · Iron Lance"
+      },
+      {
+        "id": "dq3.tantegel.14",
+        "text": "South wall bag · 1,223 G"
+      },
+      {
+        "id": "dq3.tantegel.15",
+        "text": "Upstairs cabinet · Seed of Life"
+      },
+      "#Castle gate",
+      {
+        "id": "dq3.route.medals.84",
+        "text": "<b>Mini Medal #84</b> · Tantegel · Left of castle arch"
+      },
+      {
+        "id": "dq3.tantegel.16",
+        "text": "Right of castle door · Grass meets stone · Ring of Clarity"
+      },
+      "#Departure audit",
+      "<b>84 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
+      "Next · Tantegel Castle · Sunstone"
+    ]
+  },
+  {
+    "slug": "tantegel-castle",
+    "title": "Tantegel Castle · Sunstone",
+    "chapter": "Alefgard · Tantegel",
+    "lines": [
+      "#1F",
+      {
+        "id": "dq3.tantegel-castle.1",
+        "text": "Speak to the king"
+      },
+      {
+        "id": "dq3.tantegel-castle.2",
+        "text": "SE pot · Dieamend"
+      },
+      {
+        "id": "dq3.route.medals.85",
+        "text": "<b>Mini Medal #85</b> · Tantegel Castle · NE dining room barrel"
+      },
+      "Use Safe Passage for the SE treasure room.",
+      {
+        "id": "dq3.tantegel-castle.3",
+        "text": "First chest · Elfin Elixir"
+      },
+      {
+        "id": "dq3.tantegel-castle.4",
+        "text": "Second chest · Yggdrasil Leaf"
+      },
+      "#2F · Separate staircases",
+      "Take the west stairs. Return to 1F after the two rooms.",
+      {
+        "id": "dq3.tantegel-castle.5",
+        "text": "NW cabinet · Silk Robe"
+      },
+      {
+        "id": "dq3.tantegel-castle.6",
+        "text": "SE pot · Special Medicine"
+      },
+      "Take the east stairs for the Sunstone.",
+      {
+        "id": "dq3.tantegel-castle.7",
+        "text": "NE barrel · Coagulant"
+      },
+      {
+        "id": "dq3.tantegel-castle.8",
+        "text": "Second NE barrel · Seed of Agility"
+      },
+      {
+        "id": "dq3.tantegel-castle.9",
+        "text": "NW chest · Sunstone"
+      },
+      "#Rear garden",
+      {
+        "id": "dq3.route.friends.92",
+        "text": "Recruit · <b>Shiela · She-Slime</b> · Tantegel · Castle gardens behind palace"
+      },
+      {
+        "id": "dq3.tantegel-castle.10",
+        "text": "East side by cat · Cat Suit"
+      },
+      {
+        "id": "dq3.tantegel-castle.11",
+        "text": "East basement pot · Full Moon Ring"
+      },
+      "Zoom to Galen’s House to start the sea circuit.",
+      "#Departure audit",
+      "<b>85 medals · 92 recruits · 120 bestiary entries</b> if fully cleared.",
+      "Next · Alefgard · Northern islands"
+    ]
+  },
+  {
+    "slug": "sea-north",
+    "title": "Alefgard · Northern islands",
+    "chapter": "Alefgard · Sea circuit",
+    "lines": [
+      "#Galen’s coast",
+      "Board near Galen’s House. Sail clockwise. Beach pickups require landing.",
+      {
+        "id": "dq3.sea-north.1",
+        "text": "NW beach beside Galen’s House · Gold Chain, Golden Tiara, 3,370 G"
+      },
+      {
+        "id": "dq3.sea-north.2",
+        "text": "Water below the two NW islets · Would I Lie to You?, Loving Living: A Grinner’s Guide, Scholar’s Specs"
+      },
+      {
+        "id": "dq3.sea-north.3",
+        "text": "Western islet · Antidotal Herb ×2, Seed of Life"
+      },
+      {
+        "id": "dq3.route.friends.93",
+        "text": "Recruit · <b>Torgon · Wyrtoise</b> · Eastern islet · Secret spot"
+      },
+      {
+        "id": "dq3.sea-north.4",
+        "text": "Eastern clearing · Seed of Defence"
+      },
+      {
+        "id": "dq3.sea-north.5",
+        "text": "Open water toward the northern chain · 1,260 G, Leather Cape, 961 G"
+      },
+      "#Inlet to the tower",
+      {
+        "id": "dq3.sea-north.6",
+        "text": "NW of island chain · Magic Water ×2, Prayer Ring"
+      },
+      {
+        "id": "dq3.sea-north.7",
+        "text": "Inlet below chain · Fizzle-retardant Suit, Sage’s Staff"
+      },
+      {
+        "id": "dq3.sea-north.8",
+        "text": "Inlet beach · Secret spot · Angel’s Robe, 53 G, Seed of Luck, Goddess Ring"
+      },
+      {
+        "id": "dq3.sea-north.9",
+        "text": "Westernmost island · Moonwort Bulb ×2, Dazzle-me-not"
+      },
+      {
+        "id": "dq3.sea-north.10",
+        "text": "NW island · Chimaera Wing, Musk ×2, Magic Water ×2"
+      },
+      {
+        "id": "dq3.sea-north.11",
+        "text": "NW island clearing · Lightning Staff"
+      },
+      {
+        "id": "dq3.sea-north.12",
+        "text": "Tough Guy Tattoo"
+      },
+      {
+        "id": "dq3.route.medals.86",
+        "text": "<b>Mini Medal #86</b> · Alefgard north · NW island secret spot, NW rocks"
+      },
+      {
+        "id": "dq3.sea-north.13",
+        "text": "Northern island · Medicinal Herb ×3, Special Medicine, Dieamend"
+      },
+      {
+        "id": "dq3.sea-north.14",
+        "text": "Enter Tower of Rubiss to register Zoom"
+      },
+      "#Island encounters",
+      {
+        "id": "dq3.route.bestiary.118",
+        "text": "Bestiary #118 · <b>Skelegon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.111",
+        "text": "Bestiary #111 · <b>Flying Flayer</b>"
+      },
+      "#At sea",
+      {
+        "id": "dq3.route.bestiary.105",
+        "text": "Bestiary #105 · <b>Tentacular</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.104",
+        "text": "Bestiary #104 · <b>Merking</b>"
+      },
+      "#Departure audit",
+      "<b>86 medals · 93 recruits · 124 bestiary entries</b> if fully cleared.",
+      "Next · Alefgard · Eastern strait and inner sea"
+    ]
+  },
+  {
+    "slug": "sea-inner",
+    "title": "Alefgard · Eastern strait and inner sea",
+    "chapter": "Alefgard · Sea circuit",
+    "lines": [
+      "#Down the island chain",
+      {
+        "id": "dq3.sea-inner.1",
+        "text": "SE of northern island · Holy Water ×3, Holy Lance, Silk Robe"
+      },
+      {
+        "id": "dq3.sea-inner.2",
+        "text": "Second island from south · Zombiesbane, Magic Armour, Antidotal Herb, Medicinal Herb ×3, Tangleweb"
+      },
+      {
+        "id": "dq3.sea-inner.3",
+        "text": "Southernmost island · Seed of Luck, Seed of Wisdom"
+      },
+      {
+        "id": "dq3.sea-inner.4",
+        "text": "North of Kol’s continent · Abracadabracus, 1,812 G, 3,319 G"
+      },
+      {
+        "id": "dq3.sea-inner.5",
+        "text": "SE of Kol’s continent · Leather Dress, Feathered Cap, Recovery Ring"
+      },
+      {
+        "id": "dq3.sea-inner.6",
+        "text": "Land on its south tip · Antidotal Herb ×3, Chimaera Wing, 233 G"
+      },
+      {
+        "id": "dq3.sea-inner.7",
+        "text": "Register Quagmire Cave"
+      },
+      {
+        "id": "dq3.sea-inner.8",
+        "text": "Island between the eastern continents · Dazzle-me-not ×2, Seed of Magic"
+      },
+      {
+        "id": "dq3.route.friends.94",
+        "text": "Recruit · <b>Cronus · Elysium Bird</b> · Alefgard · Island between eastern continents"
+      },
+      {
+        "id": "dq3.sea-inner.9",
+        "text": "Island clearing · Asbestos Earrings"
+      },
+      {
+        "id": "dq3.sea-inner.10",
+        "text": "Flowing Dress"
+      },
+      "#Central island",
+      "Sail west through the strait. Circle the central island from its west side toward the south.",
+      {
+        "id": "dq3.sea-inner.11",
+        "text": "West of central mountains · 2,774 G, 5,831 G, Corsair’s Coat"
+      },
+      {
+        "id": "dq3.sea-inner.12",
+        "text": "SW beach · Spiked Armour, Skull Ring, Sword of Ruin (cursed), Mighty Armlet, Tempest Shield"
+      },
+      "!Keep the cursed Sword of Ruin unequipped.",
+      {
+        "id": "dq3.sea-inner.13",
+        "text": "SW inner sea · Narrow inlet · Beastly Bullwhip, Magic Bikini"
+      },
+      {
+        "id": "dq3.sea-inner.14",
+        "text": "Land on the middle of the three prongs · Seed of Life, Seed of Magic, Seed of Luck"
+      },
+      {
+        "id": "dq3.sea-inner.15",
+        "text": "SE of central island · Iron Claws, Dragon Dojo Duds"
+      },
+      {
+        "id": "dq3.sea-inner.16",
+        "text": "East beach · Medicinal Herb ×2, Seed of Luck ×2"
+      },
+      {
+        "id": "dq3.sea-inner.17",
+        "text": "East beach clearing · Bastard Sword, Sage’s Elixir, Seed of Magic"
+      },
+      "#SE inlet",
+      {
+        "id": "dq3.sea-inner.18",
+        "text": "End of SE channel · Holy Talisman, Bastard Sword"
+      },
+      {
+        "id": "dq3.route.friends.95",
+        "text": "Recruit · <b>Inky · Squidzilla</b> · ★ Alefgard · Inner sea SE rock"
+      },
+      {
+        "id": "dq3.route.medals.87",
+        "text": "<b>Mini Medal #87</b> · Alefgard inner sea · SE dead-end secret spot"
+      },
+      "#Departure audit",
+      "<b>87 medals · 95 recruits · 124 bestiary entries</b> if fully cleared.",
+      "Next · Alefgard · Sanctum and south coast"
+    ]
+  },
+  {
+    "slug": "sea-south",
+    "title": "Alefgard · Sanctum and south coast",
+    "chapter": "Alefgard · Sea circuit",
+    "lines": [
+      "#Outer coast",
+      "Retrace the eastern strait and turn south along the outside coast.",
+      {
+        "id": "dq3.sea-south.1",
+        "text": "East beach of SE continent · Flame Shield, Ruby Wristband"
+      },
+      {
+        "id": "dq3.sea-south.2",
+        "text": "Water NE of Sanctum island · Leather Armour ×2, Copper Sword ×2, Rousing Ring"
+      },
+      {
+        "id": "dq3.sea-south.3",
+        "text": "Tiny SE islet · Seed of Wisdom, Seed of Defence"
+      },
+      {
+        "id": "dq3.sea-south.4",
+        "text": "Register Sanctum on the larger island"
+      },
+      {
+        "id": "dq3.sea-south.5",
+        "text": "SW shore of Sanctum island · Strong Medicine ×2"
+      },
+      {
+        "id": "dq3.sea-south.6",
+        "text": "Beach west of Sanctum · 1,757 G, Rune Staff, 782 G"
+      },
+      "#Offshore clearing",
+      "Sail SW of Sanctum to the secret spot.",
+      {
+        "id": "dq3.route.medals.88",
+        "text": "<b>Mini Medal #88</b> · Sanctum island SW · Sea secret spot"
+      },
+      {
+        "id": "dq3.sea-south.7",
+        "text": "Blessed Bikini"
+      },
+      {
+        "id": "dq3.sea-south.8",
+        "text": "Garter"
+      },
+      {
+        "id": "dq3.sea-south.9",
+        "text": "Leather Cape"
+      },
+      {
+        "id": "dq3.sea-south.10",
+        "text": "Dieamend"
+      },
+      {
+        "id": "dq3.sea-south.11",
+        "text": "Silver Tiara"
+      },
+      {
+        "id": "dq3.sea-south.12",
+        "text": "Banishing Bell"
+      },
+      {
+        "id": "dq3.sea-south.13",
+        "text": "Sail south from the clearing · Strength Ring, Power Shield"
+      },
+      "#Southern gulf",
+      {
+        "id": "dq3.sea-south.14",
+        "text": "Land at the southern tip of the mainland and register Shrine of the Spirit"
+      },
+      {
+        "id": "dq3.sea-south.15",
+        "text": "NE of shrine · Dazzle-me-not ×2, Moonwort Bulb ×2, Seed of Life"
+      },
+      {
+        "id": "dq3.sea-south.16",
+        "text": "Southern gulf · Tangleweb ×3, Unsealant ×3, Sage’s Elixir"
+      },
+      {
+        "id": "dq3.sea-south.17",
+        "text": "SW mainland beach · Steel Broadsword, Magic Shield, Banishing Bell"
+      },
+      {
+        "id": "dq3.sea-south.18",
+        "text": "Due south of SW mainland · Staff of Strife, Flowing Dress"
+      },
+      {
+        "id": "dq3.sea-south.19",
+        "text": "Off the SW corner · 655 G, Tangleweb ×3, Oomph Powder ×2"
+      },
+      {
+        "id": "dq3.sea-south.20",
+        "text": "Far west at sea · Plain Clothes ×3, Bronze Knife ×2, Prayer Ring"
+      },
+      {
+        "id": "dq3.sea-south.21",
+        "text": "West of the inlet halfway up the west coast · Iron Shield, Steel Broadsword, Spirit Bracer"
+      },
+      {
+        "id": "dq3.route.friends.96",
+        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, western inlet"
+      },
+      {
+        "id": "dq3.sea-south.22",
+        "text": "Inlet clearing · Musk, 2,654 G, Seed of Strength"
+      },
+      "Sail north to the harbour or Zoom to Tantegel.",
+      "#Departure audit",
+      "<b>88 medals · 96 recruits · 124 bestiary entries</b> if fully cleared.",
+      "Next · Craggy Cave"
+    ]
+  },
+  {
+    "slug": "craggy",
+    "title": "Craggy Cave",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#B1",
+      "Walk SW from Tantegel to the cave. Save the NE staircase for last.",
+      {
+        "id": "dq3.craggy.1",
+        "text": "Pot NW of centre · Magic Water"
+      },
+      {
+        "id": "dq3.craggy.2",
+        "text": "SW branch · Banishing Bell"
+      },
+      {
+        "id": "dq3.craggy.3",
+        "text": "SE room · Prayer Ring"
+      },
+      "#B2 · SE staircase",
+      {
+        "id": "dq3.craggy.4",
+        "text": "First barrel · Cower Ring"
+      },
+      {
+        "id": "dq3.craggy.5",
+        "text": "Second barrel · Ten Ton Toupee"
+      },
+      {
+        "id": "dq3.craggy.6",
+        "text": "Search right of stairs · Goddess Ring"
+      },
+      "Return to B1 and go NE.",
+      {
+        "id": "dq3.craggy.7",
+        "text": "NE room · Spirit Bracer"
+      },
+      "#B2 · NE staircase",
+      {
+        "id": "dq3.route.medals.89",
+        "text": "<b>Mini Medal #89</b> · Craggy Cave · B2 SE chest"
+      },
+      {
+        "id": "dq3.route.friends.97",
+        "text": "Recruit · <b>Armadeus · Armful</b> · Craggy Cave · B2 NW room"
+      },
+      {
+        "id": "dq3.craggy.8",
+        "text": "NW room · Demon Spear"
+      },
+      {
+        "id": "dq3.craggy.9",
+        "text": "West room · First chest · Sword of Ruin (cursed)"
+      },
+      {
+        "id": "dq3.craggy.10",
+        "text": "Second chest · Hate Mail (cursed)"
+      },
+      "!Both west-room items are cursed.",
+      {
+        "id": "dq3.route.bestiary.114",
+        "text": "Bestiary #114 · <b>Ursa Mega</b>"
+      },
+      "#Departure audit",
+      "<b>89 medals · 97 recruits · 125 bestiary entries</b> if fully cleared.",
+      "Next · Damdara · Desert circuit"
+    ]
+  },
+  {
+    "slug": "damdara-fields",
+    "title": "Damdara · Desert circuit",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#From Craggy Cave",
+      {
+        "id": "dq3.damdara-fields.1",
+        "text": "West of cave · 617 G, Assassin’s Dagger, Fur Vest"
+      },
+      {
+        "id": "dq3.damdara-fields.2",
+        "text": "West clearing · Dragon Scale, Dragon Robe"
+      },
+      {
+        "id": "dq3.damdara-fields.3",
+        "text": "West marsh · Seed of Magic, Seed of Stamina ×2"
+      },
+      "Turn south around the ridge, then east onto the peninsula.",
+      {
+        "id": "dq3.damdara-fields.4",
+        "text": "NE foot of mountains south of cave · Angel Bell ×2, Silver Rosary, Full Plate Armour"
+      },
+      {
+        "id": "dq3.route.friends.98",
+        "text": "Recruit · <b>Green Giant · Green Dragon</b> · ★ Craggy Cave SE · Peninsula"
+      },
+      {
+        "id": "dq3.damdara-fields.5",
+        "text": "Peninsula tree · Spirit Bracer"
+      },
+      {
+        "id": "dq3.damdara-fields.6",
+        "text": "NE of southern bridge · Medicinal Herb ×2, Seed of Defence"
+      },
+      "#Western desert",
+      {
+        "id": "dq3.damdara-fields.7",
+        "text": "NW forest · 487 G, Weightlifter’s Belt, Thorn Whip"
+      },
+      {
+        "id": "dq3.damdara-fields.8",
+        "text": "NW desert edge · Leather Hat, Leather Armour, Magic Water"
+      },
+      {
+        "id": "dq3.damdara-fields.9",
+        "text": "Register Damdara, then leave town"
+      },
+      {
+        "id": "dq3.damdara-fields.10",
+        "text": "West woods · Strong Medicine ×2, Antidotal Herb ×3, Seed of Strength ×2"
+      },
+      {
+        "id": "dq3.damdara-fields.11",
+        "text": "SW of mountains · Unsealant, Chimaera Wing ×2, Mercury’s Bandana"
+      },
+      {
+        "id": "dq3.damdara-fields.12",
+        "text": "Southern tip · Moonwort Bulb ×2, Seed of Agility"
+      },
+      {
+        "id": "dq3.damdara-fields.13",
+        "text": "South woods · Seed of Luck, Seed of Defence"
+      },
+      {
+        "id": "dq3.damdara-fields.14",
+        "text": "South-central sand · Holy Water ×2, Dazzle-me-not ×2, Leather Kilt"
+      },
+      {
+        "id": "dq3.route.friends.99",
+        "text": "Recruit · <b>Polly · Chimaera</b> · Oasis SW of Damdara"
+      },
+      {
+        "id": "dq3.damdara-fields.15",
+        "text": "Oasis · Rabbit Ears"
+      },
+      {
+        "id": "dq3.damdara-fields.16",
+        "text": "Scourge Whip"
+      },
+      {
+        "id": "dq3.damdara-fields.17",
+        "text": "SE woods · Special Medicine ×3, Magic Water ×2"
+      },
+      {
+        "id": "dq3.route.bestiary.115",
+        "text": "Bestiary #115 · <b>Umbra</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.116",
+        "text": "Bestiary #116 · <b>Chimaera</b>"
+      },
+      "#Departure audit",
+      "<b>89 medals · 99 recruits · 127 bestiary entries</b> if fully cleared.",
+      "Next · Damdara · Orichalcum"
+    ]
+  },
+  {
+    "slug": "damdara",
+    "title": "Damdara · Orichalcum",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#Inn and shops",
+      "Zoom to Damdara. Go upstairs at the inn.",
+      {
+        "id": "dq3.damdara.1",
+        "text": "Talk to Lena before leaving"
+      },
+      {
+        "id": "dq3.damdara.2",
+        "text": "Left wall bag · Seed of Magic"
+      },
+      {
+        "id": "dq3.damdara.3",
+        "text": "Right wall bag · Strong Medicine"
+      },
+      {
+        "id": "dq3.damdara.4",
+        "text": "Cabinet · Rabbit Ears"
+      },
+      {
+        "id": "dq3.damdara.5",
+        "text": "Barrel by item shop · Chimaera Wing"
+      },
+      {
+        "id": "dq3.damdara.6",
+        "text": "Central house · Upstairs bag · 1,620 G"
+      },
+      {
+        "id": "dq3.damdara.7",
+        "text": "Upstairs cabinet · Dummy"
+      },
+      "#Stables and southern houses",
+      {
+        "id": "dq3.damdara.8",
+        "text": "SE stable · Search the ground · Orichalcum"
+      },
+      {
+        "id": "dq3.route.medals.90",
+        "text": "<b>Mini Medal #90</b> · Damdara · East stable"
+      },
+      {
+        "id": "dq3.damdara.9",
+        "text": "South-central cabinet · Magical Robes"
+      },
+      {
+        "id": "dq3.damdara.10",
+        "text": "SW house · North door barrel · 254 G"
+      },
+      {
+        "id": "dq3.damdara.11",
+        "text": "South door pot · Seed of Wisdom"
+      },
+      {
+        "id": "dq3.damdara.12",
+        "text": "South door shelf · Look, No Pants!"
+      },
+      {
+        "id": "dq3.route.friends.100",
+        "text": "Recruit · <b>Mike · Hocus-Poker</b> · Damdara · SW woman · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.damdara.13",
+        "text": "Inside well · SW corner · Seed of Luck"
+      },
+      "#Asham detour",
+      {
+        "id": "dq3.damdara.14",
+        "text": "Zoom to Asham at night · SW building, back room · Talk to the man for a Magic Bikini"
+      },
+      "Return to Damdara.",
+      "#Departure audit",
+      "<b>90 medals · 100 recruits · 127 bestiary entries</b> if fully cleared.",
+      "Next · Road to Cantlin"
+    ]
+  },
+  {
+    "slug": "cantlin-fields",
+    "title": "Road to Cantlin",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#East from Damdara",
+      "Follow the southern side of the mountains toward Cantlin.",
+      {
+        "id": "dq3.cantlin-fields.1",
+        "text": "Below the SE ridge · Musk ×2, Iron Mask, Sledgehammer"
+      },
+      {
+        "id": "dq3.cantlin-fields.2",
+        "text": "Secret spot · Forest south of the lake between peaks · Fading Jenny, Iron Claws, Black Bandana"
+      },
+      {
+        "id": "dq3.cantlin-fields.3",
+        "text": "Across the water NW of Cantlin · Dazzle-me-not, Seed of Stamina, Special Medicine"
+      },
+      {
+        "id": "dq3.cantlin-fields.4",
+        "text": "East of town · Antidotal Herb, Seed of Strength"
+      },
+      {
+        "id": "dq3.route.bestiary.117",
+        "text": "Bestiary #117 · <b>Troobloovoodoo</b>"
+      },
+      "#Departure audit",
+      "<b>90 medals · 100 recruits · 128 bestiary entries</b> if fully cleared.",
+      "Next · Cantlin · Broken Blade"
+    ]
+  },
+  {
+    "slug": "cantlin",
+    "title": "Cantlin · Broken Blade",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#NW corner to west house",
+      {
+        "id": "dq3.cantlin.1",
+        "text": "NW pot · 67 G"
+      },
+      {
+        "id": "dq3.route.medals.91",
+        "text": "<b>Mini Medal #91</b> · Cantlin · NW corner"
+      },
+      {
+        "id": "dq3.route.friends.101",
+        "text": "Recruit · <b>Lilith · Minidemon</b> · Cantlin · Behind sign south of west building"
+      },
+      "Go upstairs in the western building.",
+      {
+        "id": "dq3.cantlin.2",
+        "text": "Glint on the floor · Broken Blade"
+      },
+      {
+        "id": "dq3.cantlin.3",
+        "text": "Cabinet · Party Dress"
+      },
+      {
+        "id": "dq3.cantlin.4",
+        "text": "Drawer · Training Tog"
+      },
+      {
+        "id": "dq3.cantlin.5",
+        "text": "Shelves · 1 · Being a Better Person"
+      },
+      {
+        "id": "dq3.cantlin.6",
+        "text": "Shelves · 2 · Primm’s Primer"
+      },
+      {
+        "id": "dq3.cantlin.7",
+        "text": "Shelves · 3 · The Eureka Moment"
+      },
+      {
+        "id": "dq3.cantlin.8",
+        "text": "Shelves · 4 · The Champion’s Code"
+      },
+      {
+        "id": "dq3.cantlin.9",
+        "text": "Shelves · 5 · Fail Is a Four-Letter Word"
+      },
+      "#South circuit",
+      {
+        "id": "dq3.cantlin.10",
+        "text": "SW barrel · Unsealant"
+      },
+      {
+        "id": "dq3.cantlin.11",
+        "text": "Unfinished building · Column pile · Prayer Ring"
+      },
+      {
+        "id": "dq3.cantlin.12",
+        "text": "SE pot · Seed of Defence"
+      },
+      {
+        "id": "dq3.cantlin.13",
+        "text": "Behind the large indoor torch · Oomph Powder"
+      },
+      {
+        "id": "dq3.cantlin.14",
+        "text": "House by church · Wall bag · 214 G"
+      },
+      {
+        "id": "dq3.cantlin.15",
+        "text": "Inn cabinet · Leather Kilt"
+      },
+      "#Arena",
+      {
+        "id": "dq3.cantlin.16",
+        "text": "West barrel · Musk"
+      },
+      {
+        "id": "dq3.cantlin.17",
+        "text": "NW seats · Pot · 384 G"
+      },
+      {
+        "id": "dq3.cantlin.18",
+        "text": "Second pot · Seed of Stamina"
+      },
+      {
+        "id": "dq3.cantlin.19",
+        "text": "Win Rank 9 here for a replacement Mod Rod"
+      },
+      "!Keep this rod for Faerie Village and the east trial. You can return with a stronger arena team.",
+      "#Departure audit",
+      "<b>91 medals · 101 recruits · 128 bestiary entries</b> if fully cleared.",
+      "Next · Shrine of the Spirit · Staff of Rain"
+    ]
+  },
+  {
+    "slug": "rain-staff",
+    "title": "Shrine of the Spirit · Staff of Rain",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#Southern shore",
+      "Zoom to the shrine on the southern shore.",
+      {
+        "id": "dq3.route.medals.92",
+        "text": "<b>Mini Medal #92</b> · Shrine of the Spirit · Carpet centre"
+      },
+      {
+        "id": "dq3.rain-staff.1",
+        "text": "Climb to 2F and receive the Staff of Rain"
+      },
+      {
+        "id": "dq3.rain-staff.2",
+        "text": "NE corner of 2F · Silver Rosary"
+      },
+      {
+        "id": "dq3.rain-staff.3",
+        "text": "Return to the fairy downstairs"
+      },
+      "Zoom to Cantlin.",
+      "#Departure audit",
+      "<b>92 medals · 101 recruits · 128 bestiary entries</b> if fully cleared.",
+      "Next · Cantlin to Rimuldar"
+    ]
+  },
+  {
+    "slug": "rimuldar-fields",
+    "title": "Cantlin to Rimuldar",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#North of Cantlin",
+      "Walk north toward the desert and explore its western side first.",
+      {
+        "id": "dq3.rimuldar-fields.1",
+        "text": "Clearing across the water east of Damdara · Garter, 168 G"
+      },
+      {
+        "id": "dq3.rimuldar-fields.2",
+        "text": "Small central tree among rocks · Scandalous Swimsuit"
+      },
+      {
+        "id": "dq3.rimuldar-fields.3",
+        "text": "NE of three coastal prongs · dieamend, Antidotal Herb ×4"
+      },
+      {
+        "id": "dq3.rimuldar-fields.4",
+        "text": "Northern desert dead end · Mirror Shield"
+      },
+      {
+        "id": "dq3.rimuldar-fields.5",
+        "text": "SE desert clearing by the mountains · Great Helm"
+      },
+      {
+        "id": "dq3.route.medals.93",
+        "text": "<b>Mini Medal #93</b> · Search NE of the central boulder, just left of the two NE rocks"
+      },
+      "#East through the forest",
+      {
+        "id": "dq3.rimuldar-fields.6",
+        "text": "Across the ridge NE of Cantlin · Holy Water ×2, Coagulant, Magic Water ×2"
+      },
+      {
+        "id": "dq3.rimuldar-fields.7",
+        "text": "Further east in the forest · Unsealant ×2, Antidotal Herb, Seed of Agility"
+      },
+      "Watch for a rare Gold Golem while travelling. The friendly recruit is separate.",
+      {
+        "id": "dq3.route.bestiary.121",
+        "text": "Bestiary #121 · <b>Gold Golem</b>"
+      },
+      {
+        "id": "dq3.route.friends.102",
+        "text": "Recruit · <b>Goldirox · Gold Golem</b> · ★ Alefgard · Eastern continent, south plain"
+      },
+      {
+        "id": "dq3.rimuldar-fields.8",
+        "text": "Forest west of Rimuldar · Seed of Stamina, Antidotal Herb ×3, Seed of Agility"
+      },
+      {
+        "id": "dq3.rimuldar-fields.9",
+        "text": "Far NW desert · Angel Bell, Magic Water ×2, Chimaera Wing"
+      },
+      {
+        "id": "dq3.rimuldar-fields.10",
+        "text": "Far NW coastal forest · Special Medicine, Seed of Strength"
+      },
+      {
+        "id": "dq3.rimuldar-fields.11",
+        "text": "Tree NW of Rimuldar · Copper Sword, Leather Shield, Thinking Cap"
+      },
+      {
+        "id": "dq3.route.medals.94",
+        "text": "<b>Mini Medal #94</b> · West path · Small trees NW of the barrels"
+      },
+      {
+        "id": "dq3.rimuldar-fields.12",
+        "text": "NE corner of Rimuldar’s continent · Ring of Clarity, Aerofoil Earrings, Steel Broadsword"
+      },
+      {
+        "id": "dq3.rimuldar-fields.13",
+        "text": "Far side of eastern mountains · Seed of Luck, Medicinal Herb ×2, Dieamend"
+      },
+      "#Departure audit",
+      "<b>94 medals · 102 recruits · 129 bestiary entries</b> if fully cleared.",
+      "Next · Rimuldar · Outer bridges"
+    ]
+  },
+  {
+    "slug": "rimuldar",
+    "title": "Rimuldar · Outer bridges",
+    "chapter": "Alefgard · Southern towns",
+    "lines": [
+      "#Outer ring",
+      "Follow the outside edge before taking the bridges into town.",
+      {
+        "id": "dq3.rimuldar.1",
+        "text": "SE pot · 311 G"
+      },
+      {
+        "id": "dq3.rimuldar.2",
+        "text": "SW pot · Seed of Luck"
+      },
+      {
+        "id": "dq3.rimuldar.3",
+        "text": "West islet · Behind the old man · Scholar’s Cap"
+      },
+      {
+        "id": "dq3.route.friends.103",
+        "text": "Recruit · <b>Buddy · Chimaera</b> · Rimuldar · NW"
+      },
+      {
+        "id": "dq3.rimuldar.4",
+        "text": "NW house · First drawer · Magic Shield"
+      },
+      {
+        "id": "dq3.rimuldar.5",
+        "text": "Second drawer · Silver Rosary"
+      },
+      {
+        "id": "dq3.rimuldar.6",
+        "text": "Pot · Sage’s Elixir"
+      },
+      "#North building and church",
+      {
+        "id": "dq3.rimuldar.7",
+        "text": "NE drawer · Words of Wisdom"
+      },
+      {
+        "id": "dq3.rimuldar.8",
+        "text": "West pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.rimuldar.9",
+        "text": "Second west pot · Unsealant"
+      },
+      {
+        "id": "dq3.rimuldar.10",
+        "text": "West drawer · Hen’s Tooth"
+      },
+      {
+        "id": "dq3.route.medals.95",
+        "text": "<b>Mini Medal #95</b> · Church · Use the rear entrance and search the NW corner of the upstairs cell"
+      },
+      "#Weapon shop to inn",
+      {
+        "id": "dq3.rimuldar.11",
+        "text": "North barrel · Iron Axe"
+      },
+      {
+        "id": "dq3.rimuldar.12",
+        "text": "Front barrel · Oaken Club"
+      },
+      {
+        "id": "dq3.rimuldar.13",
+        "text": "East pot · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.rimuldar.14",
+        "text": "Inn cabinet · Restless Heart"
+      },
+      {
+        "id": "dq3.rimuldar.15",
+        "text": "Inn rear entrance · Chest and scene · Recovery Ring"
+      },
+      "!Keep four suits of Flame Armour for the later west trial. You can buy them here.",
+      "#Departure audit",
+      "<b>95 medals · 103 recruits · 129 bestiary entries</b> if fully cleared.",
+      "Next · Kol · Northern continent"
+    ]
+  },
+  {
+    "slug": "kol-fields",
+    "title": "Kol · Northern continent",
+    "chapter": "Kol & the legendary equipment",
+    "lines": [
+      "#North coast",
+      "Zoom to Quagmire Cave and board the ship. Land at the NW edge of the NE continent.",
+      {
+        "id": "dq3.kol-fields.1",
+        "text": "NW corner · Silver Rosary, Sage’s Elixir"
+      },
+      {
+        "id": "dq3.kol-fields.2",
+        "text": "NE corner · Seed of Strength, Medicinal Herb ×2"
+      },
+      {
+        "id": "dq3.kol-fields.3",
+        "text": "NE clearing · Training Togs, Thorn Whip, Leather Shield, Dragon Claws"
+      },
+      {
+        "id": "dq3.kol-fields.4",
+        "text": "Register Kol before heading south"
+      },
+      "#Desert sweep",
+      {
+        "id": "dq3.kol-fields.5",
+        "text": "SW of Kol · Iron Axe, Leather Kilt"
+      },
+      {
+        "id": "dq3.kol-fields.6",
+        "text": "North desert clearing · Doh-hican, 3,677 G"
+      },
+      {
+        "id": "dq3.kol-fields.7",
+        "text": "South face of NE rock · Headsman’s Axe"
+      },
+      {
+        "id": "dq3.kol-fields.8",
+        "text": "Isolated forest in NE desert · Strong Medicine ×2, Seed of Life, Seed of Agility"
+      },
+      {
+        "id": "dq3.kol-fields.9",
+        "text": "South of sand, east of peaks · Seed of Defence, Seed of Luck"
+      },
+      {
+        "id": "dq3.kol-fields.10",
+        "text": "West of southern peaks · Boxer Shorts, Hardwood Headwear, Oomph Powder ×2"
+      },
+      "Zoom back to Kol.",
+      "#Departure audit",
+      "<b>95 medals · 103 recruits · 129 bestiary entries</b> if fully cleared.",
+      "Next · Kol · Faerie Flute"
+    ]
+  },
+  {
+    "slug": "kol",
+    "title": "Kol · Faerie Flute",
+    "chapter": "Kol & the legendary equipment",
+    "lines": [
+      "#Hot springs",
+      {
+        "id": "dq3.kol.1",
+        "text": "Northern tree · Seed of Magic"
+      },
+      {
+        "id": "dq3.route.medals.96",
+        "text": "<b>Mini Medal #96</b> · Kol · Hot spring water entrance"
+      },
+      {
+        "id": "dq3.kol.2",
+        "text": "Glint south of baths · Faerie Flute"
+      },
+      "#West building and well",
+      {
+        "id": "dq3.kol.3",
+        "text": "Locked building · Cabinet · Plain Clothes"
+      },
+      {
+        "id": "dq3.kol.4",
+        "text": "Drawer · Fading Jenny"
+      },
+      {
+        "id": "dq3.route.friends.104",
+        "text": "Recruit · <b>Casper · Silhouette</b> · Inside the well"
+      },
+      {
+        "id": "dq3.kol.5",
+        "text": "South wall of well just west of centre · Spirit Bracer"
+      },
+      "#Item shop",
+      {
+        "id": "dq3.kol.6",
+        "text": "Middle of rug · Care Riviere"
+      },
+      {
+        "id": "dq3.kol.7",
+        "text": "Barrel · 75 G"
+      },
+      {
+        "id": "dq3.kol.8",
+        "text": "Upstairs left bag · Seed of Life"
+      },
+      {
+        "id": "dq3.kol.9",
+        "text": "Upstairs right bag · Seed of Magic"
+      },
+      {
+        "id": "dq3.kol.10",
+        "text": "Speak to the swordsmith upstairs about his missing hammer"
+      },
+      "#Departure audit",
+      "<b>96 medals · 104 recruits · 129 bestiary entries</b> if fully cleared.",
+      "Next · Quagmire Cave & the forge"
+    ]
+  },
+  {
+    "slug": "legendary-gear",
+    "title": "Quagmire Cave & the forge",
+    "chapter": "Kol & the legendary equipment",
+    "lines": [
+      "#Quagmire Cave",
+      "Zoom to the cave. Clear the west and south branches before speaking to the miner.",
+      {
+        "id": "dq3.legendary-gear.1",
+        "text": "NW room · Holy Water"
+      },
+      {
+        "id": "dq3.route.medals.97",
+        "text": "<b>Mini Medal #97</b> · Quagmire Cave · Southern dead end"
+      },
+      {
+        "id": "dq3.legendary-gear.2",
+        "text": "SE dead end · Black Bandana"
+      },
+      {
+        "id": "dq3.route.friends.105",
+        "text": "Recruit · <b>Sabrina · Crone Ranger</b> · Quagmire Cave · Man on east side · Ra’s Mirror"
+      },
+      {
+        "id": "dq3.legendary-gear.3",
+        "text": "Talk to the quest NPC about the blue mineral"
+      },
+      "#Auroral Helm",
+      {
+        "id": "dq3.legendary-gear.4",
+        "text": "Reeve · NE house, 2F · Ask the old man for another Wrecking Ball"
+      },
+      "Return to Lanson with the Hero leading. Accept the solo trial and descend to B3 via the NE stairs on B2.",
+      {
+        "id": "dq3.legendary-gear.5",
+        "text": "Take the south fork skipped on the Blue Orb trip · Use the Wrecking Ball at the blue wall for Zenithium"
+      },
+      {
+        "id": "dq3.legendary-gear.6",
+        "text": "Bring Zenithium and Ortega’s Helm to the Shrine of the Dwarf · Auroral Helm"
+      },
+      "#Sword of Kings",
+      {
+        "id": "dq3.legendary-gear.7",
+        "text": "Jipang · NW house · Collect the Forging Hammer"
+      },
+      {
+        "id": "dq3.legendary-gear.8",
+        "text": "Kol · Item shop 2F · Bring the hammer, Damdara’s Orichalcum and Cantlin’s Broken Blade to the smith for the Sword of Kings"
+      },
+      "#Departure audit",
+      "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared.",
+      "Next · Tower of Rubiss · Front stairs"
+    ]
+  },
+  {
+    "slug": "rubiss-front",
+    "title": "Tower of Rubiss · Front stairs",
+    "chapter": "Rubiss & the Rainbow Drop",
+    "lines": [
+      "#1F",
+      "Bring the Faerie Flute from Kol. Zoom to the tower NW of Kol. Open the SW door with Ra’s Mirror in your bag.",
+      {
+        "id": "dq3.route.friends.106",
+        "text": "Recruit · <b>Triton · Mermaniac</b> · Tower of Rubiss · NPC beyond SW locked door · Ra’s Mirror"
+      },
+      "Return to the entrance and go straight north through the locked door.",
+      {
+        "id": "dq3.rubiss-front.1",
+        "text": "Left chest · Mimic"
+      },
+      {
+        "id": "dq3.rubiss-front.2",
+        "text": "Right chest · Gold"
+      },
+      "#2F · Treasury",
+      "!On arrow tiles, Up moves toward the orange arrow. Down moves away from it. Tap once per tile and recheck the next arrow.",
+      {
+        "id": "dq3.rubiss-front.3",
+        "text": "North row · 1 · Staff of Sentencing"
+      },
+      {
+        "id": "dq3.rubiss-front.4",
+        "text": "North row · 2 · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.rubiss-front.5",
+        "text": "North row · 3 · Mimic"
+      },
+      {
+        "id": "dq3.rubiss-front.6",
+        "text": "North row · 4 · Silver Shield"
+      },
+      {
+        "id": "dq3.rubiss-front.7",
+        "text": "South row · 1 · Full Moon Ring"
+      },
+      {
+        "id": "dq3.rubiss-front.8",
+        "text": "South row · 2 · Care Ring"
+      },
+      {
+        "id": "dq3.rubiss-front.9",
+        "text": "South row · 3 · Stormlord’s Sword"
+      },
+      {
+        "id": "dq3.rubiss-front.10",
+        "text": "South row · 4 · Magic Water"
+      },
+      "#Tower encounters",
+      {
+        "id": "dq3.route.bestiary.120",
+        "text": "Bestiary #120 · <b>Manticore</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.119",
+        "text": "Bestiary #119 · <b>Hocus Chimaera</b>"
+      },
+      "#Departure audit",
+      "<b>97 medals · 106 recruits · 131 bestiary entries</b> if fully cleared.",
+      "Next · Tower of Rubiss · Rear ascent"
+    ]
+  },
+  {
+    "slug": "rubiss-rear",
+    "title": "Tower of Rubiss · Rear ascent",
+    "chapter": "Rubiss & the Rainbow Drop",
+    "lines": [
+      "#Armour detour",
+      "On 3F take the SE stairs first. This route ends on 4F.",
+      {
+        "id": "dq3.rubiss-rear.1",
+        "text": "Cross the arrow tiles to the central chest · Auroral Armour"
+      },
+      {
+        "id": "dq3.route.friends.107",
+        "text": "Recruit · <b>Slinky · Chimaera</b> · Tower of Rubiss · 4F central room, upper route"
+      },
+      {
+        "id": "dq3.rubiss-rear.2",
+        "text": "West room · Angel’s Robe"
+      },
+      "Return to 3F.",
+      {
+        "id": "dq3.route.medals.98",
+        "text": "<b>Mini Medal #98</b> · Search just north of the rubble in the central room"
+      },
+      {
+        "id": "dq3.rubiss-rear.3",
+        "text": "NW room · Holy Talisman"
+      },
+      "#Rear stairs",
+      "Step through the north window on 3F. From the rear landing, take the new stairs up to 5F.",
+      {
+        "id": "dq3.rubiss-rear.4",
+        "text": "East of centre · Elfin Elixir"
+      },
+      "Heal before approaching the statue. Focus on the two Ashdemons before turning to the Soul of Baramos.",
+      {
+        "id": "dq3.route.bestiary.157",
+        "text": "Bestiary #157 · <b>Ashdemon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.159",
+        "text": "Bestiary #159 · <b>Soul of Baramos</b>"
+      },
+      {
+        "id": "dq3.rubiss-rear.5",
+        "text": "Play the Faerie Flute at the statue to free Rubiss and receive the Sacred Amulet"
+      },
+      "#Departure audit",
+      "<b>98 medals · 107 recruits · 133 bestiary entries</b> if fully cleared.",
+      "Next · Sanctum · Rainbow Drop"
+    ]
+  },
+  {
+    "slug": "sanctum",
+    "title": "Sanctum · Rainbow Drop",
+    "chapter": "Rubiss & the Rainbow Drop",
+    "lines": [
+      "#SE island",
+      "Zoom to Sanctum with the Sunstone, Staff of Rain and Sacred Amulet. If one is missing, check Tantegel Castle’s east stairs, Shrine of the Spirit and Tower of Rubiss respectively.",
+      {
+        "id": "dq3.route.friends.108",
+        "text": "Recruit · <b>Abigoo · She-Slime</b> · Sanctum · NW"
+      },
+      {
+        "id": "dq3.route.medals.99",
+        "text": "<b>Mini Medal #99</b> · Sanctum · Left of priest"
+      },
+      {
+        "id": "dq3.sanctum.1",
+        "text": "Speak to the priest for the <b>Rainbow Drop</b>"
+      },
+      "Zoom to Talontear Tunnel NW of Tantegel for the Hero’s Shield.",
+      "#Departure audit",
+      "<b>99 medals · 108 recruits · 133 bestiary entries</b> if fully cleared.",
+      "Next · Talontear Tunnel · Hero’s Shield"
+    ]
+  },
+  {
+    "slug": "talontear",
+    "title": "Talontear Tunnel · Hero’s Shield",
+    "chapter": "Rubiss & the Rainbow Drop",
+    "lines": [
+      "#B1",
+      "!Spells are sealed here, including Evac. Stock healing items and keep enough for the walk back. Use healing abilities where available.",
+      {
+        "id": "dq3.route.friends.109",
+        "text": "Recruit · <b>Pearl · Goodybag</b> · B1 · NE corner"
+      },
+      {
+        "id": "dq3.talontear.1",
+        "text": "Branch just west of centre · Snooze Stick"
+      },
+      {
+        "id": "dq3.talontear.2",
+        "text": "SW corner · Ice Shield"
+      },
+      "#B2",
+      {
+        "id": "dq3.talontear.3",
+        "text": "SW corner · 2,205 G"
+      },
+      {
+        "id": "dq3.talontear.4",
+        "text": "East dead end · Thief’s Turban"
+      },
+      "#B3",
+      {
+        "id": "dq3.talontear.5",
+        "text": "South chest · Recovery Ring"
+      },
+      {
+        "id": "dq3.talontear.6",
+        "text": "West chest · Mimic"
+      },
+      {
+        "id": "dq3.talontear.7",
+        "text": "East chest · Blizzard Blade"
+      },
+      {
+        "id": "dq3.route.medals.100",
+        "text": "<b>Mini Medal #100</b> · Talontear Tunnel · B3 NE chest"
+      },
+      {
+        "id": "dq3.talontear.8",
+        "text": "Far NW chest · Hero’s Shield"
+      },
+      "#Tunnel encounters",
+      {
+        "id": "dq3.route.bestiary.112",
+        "text": "Bestiary #112 · <b>Hydra</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.113",
+        "text": "Bestiary #113 · <b>Great Troll</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.110",
+        "text": "Bestiary #110 · <b>Hocus-Poker</b>"
+      },
+      "Retrace the stairs. Rest outside and claim the 100-medal Goddess Shield in Aliahan.",
+      "#Departure audit",
+      "<b>100 medals · 109 recruits · 136 bestiary entries</b> if fully cleared.",
+      "Next · Rainbow bridge & throne"
+    ]
+  },
+  {
+    "slug": "zoma-gate",
+    "title": "Rainbow bridge & throne",
+    "chapter": "Zoma’s Citadel",
+    "lines": [
+      "#NW of Rimuldar",
+      "!Bring the Sphere of Light from the Dragon Queen. Give it to someone who can act on the first turn.",
+      "Walk NW from Rimuldar to the narrow gap facing the central landmass.",
+      {
+        "id": "dq3.zoma-gate.1",
+        "text": "Use the Rainbow Drop to form the bridge"
+      },
+      "Cross and enter the clearing on the way to the citadel.",
+      {
+        "id": "dq3.route.friends.110",
+        "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Secret spot on the road from the bridge to Zoma’s Citadel"
+      },
+      {
+        "id": "dq3.zoma-gate.2",
+        "text": "Same clearing · Seed of Defence, Seed of Life, Seed of Strength"
+      },
+      "#1F · Side trip first",
+      "Take a staircase down to B1. Avoid the repeating centre stairs.",
+      {
+        "id": "dq3.zoma-gate.3",
+        "text": "North centre · Hapless Helm (cursed)"
+      },
+      "Return to 1F. Use Safe Passage in the SE room.",
+      {
+        "id": "dq3.zoma-gate.4",
+        "text": "SE damage tiles · Seed of Magic"
+      },
+      {
+        "id": "dq3.zoma-gate.5",
+        "text": "North hall · Win three Stone Guardian battles"
+      },
+      {
+        "id": "dq3.route.medals.101",
+        "text": "<b>Mini Medal #101</b> · Zoma’s Citadel · 1F before throne"
+      },
+      {
+        "id": "dq3.zoma-gate.6",
+        "text": "Search behind the throne and take the hidden stairs"
+      },
+      "#Departure audit",
+      "<b>101 medals · 110 recruits · 136 bestiary entries</b> if fully cleared.",
+      "Next · Zoma’s Citadel · Lower floors"
+    ]
+  },
+  {
+    "slug": "zoma-depths",
+    "title": "Zoma’s Citadel · Lower floors",
+    "chapter": "Zoma’s Citadel",
+    "lines": [
+      "#B2 to the separate pit room",
+      {
+        "id": "dq3.zoma-depths.1",
+        "text": "NW room · Scourge Whip"
+      },
+      {
+        "id": "dq3.zoma-depths.2",
+        "text": "NE room · 4,989 G"
+      },
+      "Drop from B2 to the isolated B3 pit room before crossing the arrow tiles.",
+      {
+        "id": "dq3.zoma-depths.3",
+        "text": "West side · Bastard Sword"
+      },
+      {
+        "id": "dq3.route.friends.111",
+        "text": "Recruit · <b>Quicksilver · Liquid Metal Slime</b> · NW corner of the pit room"
+      },
+      "Climb back to B2. Tap Up to follow the orange arrow, Down to reverse it. Cross to the stairs for the main B3 route.",
+      "#B3 · Main passage",
+      {
+        "id": "dq3.zoma-depths.4",
+        "text": "NE room · Partly obscured chest · Dragon Dojo Duds"
+      },
+      {
+        "id": "dq3.route.friends.112",
+        "text": "Recruit · <b>Sky · Soaring Scourger</b> · Zoma’s Citadel · B3 main route, SW dead end"
+      },
+      {
+        "id": "dq3.zoma-depths.5",
+        "text": "SW corner · Double-edged Sword"
+      },
+      "#Citadel encounters",
+      {
+        "id": "dq3.route.bestiary.124",
+        "text": "Bestiary #124 · <b>Soaring Scourger</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.126",
+        "text": "Bestiary #126 · <b>Franticore</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.122",
+        "text": "Bestiary #122 · <b>Green Dragon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.127",
+        "text": "Bestiary #127 · <b>One-Man Army</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.125",
+        "text": "Bestiary #125 · <b>Dragon Zombie</b>"
+      },
+      "#B4",
+      {
+        "id": "dq3.zoma-depths.6",
+        "text": "Follow the passage to the event battle and Ortega’s scene"
+      },
+      "Loot all six chests in the middle room before moving on.",
+      {
+        "id": "dq3.route.medals.102",
+        "text": "<b>Mini Medal #102</b> · Zoma’s Citadel · B4 treasury"
+      },
+      {
+        "id": "dq3.zoma-depths.7",
+        "text": "Treasury · Dieamend"
+      },
+      {
+        "id": "dq3.zoma-depths.8",
+        "text": "Treasury · Yggdrasil Leaf"
+      },
+      {
+        "id": "dq3.zoma-depths.9",
+        "text": "Treasury · Sage’s Stone · Give it to a fast character for reusable party healing"
+      },
+      {
+        "id": "dq3.zoma-depths.10",
+        "text": "Treasury · Prayer Ring"
+      },
+      {
+        "id": "dq3.zoma-depths.11",
+        "text": "Treasury · Shimmering Dress"
+      },
+      "#Departure audit",
+      "<b>102 medals · 112 recruits · 141 bestiary entries</b> if fully cleared.",
+      "Next · Zoma · Final battles"
+    ]
+  },
+  {
+    "slug": "zoma",
+    "title": "Zoma · Final battles",
+    "chapter": "Zoma’s Citadel",
+    "lines": [
+      "#Before the altar",
+      "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories. Save before the boss sequence.",
+      "#Three guardians",
+      "Use breath protection against King Hydra. Keep damage high between heals.",
+      {
+        "id": "dq3.route.bestiary.158",
+        "text": "Bestiary #158 · <b>King Hydra</b>"
+      },
+      "The Soul of Baramos returns. Protect against sudden death. Its Bestiary entry was on the Rubiss page.",
+      {
+        "id": "dq3.zoma.1",
+        "text": "Defeat the Soul of Baramos rematch"
+      },
+      "Use Kabuff and reduce physical damage against the Bones of Baramos.",
+      {
+        "id": "dq3.route.bestiary.160",
+        "text": "Bestiary #160 · <b>Bones of Baramos</b>"
+      },
+      "#Zoma",
+      {
+        "id": "dq3.zoma.2",
+        "text": "Turn one · Use the <b>Sphere of Light</b> on Zoma"
+      },
+      "!Keep a fast healer ready with the Sage’s Stone. Replace Insulatle after a dispel when needed. Use the other turns for sustained damage.",
+      {
+        "id": "dq3.route.bestiary.161",
+        "text": "Bestiary #161 · <b>Zoma</b>"
+      },
+      "#Ending",
+      {
+        "id": "dq3.zoma.3",
+        "text": "Walk out through Talontear Tunnel and report to the king of Tantegel"
+      },
+      {
+        "id": "dq3.zoma.4",
+        "text": "Watch the credits and save the cleared adventure"
+      },
+      "!Keep your pre-battle save in a separate slot. Load the marked clear save for postgame.",
+      "#Departure audit",
+      "<b>102 medals · 112 recruits · 144 bestiary entries</b> if fully cleared.",
+      "Next · Heavens · First three rooms"
+    ]
+  },
+  {
+    "slug": "heavens",
+    "title": "Heavens · First three rooms",
+    "chapter": "Postgame · Heavens",
+    "lines": [
+      "#Dragon Queen’s castle",
+      "Load the cleared adventure. Return to the stained glass at the back of the Dragon Queen’s castle and enter the new light. The new area appears as ???.",
+      {
+        "id": "dq3.heavens.1",
+        "text": "NE of the arrival map · Seed of Luck, Angel Bell"
+      },
+      {
+        "id": "dq3.route.friends.113",
+        "text": "Recruit · <b>Alloy · Metal Slime</b> · NE clearing on the ??? world map"
+      },
+      "#Room 1",
+      {
+        "id": "dq3.heavens.2",
+        "text": "West branch · Mimic"
+      },
+      {
+        "id": "dq3.heavens.3",
+        "text": "Central branch · Seed of Strength"
+      },
+      {
+        "id": "dq3.heavens.4",
+        "text": "NW branch · Staff of Strife"
+      },
+      "#Room 2 · Necrogond",
+      {
+        "id": "dq3.heavens.5",
+        "text": "SE · Blizzard Blade"
+      },
+      {
+        "id": "dq3.heavens.6",
+        "text": "NE · Empress Whip"
+      },
+      {
+        "id": "dq3.heavens.7",
+        "text": "West of centre · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.heavens.8",
+        "text": "SW · 4,530 G"
+      },
+      "#Room 3 · Lava passages",
+      {
+        "id": "dq3.heavens.9",
+        "text": "NW · Anti-Freeze Earrings"
+      },
+      {
+        "id": "dq3.route.friends.114",
+        "text": "Recruit · <b>Scales · Green Dragon</b> · Heavens · Level 3 north-central room"
+      },
+      {
+        "id": "dq3.heavens.10",
+        "text": "Centre · Earthenwear"
+      },
+      {
+        "id": "dq3.heavens.11",
+        "text": "Far SE · Seed of Defence"
+      },
+      {
+        "id": "dq3.heavens.12",
+        "text": "Second SE branch · Mountaincleaver"
+      },
+      "#Departure audit",
+      "<b>102 medals · 114 recruits · 144 bestiary entries</b> if fully cleared.",
+      "Next · Heavens · Pyramid to prison"
+    ]
+  },
+  {
+    "slug": "heavens-jail",
+    "title": "Heavens · Pyramid to prison",
+    "chapter": "Postgame · Heavens",
+    "lines": [
+      "#Room 4 · Pyramid",
+      {
+        "id": "dq3.route.medals.103",
+        "text": "<b>Mini Medal #103</b> · SW dead end · South-facing chest"
+      },
+      "Take the upper-right exit for the church detour.",
+      {
+        "id": "dq3.heavens-jail.1",
+        "text": "Room 5 · Behind the priest · Dieamend"
+      },
+      "Return to the pyramid and take the upper-left exit.",
+      "#Room 6 · Lake",
+      {
+        "id": "dq3.heavens-jail.2",
+        "text": "NW branch · Shield of Shame (cursed)"
+      },
+      {
+        "id": "dq3.route.medals.104",
+        "text": "<b>Mini Medal #104</b> · Postgame · Room 6, Underground Lake NE passage"
+      },
+      "#Room 7 · Statues",
+      {
+        "id": "dq3.heavens-jail.3",
+        "text": "In front of second statue from right · Seed of Strength"
+      },
+      {
+        "id": "dq3.heavens-jail.4",
+        "text": "In front of bottom centre statue · Seed of Life"
+      },
+      "#Room 8 · Jail",
+      {
+        "id": "dq3.heavens-jail.5",
+        "text": "North middle cell · NE corner · The Champion’s Code"
+      },
+      {
+        "id": "dq3.route.medals.105",
+        "text": "<b>Mini Medal #105</b> · Postgame · Room 8, jail NW cell pot"
+      },
+      {
+        "id": "dq3.route.friends.115",
+        "text": "Recruit · <b>Oozebeth · She-Slime</b> · Heavens · Prison"
+      },
+      "#Heavens encounters",
+      {
+        "id": "dq3.route.bestiary.129",
+        "text": "Bestiary #129 · <b>Abracadabrer</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.130",
+        "text": "Bestiary #130 · <b>King Crab</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.133",
+        "text": "Bestiary #133 · <b>Baramonster</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.132",
+        "text": "Bestiary #132 · <b>Grievous Bodily Arm</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.128",
+        "text": "Bestiary #128 · <b>Metal Chimaera</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.131",
+        "text": "Bestiary #131 · <b>Terror Troll</b>"
+      },
+      {
+        "id": "dq3.heavens-jail.6",
+        "text": "Return to Mini Medal Manor in Aliahan with 105 medals for the Gringham Whip"
+      },
+      "#Departure audit",
+      "<b>105 medals · 115 recruits · 150 bestiary entries</b> if fully cleared.",
+      "Next · Cloudsgate · Three riddles"
+    ]
+  },
+  {
+    "slug": "cloudsgate",
+    "title": "Cloudsgate · Three riddles",
+    "chapter": "Postgame · Heavens",
+    "lines": [
+      "#Citadel",
+      "Register Cloudsgate before leaving for the riddles.",
+      {
+        "id": "dq3.route.friends.116",
+        "text": "Recruit · <b>Mendy · Cureslime</b> · Cloudsgate Citadel · SE fountain"
+      },
+      {
+        "id": "dq3.cloudsgate.1",
+        "text": "Lower floor pot · Cower Ring"
+      },
+      {
+        "id": "dq3.route.medals.106",
+        "text": "<b>Mini Medal #106</b> · Cloudsgate Citadel · Lower floor pot"
+      },
+      "#NE room",
+      "Ask for one clue at a time. Return to the same NPC after every find to activate the next one.",
+      {
+        "id": "dq3.cloudsgate.2",
+        "text": "Theddon by day · Search the SE building for the Beast Claw"
+      },
+      {
+        "id": "dq3.cloudsgate.3",
+        "text": "Cantlin · Flower bed south of the west-central house · Dark Robe"
+      },
+      {
+        "id": "dq3.cloudsgate.4",
+        "text": "Lozamii · East house next to the telescope user · Sage’s Stone"
+      },
+      "Report back and prepare for the tower. Split the Sage’s Stones between two characters.",
+      "#Departure audit",
+      "<b>106 medals · 116 recruits · 150 bestiary entries</b> if fully cleared.",
+      "Next · Citadel Tower · Xenlon"
+    ]
+  },
+  {
+    "slug": "citadel-tower",
+    "title": "Citadel Tower · Xenlon",
+    "chapter": "Postgame · Heavens",
+    "lines": [
+      "#Upper floors",
+      {
+        "id": "dq3.route.medals.107",
+        "text": "<b>Mini Medal #107</b> · Citadel Tower · 2F left chest"
+      },
+      {
+        "id": "dq3.citadel-tower.1",
+        "text": "2F right chest · Poker"
+      },
+      {
+        "id": "dq3.route.medals.108",
+        "text": "<b>Mini Medal #108</b> · Citadel Tower · 4F south chest"
+      },
+      {
+        "id": "dq3.citadel-tower.2",
+        "text": "4F SW branch · Destructiball"
+      },
+      {
+        "id": "dq3.citadel-tower.3",
+        "text": "4F NW branch · Elevating Shoes"
+      },
+      {
+        "id": "dq3.route.friends.117",
+        "text": "Recruit · <b>Frantico · Franticore</b> · 4F · North end"
+      },
+      {
+        "id": "dq3.route.bestiary.134",
+        "text": "Bestiary #134 · <b>Phoenix</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.135",
+        "text": "Bestiary #135 · <b>Great Keeper</b>"
+      },
+      "#First wish · 35 turns",
+      "!Save below the summit. Equip a Duplic Hat on a caster. Use Wild Side with Monster Pile-On on trained attackers. Give a fast ally the Sage’s Stone so the attackers can keep going.",
+      "Use Insulatle against breath. After a dispel refresh the buffs that save the most turns. Count rounds from the first command.",
+      {
+        "id": "dq3.route.bestiary.162",
+        "text": "Bestiary #162 · <b>Xenlon</b>"
+      },
+      {
+        "id": "dq3.citadel-tower.4",
+        "text": "Win within 35 turns · Choose the blank line below the visible wishes to open the Temple of Trials"
+      },
+      "!If you already chose another reward, unlock the temple on the next win. The limits tighten to 25 turns for wish two and 15 thereafter.",
+      "#Departure audit",
+      "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared.",
+      "Next · Trial supplies & arena"
+    ]
+  },
+  {
+    "slug": "trial-prep",
+    "title": "Trial supplies & arena",
+    "chapter": "Postgame · Heavens",
+    "lines": [
+      "#Before entering",
+      "Keep the four display items. The supply trial takes its items, so stash gear you want to keep and bring spares.",
+      {
+        "id": "dq3.trial-prep.1",
+        "text": "Sword of Kings · Kol smith"
+      },
+      {
+        "id": "dq3.trial-prep.2",
+        "text": "Auroral Helm · Shrine of the Dwarf"
+      },
+      {
+        "id": "dq3.trial-prep.3",
+        "text": "Gringham Whip · 105 medals or NE temple chest"
+      },
+      {
+        "id": "dq3.trial-prep.4",
+        "text": "Mod Rod · Cantlin arena Rank 9"
+      },
+      "#Shopping list · Updated game",
+      {
+        "id": "dq3.trial-prep.5",
+        "text": "Khoryv · Hardwood Headwear ×4"
+      },
+      {
+        "id": "dq3.trial-prep.6",
+        "text": "Mur · Staff of Sentencing ×4"
+      },
+      {
+        "id": "dq3.trial-prep.7",
+        "text": "Merchantburg · Epic Apron ×4"
+      },
+      {
+        "id": "dq3.trial-prep.8",
+        "text": "Kol · Slime Earrings ×4"
+      },
+      {
+        "id": "dq3.trial-prep.9",
+        "text": "Cloudsgate or item shops · Magic Water ×25"
+      },
+      {
+        "id": "dq3.trial-prep.10",
+        "text": "Faerie Village · Transform with the Mod Rod and purchase Elfin Elixir ×10"
+      },
+      {
+        "id": "dq3.trial-prep.11",
+        "text": "Rimuldar · Flame Armour ×4"
+      },
+      "!Keep extra MP items for battles. Take four eligible weapons for each northern trial. Check everyone’s vocation can equip one before flying out.",
+      "#Departure audit",
+      "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared.",
+      "Next · Temple of Trials · Hub"
+    ]
+  },
+  {
+    "slug": "trial-hub",
+    "title": "Temple of Trials · Hub",
+    "chapter": "Temple of Trials",
+    "lines": [
+      "#Arrival",
+      "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Go south from the centre with Fading Jenny ready.",
+      {
+        "id": "dq3.route.friends.118",
+        "text": "Recruit · <b>Goobert · Slime</b> · Temple of Trials · South"
+      },
+      {
+        "id": "dq3.trial-hub.1",
+        "text": "West of south portal · Dragontail Whip"
+      },
+      {
+        "id": "dq3.trial-hub.2",
+        "text": "SW torch · War Drum"
+      },
+      {
+        "id": "dq3.trial-hub.3",
+        "text": "NW portal corner · Dragon Shield"
+      },
+      {
+        "id": "dq3.trial-hub.4",
+        "text": "Far NE · Dragon Claws"
+      },
+      {
+        "id": "dq3.trial-hub.5",
+        "text": "East path above semicircle · 5 G"
+      },
+      "#Three short trials",
+      {
+        "id": "dq3.trial-hub.6",
+        "text": "South · Show your rescue count to the flame"
+      },
+      {
+        "id": "dq3.trial-hub.7",
+        "text": "East · Show the four pieces of equipment"
+      },
+      {
+        "id": "dq3.trial-hub.8",
+        "text": "West · Hand in the seven supply stacks"
+      },
+      "!If you need the extra whip, finish the NE chest detour before returning to the east flame.",
+      "#Temple encounters · Both wings",
+      "Check these as you explore. Use the Bestiary’s Missing filter before leaving the temple.",
+      {
+        "id": "dq3.route.bestiary.136",
+        "text": "Bestiary #136 · <b>Golden Gloom</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.143",
+        "text": "Bestiary #143 · <b>Blue Dragon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.139",
+        "text": "Bestiary #139 · <b>Ursa Argentum</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.142",
+        "text": "Bestiary #142 · <b>Arcticore</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.137",
+        "text": "Bestiary #137 · <b>Iron Knight</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.144",
+        "text": "Bestiary #144 · <b>Dread Dragon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.141",
+        "text": "Bestiary #141 · <b>Hardy Hand</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.140",
+        "text": "Bestiary #140 · <b>Steely Statue</b>"
+      },
+      "#Departure audit",
+      "<b>108 medals · 118 recruits · 161 bestiary entries</b> if fully cleared.",
+      "Next · NW trial · Claws and boomerangs"
+    ]
+  },
+  {
+    "slug": "trial-nw",
+    "title": "NW trial · Claws and boomerangs",
+    "chapter": "Temple of Trials",
+    "lines": [
+      "#West half",
+      "!Equip every active character with claws or a boomerang before entering. Ineligible characters are vulnerable to instant defeat. Save before testing the portals.",
+      {
+        "id": "dq3.trial-nw.1",
+        "text": "Start · NE warp · Iron Claw · Warp back"
+      },
+      {
+        "id": "dq3.trial-nw.2",
+        "text": "Start · NW warp · SW chest · Pandora’s Box"
+      },
+      {
+        "id": "dq3.route.bestiary.138",
+        "text": "Bestiary #138 · <b>Pandora’s Box</b>"
+      },
+      {
+        "id": "dq3.trial-nw.3",
+        "text": "Take the far NE warp · Goddess Shield · Warp back"
+      },
+      "Take the far NW warp. Go west to four chests.",
+      {
+        "id": "dq3.trial-nw.4",
+        "text": "NW · Boomerang"
+      },
+      {
+        "id": "dq3.trial-nw.5",
+        "text": "NE · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-nw.6",
+        "text": "SW · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-nw.7",
+        "text": "SE · Pandora’s Box"
+      },
+      {
+        "id": "dq3.route.medals.109",
+        "text": "<b>Mini Medal #109</b> · South warp below the four chests · Return after opening"
+      },
+      "#East half",
+      "Take the northernmost warp to the east section.",
+      {
+        "id": "dq3.trial-nw.8",
+        "text": "NW portal · Aurora Staff · Return"
+      },
+      "Use the east portal and descend.",
+      {
+        "id": "dq3.trial-nw.9",
+        "text": "Left · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-nw.10",
+        "text": "Middle · Conqueror’s Axe"
+      },
+      {
+        "id": "dq3.trial-nw.11",
+        "text": "Right · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-nw.12",
+        "text": "Leftmost portal · Medicinal Herb · Return"
+      },
+      "Take the rightmost portal and go west.",
+      {
+        "id": "dq3.route.friends.119",
+        "text": "Recruit · <b>Barry Moss · Baramonster</b> · West of the landing after the rightmost portal"
+      },
+      "#Final warp",
+      "Go through the SE portal and follow the tile path to the last warp. Heal before entering.",
+      "!Two Pandora’s Boxes are followed by four. Use Blasto to remove boxes before they heal. Defeat one normally first if you still need the Bestiary entry.",
+      {
+        "id": "dq3.trial-nw.13",
+        "text": "Win both waves and light the NW pedestal"
+      },
+      "#Departure audit",
+      "<b>109 medals · 119 recruits · 162 bestiary entries</b> if fully cleared.",
+      "Next · NE trial · Axes and staves"
+    ]
+  },
+  {
+    "slug": "trial-ne",
+    "title": "NE trial · Axes and staves",
+    "chapter": "Temple of Trials",
+    "lines": [
+      "#Entrance",
+      "!Switch every party member to an axe or staff before entering. Check the equipment again after changing vocations.",
+      "Descend just east of the entrance. Check both chests and return upstairs.",
+      {
+        "id": "dq3.trial-ne.1",
+        "text": "Lower room · Sage’s Stone"
+      },
+      {
+        "id": "dq3.trial-ne.2",
+        "text": "North chest · Gringham Whip (updated game)"
+      },
+      {
+        "id": "dq3.trial-ne.3",
+        "text": "SE circular stairs · Wizard’s Staff"
+      },
+      "#Southern passage",
+      {
+        "id": "dq3.trial-ne.4",
+        "text": "Left · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-ne.5",
+        "text": "Centre · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-ne.6",
+        "text": "Right · Iron Axe"
+      },
+      {
+        "id": "dq3.trial-ne.7",
+        "text": "NW chest · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-ne.8",
+        "text": "SW chest · Destructiball"
+      },
+      "#Northern passage",
+      "Return to the first room. Take the north branch and descend. Open the NE column from top to bottom.",
+      {
+        "id": "dq3.trial-ne.9",
+        "text": "Top · Pandora’s Box"
+      },
+      {
+        "id": "dq3.trial-ne.10",
+        "text": "Middle · Godbird Armour"
+      },
+      {
+        "id": "dq3.route.medals.110",
+        "text": "<b>Mini Medal #110</b> · Bottom chest in the NE column"
+      },
+      "Go up through the left door.",
+      {
+        "id": "dq3.trial-ne.11",
+        "text": "West chest · Duplic Hat"
+      },
+      {
+        "id": "dq3.route.friends.120",
+        "text": "Recruit · <b>Goldie · Great Keeper</b> · Temple of Trials · NE trial, NW corner"
+      },
+      "#Boulders",
+      "Climb the NW stairs. Start with the rocks in their original positions.",
+      {
+        "id": "dq3.trial-ne.12",
+        "text": "Left rock · Push up, then left"
+      },
+      {
+        "id": "dq3.trial-ne.13",
+        "text": "Right rock · Push up, right, then down"
+      },
+      {
+        "id": "dq3.trial-ne.14",
+        "text": "Middle rock · Push right, up, then left"
+      },
+      {
+        "id": "dq3.trial-ne.15",
+        "text": "Finish pushing the rocks onto the floor pads. Complete the east room as well"
+      },
+      "Restore MP before the last fight. Use Blasto again on the two waves.",
+      {
+        "id": "dq3.trial-ne.16",
+        "text": "Light the NE pedestal and return to the hub"
+      },
+      "#Departure audit",
+      "<b>110 medals · 120 recruits · 162 bestiary entries</b> if fully cleared.",
+      "Next · Grand Dragon · Grand Medal"
+    ]
+  },
+  {
+    "slug": "grand-dragon",
+    "title": "Grand Dragon · Grand Medal",
+    "chapter": "Temple of Trials",
+    "lines": [
+      "#North door",
+      "Confirm five pedestals are lit. Restore normal equipment outside the restricted wings. Enter the north passage.",
+      {
+        "id": "dq3.route.friends.121",
+        "text": "Recruit · <b>Xenwrong · Xenlon</b> · Temple of Trials · Final path"
+      },
+      "#20-turn target",
+      "!Save before the fight. Fully restore MP. Assign one fast healer and let the other three attack whenever safe. Equip Duplic Hats on eligible casters.",
+      "Use Wild Side on trained attackers, then Monster Pile-On with the full rescue count. Reapply Wild Side when it expires. Use the Sage’s Stone for routine recovery and reserve group healing spells for heavy damage.",
+      "If the fight runs long, replace a low-damage action with an attack or a stronger spell. Retry from the save with a shorter opener.",
+      {
+        "id": "dq3.route.bestiary.163",
+        "text": "Bestiary #163 · <b>Grand Dragon</b>"
+      },
+      {
+        "id": "dq3.grand-dragon.1",
+        "text": "Defeat Grand Dragon within 20 turns and receive the Grand Medal"
+      },
+      "#Departure audit",
+      "<b>110 medals · 121 recruits · 163 bestiary entries</b> if fully cleared.",
+      "Next · Remaining wishes & completion"
+    ]
+  },
+  {
+    "slug": "final-audit",
+    "title": "Remaining wishes & completion",
+    "chapter": "Temple of Trials",
+    "lines": [
+      "#Xenlon return visits",
+      "Rest at Cloudsgate and climb again. The second wish allows 25 turns. Later wishes allow 15. Check rewards in any order.",
+      {
+        "id": "dq3.final-audit.1",
+        "text": "Unlock the final arena in Jipang’s well"
+      },
+      {
+        "id": "dq3.final-audit.2",
+        "text": "Obtain Rubiss’s Sword"
+      },
+      {
+        "id": "dq3.final-audit.3",
+        "text": "Restore Ortega and visit the Aliahan family home"
+      },
+      {
+        "id": "dq3.final-audit.4",
+        "text": "Unlock Hero hair colours at Alltrades Abbey"
+      },
+      {
+        "id": "dq3.final-audit.5",
+        "text": "Receive Guns ’n’ Buns"
+      },
+      {
+        "id": "dq3.final-audit.6",
+        "text": "After the other wishes, collect More Guns ’n’ Buns"
+      },
+      "#Collection checks",
+      {
+        "id": "dq3.final-audit.7",
+        "text": "Finish the remaining arena ranks in Jipang"
+      },
+      {
+        "id": "dq3.final-audit.8",
+        "text": "Claim the Exotoga at Mini Medal Manor in Aliahan after collecting 110 medals"
+      },
+      {
+        "id": "dq3.final-audit.9",
+        "text": "Visit Monty for outstanding rescue rewards"
+      },
+      "Open each collection and turn on Missing. Use Log kill for any outstanding Bestiary checks. Match friendly monsters by species and place when names differ.",
+      "!The overall percentage measures the published checklist, including optional wishes and loot. Check the three collection tabs separately for their own totals.",
+      "#Departure audit",
+      "<b>110 medals · 121 recruits · 163 bestiary entries</b> if fully cleared."
+    ]
   }
 ]
