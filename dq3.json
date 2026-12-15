@@ -4588,5 +4588,737 @@
       "<b>41 medals · 38 recruits · 75 bestiary entries</b> so far. Wizard’s Robe and Fifer’s Spire registered. Recruits · Mercurio. ",
       "Next · Merchantburg · Take a spare Merchant to ??? on the east coast"
     ]
+  },
+  {
+    "slug": "merchantburg",
+    "title": "Merchantburg · Founding",
+    "chapter": "Merchantburg, Theddon & Lanson",
+    "lines": [
+      "#Aliahan · Prepare a Merchant",
+      "Zoom to Aliahan. At Patty’s Place, leave one regular companion downstairs. Register a fresh Merchant upstairs and add them to the active party. Skip registration if you already brought a spare.",
+      {
+        "id": "dq3.merchantburg.1",
+        "text": "Bring a spare Merchant to the settlement"
+      },
+      "!Pick a name you like. It becomes part of the town name. The Merchant stays behind for most of the town’s development. No training or valuable gear is needed.",
+      "#Eastern continent · ???",
+      "Zoom to ??? on the eastern coast near the mountains. If you missed it, sail west from Portoga across the map edge, then slightly north along the shore.",
+      {
+        "id": "dq3.merchantburg.2",
+        "text": "Story · Speak to the old man in the southern house and confirm the handover"
+      },
+      {
+        "id": "dq3.merchantburg.3",
+        "text": "Check the new settlement name in your Zoom destinations"
+      },
+      "Zoom back to Aliahan before grinding encounters with a short party.",
+      {
+        "id": "dq3.merchantburg.4",
+        "text": "Restore your usual fourth member at Patty’s Place"
+      },
+      "#Fields outside the settlement",
+      "Return to the newly named town with your full party. Check for the first shop as you pass through. The town’s development is tracked separately at the end of the key tour.",
+      {
+        "id": "dq3.route.bestiary.68",
+        "text": "Bestiary #068 · <b>Belisha Beakon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.79",
+        "text": "Bestiary #079 · <b>Heedoo Voodoo</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.66",
+        "text": "Bestiary #066 · <b>Battering Ram</b>"
+      },
+      "!The Yellow Orb comes much later. Respond to growth notices between other quests. Don’t wait here for every stage.",
+      "#Departure audit",
+      "<b>41 medals · 38 recruits · 78 bestiary entries</b> if fully cleared. Spare Merchant settled and party restored. New encounters · Belisha Beakon, Heedoo Voodoo, Battering Ram.",
+      "Next · Theddon · River and coast"
+    ]
+  },
+  {
+    "slug": "theddon-fields",
+    "title": "Theddon · River and coast",
+    "chapter": "Merchantburg, Theddon & Lanson",
+    "lines": [
+      "#Western bank · After dark",
+      "Set night at an inn before leaving. Zoom to Theddon and take the ship across the river west of town. Look for the distinctive tree on the opposite bank. If arriving from Wayfarer’s Shrine, sail south and take the second eastbound river without a bridge blocking it.",
+      {
+        "id": "dq3.route.friends.39",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Recruit · <b>Whodoo · Heedoo Voodoo</b> · Night · Use Musk before approaching unless a Monster Wrangler is present",
+        "time": "night"
+      },
+      {
+        "id": "dq3.theddon-fields.2",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Pot · Full Moon Ring"
+      },
+      {
+        "id": "dq3.theddon-fields.3",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Other pot · Musk"
+      },
+      "#From the river mouth to the south coast",
+      "Head southwest to the end of the western river branch. The two Dieamends on the water were part of the ocean sweep. Land south of there for the new sparkle, then follow the coast east.",
+      {
+        "id": "dq3.theddon-fields.4",
+        "text": "SW of Theddon · Wayfarer’s Clothes, Scale Shield, Boomerang"
+      },
+      "The coastal clearing is south to southeast of town. Look for the large central rock inside. This is separate from the mountain beach with Mercury’s Bandana.",
+      {
+        "id": "dq3.theddon-fields.5",
+        "spot": "55 · Coastal clearing south of Theddon",
+        "text": "Barrel right of the boulder · Pot Lid"
+      },
+      {
+        "id": "dq3.route.medals.42",
+        "spot": "55 · Coastal clearing south of Theddon",
+        "text": "<b>Mini Medal #42</b> · Search bare ground immediately NW of the central boulder"
+      },
+      "#Return to town",
+      "Enter Theddon while it’s still night if possible. If dawn has broken, do the daylight circuit first and use the Night Light outside for the basement return.",
+      "#Departure audit",
+      "<b>42 medals · 39 recruits · 78 bestiary entries</b> if fully cleared. Both clearings and the SW sparkle. Recruits · Whodoo.",
+      "Next · Theddon"
+    ]
+  },
+  {
+    "slug": "theddon",
+    "title": "Theddon",
+    "chapter": "Merchantburg, Theddon & Lanson",
+    "lines": [
+      "#Night · Northeast ruins",
+      "Head to the open building on the eastern side, beyond the large poison pool. Talk to the villagers for the orb clue, but leave the northern jail for the Ultimate Key.",
+      {
+        "id": "dq3.theddon.1",
+        "time": "night",
+        "text": "Ask about the prisoner and the Green Orb"
+      },
+      "!Use Safe Passage if available or heal after crossing the poison. The pool and pot can also be searched by day.",
+      {
+        "id": "dq3.route.medals.43",
+        "text": "<b>Mini Medal #43</b> · Stand in the middle of the large NE poison pool and search"
+      },
+      {
+        "id": "dq3.theddon.3",
+        "text": "Pot east of the pool near the old man’s position · 351 G"
+      },
+      "Take the stairs in the building beyond the pool. Check the floor around the two coffins before climbing back out.",
+      {
+        "id": "dq3.route.friends.40",
+        "text": "Recruit · <b>Hades · Walking Corpse</b> · Night · Basement · Look near the coffins",
+        "time": "night"
+      },
+      {
+        "id": "dq3.theddon.5",
+        "text": "West of the coffins, beside the fallen barrel · Seed of Life"
+      },
+      "#Day · Inn to equipment shop",
+      "Rest overnight at the inn. When the town changes, stay in the inn to approach the recruit. If you arrived by day, start here.",
+      {
+        "id": "dq3.route.friends.41",
+        "text": "Recruit · <b>Sir Laugh-a-Lot · Bag O' Laughs</b> · Day · Inside the inn · Use Padfoot or a Monster Wrangler",
+        "time": "day"
+      },
+      {
+        "id": "dq3.theddon.7",
+        "text": "Barrel just north of the inn · Pointy Hat"
+      },
+      "Go to the SW equipment shop. In daylight the way upstairs is clear. Check the barrel by the entrance first.",
+      {
+        "id": "dq3.theddon.8",
+        "text": "Entrance barrel · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.theddon.9",
+        "time": "day",
+        "text": "Upstairs drawer · Black Bandana"
+      },
+      {
+        "id": "dq3.theddon.10",
+        "time": "day",
+        "text": "Upstairs chest · <b>Night Light</b>"
+      },
+      "!Use the Night Light on the world map to advance to night. It skips dusk, so use an inn for dusk-only recruits. If you started by day, leave town, use it and return for the NE basement.",
+      "#Departure audit",
+      "<b>43 medals · 41 recruits · 78 bestiary entries</b> if fully cleared. Night Light and Seed of Life. Prison deferred until the key tour ends. Recruits · Hades, Sir Laugh-a-Lot.",
+      "Next · Lanson · Island"
+    ]
+  },
+  {
+    "slug": "lanson-fields",
+    "title": "Lanson · Island",
+    "chapter": "Merchantburg, Theddon & Lanson",
+    "lines": [
+      "#Southern continent · Land pickups",
+      "Zoom to Lanson on the southern continent shaped like Australia. Both new sparkles are on land. The Iron Claws and Training Togs offshore were covered on the sailing route.",
+      {
+        "id": "dq3.lanson-fields.1",
+        "text": "North to NE of town · Chimaera Wing, Tangleweb ×2, Magic Water"
+      },
+      {
+        "id": "dq3.lanson-fields.2",
+        "text": "SE of town · Leather Armour, Leather Shield, Iron Lance"
+      },
+      "Return to town in daylight while the central item stall is open. The next destination requires invisibility.",
+      "#Departure audit",
+      "<b>43 medals · 41 recruits · 78 bestiary entries</b> if fully cleared. Both land sparkles.",
+      "Next · Lanson"
+    ]
+  },
+  {
+    "slug": "lanson",
+    "title": "Lanson",
+    "chapter": "Merchantburg, Theddon & Lanson",
+    "lines": [
+      "#Western buildings · Day",
+      "Begin near the priest and work around the inn to the house immediately north of it.",
+      {
+        "id": "dq3.lanson.1",
+        "text": "Barrel left of the priest · Medicinal Herb"
+      },
+      {
+        "id": "dq3.lanson.2",
+        "text": "Inn wall bag · Dieamend"
+      },
+      {
+        "id": "dq3.lanson.3",
+        "text": "Outside behind the inn, left barrel · Would I Lie to You?"
+      },
+      {
+        "id": "dq3.lanson.4",
+        "text": "NW house kitchen pot · Magic Water"
+      },
+      {
+        "id": "dq3.lanson.5",
+        "text": "Bedroom drawer · Magical Skirt"
+      },
+      "#Central tent & eastern shop",
+      "Search around the tree between the NW house and the item tent, then buy supplies before changing the time.",
+      {
+        "id": "dq3.lanson.6",
+        "text": "First pot NW of tent · 41 G"
+      },
+      {
+        "id": "dq3.lanson.7",
+        "text": "Second pot NW of tent · Seed of Magic"
+      },
+      {
+        "id": "dq3.lanson.8",
+        "time": "day",
+        "text": "Buy <b>three Fading Jennies</b> at the item tent unless already stocked or able to cast Fade"
+      },
+      "!Allow one for each entry into Edina and a spare for Jipang. A Monster Wrangler helps with recruits but does not bypass Edina’s guard.",
+      {
+        "id": "dq3.lanson.9",
+        "text": "Equipment shop east of the tent, pot · Seed of Luck"
+      },
+      {
+        "id": "dq3.lanson.10",
+        "text": "Tree north of the equipment shop, hanging bag · Thorn Whip"
+      },
+      {
+        "id": "dq3.lanson.11",
+        "text": "Barrel west of that tree, north of the tent · Divine Dagger"
+      },
+      "#Northern shrine & fenced garden",
+      "From the barrel look north at the locked complex. Enter the narrow gap between the central building and its right wing. The medal is outdoors.",
+      {
+        "id": "dq3.route.medals.44",
+        "text": "<b>Mini Medal #44</b> · Search the dead end of the eastern alley"
+      },
+      "Go east from the alley and around the fence into the NE corner. If it’s still day, take the chest, rest until dusk and come back to the trees.",
+      {
+        "id": "dq3.lanson.13",
+        "text": "NE chest · 101 G"
+      },
+      {
+        "id": "dq3.route.friends.42",
+        "text": "Recruit · <b>Curie · Cureslime</b> · Dusk · Among trees east of the shrine, just beyond the chest",
+        "time": "dusk"
+      },
+      "!Leave the locked sanctuary for the solo Gaia’s Navel visit. Zoom to Edina after dark so you can collect the Imp on the first pass.",
+      "#Departure audit",
+      "<b>44 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Fading Jennies and Magical Skirt. Sanctuary deferred. Recruits · Curie.",
+      "Next · Edina · Castle and gardens"
+    ]
+  },
+  {
+    "slug": "edina",
+    "title": "Edina · Castle and gardens",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#Night · Guard and ground floor",
+      "Zoom to Edina. If it’s still dusk, use the Night Light outside. Stand just short of the guard before using a Fading Jenny or casting Fade. Walk straight through while invisible.",
+      {
+        "id": "dq3.edina.1",
+        "text": "Story · Pass the gatekeeper and enter the castle"
+      },
+      {
+        "id": "dq3.edina.2",
+        "text": "First room to the left, SW barrel · Rousing Ring"
+      },
+      "From the nun go north, turn right, then head south down the east corridor. Open both red doors.",
+      {
+        "id": "dq3.edina.3",
+        "text": "Upper SE room, barrel · Antidotal Herb"
+      },
+      {
+        "id": "dq3.edina.4",
+        "text": "Lower SE room, wardrobe · Silk Robe"
+      },
+      "#King’s chambers",
+      "Backtrack north on the east side to the locked NE room. Enter and check its far NE corner. The wardrobes and shelf are west of the recruit.",
+      {
+        "id": "dq3.route.friends.43",
+        "text": "Recruit · <b>Forker · Imp</b> · Night · Inside the royal bedroom, NE corner",
+        "time": "night"
+      },
+      {
+        "id": "dq3.edina.6",
+        "text": "First wardrobe · Party Dress"
+      },
+      {
+        "id": "dq3.edina.7",
+        "text": "Second wardrobe · Smart Suit"
+      },
+      {
+        "id": "dq3.edina.8",
+        "text": "Bookshelf · Primm’s Primer"
+      },
+      "#Western garden to basement",
+      "Return to 1F’s SW exit. Go outside into the western garden and search the corner, then re-enter by the same door.",
+      {
+        "id": "dq3.edina.9",
+        "text": "SW garden, tucked-away pot · 23 G"
+      },
+      "Save with the nun. Take the stairs down on the west side of 1F. Stay inside Edina for the next section.",
+      "#Departure audit",
+      "<b>44 medals · 43 recruits · 78 bestiary entries</b> if fully cleared. Bedroom, west garden and both red rooms. Recruits · Forker.",
+      "Next · Edina · Boulder puzzle"
+    ]
+  },
+  {
+    "slug": "edina-puzzle",
+    "title": "Edina · Boulder puzzle",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#B1 · Set up the lanes",
+      "Label the original left, middle and right boulders A, B and C. North is toward the three blue diamonds. Each number counts pushes of that boulder. Walk around to change sides before pushing again.",
+      "!Start with untouched rocks. You cannot pull a rock back from a wall. If the layout no longer matches, reload the save at the nun before continuing.",
+      {
+        "id": "dq3.edina-puzzle.1",
+        "text": "<b>A · Left</b> — Up 1, right 2"
+      },
+      {
+        "id": "dq3.edina-puzzle.2",
+        "text": "<b>B · Middle</b> — Right 1 to open the lane"
+      },
+      "#Fill the left and right diamonds",
+      {
+        "id": "dq3.edina-puzzle.3",
+        "text": "<b>A</b> — Up 5, left 1, up 1 onto the left diamond"
+      },
+      {
+        "id": "dq3.edina-puzzle.4",
+        "text": "<b>C · Right</b> — Down 1 to make space"
+      },
+      {
+        "id": "dq3.edina-puzzle.5",
+        "text": "<b>B</b> — Left 3, up 1, right 2"
+      },
+      {
+        "id": "dq3.edina-puzzle.6",
+        "text": "<b>B</b> — Up 5, right 1, up 1 onto the right diamond"
+      },
+      "#Finish the middle lane",
+      {
+        "id": "dq3.edina-puzzle.7",
+        "text": "<b>C</b> — Up 1, left 4, up 1, right 2"
+      },
+      {
+        "id": "dq3.edina-puzzle.8",
+        "text": "<b>C</b> — Up 6 onto the middle diamond"
+      },
+      "Once all three tiles are occupied, the north wall opens. Go through the new passage.",
+      {
+        "id": "dq3.edina-puzzle.9",
+        "text": "Story · Open the chest for the <b>Bottomless Pot</b>"
+      },
+      "Return upstairs to 1F. For the roof recruit, leave and rest until morning at a town with an inn. Zoom back to Edina and use your second Fading Jenny at the guard.",
+      "#Departure audit",
+      "<b>44 medals · 43 recruits · 78 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
+      "Next · Edina · Daytime rooftop"
+    ]
+  },
+  {
+    "slug": "edina-roof",
+    "title": "Edina · Daytime rooftop",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#2F to the eastern roof",
+      "Inside, use the stairs going up by the western garden entrance. After the upstairs scene, exit south onto the roof. Go west first, then follow the parapet clockwise.",
+      {
+        "id": "dq3.edina-roof.1",
+        "text": "First western barrel · Unsealant"
+      },
+      {
+        "id": "dq3.edina-roof.2",
+        "text": "Second western barrel · Musk"
+      },
+      "Follow the roof around to the horse statues on the NE side. Check where the unicorn faces, then the north side of the lower statue.",
+      {
+        "id": "dq3.edina-roof.3",
+        "text": "Ground in front of the NE unicorn · Seed of Agility"
+      },
+      {
+        "id": "dq3.route.friends.44",
+        "text": "Recruit · <b>Rainey · Cumaulus</b> · Day · Eastern rooftop by the lower horse statue",
+        "time": "day"
+      },
+      "#Eastern courtyard",
+      "Head south from the statues. Take the nearest stairs down, then the southern exit into the enclosed east garden. The east courtyard is reached from above.",
+      {
+        "id": "dq3.edina-roof.5",
+        "text": "Pot on your left as you enter · Magic Water"
+      },
+      {
+        "id": "dq3.route.medals.45",
+        "text": "<b>Mini Medal #45</b> · SW dirt patch by the rock, immediately left of the lowest blue bench"
+      },
+      "#Edina island",
+      "Outside the castle, check the island’s land encounters before leaving. Curie in Lanson was a friendly recruit and does not count for this entry.",
+      {
+        "id": "dq3.route.bestiary.77",
+        "text": "Bestiary #077 · <b>Cureslime</b> · Defeat a wild Cureslime on the island"
+      },
+      "Rest until dusk somewhere with an inn and Zoom to Jipang. Bring a spare Fading Jenny if travelling without a Monster Wrangler.",
+      "#Departure audit",
+      "<b>45 medals · 44 recruits · 79 bestiary entries</b> if fully cleared. Seed of Agility and eastern courtyard. Recruits · Rainey. New encounters · Cureslime.",
+      "Next · Jipang · Village"
+    ]
+  },
+  {
+    "slug": "jipang",
+    "title": "Jipang · Village",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#Dusk · East entrance",
+      "Check the NE corner first while the light lasts. Turn north immediately from the east entrance. Use a Fading Jenny or Fade before rounding the NE house if you lack a Monster Wrangler.",
+      {
+        "id": "dq3.route.friends.45",
+        "text": "Recruit · <b>Luna · Catula</b> · Dusk · Side path by the tree behind the NE house",
+        "time": "dusk"
+      },
+      {
+        "id": "dq3.jipang.2",
+        "text": "Search beneath the recruit’s position at the tree · 600 G"
+      },
+      "#Northeast house & well",
+      {
+        "id": "dq3.jipang.3",
+        "text": "NW dresser inside the house · Hardwood Headwear"
+      },
+      {
+        "id": "dq3.jipang.4",
+        "text": "NE wall bag · Seed of Wisdom"
+      },
+      "Go down the village well before crossing to the western houses. Search at the base of the rock formation on the right.",
+      {
+        "id": "dq3.jipang.5",
+        "text": "Eastern stalagmite · Dummy"
+      },
+      "#West houses & shrine",
+      "Use the larger NW house for the first pair of items. Then enter the smaller western shrine with the large jars.",
+      {
+        "id": "dq3.jipang.6",
+        "text": "Large house, hanging bag near NE window · Coagulant"
+      },
+      {
+        "id": "dq3.jipang.7",
+        "text": "Large house, left pot · Seed of Magic"
+      },
+      {
+        "id": "dq3.jipang.8",
+        "text": "Shrine, west pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.route.medals.46",
+        "text": "<b>Mini Medal #46</b> · Shrine, east pot"
+      },
+      {
+        "id": "dq3.jipang.10",
+        "text": "Story · Examine the large NE jar and speak to <b>Yayoi</b>"
+      },
+      "#Southern house and paddies",
+      {
+        "id": "dq3.jipang.11",
+        "text": "Southwest house, dresser by entrance · Plain Clothes"
+      },
+      {
+        "id": "dq3.jipang.12",
+        "text": "Pot behind the house · Magic Water"
+      },
+      "Leave the village and use the Night Light. Re-enter and approach the southeast rice fields from the south. Look for the opening between the first two paddies.",
+      {
+        "id": "dq3.route.friends.46",
+        "text": "Recruit · <b>Amphoebe · Overtoad</b> · Night · Between the SE paddies",
+        "time": "night"
+      },
+      "For the palace audience, rest until morning outside Jipang and Zoom back. Leave Orochi’s Lair east of town for its dedicated visit.",
+      "#Departure audit",
+      "<b>46 medals · 46 recruits · 79 bestiary entries</b> if fully cleared. Yayoi found and eight village pickups plus the two shrine pots. Recruits · Luna, Amphoebe.",
+      "Next · Jipang · Palace"
+    ]
+  },
+  {
+    "slug": "jipang-palace",
+    "title": "Jipang · Palace",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#North steps & kitchen",
+      "Approach the central palace at the north end. At the top of its wide staircase turn left before going indoors.",
+      {
+        "id": "dq3.jipang-palace.1",
+        "text": "Hidden on the west side of the approach · Dragon Scale"
+      },
+      {
+        "id": "dq3.jipang-palace.2",
+        "text": "NW kitchen pot · Seed of Magic"
+      },
+      "#Eastern rooms",
+      "Follow the east side to the pair of pots. Check the wardrobes along the north wall beyond them.",
+      {
+        "id": "dq3.jipang-palace.3",
+        "text": "East room pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.route.medals.47",
+        "text": "<b>Mini Medal #47</b> · Second pot in the east room"
+      },
+      {
+        "id": "dq3.jipang-palace.5",
+        "text": "NE wardrobe · Scale Shield"
+      },
+      {
+        "id": "dq3.jipang-palace.6",
+        "text": "Other NE wardrobe · Training Togs"
+      },
+      {
+        "id": "dq3.jipang-palace.7",
+        "time": "day",
+        "text": "Story · Return to the middle of the building for the scene with <b>Pimiko</b>"
+      },
+      "!The next story detour uses the Bottomless Pot. No need to tackle Orochi before collecting the Ultimate Key.",
+      "#Departure audit",
+      "<b>47 medals · 46 recruits · 79 bestiary entries</b> if fully cleared. Pimiko audience and Dragon Scale. Orochi deferred.",
+      "Next · Shallows Shrine"
+    ]
+  },
+  {
+    "slug": "shallows",
+    "title": "Shallows Shrine",
+    "chapter": "Edina, Jipang & the Ultimate Key",
+    "lines": [
+      "#Northern ocean",
+      "Zoom to Mur, exit and board your ship. Sail north toward the large ring of exposed rocks in the upper central ocean. From the Shrine of the Dwarf the same shoals lie to the east. Look for a ring with an open centre rather than a single secret-spot rock.",
+      {
+        "id": "dq3.shallows.1",
+        "text": "Story · At the shoals use the <b>Bottomless Pot</b> from your inventory to raise the shrine"
+      },
+      "#Raised shrine",
+      "Enter and approach the lone chest. Check the tile immediately behind it before leaving the chamber.",
+      {
+        "id": "dq3.shallows.2",
+        "text": "Story · Take the <b>Ultimate Key</b> from the chest"
+      },
+      {
+        "id": "dq3.route.medals.48",
+        "text": "<b>Mini Medal #48</b> · Search the square floor tile north of the chest"
+      },
+      {
+        "id": "dq3.shallows.4",
+        "text": "Unlock the door and speak to the skeleton for the scene"
+      },
+      "The grey gates are now accessible. Start the return tour in Mur. If you missed the sea pickups west of here, those remain under Tower river & Mur coast.",
+      "#Departure audit",
+      "<b>48 medals · 46 recruits · 79 bestiary entries</b> if fully cleared. Ultimate Key and skeleton scene.",
+      "Next · Mur · Ultimate Key"
+    ]
+  },
+  {
+    "slug": "mur-key",
+    "title": "Mur · Ultimate Key",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#Shops · Ground floor",
+      "Zoom to Mur and return to the shop building where you received Ortega’s Helm. Stay on the shop floor. The upstairs pots were the earlier visit.",
+      {
+        "id": "dq3.route.medals.49",
+        "text": "<b>Mini Medal #49</b> · Unlock the grey shop door and search the ground in the NE corner of the room"
+      },
+      "Go to Aliahan next. If it’s night, sleep until morning so you can use the castle’s main entrance.",
+      "#Departure audit",
+      "<b>49 medals · 46 recruits · 79 bestiary entries</b> if fully cleared. Shop storeroom.",
+      "Next · Aliahan · Castle prison"
+    ]
+  },
+  {
+    "slug": "aliahan-key",
+    "title": "Aliahan · Castle prison",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#Eastern prison stairs",
+      "Enter Aliahan Castle and use the east-side route past the armoury into the prison. You’re looking for the pair of grey cell doors, not the blue treasury in the northwest.",
+      {
+        "id": "dq3.aliahan-key.1",
+        "text": "Left cell pot · 500 G"
+      },
+      {
+        "id": "dq3.aliahan-key.2",
+        "text": "Right cell pot · Seed of Strength"
+      },
+      {
+        "id": "dq3.route.friends.47",
+        "text": "Recruit · <b>Torijammer · Slime</b> · Inside the right cell"
+      },
+      "!The medal reward threshold is only one pickup away. Visit the well after Romaria if you want to claim it immediately.",
+      "#Departure audit",
+      "<b>49 medals · 47 recruits · 79 bestiary entries</b> if fully cleared. Both cells and Seed of Strength. Recruits · Torijammer.",
+      "Next · Romaria Castle · Ultimate Key"
+    ]
+  },
+  {
+    "slug": "romaria-ultimate",
+    "title": "Romaria Castle · Ultimate Key",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#Southwest basement",
+      "From the main entrance take the first west branch. Descend the SW stairs and use the Ultimate Key on the gate north of the landing. Empty both chests and come back up the same stairs.",
+      {
+        "id": "dq3.romaria-ultimate.1",
+        "text": "Vault chest · Assassin’s Dagger"
+      },
+      {
+        "id": "dq3.romaria-ultimate.2",
+        "text": "Vault chest · <b>Tempest Shield</b>"
+      },
+      "#Northwest tower",
+      "Stay west on the ground floor and follow the side route north. Ascend the NW tower, unlock the cell and approach the basin.",
+      {
+        "id": "dq3.route.medals.50",
+        "text": "<b>Mini Medal #50</b> · Search the floor by the tub in the NE corner"
+      },
+      "!Optional reward · At 50 medals Morgan Minimann offers a Dragontail Whip in Aliahan’s well. You may already have one from the northern island chain.",
+      "Start the next stretch at the Romarian Outpost. The two connected portals save separate trips to the shrine and promontory.",
+      "#Departure audit",
+      "<b>50 medals · 47 recruits · 79 bestiary entries</b> if fully cleared. Tempest Shield and Assassin’s Dagger.",
+      "Next · Romarian Outpost · Portal"
+    ]
+  },
+  {
+    "slug": "outpost-ultimate",
+    "title": "Romarian Outpost · Portal",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#B1 · Southern gate",
+      "Descend and take the middle path south. Unlock the grey gate. Walk around the glowing portal before stepping onto it.",
+      {
+        "id": "dq3.route.friends.48",
+        "text": "Recruit · <b>Steelie · Metal Slime</b> · NE corner of the portal room"
+      },
+      {
+        "id": "dq3.outpost-ultimate.2",
+        "text": "Search the ground NW of the portal · Coagulant"
+      },
+      {
+        "id": "dq3.outpost-ultimate.3",
+        "text": "Story route · Step onto the portal to Teleportal Shrine"
+      },
+      "#Departure audit",
+      "<b>50 medals · 48 recruits · 79 bestiary entries</b> if fully cleared. Portal room and Coagulant. Recruits · Steelie.",
+      "Next · Teleportal Shrine"
+    ]
+  },
+  {
+    "slug": "teleportal",
+    "title": "Teleportal Shrine",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#Square pool",
+      "From the arrival pad, go to the pond in the middle. Do not take the upper portal until you’ve checked the pool and the optional night encounter.",
+      {
+        "id": "dq3.route.medals.51",
+        "text": "<b>Mini Medal #51</b> · Search along the pond’s northern edge"
+      },
+      "!The disguised priest and the cat in the offshore rocks east of here require Ra’s Mirror. Neither is a recruit on this visit.",
+      "#Outside · Night hunt",
+      "Step outside onto land and use the Night Light if necessary. Search on the island around the shrine. Put fast attackers on manual orders. Multi-hit attacks give several chances to deal chip damage before the target flees.",
+      {
+        "id": "dq3.route.bestiary.69",
+        "time": "night",
+        "text": "Bestiary #069 · <b>Liquid Metal Slime</b> · Optional early hunt · Defeat one before it escapes"
+      },
+      "Return inside after the hunt. If you postpone it, leave its box empty. A later kill counts for the same bestiary entry.",
+      {
+        "id": "dq3.teleportal.3",
+        "text": "Take the upper teleportal to Olivia’s Promontory"
+      },
+      "#Departure audit",
+      "<b>51 medals · 48 recruits · 80 bestiary entries</b> if fully cleared. Pond and night hunt. Mirror recruits deferred. New encounters · Liquid Metal Slime.",
+      "Next · Olivia’s Promontory · Portals"
+    ]
+  },
+  {
+    "slug": "olivia-key",
+    "title": "Olivia’s Promontory · Portals",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#Arrival room",
+      "Stay in the room with the two teleportals. Walk around the glowing pads to the stretch of north wall between them. Avoid stepping onto the right-hand pad.",
+      {
+        "id": "dq3.route.medals.52",
+        "text": "<b>Mini Medal #52</b> · Search between the two portals against the north wall"
+      },
+      "#Bard’s room and northern balcony",
+      "Walk north inside the building. The west wall bag with the Prayer Ring was covered before the ship.",
+      {
+        "id": "dq3.olivia-key.2",
+        "text": "Speak with the bard for Olivia’s clue"
+      },
+      {
+        "id": "dq3.olivia-key.3",
+        "text": "Drawer beside the bard · 369 G"
+      },
+      "Exit through the northern door onto the balcony. Walk left along the railing toward the western lamp.",
+      {
+        "id": "dq3.olivia-key.4",
+        "text": "Ground just right of the left lamp post · <b>Holy Talisman</b>"
+      },
+      "!The western water passage still requires the Lovers’ Locket. Zoom back to your Merchant’s town.",
+      "#Departure audit",
+      "<b>52 medals · 48 recruits · 80 bestiary entries</b> if fully cleared. Holy Talisman and the bard’s clue.",
+      "Next · Merchantburg · First expansion"
+    ]
+  },
+  {
+    "slug": "merchantburg-shop",
+    "title": "Merchantburg · First expansion",
+    "chapter": "Ultimate Key tour",
+    "lines": [
+      "#First shop",
+      "Use the town’s new name in the Zoom list. If the shop appeared on an earlier visit, you can count it now.",
+      {
+        "id": "dq3.merchantburg-shop.1",
+        "text": "Confirm the first item shop has opened"
+      },
+      "!If the settlement hasn’t advanced, continue the story and return at the next growth reminder. The theatre, uprising and Yellow Orb come later.",
+      "#Prepare for the Green Orb",
+      "For the next visit to Theddon, bring the Ultimate Key and Night Light. Put Dieamends in personal inventories and bring protection against wind spells. Save before opening the northern prison at night.",
+      "#Departure audit",
+      "<b>52 medals · 48 recruits · 80 bestiary entries</b> if fully cleared. First shop. Yellow Orb deferred.",
+      "Next · Theddon at night · Green Orb"
+    ]
   }
 ]

@@ -293,58 +293,80 @@
     },
     {
       "id": "dq3.medals.42",
-      "name": "Theddon south · Coastal secret spot",
-      "from": []
+      "name": "Theddon south · Secret spot #55, NW of central boulder",
+      "from": [
+        "dq3.route.medals.42"
+      ]
     },
     {
       "id": "dq3.medals.43",
       "name": "Theddon · Centre of NE poison pool",
-      "from": []
+      "from": [
+        "dq3.route.medals.43"
+      ]
     },
     {
       "id": "dq3.medals.44",
       "name": "Lanson · Alley east of locked building",
-      "from": []
+      "from": [
+        "dq3.route.medals.44"
+      ]
     },
     {
       "id": "dq3.medals.45",
-      "name": "Edina · East courtyard, SW corner",
-      "from": []
+      "name": "Edina · East garden via rooftop, left of SW bench",
+      "from": [
+        "dq3.route.medals.45"
+      ]
     },
     {
       "id": "dq3.medals.46",
       "name": "Jipang · Shrine pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.46"
+      ]
     },
     {
       "id": "dq3.medals.47",
       "name": "Jipang Palace · East room pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.47"
+      ]
     },
     {
       "id": "dq3.medals.48",
-      "name": "Shallow Shrine · Tile north of chest",
-      "from": []
+      "name": "Shallows Shrine · Tile north of the Ultimate Key chest",
+      "from": [
+        "dq3.route.medals.48"
+      ]
     },
     {
       "id": "dq3.medals.49",
       "name": "Mur · Shop, Ultimate Key door",
-      "from": []
+      "from": [
+        "dq3.route.medals.49"
+      ]
     },
     {
       "id": "dq3.medals.50",
       "name": "Romaria Castle · West tower sink, locked room",
-      "from": []
+      "from": [
+        "dq3.route.medals.50"
+      ]
     },
     {
       "id": "dq3.medals.51",
       "name": "Teleportal Shrine · Central pool",
-      "from": []
+      "from": [
+        "dq3.route.medals.51"
+      ]
     },
     {
       "id": "dq3.medals.52",
       "name": "Olivia’s Promontory · Between portals",
-      "from": []
+      "from": [
+        "dq3.route.medals.52"
+      ]
     },
     {
       "id": "dq3.medals.53",
@@ -1095,7 +1117,9 @@
     {
       "id": "dq3.bestiary.66",
       "name": "Battering Ram",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.66"
+      ]
     },
     {
       "id": "dq3.bestiary.67",
@@ -1105,12 +1129,16 @@
     {
       "id": "dq3.bestiary.68",
       "name": "Belisha Beakon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.68"
+      ]
     },
     {
       "id": "dq3.bestiary.69",
       "name": "Liquid Metal Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.69"
+      ]
     },
     {
       "id": "dq3.bestiary.70",
@@ -1154,7 +1182,9 @@
     {
       "id": "dq3.bestiary.77",
       "name": "Cureslime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.77"
+      ]
     },
     {
       "id": "dq3.bestiary.78",
@@ -1166,7 +1196,9 @@
     {
       "id": "dq3.bestiary.79",
       "name": "Heedoo Voodoo",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.79"
+      ]
     },
     {
       "id": "dq3.bestiary.80",
@@ -1934,69 +1966,90 @@
     {
       "id": "dq3.friend.39",
       "name": "Whodoo · Heedoo Voodoo",
-      "place": "★ Theddon west · Across river · Night",
-      "from": [],
+      "place": "★ Theddon west · Across river · Night · Musk",
+      "from": [
+        "dq3.route.friends.39"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.40",
       "name": "Hades · Walking Corpse",
-      "place": "Theddon · NE building basement",
-      "from": []
+      "place": "Theddon · NE building basement · Night",
+      "from": [
+        "dq3.route.friends.40"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.41",
       "name": "Sir Laugh-a-Lot · Bag O' Laughs",
-      "place": "Theddon · Inn · Day",
-      "from": [],
+      "place": "Theddon · Inn · Day · Padfoot",
+      "from": [
+        "dq3.route.friends.41"
+      ],
       "time": "day"
     },
     {
       "id": "dq3.friend.42",
       "name": "Curie · Cureslime",
       "place": "Lanson · East of shrine · Dusk",
-      "from": [],
+      "from": [
+        "dq3.route.friends.42"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.43",
       "name": "Forker · Imp",
       "place": "Edina · NE room · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.43"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.44",
       "name": "Rainey · Cumaulus",
       "place": "Edina · East rooftop · Day",
-      "from": [],
+      "from": [
+        "dq3.route.friends.44"
+      ],
       "time": "day"
     },
     {
       "id": "dq3.friend.45",
       "name": "Luna · Catula",
-      "place": "Jipang · NE · Dusk",
-      "from": [],
+      "place": "Jipang · NE · Dusk · Fading Jenny",
+      "from": [
+        "dq3.route.friends.45"
+      ],
       "time": "dusk"
     },
     {
       "id": "dq3.friend.46",
       "name": "Amphoebe · Overtoad",
       "place": "Jipang · SE rice paddy · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.46"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.47",
       "name": "Torijammer · Slime",
-      "place": "Aliahan prison · Ultimate Key",
-      "from": []
+      "place": "Aliahan prison · Ultimate Key · Right cell",
+      "from": [
+        "dq3.route.friends.47"
+      ]
     },
     {
       "id": "dq3.friend.48",
       "name": "Steelie · Metal Slime",
-      "place": "Romarian Outpost · Ultimate Key",
-      "from": []
+      "place": "Romarian Outpost · Ultimate Key · NE of portal",
+      "from": [
+        "dq3.route.friends.48"
+      ]
     },
     {
       "id": "dq3.friend.49",
