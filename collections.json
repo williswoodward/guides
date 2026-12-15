@@ -128,13 +128,6 @@
       ]
     },
     {
-      "id": "dq3.medal.manual.19",
-      "name": "Nordy’s Grotto · Barrel",
-      "from": [
-        "dq3.route.medals.19"
-      ]
-    },
-    {
       "id": "dq3.medal.manual.20",
       "name": "Desert Shrine · NW pot",
       "from": [
@@ -215,6 +208,13 @@
       ]
     },
     {
+      "id": "dq3.medal.manual.19",
+      "name": "Nordy’s Grotto · Barrel",
+      "from": [
+        "dq3.route.medals.19"
+      ]
+    },
+    {
       "id": "dq3.medals.31",
       "name": "Baharata SW · Desert secret spot",
       "from": [
@@ -243,13 +243,6 @@
       ]
     },
     {
-      "id": "dq3.medals.35",
-      "name": "Mur NW · Secret spot, east of SE rock",
-      "from": [
-        "dq3.route.medals.35"
-      ]
-    },
-    {
       "id": "dq3.medals.36",
       "name": "Alltrades Abbey · B1 behind church",
       "from": [
@@ -264,10 +257,10 @@
       ]
     },
     {
-      "id": "dq3.medals.38",
-      "name": "Wayfarer’s Inn · Right dresser",
+      "id": "dq3.medals.40",
+      "name": "Tower of Transcendence · 3F via south stairs",
       "from": [
-        "dq3.route.medals.38"
+        "dq3.route.medals.40"
       ]
     },
     {
@@ -278,31 +271,17 @@
       ]
     },
     {
-      "id": "dq3.medals.40",
-      "name": "Tower of Transcendence · 3F via south stairs",
+      "id": "dq3.medals.35",
+      "name": "NW of Mur · East side of the southwestern rock, west of King Strong",
       "from": [
-        "dq3.route.medals.40"
+        "dq3.route.medals.35"
       ]
     },
     {
-      "id": "dq3.medals.41",
-      "name": "West of Persistence · Middle barrel in secret spot #49 beside the beach sparkle",
+      "id": "dq3.medals.38",
+      "name": "Wayfarer’s Inn · Right dresser",
       "from": [
-        "dq3.route.medals.41"
-      ]
-    },
-    {
-      "id": "dq3.medals.42",
-      "name": "Theddon south · Secret spot #55, NW of central boulder",
-      "from": [
-        "dq3.route.medals.42"
-      ]
-    },
-    {
-      "id": "dq3.medals.43",
-      "name": "Theddon · Centre of NE poison pool",
-      "from": [
-        "dq3.route.medals.43"
+        "dq3.route.medals.38"
       ]
     },
     {
@@ -320,20 +299,6 @@
       ]
     },
     {
-      "id": "dq3.medals.46",
-      "name": "Jipang · Shrine pot",
-      "from": [
-        "dq3.route.medals.46"
-      ]
-    },
-    {
-      "id": "dq3.medals.47",
-      "name": "Jipang Palace · East room pot",
-      "from": [
-        "dq3.route.medals.47"
-      ]
-    },
-    {
       "id": "dq3.medals.48",
       "name": "Shallows Shrine · Tile north of the Ultimate Key chest",
       "from": [
@@ -345,6 +310,41 @@
       "name": "Mur · Shop, Ultimate Key door",
       "from": [
         "dq3.route.medals.49"
+      ]
+    },
+    {
+      "id": "dq3.medals.42",
+      "name": "Theddon south · Secret spot #55, NW of central boulder",
+      "from": [
+        "dq3.route.medals.42"
+      ]
+    },
+    {
+      "id": "dq3.medals.43",
+      "name": "Theddon · Centre of NE poison pool",
+      "from": [
+        "dq3.route.medals.43"
+      ]
+    },
+    {
+      "id": "dq3.medals.53",
+      "name": "Shrine of the Everbird · Ladder base, NE",
+      "from": [
+        "dq3.route.medals.53"
+      ]
+    },
+    {
+      "id": "dq3.medals.58",
+      "name": "Persistence · North house pot",
+      "from": [
+        "dq3.route.medals.58"
+      ]
+    },
+    {
+      "id": "dq3.medals.41",
+      "name": "West of Persistence · Middle barrel in secret spot #49 beside the beach sparkle",
+      "from": [
+        "dq3.route.medals.41"
       ]
     },
     {
@@ -366,13 +366,6 @@
       "name": "Olivia’s Promontory · Between portals",
       "from": [
         "dq3.route.medals.52"
-      ]
-    },
-    {
-      "id": "dq3.medals.53",
-      "name": "Shrine of the Everbird · Ladder base, NE",
-      "from": [
-        "dq3.route.medals.53"
       ]
     },
     {
@@ -405,27 +398,6 @@
       ]
     },
     {
-      "id": "dq3.medals.58",
-      "name": "Persistence · North house pot",
-      "from": [
-        "dq3.route.medals.58"
-      ]
-    },
-    {
-      "id": "dq3.medals.59",
-      "name": "Grimland · Chest by SW torch",
-      "from": [
-        "dq3.route.medals.59"
-      ]
-    },
-    {
-      "id": "dq3.medals.60",
-      "name": "Grimland · North building drawer",
-      "from": [
-        "dq3.route.medals.60"
-      ]
-    },
-    {
       "id": "dq3.medals.61",
       "name": "Fifer’s Spire NW · Secret spot, NW boulder",
       "from": [
@@ -444,6 +416,20 @@
       "name": "Gaia’s Navel · Chest past Blue Orb",
       "from": [
         "dq3.route.medals.63"
+      ]
+    },
+    {
+      "id": "dq3.medals.46",
+      "name": "Jipang · Shrine pot",
+      "from": [
+        "dq3.route.medals.46"
+      ]
+    },
+    {
+      "id": "dq3.medals.47",
+      "name": "Jipang Palace · East room pot",
+      "from": [
+        "dq3.route.medals.47"
       ]
     },
     {
@@ -486,6 +472,20 @@
       "name": "Manoza Cave · B2 chest room",
       "from": [
         "dq3.route.medals.69"
+      ]
+    },
+    {
+      "id": "dq3.medals.59",
+      "name": "Grimland · Chest by SW torch",
+      "from": [
+        "dq3.route.medals.59"
+      ]
+    },
+    {
+      "id": "dq3.medals.60",
+      "name": "Grimland · North building drawer",
+      "from": [
+        "dq3.route.medals.60"
       ]
     },
     {
@@ -608,6 +608,13 @@
       ]
     },
     {
+      "id": "dq3.medals.97",
+      "name": "Quagmire Cave · Southern dead end",
+      "from": [
+        "dq3.route.medals.97"
+      ]
+    },
+    {
       "id": "dq3.medals.87",
       "name": "Alefgard inner sea · SE dead-end secret spot",
       "from": [
@@ -619,6 +626,13 @@
       "name": "Sanctum island SW · Sea secret spot",
       "from": [
         "dq3.route.medals.88"
+      ]
+    },
+    {
+      "id": "dq3.medals.92",
+      "name": "Shrine of the Spirit · Carpet centre",
+      "from": [
+        "dq3.route.medals.92"
       ]
     },
     {
@@ -640,13 +654,6 @@
       "name": "Cantlin · NW corner",
       "from": [
         "dq3.route.medals.91"
-      ]
-    },
-    {
-      "id": "dq3.medals.92",
-      "name": "Shrine of the Spirit · Carpet centre",
-      "from": [
-        "dq3.route.medals.92"
       ]
     },
     {
@@ -675,13 +682,6 @@
       "name": "Kol · Hot spring water entrance",
       "from": [
         "dq3.route.medals.96"
-      ]
-    },
-    {
-      "id": "dq3.medals.97",
-      "name": "Quagmire Cave · Southern dead end",
-      "from": [
-        "dq3.route.medals.97"
       ]
     },
     {
@@ -1946,6 +1946,15 @@
       ]
     },
     {
+      "id": "dq3.friend.7",
+      "name": "Healie · Healslime",
+      "place": "Khoryv · Inn · Dusk",
+      "from": [
+        "dq3.route.friends.7"
+      ],
+      "time": "dusk"
+    },
+    {
       "id": "dq3.friend.4",
       "name": "Trixie · Prestidigitator",
       "place": "★ Khoryv west tree · Dusk or night",
@@ -1955,13 +1964,12 @@
       "time": "dusk or night"
     },
     {
-      "id": "dq3.friend.5",
-      "name": "Hornbert · Spiked Hare",
-      "place": "★ South of Norvik–Faerie Village road · Day",
+      "id": "dq3.friend.8",
+      "name": "Bub · Bubble Slime",
+      "place": "Skyfell Tower · 2F east chest",
       "from": [
-        "dq3.route.friends.5"
-      ],
-      "time": "day"
+        "dq3.route.friends.8"
+      ]
     },
     {
       "id": "dq3.friend.6",
@@ -1972,21 +1980,13 @@
       ]
     },
     {
-      "id": "dq3.friend.7",
-      "name": "Healie · Healslime",
-      "place": "Khoryv · Inn · Dusk",
+      "id": "dq3.friend.5",
+      "name": "Hornbert · Spiked Hare",
+      "place": "★ South of Norvik–Faerie Village road · Day",
       "from": [
-        "dq3.route.friends.7"
+        "dq3.route.friends.5"
       ],
-      "time": "dusk"
-    },
-    {
-      "id": "dq3.friend.8",
-      "name": "Bub · Bubble Slime",
-      "place": "Skyfell Tower · 2F east chest",
-      "from": [
-        "dq3.route.friends.8"
-      ]
+      "time": "day"
     },
     {
       "id": "dq3.friend.9",
@@ -2109,23 +2109,6 @@
       ]
     },
     {
-      "id": "dq3.friend.23",
-      "name": "Percival · Restless Armour",
-      "place": "★ Alltrades Abbey far SE · Night",
-      "from": [
-        "dq3.route.friends.23"
-      ],
-      "time": "night"
-    },
-    {
-      "id": "dq3.friend.24",
-      "name": "King Strong · Whackanape",
-      "place": "★ Mur NW · Padfoot",
-      "from": [
-        "dq3.route.friends.24"
-      ]
-    },
-    {
       "id": "dq3.friend.25",
       "name": "Slimon · Slime",
       "place": "Alltrades Abbey · NE · Night · Padfoot",
@@ -2133,14 +2116,6 @@
         "dq3.route.friends.25"
       ],
       "time": "night"
-    },
-    {
-      "id": "dq3.friend.26",
-      "name": "Shella · Shell Slime",
-      "place": "Mur · NE pier",
-      "from": [
-        "dq3.route.friends.26"
-      ]
     },
     {
       "id": "dq3.friend.27",
@@ -2167,6 +2142,31 @@
         "dq3.route.friends.29"
       ],
       "time": "day"
+    },
+    {
+      "id": "dq3.friend.26",
+      "name": "Shella · Shell Slime",
+      "place": "Mur · NE pier",
+      "from": [
+        "dq3.route.friends.26"
+      ]
+    },
+    {
+      "id": "dq3.friend.24",
+      "name": "King Strong · Whackanape",
+      "place": "★ Mur NW · Padfoot",
+      "from": [
+        "dq3.route.friends.24"
+      ]
+    },
+    {
+      "id": "dq3.friend.23",
+      "name": "Percival · Restless Armour",
+      "place": "★ Alltrades Abbey far SE · Night",
+      "from": [
+        "dq3.route.friends.23"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.30",
@@ -2212,67 +2212,6 @@
       ]
     },
     {
-      "id": "dq3.friend.35",
-      "name": "Sting · Man O' War",
-      "place": "★ Reeve north · Sea rocks · Dusk · Ship",
-      "from": [
-        "dq3.route.friends.35"
-      ],
-      "time": "dusk"
-    },
-    {
-      "id": "dq3.friend.36",
-      "name": "Hel · Walking Corpse",
-      "place": "★ NE continent · Inlet maze, poison marsh · Night · Ship",
-      "from": [
-        "dq3.route.friends.36"
-      ],
-      "time": "night"
-    },
-    {
-      "id": "dq3.friend.37",
-      "name": "Zippy · Wyrtle",
-      "place": "★ Eastern sea · Rocks between continents · Ship · Try night",
-      "from": [
-        "dq3.route.friends.37"
-      ]
-    },
-    {
-      "id": "dq3.friend.38",
-      "name": "Mercurio · Mermaniac",
-      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Ship · Musk · Try night",
-      "from": [
-        "dq3.route.friends.38"
-      ]
-    },
-    {
-      "id": "dq3.friend.39",
-      "name": "Whodoo · Heedoo Voodoo",
-      "place": "★ Theddon west · Across river · Night · Musk",
-      "from": [
-        "dq3.route.friends.39"
-      ],
-      "time": "night"
-    },
-    {
-      "id": "dq3.friend.40",
-      "name": "Hades · Walking Corpse",
-      "place": "Theddon · NE building basement · Night",
-      "from": [
-        "dq3.route.friends.40"
-      ],
-      "time": "night"
-    },
-    {
-      "id": "dq3.friend.41",
-      "name": "Sir Laugh-a-Lot · Bag O' Laughs",
-      "place": "Theddon · Inn · Day · Padfoot",
-      "from": [
-        "dq3.route.friends.41"
-      ],
-      "time": "day"
-    },
-    {
       "id": "dq3.friend.42",
       "name": "Curie · Cureslime",
       "place": "Lanson · East of shrine · Dusk",
@@ -2300,30 +2239,57 @@
       "time": "day"
     },
     {
-      "id": "dq3.friend.45",
-      "name": "Luna · Catula",
-      "place": "Jipang · NE · Dusk · Fading Jenny",
-      "from": [
-        "dq3.route.friends.45"
-      ],
-      "time": "dusk"
-    },
-    {
-      "id": "dq3.friend.46",
-      "name": "Amphoebe · Overtoad",
-      "place": "Jipang · SE rice paddy · Night",
-      "from": [
-        "dq3.route.friends.46"
-      ],
-      "time": "night"
-    },
-    {
       "id": "dq3.friend.47",
       "name": "Torijammer · Slime",
       "place": "Aliahan prison · Ultimate Key · Right cell",
       "from": [
         "dq3.route.friends.47"
       ]
+    },
+    {
+      "id": "dq3.friend.35",
+      "name": "Sting · Man O' War",
+      "place": "★ Reeve north · Sea rocks · Dusk · Ship",
+      "from": [
+        "dq3.route.friends.35"
+      ],
+      "time": "dusk"
+    },
+    {
+      "id": "dq3.friend.41",
+      "name": "Sir Laugh-a-Lot · Bag O' Laughs",
+      "place": "Theddon · Inn · Day · Padfoot",
+      "from": [
+        "dq3.route.friends.41"
+      ],
+      "time": "day"
+    },
+    {
+      "id": "dq3.friend.39",
+      "name": "Whodoo · Heedoo Voodoo",
+      "place": "★ Theddon west · Across river · Night · Musk",
+      "from": [
+        "dq3.route.friends.39"
+      ],
+      "time": "night"
+    },
+    {
+      "id": "dq3.friend.40",
+      "name": "Hades · Walking Corpse",
+      "place": "Theddon · NE building basement · Night",
+      "from": [
+        "dq3.route.friends.40"
+      ],
+      "time": "night"
+    },
+    {
+      "id": "dq3.friend.36",
+      "name": "Hel · Walking Corpse",
+      "place": "★ NE continent · Inlet maze, poison marsh · Night · Ship",
+      "from": [
+        "dq3.route.friends.36"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.48",
@@ -2334,13 +2300,12 @@
       ]
     },
     {
-      "id": "dq3.friend.49",
-      "name": "Turgon · Wyrtle",
-      "place": "Lozamii · NW island · Night",
+      "id": "dq3.friend.37",
+      "name": "Zippy · Wyrtle",
+      "place": "★ Eastern sea · Rocks between continents · Ship · Try night",
       "from": [
-        "dq3.route.friends.49"
-      ],
-      "time": "night"
+        "dq3.route.friends.37"
+      ]
     },
     {
       "id": "dq3.friend.50",
@@ -2350,6 +2315,15 @@
         "dq3.route.friends.50"
       ],
       "time": "dusk"
+    },
+    {
+      "id": "dq3.friend.49",
+      "name": "Turgon · Wyrtle",
+      "place": "Lozamii · NW island · Night",
+      "from": [
+        "dq3.route.friends.49"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.51",
@@ -2370,11 +2344,11 @@
       "time": "day"
     },
     {
-      "id": "dq3.friend.53",
-      "name": "Ramsdale · Rampage",
-      "place": "Grimland · NW",
+      "id": "dq3.friend.38",
+      "name": "Mercurio · Mermaniac",
+      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Ship · Musk · Try night",
       "from": [
-        "dq3.route.friends.53"
+        "dq3.route.friends.38"
       ]
     },
     {
@@ -2420,6 +2394,24 @@
       ]
     },
     {
+      "id": "dq3.friend.45",
+      "name": "Luna · Catula",
+      "place": "Jipang · NE · Dusk · Fading Jenny",
+      "from": [
+        "dq3.route.friends.45"
+      ],
+      "time": "dusk"
+    },
+    {
+      "id": "dq3.friend.46",
+      "name": "Amphoebe · Overtoad",
+      "place": "Jipang · SE rice paddy · Night",
+      "from": [
+        "dq3.route.friends.46"
+      ],
+      "time": "night"
+    },
+    {
       "id": "dq3.friend.59",
       "name": "Alice · Magmalice",
       "place": "Orochi’s Lair · South dead end",
@@ -2454,6 +2446,15 @@
       ]
     },
     {
+      "id": "dq3.friend.73",
+      "name": "Imhopep · Mummy",
+      "place": "Manoza · Cemetery man · Night · Ra’s Mirror",
+      "from": [
+        "dq3.route.friends.73"
+      ],
+      "time": "night"
+    },
+    {
       "id": "dq3.friend.63",
       "name": "Balam · Minidemon",
       "place": "Persistence · East horse · Night · Ra’s Mirror",
@@ -2468,6 +2469,15 @@
       "place": "Reeve · Boy by horse · Night · Ra’s Mirror",
       "from": [
         "dq3.route.friends.64"
+      ],
+      "time": "night"
+    },
+    {
+      "id": "dq3.friend.72",
+      "name": "Genghis · Lump Shaman",
+      "place": "Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
+      "from": [
+        "dq3.route.friends.72"
       ],
       "time": "night"
     },
@@ -2528,22 +2538,12 @@
       ]
     },
     {
-      "id": "dq3.friend.72",
-      "name": "Genghis · Lump Shaman",
-      "place": "Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
+      "id": "dq3.friend.53",
+      "name": "Ramsdale · Rampage",
+      "place": "Grimland · NW",
       "from": [
-        "dq3.route.friends.72"
-      ],
-      "time": "night"
-    },
-    {
-      "id": "dq3.friend.73",
-      "name": "Imhopep · Mummy",
-      "place": "Manoza · Cemetery man · Night · Ra’s Mirror",
-      "from": [
-        "dq3.route.friends.73"
-      ],
-      "time": "night"
+        "dq3.route.friends.53"
+      ]
     },
     {
       "id": "dq3.friend.74",
@@ -2656,15 +2656,6 @@
       "time": "night"
     },
     {
-      "id": "dq3.friend.87",
-      "name": "Bobo · Ursa Major",
-      "place": "Castle of the Dragon Queen · West · Night",
-      "from": [
-        "dq3.route.friends.87"
-      ],
-      "time": "night"
-    },
-    {
       "id": "dq3.friend.88",
       "name": "Spellie · Prestidigitator",
       "place": "Castle of the Dragon Queen · East · Day",
@@ -2683,12 +2674,13 @@
       "time": "dusk"
     },
     {
-      "id": "dq3.friend.90",
-      "name": "Gootrude · Slime",
-      "place": "★ Tantegel NE · Boulder",
+      "id": "dq3.friend.87",
+      "name": "Bobo · Ursa Major",
+      "place": "Castle of the Dragon Queen · West · Night",
       "from": [
-        "dq3.route.friends.90"
-      ]
+        "dq3.route.friends.87"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.friend.91",
@@ -2696,6 +2688,14 @@
       "place": "Galen’s House · West lawn",
       "from": [
         "dq3.route.friends.91"
+      ]
+    },
+    {
+      "id": "dq3.friend.90",
+      "name": "Gootrude · Slime",
+      "place": "★ Tantegel NE · Boulder",
+      "from": [
+        "dq3.route.friends.90"
       ]
     },
     {
@@ -2712,6 +2712,14 @@
       "place": "★ Alefgard · NW islet",
       "from": [
         "dq3.route.friends.93"
+      ]
+    },
+    {
+      "id": "dq3.friend.105",
+      "name": "Sabrina · Crone Ranger",
+      "place": "Quagmire Cave · Man on east side · Ra’s Mirror",
+      "from": [
+        "dq3.route.friends.105"
       ]
     },
     {
@@ -2800,14 +2808,6 @@
       "place": "Kol · Well",
       "from": [
         "dq3.route.friends.104"
-      ]
-    },
-    {
-      "id": "dq3.friend.105",
-      "name": "Sabrina · Crone Ranger",
-      "place": "Quagmire Cave · Man on east side · Ra’s Mirror",
-      "from": [
-        "dq3.route.friends.105"
       ]
     },
     {
