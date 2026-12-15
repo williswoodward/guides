@@ -13,12 +13,21 @@ nav a:last-child{flex:1.55}
 .spot legend::before{content:'★';color:#aa7005;margin-right:7px}
 .spot-items{margin:5px 0 0 8px;border-inline-start:2px solid #bd953c77;padding-inline-start:14px}
 @media(prefers-color-scheme:dark){.spot legend::before{color:#f1c662}}
+
+#steps{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:7px;align-items:center}
+#steps button{margin:0;height:44px;padding:0;font-size:23px;line-height:1}
+#steps button:disabled{opacity:.38;cursor:default}
+#steps select{min-width:0;height:44px}
+.when{display:inline-flex;flex:none;gap:2px;margin-left:auto;padding-left:3px}
+.when svg{width:19px;height:19px}
+.jump{outline:2px solid #289b85;outline-offset:-2px;background-color:#36a88a1c}
+@media(max-width:500px){#rows label{flex-wrap:wrap}#rows .name{flex:1 1 42%}}
 </style>
-<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
+<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="status" role="status">Loading saves…</div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
-const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
+const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('main + button'),statusLine=q('#status');
 let saved=new Set(),busy=false,ready=false;
 let chapter;
 for(const p of pages){
@@ -28,6 +37,21 @@ for(const p of pages){
 let mode='',locationKey='',lastGuide=start;
 const scrolls={},filters={},search=q('#tools input'),missing=q('#tools label input');
 history.scrollRestoration='manual';
+function addTime(label,time){
+ if(!time)return;
+ const art={
+ day:['#d59a12','<circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>'],
+ dusk:['#e57838','<path d="M5 15a7 7 0 0 1 14 0Z" fill="currentColor"/><path d="M2 15h20M5 19h14M12 3v2M3 7l2 2m16-2-2 2"/>'],
+ night:['#8a8bea','<path d="M19.8 15.4A9 9 0 0 1 8.6 4.2a9 9 0 1 0 11.2 11.2Z" fill="currentColor"/><path d="M17 4v5m-2.5-2.5h5"/>']
+ };
+ const badge=document.createElement('span');badge.className='when';badge.title=time[0].toUpperCase()+time.slice(1);
+ badge.setAttribute('role','img');badge.setAttribute('aria-label',badge.title);
+ for(const key of time.split(' or ')){
+  const [color,shape]=art[key];
+  badge.innerHTML+='<svg aria-hidden="true" viewBox="0 0 24 24" color="'+color+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none">'+shape+'</svg>'
+ }
+ label.append(badge)
+}
 function linked(row){return row.from.some(id=>saved.has(id))}
 function collected(row){return linked(row)||saved.has(row.id)}
 function totals(n,max){q('output').textContent=n+' / '+max;q('progress').max=max;q('progress').value=n}
@@ -45,6 +69,7 @@ function listCount(){
  q('#empty').hidden=shown>0;totals(n,lists[mode].length)
 }
 function count(){
+ scheduleButtons();
  if(mode)return listCount();
  const boxes=[...main.querySelectorAll('input')];
  for(const b of boxes){b.checked=saved.has(b.id);b.disabled=!ready}
@@ -69,13 +94,14 @@ function draw(){
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit'}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
- (branch||group).append(el)}
+ addTime(el,l.time);(branch||group).append(el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
 function navigate(){location.hash=menu.value}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 function route(){
+ anchor=null;
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
  const hash=location.hash.slice(1);
@@ -87,7 +113,7 @@ function route(){
  if(a.hash==='#'+locationKey)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  }
  q('#tools').hidden=q('#collection').hidden=!mode;
- menu.hidden=main.hidden=btn.hidden=!!mode;
+ q("#steps").hidden=!!mode;menu.hidden=main.hidden=btn.hidden=!!mode;
  if(mode){
  [search.value,missing.checked]=filters[mode]||['',false];
  search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster or number';
@@ -104,7 +130,7 @@ function route(){
   const place=document.createElement('span');place.className='place';place.textContent=row.place;
   label.querySelector('.name').append(place)
  }
- rows.append(label)
+ addTime(label,row.time);rows.append(label)
  });
  }else{
  const index=pages.findIndex(p=>p.slug===locationKey);btn.hidden=index===pages.length-1;
@@ -114,6 +140,59 @@ function route(){
 }
 window.onhashchange=route;
 search.oninput=missing.onchange=()=>{listCount();window.scrollTo(0,0)};
+const objectives=pages.flatMap(p=>p.lines.filter(l=>l.id).map(l=>({id:l.id,slug:p.slug})));
+let anchor=null,frame=0;
+function cursor(){
+ if(anchor && Math.abs(window.scrollY-anchor.y)<6)return anchor.index;
+ const top=q('header').getBoundingClientRect().bottom;
+ let start=objectives.findIndex(o=>o.slug===locationKey);
+ for(let box of main.querySelectorAll('input')){
+  const rect=box.getBoundingClientRect();
+  if(rect.height?rect.bottom>top:box.closest('details')?.getBoundingClientRect().bottom>top)break;
+  start++;
+ }
+ return start-.5
+}
+function findOpen(index,step){
+ for(let i=step>0?Math.floor(index)+1:Math.ceil(index)-1;i>=0&&i<objectives.length;i+=step){
+  if(!saved.has(objectives[i].id))return i
+ }
+ return -1
+}
+function scheduleButtons(){
+ if(mode||frame)return;
+ frame=requestAnimationFrame(()=>{
+  frame=0;if(mode)return;
+  const pos=cursor();
+  q('#prev').disabled=!ready||findOpen(pos,-1)<0;
+  q('#next').disabled=!ready||findOpen(pos,1)<0;
+ })
+}
+function jump(step){
+ if(mode||!ready)return;
+ const index=findOpen(cursor(),step);if(index<0)return;
+ const {slug,id}=objectives[index];
+ if(slug!==locationKey){history.pushState(null,'','#'+slug);route()}
+ const box=document.getElementById(id),label=box.closest('label');
+ for(let parent=label.parentElement;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;
+ main.querySelector('.jump')?.classList.remove('jump');label.classList.add('jump');
+ const top=q('header').getBoundingClientRect().bottom;
+ window.scrollBy(0,label.getBoundingClientRect().top-top-Math.max(12,(innerHeight-top-label.offsetHeight)*.28));
+ box.focus({preventScroll:true});anchor={index,y:window.scrollY};scheduleButtons()
+}
+q('#prev').onclick=()=>jump(-1);q('#next').onclick=()=>jump(1);
+window.addEventListener('scroll',()=>{
+ if(anchor&&Math.abs(window.scrollY-anchor.y)>=6){anchor=null;main.querySelector('.jump')?.classList.remove('jump')}
+ scheduleButtons()
+},{passive:true});
+window.addEventListener('resize',scheduleButtons);
+main.addEventListener('toggle',scheduleButtons,true);
+window.addEventListener('keydown',e=>{
+ if(mode||!ready||e.defaultPrevented||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
+ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+ if(e.target.isContentEditable||e.target.closest?.('select,textarea,input:not([type=checkbox]),[role=textbox]'))return;
+ e.preventDefault();if(!e.repeat)jump(e.key==='ArrowLeft'?-1:1)
+});
 const queue=[];
 async function sync(){
  if(busy)return;busy=true;
@@ -132,6 +211,7 @@ async function sync(){
 }
 main.onchange=q('#rows').onchange=e=>{
  const b=e.target,done=b.checked;
+ if(!mode){anchor={index:objectives.findIndex(o=>o.id===b.id),y:window.scrollY};main.querySelector('.jump')?.classList.remove('jump')}
  queue.push({id:b.id,done});done?saved.add(b.id):saved.delete(b.id);count();sync()
 };
 onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};

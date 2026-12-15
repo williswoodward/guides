@@ -180,11 +180,13 @@
       "Pass time outside or rest until night. Return to the eastern residence.",
       {
         "id": "dq3.town.18",
-        "text": "Downstairs · Magic Water"
+        "text": "Downstairs · Magic Water",
+        "time": "night"
       },
       {
         "id": "dq3.route.medals.2",
-        "text": "<b>Mini Medal #2</b> · Upstairs drawer"
+        "text": "<b>Mini Medal #2</b> · Upstairs drawer",
+        "time": "night"
       },
       "!The equipment and gold in your own house are tracked under Opening.",
       "#Departure audit",
@@ -736,11 +738,13 @@
       "#Night circuit",
       {
         "id": "dq3.romaria.16",
-        "text": "NE of church, dog’s daytime spot · Cypress Stick"
+        "text": "NE of church, dog’s daytime spot · Cypress Stick",
+        "time": "night"
       },
       {
         "id": "dq3.route.friends.2",
-        "text": "Recruit · <b>Harry · Spiked Hare</b> · NE of main fountain · Night"
+        "text": "Recruit · <b>Harry · Spiked Hare</b> · NE of main fountain · Night",
+        "time": "night"
       },
       "#Departure audit",
       "<b>7 medals · 2 recruits · 13 bestiary entries</b> so far. Recruits here · Harry.",
@@ -942,8 +946,9 @@
       },
       {
         "id": "dq3.route.friends.4",
-        "text": "Recruit · <b>Trixie · Prestidigitator</b> · Dusk",
-        "spot": "Peninsula tree"
+        "text": "Recruit · <b>Trixie · Prestidigitator</b> · Dusk or night",
+        "spot": "Peninsula tree",
+        "time": "dusk or night"
       },
       {
         "id": "dq3.route.bestiary.18",
@@ -1041,7 +1046,8 @@
       {
         "id": "dq3.route.friends.5",
         "text": "Recruit · <b>Hornbert · Spiked Hare</b> · Day",
-        "spot": "Tree between Norvik and Faerie Village"
+        "spot": "Tree between Norvik and Faerie Village",
+        "time": "day"
       },
       {
         "id": "dq3.northlands.38",
@@ -1100,16 +1106,19 @@
       "#Dusk into night",
       {
         "id": "dq3.route.friends.7",
-        "text": "Recruit · <b>Healie · Healslime</b> · By the inn · Dusk"
+        "text": "Recruit · <b>Healie · Healslime</b> · By the inn · Dusk",
+        "time": "dusk"
       },
       "Night shop stock worth considering for metal hunting and sleep resistance.",
       {
         "id": "dq3.khoryv.11",
-        "text": "Optional purchase · Poison Needle"
+        "text": "Optional purchase · Poison Needle",
+        "time": "night"
       },
       {
         "id": "dq3.khoryv.12",
-        "text": "Optional purchase · Rousing Ring"
+        "text": "Optional purchase · Rousing Ring",
+        "time": "night"
       },
       "#Departure audit",
       "<b>12 medals · 7 recruits · 24 bestiary entries</b> so far. Recruits here · Healie.",
@@ -1358,7 +1367,8 @@
       "#After dark",
       {
         "id": "dq3.route.friends.9",
-        "text": "Recruit · <b>Edgar · Raven Lunatic</b> · SW village edge · Night"
+        "text": "Recruit · <b>Edgar · Raven Lunatic</b> · SW village edge · Night",
+        "time": "night"
       },
       "Leave for the Underground Lake south of the village. Save the restricted shop for a later disguise.",
       "#Departure audit",
@@ -1527,7 +1537,8 @@
       {
         "id": "dq3.route.friends.11",
         "text": "Recruit · <b>Arthur · Restless Armour</b> · Night",
-        "spot": "Southern peninsula"
+        "spot": "Southern peninsula",
+        "time": "night"
       },
       "Return toward Asham. Continue east to the grotto before shopping.",
       {
@@ -1587,7 +1598,8 @@
       "#Day · Northwest and shops",
       {
         "id": "dq3.route.friends.12",
-        "text": "Recruit · <b>Smiley · Bag O' Laughs</b> · NW streets · Day"
+        "text": "Recruit · <b>Smiley · Bag O' Laughs</b> · NW streets · Day",
+        "time": "day"
       },
       {
         "id": "dq3.asham.2",
@@ -1596,7 +1608,8 @@
       "!Optional achievement · Save first. At the NW merchant refuse the inflated price three times before buying.",
       {
         "id": "dq3.asham.3",
-        "text": "Buy one item from the haggler · <b>Rip-Off Merchant</b>"
+        "text": "Buy one item from the haggler · <b>Rip-Off Merchant</b>",
+        "time": "day"
       },
       "#Inn and east side",
       {
@@ -1627,11 +1640,13 @@
       "Put a male character first and speak to the woman outside the central building. Accept the invitations and check the cabinet before leaving.",
       {
         "id": "dq3.asham.10",
-        "text": "Optional · Complete the puff-puff scene · <b>Puffection</b>"
+        "text": "Optional · Complete the puff-puff scene · <b>Puffection</b>",
+        "time": "night"
       },
       {
         "id": "dq3.asham.11",
-        "text": "Cabinet after the scene · Leg Warmers"
+        "text": "Cabinet after the scene · Leg Warmers",
+        "time": "night"
       },
       "!Leave the dance hall back room and locked NW building for the Magic Key tour.",
       "#Departure audit",
@@ -1818,15 +1833,18 @@
       "Visit the palace for the daytime audience first if it’s still light. After dark, enter the previously closed central house.",
       {
         "id": "dq3.ibis.16",
-        "text": "Downstairs wall bag · Seed of Life"
+        "text": "Downstairs wall bag · Seed of Life",
+        "time": "night"
       },
       {
         "id": "dq3.ibis.17",
-        "text": "Upstairs · The Eureka Moment"
+        "text": "Upstairs · The Eureka Moment",
+        "time": "night"
       },
       {
         "id": "dq3.route.friends.14",
-        "text": "Recruit · <b>Mumsy · Mummy</b> · Near church · Night"
+        "text": "Recruit · <b>Mumsy · Mummy</b> · Near church · Night",
+        "time": "night"
       },
       "Continue into the palace while it’s dark for the throne and western 2F recruit.",
       "#Departure audit",
@@ -1870,7 +1888,8 @@
       "#2F · Audience and evening sweep",
       {
         "id": "dq3.ibis-palace.7",
-        "text": "Day · Meet the queen in the throne room"
+        "text": "Day · Meet the queen in the throne room",
+        "time": "day"
       },
       {
         "id": "dq3.ibis-palace.8",
@@ -1883,11 +1902,13 @@
       "At night check the western wing and the vacant throne together.",
       {
         "id": "dq3.route.friends.15",
-        "text": "Recruit · <b>Anjellica · Bubble Slime</b> · 2F west side · Night"
+        "text": "Recruit · <b>Anjellica · Bubble Slime</b> · 2F west side · Night",
+        "time": "night"
       },
       {
         "id": "dq3.route.medals.23",
-        "text": "<b>Mini Medal #23</b> · Search the empty throne at night"
+        "text": "<b>Mini Medal #23</b> · Search the empty throne at night",
+        "time": "night"
       },
       "!The treasury and queen’s private chambers require the Magic Key. Return at night during the key tour. The Pyramid lies north across the desert.",
       "#Departure audit",
