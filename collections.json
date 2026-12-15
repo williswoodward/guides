@@ -1,0 +1,1397 @@
+{
+  "medals": [
+    {
+      "id": "dq3.medals.1",
+      "name": "Aliahan Castle · SE room, left barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.2",
+      "name": "Aliahan · East house upstairs, drawer at night",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.3",
+      "name": "Shrine of the Plains · Barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.4",
+      "name": "Dreamer’s Tower · 2F south-central chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.5",
+      "name": "Dreamer’s Tower · 3F south-central chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.6",
+      "name": "Little Shrine · Pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.7",
+      "name": "Romaria · West house, pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.8",
+      "name": "Romaria Castle · SE courtyard fountain",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.9",
+      "name": "Romarian Outpost · Entrance pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.10",
+      "name": "Romaria NE · Secret spot beyond the mountains to the east",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.11",
+      "name": "Khoryv · Bar rear entrance, barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.12",
+      "name": "Khoryv · Easternmost grave",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.13",
+      "name": "Skyfell Tower · 4F left chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.14",
+      "name": "Norvik · Inn upstairs, wall bag",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.15",
+      "name": "Faerie Village · Behind west boulder",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.16",
+      "name": "Faerie Village · Plant SE of item shop",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.17",
+      "name": "Underground Lake · B1 NE chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.18",
+      "name": "Asham north · Secret spot on hill SE of bridge",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.19",
+      "name": "Nordy’s Grotto · Barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.20",
+      "name": "Desert Shrine · NW pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.21",
+      "name": "Ibis · SW graves, middle stone",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.22",
+      "name": "Ibis · Weapon shop, SE pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.23",
+      "name": "Ibis Palace · Throne at night",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.24",
+      "name": "Pyramid · 1F west chest via 2F NW stairs",
+      "from": [
+        "dq3.pyramid.11"
+      ]
+    },
+    {
+      "id": "dq3.medals.25",
+      "name": "Pyramid · Summit, NW edge",
+      "from": [
+        "dq3.pyramid.38"
+      ]
+    },
+    {
+      "id": "dq3.medals.26",
+      "name": "Asham · Dance stage back room, stool south of candle",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.27",
+      "name": "Asham · Locked NW building, upper-right blue tile",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.28",
+      "name": "Ibis Palace · Night treasury, first right chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.29",
+      "name": "Portoga · Hay behind shops",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.30",
+      "name": "Portoga · Lighthouse stairs, pot underneath",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.31",
+      "name": "Baharata SW · Desert secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.32",
+      "name": "Baharata · South dock, west of pillar",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.33",
+      "name": "Baharata · Inn cabinet",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.34",
+      "name": "Kidnapper’s Cave · B1 north-central chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.35",
+      "name": "Mur NW · Secret spot, east of SE rock",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.36",
+      "name": "Alltrades Abbey · B1 behind church",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.37",
+      "name": "Alltrades Abbey · 1F NE statue",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.38",
+      "name": "Wayfarer’s Inn · Right dresser",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.39",
+      "name": "Mur · Shop upstairs, left pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.40",
+      "name": "Tower of Transcendence · 3F via south stairs",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.41",
+      "name": "Persistence west · Isolated beach secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.42",
+      "name": "Theddon south · Coastal secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.43",
+      "name": "Theddon · Centre of NE poison pool",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.44",
+      "name": "Lanson · Alley east of locked building",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.45",
+      "name": "Edina · East courtyard, SW corner",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.46",
+      "name": "Jipang · Shrine pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.47",
+      "name": "Jipang Palace · East room pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.48",
+      "name": "Shallow Shrine · Tile north of chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.49",
+      "name": "Mur · Shop, Ultimate Key door",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.50",
+      "name": "Romaria Castle · West tower sink, locked room",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.51",
+      "name": "Teleportal Shrine · Central pool",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.52",
+      "name": "Olivia’s Promontory · Between portals",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.53",
+      "name": "Shrine of the Everbird · Ladder base, NE",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.54",
+      "name": "Lozamii · North flower bed",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.55",
+      "name": "Pirates’ Den · North room barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.56",
+      "name": "Pirates’ Den · Daytime, east basement cell",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.57",
+      "name": "Pirates’ Den NW · Secret spot near west exit",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.58",
+      "name": "Persistence · North house pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.59",
+      "name": "Grimland · Chest by SW torch",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.60",
+      "name": "Grimland · North building drawer",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.61",
+      "name": "Fifer’s Spire NW · Secret spot, NW boulder",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.62",
+      "name": "Fifer’s Spire · 3F final chests",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.63",
+      "name": "Gaia’s Navel · Chest past Blue Orb",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.64",
+      "name": "Orochi’s Lair · B2 west chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.65",
+      "name": "Wayfarer’s Chapel NW · Secret spot, NE tree",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.66",
+      "name": "Manoza · NE cemetery, NE stone",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.67",
+      "name": "Manoza Castle · Kitchen barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.68",
+      "name": "Manoza · Prison pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.69",
+      "name": "Manoza Cave · B2 chest room",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.70",
+      "name": "Ghost Ship · B1 treasury, north barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.71",
+      "name": "Shrine of Shackles · NW pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.72",
+      "name": "Maw of the Necrogond · L2 pit room, central boulder",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.73",
+      "name": "Necrogond Shrine · Behind man",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.74",
+      "name": "Aliahan west · Everbird secret spot, south of east boulder",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.75",
+      "name": "Manoza west · Everbird secret spot, east rock",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.76",
+      "name": "Persistence north · Everbird secret spot, SE of bag",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.77",
+      "name": "Forest continent SW · Secret spot, SE rock",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.78",
+      "name": "Baramos’s Lair · B1 NE prison cell",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.79",
+      "name": "Baramos’s Lair · Throne skeleton",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.80",
+      "name": "Castle of the Dragon Queen · Rear central stained glass",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.81",
+      "name": "West Tantegel Harbor · North pier end",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.82",
+      "name": "Tantegel NW · Forest secret spot, central tree",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.83",
+      "name": "Galen’s House · Drawer",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.84",
+      "name": "Tantegel · Left of castle arch",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.85",
+      "name": "Tantegel Castle · NE dining room barrel",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.86",
+      "name": "Alefgard north · NW island secret spot, NW rocks",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.87",
+      "name": "Alefgard inner sea · SE dead-end secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.88",
+      "name": "Sanctum island SW · Sea secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.89",
+      "name": "Craggy Cave · B2 SE chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.90",
+      "name": "Damdara · East stable",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.91",
+      "name": "Cantlin · NW corner",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.92",
+      "name": "Shrine of the Spirit · Carpet centre",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.93",
+      "name": "Cantlin north · Desert secret spot, SE",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.94",
+      "name": "Rimuldar NW · Tree secret spot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.95",
+      "name": "Rimuldar · Rear entrance cell",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.96",
+      "name": "Kol · Hot spring water entrance",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.97",
+      "name": "Quagmire Cave · Southern dead end",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.98",
+      "name": "Tower of Rubiss · 3F central rubble",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.99",
+      "name": "Sanctum · Left of priest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.100",
+      "name": "Talontear Tunnel · B3 NE chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.101",
+      "name": "Zoma’s Citadel · 1F before throne",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.102",
+      "name": "Zoma’s Citadel · B4 treasury",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.103",
+      "name": "Postgame · Room 4, Pyramid SW chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.104",
+      "name": "Postgame · Room 6, Underground Lake NE passage",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.105",
+      "name": "Postgame · Room 8, jail NW cell pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.106",
+      "name": "Cloudsgate Citadel · Lower floor pot",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.107",
+      "name": "Citadel Tower · 2F left chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.108",
+      "name": "Citadel Tower · 4F south chest",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.109",
+      "name": "Temple of Trials · NW trial, warp south of four chests",
+      "from": []
+    },
+    {
+      "id": "dq3.medals.110",
+      "name": "Temple of Trials · NE trial",
+      "from": []
+    }
+  ],
+  "bestiary": [
+    {
+      "id": "dq3.bestiary.1",
+      "name": "Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.2",
+      "name": "Stark Raven",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.3",
+      "name": "Bunicorn",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.4",
+      "name": "Antnibbler",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.5",
+      "name": "Batterfly",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.6",
+      "name": "Toady",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.7",
+      "name": "Bubble Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.8",
+      "name": "Prestidigitator",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.9",
+      "name": "Waspion",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.10",
+      "name": "Healslime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.11",
+      "name": "Spiked Hare",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.12",
+      "name": "Antgobbler",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.13",
+      "name": "Killerpillar",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.14",
+      "name": "Toxic Toad",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.15",
+      "name": "Vladdy",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.16",
+      "name": "Putrefido",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.17",
+      "name": "Scornet",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.18",
+      "name": "Crabid",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.19",
+      "name": "Restless Armour",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.20",
+      "name": "Cumaulus",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.21",
+      "name": "Funghoul",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.22",
+      "name": "Illerpillar",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.23",
+      "name": "Raven Lunatic",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.24",
+      "name": "Bullmustiff",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.25",
+      "name": "Shade",
+      "from": [
+        "dq3.pyramid.48"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.26",
+      "name": "Morphean Mushroom",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.27",
+      "name": "Drac The Vlad",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.28",
+      "name": "Betterfly",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.29",
+      "name": "Vampire Cat",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.30",
+      "name": "Jackanape",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.31",
+      "name": "Crabber Dabber Doo",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.32",
+      "name": "Mummy Boy",
+      "from": [
+        "dq3.pyramid.49"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.33",
+      "name": "Grillerpillar",
+      "from": [
+        "dq3.pyramid.50"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.34",
+      "name": "Overtoad",
+      "from": [
+        "dq3.pyramid.44"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.35",
+      "name": "Bag o’ Laughs",
+      "from": [
+        "dq3.pyramid.47"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.36",
+      "name": "Mummy",
+      "from": [
+        "dq3.pyramid.45"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.37",
+      "name": "Cannibox",
+      "from": [
+        "dq3.pyramid.4",
+        "dq3.pyramid.5",
+        "dq3.pyramid.14"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.38",
+      "name": "Lump Wizard",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.39",
+      "name": "Mushroom Mage",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.40",
+      "name": "Rumble Bee",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.41",
+      "name": "Rottenweiler",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.42",
+      "name": "Lump Mage",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.43",
+      "name": "Hell Niño",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.44",
+      "name": "Antguzzler",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.45",
+      "name": "Walking Corpse",
+      "from": [
+        "dq3.pyramid.46"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.46",
+      "name": "Catula",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.47",
+      "name": "Hoodie",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.48",
+      "name": "Seaslime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.49",
+      "name": "Man o’ War",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.50",
+      "name": "Merman",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.51",
+      "name": "King Squid",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.52",
+      "name": "Handsome Crab",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.53",
+      "name": "Mermaniac",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.54",
+      "name": "Hades Condor",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.55",
+      "name": "Dread Admiral",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.56",
+      "name": "Wyrtle",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.57",
+      "name": "Squidzilla",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.58",
+      "name": "Ram Raider",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.59",
+      "name": "Whackanape",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.60",
+      "name": "Metal Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.61",
+      "name": "Ursa Minor",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.62",
+      "name": "Garuda",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.63",
+      "name": "Beakon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.64",
+      "name": "Ethereal Serpent",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.65",
+      "name": "Lump Shaman",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.66",
+      "name": "Battering Ram",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.67",
+      "name": "Toxic Zombie",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.68",
+      "name": "Belisha Beakon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.69",
+      "name": "Liquid Metal Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.70",
+      "name": "Hoodlum",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.71",
+      "name": "Lethal Armour",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.72",
+      "name": "Voodoogooder",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.73",
+      "name": "Imp",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.74",
+      "name": "Shell Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.75",
+      "name": "Heavy Hood",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.76",
+      "name": "Rockbomb",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.77",
+      "name": "Cureslime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.78",
+      "name": "Vladiator",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.79",
+      "name": "Heedoo Voodoo",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.80",
+      "name": "Mimic",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.81",
+      "name": "Magmalice",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.82",
+      "name": "Rampage",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.83",
+      "name": "Crone",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.84",
+      "name": "Weaken Beakon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.85",
+      "name": "Infernal Armour",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.86",
+      "name": "Crone Ranger",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.87",
+      "name": "Smackanape",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.88",
+      "name": "Ursa Major",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.89",
+      "name": "Shadow",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.90",
+      "name": "Skeleton Swordsman",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.91",
+      "name": "Firn Fiend",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.92",
+      "name": "Boreal Serpent",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.93",
+      "name": "Minidemon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.94",
+      "name": "Elysium Bird",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.95",
+      "name": "Wyrtoise",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.96",
+      "name": "Troll",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.97",
+      "name": "Freezing Fog",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.98",
+      "name": "Goodybag",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.99",
+      "name": "Armful",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.100",
+      "name": "Silhouette",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.101",
+      "name": "Infanticore",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.102",
+      "name": "Leger-de-man",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.103",
+      "name": "Living Statue",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.104",
+      "name": "Merking",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.105",
+      "name": "Tentacular",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.106",
+      "name": "Infernal Serpent",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.107",
+      "name": "She-Slime",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.108",
+      "name": "Muddy Hand",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.109",
+      "name": "Ghoul",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.110",
+      "name": "Hocus-Poker",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.111",
+      "name": "Flying Flayer",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.112",
+      "name": "Hydra",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.113",
+      "name": "Great Troll",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.114",
+      "name": "Ursa Mega",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.115",
+      "name": "Umbra",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.116",
+      "name": "Chimaera",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.117",
+      "name": "Troobloovoodoo",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.118",
+      "name": "Skelegon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.119",
+      "name": "Hocus Chimaera",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.120",
+      "name": "Manticore",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.121",
+      "name": "Gold Golem",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.122",
+      "name": "Green Dragon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.123",
+      "name": "Stone Guardian",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.124",
+      "name": "Soaring Scourger",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.125",
+      "name": "Dragon Zombie",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.126",
+      "name": "Franticore",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.127",
+      "name": "One-Man Army",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.128",
+      "name": "Metal Chimaera",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.129",
+      "name": "Abracadabrer",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.130",
+      "name": "King Crab",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.131",
+      "name": "Terror Troll",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.132",
+      "name": "Grievous Bodily Arm",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.133",
+      "name": "Baramonster",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.134",
+      "name": "Phoenix",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.135",
+      "name": "Great Keeper",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.136",
+      "name": "Golden Gloom",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.137",
+      "name": "Iron Knight",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.138",
+      "name": "Pandora’s Box",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.139",
+      "name": "Ursa Argentum",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.140",
+      "name": "Steely Statue",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.141",
+      "name": "Hardy Hand",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.142",
+      "name": "Arcticore",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.143",
+      "name": "Blue Dragon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.144",
+      "name": "Dread Dragon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.145",
+      "name": "Robbin’ ‘Ood",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.146",
+      "name": "Robbin’ Oodlum",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.147",
+      "name": "Kylla",
+      "from": [
+        "dq3.pyramid.19"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.148",
+      "name": "Ripper of the Rift",
+      "from": [
+        "dq3.pyramid.20"
+      ]
+    },
+    {
+      "id": "dq3.bestiary.149",
+      "name": "Phantasm",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.150",
+      "name": "Dying Fire",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.151",
+      "name": "Madvlad",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.152",
+      "name": "Chiromancer",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.153",
+      "name": "Orochi",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.154",
+      "name": "Boss Troll",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.155",
+      "name": "Garboyle",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.156",
+      "name": "Baramos",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.157",
+      "name": "Ashdemon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.158",
+      "name": "King Hydra",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.159",
+      "name": "Soul of Baramos",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.160",
+      "name": "Bones of Baramos",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.161",
+      "name": "Zoma",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.162",
+      "name": "Xenlon",
+      "from": []
+    },
+    {
+      "id": "dq3.bestiary.163",
+      "name": "Grand Dragon",
+      "from": []
+    }
+  ]
+}

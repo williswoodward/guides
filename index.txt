@@ -1,15 +1,38 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guides · Dragon Quest III</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:760px;padding:0 16px 40px;background:#faf9f3;color:#203b36;font:16px/1.5 system-ui}header{position:sticky;top:0;z-index:10;background:#faf9f3;padding:14px 0 10px;border-bottom:1px solid #ced6cd}main{isolation:isolate;padding-top:4px}small{letter-spacing:.1em;font-weight:700;font-size:11px}output,summary span{float:right;font-size:13px}select,button{font:inherit;color:inherit;border:1px solid #bbc9bf;border-radius:6px;background:transparent;padding:9px;max-width:100%}select{width:100%;margin:6px 0;font-weight:600}progress{width:100%;accent-color:#107564;height:10px}details{border-top:1px solid #cad6cd;margin-top:12px}summary{cursor:pointer;font-weight:700;padding:12px 0}p{margin:8px 0;font-size:15px}label{cursor:pointer;display:flex;align-items:center;gap:12px;min-height:44px;padding:6px;border-bottom:1px solid #82908533}input{width:21px;height:21px;flex:none;accent-color:#137263}label:has(:checked){opacity:.6;text-decoration:line-through}.gold{background:#ffbd292b}.tip{border-left:3px solid #d69236;padding-left:10px}button{cursor:pointer;background:#17594d;color:white;width:100%;margin-top:16px}#status{font-size:13px}a{color:inherit} @media(prefers-color-scheme:dark){body,header{background:#162523;color:#e2eee6}select{background:#162523}}
+nav{display:flex;gap:4px;margin:6px 0}nav a{flex:1;text-align:center;text-decoration:none;border-radius:6px;padding:9px 0;font-size:14px;font-weight:600}nav a[aria-current]{background:#176859;color:white}nav a:hover{box-shadow:inset 0 0 0 1px #719b90}
+[hidden]{display:none!important}#tools{display:flex;align-items:center;gap:10px}#tools input[type=search]{flex:1;min-width:0;height:40px;width:auto;font:inherit;padding:6px;background:transparent;color:inherit;border:1px solid #849d95;border-radius:6px}#tools label{font-size:14px;opacity:1;text-decoration:none}#rows label{gap:8px}#rows label:has(:checked){opacity:1;text-decoration:none;background:#32987710}#rows label:has(:checked) .name{opacity:.7}#rows em{margin-left:auto;font:12px system-ui}#rows code{font-size:13px;opacity:.75}#rows input:disabled:checked{opacity:1}#info{font-size:14px}nav a:focus-visible{outline:2px solid currentColor}
 </style>
-<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
-<main></main><button hidden></button>
-<footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a></p></footer>
+<header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#bestiary">Bestiary</a><a href="#medals">Mini Medals</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><select aria-label="Location"></select><progress></progress><div id="status" role="status">Loading saves…</div></header>
+<section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
+<footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a></p></footer>
 <script>
-const pages=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
+const {pages,lists}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('button'),statusLine=q('#status');
 let saved=new Set(),busy=false,ready=false;
 pages.forEach(p=>menu.add(new Option(p.title)));
+let mode='',locationKey='',lastGuide='pyramid';
+const scrolls={},filters={},search=q('#tools input'),missing=q('#tools label input');
+history.scrollRestoration='manual';
+function linked(row){return row.from.some(id=>saved.has(id))}
+function initial(row){return row.id.startsWith('dq3.medals.')&&Number(row.id.split('.').pop())<=23}
+function collected(row){return linked(row)||(initial(row)?!saved.has(row.id):saved.has(row.id))}
+function totals(n,max){q('output').textContent=n+' / '+max;q('progress').max=max;q('progress').value=n}
+function listCount(){
+ let shown=0,n=0;
+ const term=search.value.trim().toLowerCase().replace(/^#/,'');
+ lists[mode].forEach((row,i)=>{
+ const el=q('#rows').children[i],box=el.querySelector('input'),auto=linked(row);
+ box.checked=collected(row);box.disabled=!ready||auto;
+ el.querySelector('em').textContent=auto?'Guide':'';
+ if(box.checked)n++;
+ el.hidden=(missing.checked&&box.checked)||!(row.name.toLowerCase().includes(term)||String(i+1).padStart(3,'0').includes(term));
+ if(!el.hidden)shown++;
+ });
+ q('#empty').hidden=shown>0;totals(n,lists[mode].length)
+}
 function count(){
+ if(mode)return listCount();
  const boxes=[...main.querySelectorAll('input')];
  for(const b of boxes){b.checked=saved.has(b.id);b.disabled=!ready}
  const n=boxes.filter(b=>b.checked).length;
@@ -29,9 +52,42 @@ function draw(){
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=false;btn.textContent=i?'← The Pyramid':'Next section · Aliahan Castle →';count()
 }
-function navigate(){location.hash=menu.selectedIndex?'aliahan':'pyramid';draw();window.scrollTo(0,0)}
+function navigate(){location.hash=menu.selectedIndex?'aliahan':'pyramid'}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex=1-menu.selectedIndex;navigate()};
-onhashchange=()=>{menu.selectedIndex=location.hash==='#aliahan'?1:0;draw()};
+function route(){
+ if(locationKey)scrolls[locationKey]=window.scrollY;
+ if(mode)filters[mode]=[search.value,missing.checked];
+ const hash=location.hash.slice(1);
+ mode=['bestiary','medals'].includes(hash)?hash:'';
+ locationKey=mode||(hash==='aliahan'?'aliahan':'pyramid');
+ if(!mode)lastGuide=locationKey;
+ q('#back').href='#'+lastGuide;
+ for(const a of document.querySelectorAll('nav a')){
+ if(a.hash==='#'+locationKey)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+ }
+ q('#tools').hidden=q('#collection').hidden=!mode;
+ menu.hidden=main.hidden=btn.hidden=!!mode;
+ if(mode){
+ [search.value,missing.checked]=filters[mode]||['',false];
+ search.placeholder=mode==='medals'?'Location or number':'Monster or number';
+ q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.'+(mode==='medals'?' #1–23 start checked through Ibis. Uncheck any you missed.':'');
+ const rows=q('#rows');rows.replaceChildren();
+ lists[mode].forEach((row,i)=>{
+ const label=document.createElement('label');
+ label.innerHTML='<input type="checkbox"><code></code><span class="name"></span><em></em>';
+ label.querySelector('input').id=row.id;
+ label.querySelector('code').textContent='#'+String(i+1).padStart(3,'0');
+ label.querySelector('.name').textContent=row.name;
+ rows.append(label)
+ });
+ }else{
+ const index=locationKey==='aliahan'?1:0;
+ if(main.dataset.page!==String(index)){menu.selectedIndex=index;draw();main.dataset.page=index}
+ }
+ count();window.scrollTo(0,scrolls[locationKey]||0)
+}
+window.onhashchange=route;
+search.oninput=missing.onchange=()=>{listCount();window.scrollTo(0,0)};
 const queue=[];
 async function sync(){
  if(busy)return;busy=true;
@@ -44,11 +100,14 @@ async function sync(){
  for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
  ready=true;count()
  }while(queue.length);
- statusLine.textContent='Synced · '+(23+pages[0].lines.filter(l=>l.id&&l.text.includes('Mini Medal')&&saved.has(l.id)).length)+' medals';
+ statusLine.textContent='Synced · '+(lists.medals.filter(collected).length)+' medals';
  }catch{statusLine.textContent=queue.length?'Unsaved changes · keep open, retrying…':'Sync unavailable · retrying…'}
  finally{busy=false}
 }
-main.onchange=e=>{const b=e.target;queue.push({id:b.id,done:b.checked});b.checked?saved.add(b.id):saved.delete(b.id);count();sync()};
+main.onchange=q('#rows').onchange=e=>{
+ const b=e.target,done=initial(b)?!b.checked:b.checked;
+ queue.push({id:b.id,done});done?saved.add(b.id):saved.delete(b.id);count();sync()
+};
 onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};
-onhashchange();sync();onfocus=sync;setInterval(()=>{if(!document.hidden||queue.length)sync()},20000)
+route();sync();onfocus=sync;setInterval(()=>{if(!document.hidden||queue.length)sync()},20000)
 </script></html>

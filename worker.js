@@ -1,6 +1,8 @@
+import lists from './collections.json';
 import pages from './dq3.json';
 import html from './index.txt';
 const ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
+for(const row of Object.values(lists).flat())ids.add(row.id);
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
 export default {
  async fetch(req,env,ctx){
@@ -20,7 +22,7 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
 <a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname==='/dq3/')return Response.redirect(url.origin+'/dq3',302);
   if(url.pathname==='/dq3')
-   return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify(pages).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+   return new Response(html.replace('/*GUIDE*/',()=>JSON.stringify({pages,lists}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname!=='/progress')return new Response(null,{status:404});
   const db=env.DB;
   await db.prepare('CREATE TABLE IF NOT EXISTS progress (player TEXT, objective TEXT, PRIMARY KEY(player,objective))').run();
