@@ -180,78 +180,109 @@
     {
       "id": "dq3.medals.26",
       "name": "Asham · Dance stage back room, stool south of candle",
-      "from": []
+      "from": [
+        "dq3.route.medals.26"
+      ],
+      "time": "night"
     },
     {
       "id": "dq3.medals.27",
       "name": "Asham · Locked NW building, upper-right blue tile",
-      "from": []
+      "from": [
+        "dq3.route.medals.27"
+      ]
     },
     {
       "id": "dq3.medals.28",
       "name": "Ibis Palace · Night treasury, first right chest",
-      "from": [],
+      "from": [
+        "dq3.route.medals.28"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.medals.29",
       "name": "Portoga · Hay behind shops",
-      "from": []
+      "from": [
+        "dq3.route.medals.29"
+      ]
     },
     {
       "id": "dq3.medals.30",
       "name": "Portoga · Lighthouse stairs, pot underneath",
-      "from": []
+      "from": [
+        "dq3.route.medals.30"
+      ]
     },
     {
       "id": "dq3.medals.31",
       "name": "Baharata SW · Desert secret spot",
-      "from": []
+      "from": [
+        "dq3.route.medals.31"
+      ]
     },
     {
       "id": "dq3.medals.32",
       "name": "Baharata · South dock, west of pillar",
-      "from": []
+      "from": [
+        "dq3.route.medals.32"
+      ]
     },
     {
       "id": "dq3.medals.33",
       "name": "Baharata · Inn cabinet",
-      "from": []
+      "from": [
+        "dq3.route.medals.33"
+      ]
     },
     {
       "id": "dq3.medals.34",
       "name": "Kidnapper’s Cave · B1 north-central chest",
-      "from": []
+      "from": [
+        "dq3.route.medals.34"
+      ]
     },
     {
       "id": "dq3.medals.35",
       "name": "Mur NW · Secret spot, east of SE rock",
-      "from": []
+      "from": [
+        "dq3.route.medals.35"
+      ]
     },
     {
       "id": "dq3.medals.36",
       "name": "Alltrades Abbey · B1 behind church",
-      "from": []
+      "from": [
+        "dq3.route.medals.36"
+      ]
     },
     {
       "id": "dq3.medals.37",
       "name": "Alltrades Abbey · 1F NE statue",
-      "from": []
+      "from": [
+        "dq3.route.medals.37"
+      ]
     },
     {
       "id": "dq3.medals.38",
       "name": "Wayfarer’s Inn · Right dresser",
-      "from": []
+      "from": [
+        "dq3.route.medals.38"
+      ]
     },
     {
       "id": "dq3.medals.39",
       "name": "Mur · Shop upstairs, left pot",
-      "from": []
+      "from": [
+        "dq3.route.medals.39"
+      ]
     },
     {
       "id": "dq3.medals.40",
       "name": "Tower of Transcendence · 3F via south stairs",
-      "from": []
+      "from": [
+        "dq3.route.medals.40"
+      ]
     },
     {
       "id": "dq3.medals.41",
@@ -868,37 +899,51 @@
     {
       "id": "dq3.bestiary.38",
       "name": "Lump Wizard",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.38"
+      ]
     },
     {
       "id": "dq3.bestiary.39",
       "name": "Mushroom Mage",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.39"
+      ]
     },
     {
       "id": "dq3.bestiary.40",
       "name": "Rumble Bee",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.40"
+      ]
     },
     {
       "id": "dq3.bestiary.41",
       "name": "Rottenweiler",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.41"
+      ]
     },
     {
       "id": "dq3.bestiary.42",
       "name": "Lump Mage",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.42"
+      ]
     },
     {
       "id": "dq3.bestiary.43",
       "name": "Hell Niño",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.43"
+      ]
     },
     {
       "id": "dq3.bestiary.44",
       "name": "Antguzzler",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.44"
+      ]
     },
     {
       "id": "dq3.bestiary.45",
@@ -910,12 +955,16 @@
     {
       "id": "dq3.bestiary.46",
       "name": "Catula",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.46"
+      ]
     },
     {
       "id": "dq3.bestiary.47",
       "name": "Hoodie",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.47"
+      ]
     },
     {
       "id": "dq3.bestiary.48",
@@ -955,7 +1004,9 @@
     {
       "id": "dq3.bestiary.55",
       "name": "Dread Admiral",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.55"
+      ]
     },
     {
       "id": "dq3.bestiary.56",
@@ -970,37 +1021,51 @@
     {
       "id": "dq3.bestiary.58",
       "name": "Ram Raider",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.58"
+      ]
     },
     {
       "id": "dq3.bestiary.59",
       "name": "Whackanape",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.59"
+      ]
     },
     {
       "id": "dq3.bestiary.60",
       "name": "Metal Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.60"
+      ]
     },
     {
       "id": "dq3.bestiary.61",
       "name": "Ursa Minor",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.61"
+      ]
     },
     {
       "id": "dq3.bestiary.62",
       "name": "Garuda",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.62"
+      ]
     },
     {
       "id": "dq3.bestiary.63",
       "name": "Beakon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.63"
+      ]
     },
     {
       "id": "dq3.bestiary.64",
       "name": "Ethereal Serpent",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.64"
+      ]
     },
     {
       "id": "dq3.bestiary.65",
@@ -1045,12 +1110,16 @@
     {
       "id": "dq3.bestiary.73",
       "name": "Imp",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.73"
+      ]
     },
     {
       "id": "dq3.bestiary.74",
       "name": "Shell Slime",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.74"
+      ]
     },
     {
       "id": "dq3.bestiary.75",
@@ -1070,7 +1139,9 @@
     {
       "id": "dq3.bestiary.78",
       "name": "Vladiator",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.78"
+      ]
     },
     {
       "id": "dq3.bestiary.79",
@@ -1100,7 +1171,9 @@
     {
       "id": "dq3.bestiary.84",
       "name": "Weaken Beakon",
-      "from": []
+      "from": [
+        "dq3.route.bestiary.84"
+      ]
     },
     {
       "id": "dq3.bestiary.85",
@@ -1639,79 +1712,103 @@
     {
       "id": "dq3.friend.16",
       "name": "Hoodini · Prestidigitator",
-      "place": "★ Portoga north",
-      "from": []
+      "place": "★ Portoga north · Musk",
+      "from": [
+        "dq3.route.friends.16"
+      ]
     },
     {
       "id": "dq3.friend.17",
       "name": "Marin · Seaslime",
-      "place": "Portoga · East pier · Night",
-      "from": [],
+      "place": "Portoga · East pier · Night · Fading Jenny",
+      "from": [
+        "dq3.route.friends.17"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.18",
       "name": "Fluffy · Cumaulus",
       "place": "★ Olivia’s Promontory SW",
-      "from": []
+      "from": [
+        "dq3.route.friends.18"
+      ]
     },
     {
       "id": "dq3.friend.19",
       "name": "Ribbert · Overtoad",
       "place": "Baharata · SW exit",
-      "from": []
+      "from": [
+        "dq3.route.friends.19"
+      ]
     },
     {
       "id": "dq3.friend.20",
       "name": "Allan · Raven Lunatic",
-      "place": "★ Baharata SE",
-      "from": []
+      "place": "★ Baharata SE · Day · Musk",
+      "from": [
+        "dq3.route.friends.20"
+      ],
+      "time": "day"
     },
     {
       "id": "dq3.friend.21",
       "name": "Mush · Mushroom Mage",
-      "place": "★ Kidnapper’s Cave NW · Night",
-      "from": [],
+      "place": "★ Kidnapper’s Cave NW · Night · Musk",
+      "from": [
+        "dq3.route.friends.21"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.22",
       "name": "Lecter · Cannibox",
-      "place": "Kidnapper’s Cave · Third room west of entrance",
-      "from": []
+      "place": "Kidnapper’s Cave · B1 west of entrance · Padfoot",
+      "from": [
+        "dq3.route.friends.22"
+      ]
     },
     {
       "id": "dq3.friend.23",
       "name": "Percival · Restless Armour",
       "place": "★ Alltrades Abbey far SE · Night",
-      "from": [],
+      "from": [
+        "dq3.route.friends.23"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.24",
       "name": "King Strong · Whackanape",
-      "place": "★ Mur NW · Night",
-      "from": [],
-      "time": "night"
+      "place": "★ Mur NW · Padfoot",
+      "from": [
+        "dq3.route.friends.24"
+      ]
     },
     {
       "id": "dq3.friend.25",
       "name": "Slimon · Slime",
-      "place": "Alltrades Abbey · NE · Night",
-      "from": [],
+      "place": "Alltrades Abbey · NE · Night · Padfoot",
+      "from": [
+        "dq3.route.friends.25"
+      ],
       "time": "night"
     },
     {
       "id": "dq3.friend.26",
       "name": "Shella · Shell Slime",
       "place": "Mur · NE pier",
-      "from": []
+      "from": [
+        "dq3.route.friends.26"
+      ]
     },
     {
       "id": "dq3.friend.27",
       "name": "Alutac · Catula",
-      "place": "Tower of Transcendence · 2F west stairs",
-      "from": []
+      "place": "Tower of Transcendence · 2F west stairs · Musk",
+      "from": [
+        "dq3.route.friends.27"
+      ]
     },
     {
       "id": "dq3.friend.28",

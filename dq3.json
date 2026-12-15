@@ -2181,5 +2181,1145 @@
     ],
     "slug": "aliahan",
     "chapter": "Magic Key tour"
+  },
+  {
+    "slug": "romaria-key",
+    "title": "Romaria Castle · Magic Key",
+    "chapter": "Magic Key tour",
+    "lines": [
+      "#Back courtyard",
+      "Zoom to Romaria and enter the castle from town. Stay on 1F. Take the north door into the courtyard behind the castle, then circle to the right of the fountain.",
+      {
+        "id": "dq3.romaria-key.1",
+        "text": "Search the ground east of the fountain · Tangleweb"
+      },
+      "!Leave the prisoner and the west tower’s locked room for the Ultimate Key. For the next two stops, use the inn to switch to night.",
+      "#Departure audit",
+      "<b>25 medals · 15 recruits · 42 bestiary entries</b> so far. Tangleweb.",
+      "Next · Asham · Magic Key"
+    ]
+  },
+  {
+    "slug": "asham-key",
+    "title": "Asham · Magic Key",
+    "chapter": "Magic Key tour",
+    "lines": [
+      "#Southwest theatre",
+      "Start at the theatre in the SW corner after dark. Follow the right aisle around the stage, then use the Magic Key on the blue backstage door.",
+      {
+        "id": "dq3.route.medals.26",
+        "time": "night",
+        "text": "<b>Mini Medal #26</b> · Search the unoccupied stool south of the candle beside the seated performers"
+      },
+      "#Northwest house",
+      "Leave the theatre and follow the west side of town north. Look for the locked building beside the merchant who haggles. Check downstairs before using the stairs.",
+      {
+        "id": "dq3.asham-key.2",
+        "text": "Downstairs pot · 39 G"
+      },
+      {
+        "id": "dq3.asham-key.3",
+        "text": "Upstairs bookcase · Look, No Pants! (Clown)"
+      },
+      {
+        "id": "dq3.route.medals.27",
+        "text": "<b>Mini Medal #27</b> · On the left side of the upper floor, stand on the upper-right of the four blue tiles and search"
+      },
+      "Zoom straight to Ibis while it is still dark.",
+      "#Departure audit",
+      "<b>27 medals · 15 recruits · 42 bestiary entries</b> so far. Backstage and upstairs medals, plus Look, No Pants!.",
+      "Next · Ibis Palace · Magic Key"
+    ]
+  },
+  {
+    "slug": "ibis-key",
+    "title": "Ibis Palace · Magic Key",
+    "chapter": "Magic Key tour",
+    "lines": [
+      "#1F · West treasury",
+      "Enter the palace through the front doors after dark. If the guards block the treasure rooms, return to the inn in town and wait for night. Open the blue doors on the north side of 1F.",
+      {
+        "id": "dq3.ibis-key.1",
+        "time": "night",
+        "text": "West vault · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.ibis-key.2",
+        "time": "night",
+        "text": "West vault · Seed of Wisdom"
+      },
+      {
+        "id": "dq3.ibis-key.3",
+        "time": "night",
+        "text": "West vault · Silk Robe"
+      },
+      {
+        "id": "dq3.ibis-key.4",
+        "time": "night",
+        "text": "West vault · 172 G"
+      },
+      "#1F · East treasury",
+      "Cross the hall to the opposite vault. Clear all four chests before going upstairs.",
+      {
+        "id": "dq3.route.medals.28",
+        "time": "night",
+        "text": "<b>Mini Medal #28</b> · Southwest chest inside the east vault"
+      },
+      {
+        "id": "dq3.ibis-key.6",
+        "time": "night",
+        "text": "Golden Tiara · Aristocrat"
+      },
+      {
+        "id": "dq3.ibis-key.7",
+        "time": "night",
+        "text": "Seed of Life"
+      },
+      {
+        "id": "dq3.ibis-key.8",
+        "time": "night",
+        "text": "Gold chest · 643 G (reported amounts differ)"
+      },
+      "#2F · Queen’s chambers",
+      "Go upstairs to the throne floor and unlock the private bedroom. The hidden item appears after the conversation.",
+      {
+        "id": "dq3.ibis-key.9",
+        "time": "night",
+        "text": "Speak with the queen in her room"
+      },
+      {
+        "id": "dq3.ibis-key.10",
+        "time": "night",
+        "text": "Search behind her bed · <b>Recovery Ring</b>"
+      },
+      "!The throne medal belongs to your first visit. This ends the Magic Key tour.",
+      "#Departure audit",
+      "<b>28 medals · 15 recruits · 42 bestiary entries</b> so far. Eight vault chests and Recovery Ring.",
+      "Next · Romarian Outpost · Magic Key"
+    ]
+  },
+  {
+    "slug": "outpost-key",
+    "title": "Romarian Outpost · Magic Key",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Tunnel to Portoga",
+      "Zoom to the outpost west of Romaria. Use the Magic Key to get through the previously blocked passage and descend to B1.",
+      {
+        "id": "dq3.outpost-key.1",
+        "text": "North wall barrel · Angel Bell"
+      },
+      {
+        "id": "dq3.outpost-key.2",
+        "text": "Inspect the ground by the western candles near the stairs · Seed of Luck"
+      },
+      "Leave through the far exit to reach the Portoga side. The metal slime recruit here still needs the Ultimate Key.",
+      "#Departure audit",
+      "<b>28 medals · 15 recruits · 42 bestiary entries</b> so far. Angel Bell and Seed of Luck.",
+      "Next · Portoga region"
+    ]
+  },
+  {
+    "slug": "portoga-region",
+    "title": "Portoga region",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "From the outpost exit, Portoga is south beyond the mountain. Collect the three shiny spots and the clearing en route.",
+      "#Mountain loop",
+      "On the far side of the tunnel, head for the distinctive tree north of the mountain, before dropping south to Portoga. With a Monster Wrangler in the party you can approach shy recruits directly.",
+      {
+        "id": "dq3.route.friends.16",
+        "text": "Recruit · <b>Hoodini · Prestidigitator</b> · Use Musk or a Monster Wrangler",
+        "spot": "Tree north of Portoga’s mountain"
+      },
+      {
+        "id": "dq3.portoga-region.2",
+        "text": "Bag on the tree left of the recruit · Asbestos Earrings",
+        "spot": "Tree north of Portoga’s mountain"
+      },
+      {
+        "id": "dq3.portoga-region.3",
+        "text": "Search the grass on the east side · 324 G",
+        "spot": "Tree north of Portoga’s mountain"
+      },
+      "#Shiny spots",
+      "Start east of the clearing. Follow the east side of the mountain south, then sweep the southwest corner before entering town.",
+      {
+        "id": "dq3.portoga-region.4",
+        "text": "NE of mountains · Strong Medicine, Dazzle-me-not ×3"
+      },
+      {
+        "id": "dq3.portoga-region.5",
+        "text": "NE of Portoga · Leather Kilt, Musk, Poison Needle"
+      },
+      {
+        "id": "dq3.portoga-region.6",
+        "text": "SW corner of the region · Seed of Agility ×2, Angel Bell"
+      },
+      {
+        "id": "dq3.route.bestiary.38",
+        "text": "Bestiary #038 · <b>Lump Wizard</b>"
+      },
+      "#Departure audit",
+      "<b>28 medals · 16 recruits · 43 bestiary entries</b> so far. Three sparkles and one secret spot. Recruits here · Hoodini. New encounters · Lump Wizard.",
+      "Next · Portoga"
+    ]
+  },
+  {
+    "slug": "portoga",
+    "title": "Portoga",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#North entrance & shop yard",
+      "Start by the church and the northeast exit. Work through the locked northern building before moving south to the shops.",
+      {
+        "id": "dq3.portoga.1",
+        "text": "Barrel by the priest · Moonwort Bulb"
+      },
+      {
+        "id": "dq3.portoga.2",
+        "text": "Barrel near NE exit · Seed of Luck"
+      },
+      {
+        "id": "dq3.portoga.3",
+        "text": "Locked northern house, first room on the left · Seed of Strength in wall bag"
+      },
+      "Inside the shop building, use the red door leading outside to reach the enclosed yard. Return inside to reach the guest rooms.",
+      {
+        "id": "dq3.route.medals.29",
+        "text": "<b>Mini Medal #29</b> · Search the hay by the tree in the rear stable yard"
+      },
+      {
+        "id": "dq3.portoga.5",
+        "text": "Leftmost guest room drawer · Sparring Suit"
+      },
+      "#Fountain & lower pier",
+      {
+        "id": "dq3.portoga.6",
+        "text": "SE barrel near inn · 14 G"
+      },
+      {
+        "id": "dq3.portoga.7",
+        "text": "Left bench by the fountain south of the shops · Special Medicine"
+      },
+      "Take the steps down to the wooden pier beneath the bridge. The pair of pots is below street level.",
+      {
+        "id": "dq3.portoga.8",
+        "text": "First pot · 67 G"
+      },
+      {
+        "id": "dq3.portoga.9",
+        "text": "Second pot · Seed of Defence"
+      },
+      "#Southwest tower",
+      "Use the ladder at the westernmost beacon in town. This is separate from the offshore Portoga Lighthouse you’ll visit by ship.",
+      {
+        "id": "dq3.portoga.10",
+        "text": "Behind the brazier at the top · Care Ring"
+      },
+      "Climb down. Use the leftmost stairs near the tower to enter the little room below.",
+      {
+        "id": "dq3.route.medals.30",
+        "text": "<b>Mini Medal #30</b> · Basement pot"
+      },
+      {
+        "id": "dq3.portoga.12",
+        "text": "Bookshelf · The Saddest Story Ever Told"
+      },
+      "Return above ground and cross the bridge to the western pier. Follow it to the end.",
+      {
+        "id": "dq3.portoga.13",
+        "text": "Pier pot · Seed of Strength"
+      },
+      "!Optional reward · At 30 medals, the well in Aliahan offers the Staff of Resurrection. Collect it before the cave if you want another revival option.",
+      "#Departure audit",
+      "<b>30 medals · 16 recruits · 43 bestiary entries</b> so far. Sparring Suit and Care Ring.",
+      "Next · Portoga Castle"
+    ]
+  },
+  {
+    "slug": "portoga-castle",
+    "title": "Portoga Castle",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Audience & treasury",
+      {
+        "id": "dq3.portoga-castle.1",
+        "text": "Outside, pot left of castle entrance · Unsealant"
+      },
+      "Inside, take the southern red door into the central treasure room. The floor damages the party. Check HP before crossing and use Safe Passage if learned.",
+      {
+        "id": "dq3.portoga-castle.2",
+        "text": "Chest · Gold Chain"
+      },
+      {
+        "id": "dq3.portoga-castle.3",
+        "text": "Chest · <b>Edged Boomerang</b>"
+      },
+      {
+        "id": "dq3.portoga-castle.4",
+        "text": "Chest · Staff of Antimagic"
+      },
+      "Return to the main hall and take the north blue door to the NE room.",
+      {
+        "id": "dq3.portoga-castle.5",
+        "text": "Drawer · Oomph Powder"
+      },
+      {
+        "id": "dq3.portoga-castle.6",
+        "text": "Story · Speak to the king for the <b>Royal Missive</b> and the black pepper request"
+      },
+      "#Waterfront · Night",
+      "Return outside to the three stone piers in front of the castle. If necessary, rest until night at the town inn.",
+      {
+        "id": "dq3.route.friends.17",
+        "time": "night",
+        "text": "Recruit · <b>Marin · Seaslime</b> · Rightmost stone pier · Use a Fading Jenny or a Monster Wrangler"
+      },
+      "Zoom to Nordy’s Grotto east of Asham. The western entrance is the side you visited previously.",
+      "#Departure audit",
+      "<b>30 medals · 17 recruits · 43 bestiary entries</b> so far. Royal Missive and Edged Boomerang. Recruits here · Marin.",
+      "Next · Nordy’s Grotto · Royal Missive"
+    ]
+  },
+  {
+    "slug": "nordy-letter",
+    "title": "Nordy’s Grotto · Royal Missive",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Passage through the mountains",
+      {
+        "id": "dq3.nordy-letter.1",
+        "text": "Story · Show Nordy the <b>Royal Missive</b>"
+      },
+      "Follow Nordy through the opening he makes. The two chests, well and medal at the west end are covered on the first visit.",
+      {
+        "id": "dq3.nordy-letter.2",
+        "text": "Barrel before the eastern exit · Coagulant"
+      },
+      "Leave east. Collect the nearby sparkle, then take the northern detour before heading toward Baharata.",
+      "#Departure audit",
+      "<b>30 medals · 17 recruits · 43 bestiary entries</b> so far. Coagulant and the eastern passage.",
+      "Next · Western Baharata region"
+    ]
+  },
+  {
+    "slug": "baharata-west",
+    "title": "Western Baharata region",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Grotto exit to the northern coast",
+      {
+        "id": "dq3.baharata-west.1",
+        "text": "Shiny spot just north of the exit · Fur Hood, Leather Kilt, Chain Whip"
+      },
+      {
+        "id": "dq3.route.friends.18",
+        "text": "Recruit · <b>Fluffy · Cumaulus</b> · West of the first sparkle",
+        "spot": "Clearing SW of Olivia’s Promontory"
+      },
+      "#Northbound",
+      "Keep to the western side until the coast. The building at the northern tip is a short inn stop, covered next.",
+      {
+        "id": "dq3.baharata-west.3",
+        "text": "North of the clearing · Medicinal Herb ×3, Yggdrasil Leaf, Strong Medicine ×2"
+      },
+      {
+        "id": "dq3.route.bestiary.43",
+        "text": "Bestiary #043 · <b>Hell Niño</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.41",
+        "text": "Bestiary #041 · <b>Rottenweiler</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.39",
+        "text": "Bestiary #039 · <b>Mushroom Mage</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.40",
+        "text": "Bestiary #040 · <b>Rumble Bee</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.60",
+        "text": "Bestiary #060 · <b>Metal Slime</b> · Rare · Defeat one before it flees"
+      },
+      "!Use fast attackers and multi-hit physical moves against Metal Slimes. The Poison Needle is another option. If one escapes, the Tower of Transcendence offers more chances.",
+      "#Departure audit",
+      "<b>30 medals · 18 recruits · 48 bestiary entries</b> so far. Three sparkles and a recruit. Recruits here · Fluffy. New encounters · Hell Niño, Rottenweiler, Mushroom Mage, Rumble Bee, Metal Slime.",
+      "Next · Olivia’s Promontory"
+    ]
+  },
+  {
+    "slug": "olivia",
+    "title": "Olivia’s Promontory",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Inn",
+      {
+        "id": "dq3.olivia.1",
+        "text": "NW wall bag · Prayer Ring"
+      },
+      "!Leave the teleportal area for the Ultimate Key. Head back out and follow the coast southeast toward the upper lake.",
+      "#Departure audit",
+      "<b>30 medals · 18 recruits · 48 bestiary entries</b> so far. Prayer Ring.",
+      "Next · Baharata lakes & desert"
+    ]
+  },
+  {
+    "slug": "baharata-lakes",
+    "title": "Baharata lakes & desert",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Upper lake",
+      {
+        "id": "dq3.baharata-lakes.1",
+        "text": "Coast SE of the promontory · Moonwort Bulb ×4, Seed of Strength ×2, Seed of Luck"
+      },
+      {
+        "id": "dq3.baharata-lakes.2",
+        "text": "Rocky edge NE of upper lake · Leather Armour and gold (422 G in RPG Site, 442 G in a video walkthrough)"
+      },
+      {
+        "id": "dq3.baharata-lakes.3",
+        "text": "Magic Water",
+        "spot": "Clearing NE of the upper lake"
+      },
+      {
+        "id": "dq3.baharata-lakes.4",
+        "text": "Angel Bell",
+        "spot": "Clearing NE of the upper lake"
+      },
+      "#Western shore",
+      "From the clearing swing around the north end of the lake and turn south along its western bank.",
+      {
+        "id": "dq3.baharata-lakes.5",
+        "text": "NW lakeshore · Iron Apron, Boxer Shorts, Turban"
+      },
+      {
+        "id": "dq3.baharata-lakes.6",
+        "text": "Dry ground west of the gap between lakes · Dazzle-me-not ×2, Angel Bell ×3"
+      },
+      {
+        "id": "dq3.baharata-lakes.7",
+        "text": "North-central sand · Seed of Defence, Seed of Agility ×2"
+      },
+      "South of the sparkle, check all five pots in the desert clearing. Two are empty. Their order is unverified.",
+      {
+        "id": "dq3.baharata-lakes.8",
+        "text": "Pot · 513 G",
+        "spot": "Small desert SW of Baharata"
+      },
+      {
+        "id": "dq3.route.medals.31",
+        "text": "<b>Mini Medal #31</b> · Pot among the five",
+        "spot": "Small desert SW of Baharata"
+      },
+      {
+        "id": "dq3.baharata-lakes.10",
+        "text": "Pot · Strength Ring",
+        "spot": "Small desert SW of Baharata"
+      },
+      {
+        "id": "dq3.baharata-lakes.11",
+        "text": "First empty pot",
+        "spot": "Small desert SW of Baharata"
+      },
+      {
+        "id": "dq3.baharata-lakes.12",
+        "text": "Second empty pot",
+        "spot": "Small desert SW of Baharata"
+      },
+      "#Coast to Baharata",
+      "Head east out of the sand toward town, then check the shoreline south of town before going in.",
+      {
+        "id": "dq3.baharata-lakes.13",
+        "text": "Between sand and town · Antidotal Herb ×4, 321 G, Boomerang"
+      },
+      {
+        "id": "dq3.baharata-lakes.14",
+        "text": "Southern beach · Tangleweb, Special Medicine ×2"
+      },
+      {
+        "id": "dq3.route.bestiary.44",
+        "text": "Bestiary #044 · <b>Antguzzler</b> · Southern part of the region"
+      },
+      "#Departure audit",
+      "<b>31 medals · 18 recruits · 49 bestiary entries</b> so far. Six sparkles and two secret spots. New encounters · Antguzzler.",
+      "Next · Baharata"
+    ]
+  },
+  {
+    "slug": "baharata",
+    "title": "Baharata",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Pepper shop & southwest house",
+      "Look for the pepper shop south of the equipment shop. Follow the conversation about the kidnapped girl before leaving town.",
+      {
+        "id": "dq3.baharata.1",
+        "text": "Story · Learn about Tanaya and Gopal’s rescue attempt"
+      },
+      {
+        "id": "dq3.route.friends.19",
+        "text": "Recruit · <b>Ribbert · Overtoad</b> · Near the SW exit"
+      },
+      {
+        "id": "dq3.baharata.3",
+        "text": "SW house · 542 G in wall bag"
+      },
+      {
+        "id": "dq3.baharata.4",
+        "text": "Upstairs cabinet · Wayfarer’s Clothes"
+      },
+      {
+        "id": "dq3.baharata.5",
+        "text": "Backyard · Oomph Powder"
+      },
+      "#Waterfront & inn",
+      {
+        "id": "dq3.route.medals.32",
+        "text": "<b>Mini Medal #32</b> · West end of the southern stone dock, immediately left of the pillar"
+      },
+      {
+        "id": "dq3.baharata.7",
+        "text": "SE house cabinet · Thorn Whip"
+      },
+      {
+        "id": "dq3.route.medals.33",
+        "text": "<b>Mini Medal #33</b> · Inn, cabinet on the right"
+      },
+      "#North to east exit",
+      {
+        "id": "dq3.baharata.9",
+        "text": "Northern barrel · Seed of Magic"
+      },
+      {
+        "id": "dq3.baharata.10",
+        "text": "Northern pot · Dazzle-me-not"
+      },
+      {
+        "id": "dq3.baharata.11",
+        "text": "Pot beside eastern stalls · Strong Medicine"
+      },
+      {
+        "id": "dq3.baharata.12",
+        "text": "Pot beside east exit · Medicinal Herb"
+      },
+      "!Leave during daylight for the palm tree recruit. Bring Musk for scent-sensitive monsters and Padfoot for the cave unless you have a Monster Wrangler.",
+      "#Departure audit",
+      "<b>33 medals · 19 recruits · 49 bestiary entries</b> so far. Kidnapping lead and both town medals. Recruits here · Ribbert.",
+      "Next · Eastern Baharata region"
+    ]
+  },
+  {
+    "slug": "baharata-east",
+    "title": "Eastern Baharata region",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Bridge and southern point",
+      "Cross the bridge east of Baharata. Sweep clockwise from the entry sparkle down to the palm before heading up the eastern cliff.",
+      {
+        "id": "dq3.baharata-east.1",
+        "text": "East of bridge · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic"
+      },
+      {
+        "id": "dq3.route.friends.20",
+        "time": "day",
+        "text": "Recruit · <b>Allan · Raven Lunatic</b> · Use Musk or a Monster Wrangler",
+        "spot": "Palm SE of Baharata"
+      },
+      {
+        "id": "dq3.baharata-east.3",
+        "text": "Bag on tree east of Allan · 1,399 G",
+        "spot": "Palm SE of Baharata"
+      },
+      "#East cliff to the northern crossing",
+      {
+        "id": "dq3.baharata-east.4",
+        "text": "Southern tip · Antidotal Herb ×2, Seed of Stamina, Seed of Wisdom ×2"
+      },
+      {
+        "id": "dq3.baharata-east.5",
+        "text": "Eastern dead end · 772 G, Divine Dagger ×2, Magical Skirt"
+      },
+      {
+        "id": "dq3.route.bestiary.42",
+        "text": "Bestiary #042 · <b>Lump Mage</b>"
+      },
+      "Follow the cliff northwest. Before crossing west toward the cave, check beyond the trees just NE of that bridge.",
+      {
+        "id": "dq3.baharata-east.7",
+        "text": "NE of cave bridge · Strong Medicine ×3, Unsealant ×2"
+      },
+      "Cross the northern bridge west, then circle behind the cave entrance after dark.",
+      {
+        "id": "dq3.route.friends.21",
+        "time": "night",
+        "text": "Recruit · <b>Mush · Mushroom Mage</b> · Use Musk or a Monster Wrangler",
+        "spot": "Clearing NW of Kidnapper’s Cave"
+      },
+      {
+        "id": "dq3.baharata-east.9",
+        "text": "NE barrels · Prayer Ring",
+        "spot": "Clearing NW of Kidnapper’s Cave"
+      },
+      {
+        "id": "dq3.baharata-east.10",
+        "text": "Other NE barrel · Gold (641–642 G reported)",
+        "spot": "Clearing NW of Kidnapper’s Cave"
+      },
+      "Return to the cave mouth. No need to cross the bridge again.",
+      "#Departure audit",
+      "<b>33 medals · 21 recruits · 50 bestiary entries</b> so far. Four sparkles and two recruits. Recruits here · Allan, Mush. New encounters · Lump Mage.",
+      "Next · Kidnapper’s Cave"
+    ]
+  },
+  {
+    "slug": "kidnappers",
+    "title": "Kidnapper’s Cave",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#B1 · North row",
+      "Use the entrance stairs as your landmark in this grid of similar rooms. Sweep the north edge from right to left, then work south down the west edge. The southeast staircase advances the story.",
+      "!The B1 directions identify rooms relative to the map. The exact turns through the connecting doorways are unverified. Keep the floor map open when matching the grid.",
+      "!Use Peep before opening the paired chests in the two northern corners. One in each pair is a trap. Neither fight adds a new bestiary entry.",
+      {
+        "id": "dq3.kidnappers.1",
+        "text": "NE corner pair · 484 G"
+      },
+      {
+        "id": "dq3.route.medals.34",
+        "text": "<b>Mini Medal #34</b> · North-central room chest"
+      },
+      {
+        "id": "dq3.kidnappers.3",
+        "text": "NW corner pair · Care rivière"
+      },
+      {
+        "id": "dq3.kidnappers.4",
+        "text": "Search the ground in the far NW corner · Care Ring"
+      },
+      "#B1 · Middle corridor and exit",
+      "Line up with the entrance on the map. The friendly monster is directly west along that row. It stands in a room, separate from the two chest traps.",
+      {
+        "id": "dq3.route.friends.22",
+        "text": "Recruit · <b>Lecter · Cannibox</b> · Third room counting the entry room · Use Padfoot or a Monster Wrangler"
+      },
+      "On the west edge count dead ends up from the bottom. The room with the NPC lies directly east of the barrel detour.",
+      {
+        "id": "dq3.kidnappers.6",
+        "text": "West edge, second dead end from bottom · Seed of Wisdom in barrel"
+      },
+      {
+        "id": "dq3.kidnappers.7",
+        "text": "NPC room · 337 G in barrel"
+      },
+      {
+        "id": "dq3.kidnappers.8",
+        "text": "SW chest · Iron Helmet"
+      },
+      "Before taking the SE exit, check the room one square north and one west of the stairs.",
+      {
+        "id": "dq3.kidnappers.9",
+        "text": "Barrel · Magic Water"
+      },
+      {
+        "id": "dq3.route.bestiary.46",
+        "text": "Bestiary #046 · <b>Catula</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.47",
+        "text": "Bestiary #047 · <b>Hoodie</b>"
+      },
+      "#B2 · Vault before the gang",
+      "Take the NW detour from the landing first. Clear the four chests, then return toward the central hideout.",
+      {
+        "id": "dq3.kidnappers.12",
+        "text": "Full Plate Armour"
+      },
+      {
+        "id": "dq3.kidnappers.13",
+        "text": "Prayer Ring"
+      },
+      {
+        "id": "dq3.kidnappers.14",
+        "text": "Iron Axe"
+      },
+      {
+        "id": "dq3.kidnappers.15",
+        "text": "Elfin Elixir"
+      },
+      "#B2 · Cells and rescue",
+      {
+        "id": "dq3.kidnappers.16",
+        "text": "Story · Refuse to join the gang and win the first fight against the <b>’Oodlums</b>"
+      },
+      {
+        "id": "dq3.kidnappers.17",
+        "text": "Central room, bag on NW wall · 1,760 G"
+      },
+      "Move south to the cells. Search beside the eastern cell, then cross to the lower-left corner.",
+      {
+        "id": "dq3.kidnappers.18",
+        "text": "Barrel right of Tanaya’s cell · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.kidnappers.19",
+        "text": "Story · Pull the SW lever to release both captives"
+      },
+      {
+        "id": "dq3.kidnappers.20",
+        "text": "West cell, behind bed in NW corner · 240 G"
+      },
+      {
+        "id": "dq3.kidnappers.21",
+        "text": "East cell, behind bed in NE corner · Rabbit Tail"
+      },
+      "!Restore HP before heading back north. Eliminate the henchmen first to stop repeated Kasap casts. Kabuff can offset lost defence. Keep the healer ready for a heavy single-target hit.",
+      {
+        "id": "dq3.kidnappers.22",
+        "text": "Story · Beat <b>Robbin’ ’Ood</b> and his gang, then finish the conversation"
+      },
+      "Zoom back to Baharata. The gang already counted at Skyfell Tower. If you skipped that fight, use this rematch to fill #145 and #146 on the Bestiary page.",
+      "#Departure audit",
+      "<b>34 medals · 22 recruits · 52 bestiary entries</b> so far. Both captives freed and four vault chests. Recruits here · Lecter. New encounters · Catula, Hoodie.",
+      "Next · Baharata · Pepper shop"
+    ]
+  },
+  {
+    "slug": "baharata-return",
+    "title": "Baharata · Pepper shop",
+    "chapter": "Portoga & the black pepper",
+    "lines": [
+      "#Southwest shop",
+      "Enter the shop south of the equipment store. Speak to the rescued merchant at the counter.",
+      {
+        "id": "dq3.baharata-return.1",
+        "text": "Story · Ask Gopal for pepper and get the lead to Alltrades Abbey"
+      },
+      "Zoom to Kidnapper’s Cave. Cross back east over the bridge and turn north beyond the trees. If you missed the sparkle NE of the bridge, it’s on the Eastern Baharata checklist.",
+      "#Departure audit",
+      "<b>34 medals · 22 recruits · 52 bestiary entries</b> so far. Gopal’s lead to the abbey.",
+      "Next · Alltrades Abbey region"
+    ]
+  },
+  {
+    "slug": "abbey-fields",
+    "title": "Alltrades Abbey region",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Southern approach",
+      "Move NW from the cave bridge sparkle to the armour cache. Follow the coast east for the second cache, then turn NW toward the abbey.",
+      {
+        "id": "dq3.abbey-fields.1",
+        "text": "South of abbey · Bronze Shield, Iron Lance, Bronze Knife ×2"
+      },
+      {
+        "id": "dq3.abbey-fields.2",
+        "text": "SE of abbey · Dieamend, Seed of Luck ×2, Seed of Defence ×2"
+      },
+      "Step inside the abbey to register it for Zoom. Save with the nun by the entrance. You can collect the pepper now if desired. The interior checklist follows the field circuit for medal numbering.",
+      {
+        "id": "dq3.route.bestiary.58",
+        "text": "Bestiary #058 · <b>Ram Raider</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.59",
+        "text": "Bestiary #059 · <b>Whackanape</b>"
+      },
+      "#Tower approach and eastern lake",
+      {
+        "id": "dq3.abbey-fields.5",
+        "text": "North of abbey toward the tower · Medicinal Herb ×4, Antidotal Herb ×5, Black Pyjamas"
+      },
+      "Use the lake NE of the abbey as a landmark. Sweep its western shore and southern edge. Save the eastern peninsula for the trip to Wayfarer’s Inn.",
+      {
+        "id": "dq3.abbey-fields.6",
+        "text": "West of lake · Seed of Life ×2, Seed of Agility"
+      },
+      {
+        "id": "dq3.abbey-fields.7",
+        "text": "SW bank · Boomerang ×2, Musk ×2, Diary of a Hardman"
+      },
+      {
+        "id": "dq3.abbey-fields.8",
+        "text": "Staff of Sentencing",
+        "spot": "South of the lake"
+      },
+      "#Northern snowfields",
+      "Follow the land around the water toward Mur on the coast. Mur is east of the tower, by the snow. Register the village for Zoom and see the arrival scene. If the river blocks a direct crossing, stay on land around the lake. Exact bends on this overland leg are unverified.",
+      {
+        "id": "dq3.abbey-fields.9",
+        "text": "Grassy peninsula far north of Mur · Tangleweb ×3, Antidotal Herb ×2, Seed of Wisdom ×2"
+      },
+      {
+        "id": "dq3.abbey-fields.10",
+        "text": "Snow NW of Mur · Rabbit Tail, Fur Vest"
+      },
+      "Go west from the snowy sparkle to the unusual tree.",
+      {
+        "id": "dq3.route.friends.24",
+        "text": "Recruit · <b>King Strong · Whackanape</b> · Use Padfoot or a Monster Wrangler · Day or night",
+        "spot": "Tree NW of Mur"
+      },
+      {
+        "id": "dq3.route.medals.35",
+        "text": "<b>Mini Medal #35</b> · Search the east side of the southeastern rock, west of King Strong",
+        "spot": "Tree NW of Mur"
+      },
+      "#New encounters east of the abbey",
+      "Check these during both this circuit and the Wayfarer’s Inn approach. Save dedicated hunting until after the tower, where several recur.",
+      {
+        "id": "dq3.route.bestiary.61",
+        "text": "Bestiary #061 · <b>Ursa Minor</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.62",
+        "text": "Bestiary #062 · <b>Garuda</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.74",
+        "text": "Bestiary #074 · <b>Shell Slime</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.55",
+        "text": "Bestiary #055 · <b>Dread Admiral</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.64",
+        "text": "Bestiary #064 · <b>Ethereal Serpent</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.73",
+        "text": "Bestiary #073 · <b>Imp</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.84",
+        "text": "Bestiary #084 · <b>Weaken Beakon</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.78",
+        "text": "Bestiary #078 · <b>Vladiator</b>"
+      },
+      "Zoom back to the abbey. If the northern trip took you into night, check the NE exterior before entering.",
+      "#Departure audit",
+      "<b>35 medals · 23 recruits · 62 bestiary entries</b> so far. Northern snowfields and lakeshore. Recruits here · King Strong. New encounters · Ram Raider, Whackanape, Ursa Minor, Garuda, Shell Slime, Dread Admiral, Ethereal Serpent, Imp, Weaken Beakon, Vladiator.",
+      "Next · Alltrades Abbey"
+    ]
+  },
+  {
+    "slug": "abbey",
+    "title": "Alltrades Abbey",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Outside & merchant",
+      {
+        "id": "dq3.route.friends.25",
+        "time": "night",
+        "text": "Recruit · <b>Slimon · Slime</b> · NE grounds, right of the Healslime · Padfoot or Monster Wrangler"
+      },
+      "Go inside after speaking with Gopal in Baharata. The travelling merchant is your story target. No class change is required.",
+      {
+        "id": "dq3.abbey.2",
+        "text": "Story · Obtain <b>Black Pepper</b> from the merchant"
+      },
+      "#B1 · Church and inn",
+      "Take the right-hand stairs to the lower level. Clear the southern corners and go around the priest to the wall behind the church.",
+      {
+        "id": "dq3.abbey.3",
+        "text": "SE pot · Seed of Agility"
+      },
+      {
+        "id": "dq3.abbey.4",
+        "text": "SW pot · Torc of Truth"
+      },
+      {
+        "id": "dq3.route.medals.36",
+        "text": "<b>Mini Medal #36</b> · Floor against the wall behind the priest"
+      },
+      "#1F · Main hall",
+      "Return upstairs and sweep the two southern corners. Approach the upper-right statue from the middle of the hall.",
+      {
+        "id": "dq3.abbey.6",
+        "text": "SE pot · Seed of Luck"
+      },
+      {
+        "id": "dq3.abbey.7",
+        "text": "SW pot · Special Medicine"
+      },
+      {
+        "id": "dq3.route.medals.37",
+        "text": "<b>Mini Medal #37</b> · Ground at the corner of the NE statue"
+      },
+      "!Optional · The northern priest changes vocations for companions at level 20 or higher. They return to level 1 and retain learned skills and spells. Keep a strong escort. For a Sage, consider waiting for the tower’s Words of Wisdom. The side counters handle name and appearance changes.",
+      "Keep the pepper. The eastern peninsula, Mur and tower are optional before handing it over, but this route clears them now.",
+      "#Departure audit",
+      "<b>37 medals · 24 recruits · 62 bestiary entries</b> so far. Black Pepper and both abbey medals. Recruits here · Slimon.",
+      "Next · Wayfarer’s Inn approach"
+    ]
+  },
+  {
+    "slug": "wayfarer-fields",
+    "title": "Wayfarer’s Inn approach",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Southeast riverbank",
+      "From the abbey follow the river southeast past the earlier Dieamend sparkle. Save islands and offshore pickups for the ship.",
+      {
+        "id": "dq3.wayfarer-fields.1",
+        "text": "Far SE · Dragon Scale, Steel Broadsword and gold (429 G per RPG Site)"
+      },
+      "#Eastern peninsula",
+      "On the land east of the southern lake clearing, sweep to the end of the peninsula, then double back southwest to the secret spot near the inn.",
+      {
+        "id": "dq3.wayfarer-fields.2",
+        "text": "West of the tip · Copper Sword, Cypress Stick ×3, Fur Hood"
+      },
+      {
+        "id": "dq3.wayfarer-fields.3",
+        "text": "Eastern dead end · Strong Medicine ×3, Special Medicine ×2, Seed of Strength ×2"
+      },
+      {
+        "id": "dq3.wayfarer-fields.4",
+        "text": "Magic Water",
+        "spot": "Lakeside clearing far SE of Alltrades"
+      },
+      {
+        "id": "dq3.route.friends.23",
+        "time": "night",
+        "text": "Recruit · <b>Percival · Restless Armour</b> · Visit after dark",
+        "spot": "Lakeside clearing far SE of Alltrades"
+      },
+      "The inn lies east of the clearing. If Percival is absent, rest at the inn until night and return west.",
+      "#Departure audit",
+      "<b>37 medals · 25 recruits · 62 bestiary entries</b> so far. Eastern cape and the lakeside recruit. Recruits here · Percival.",
+      "Next · Wayfarer’s Inn"
+    ]
+  },
+  {
+    "slug": "wayfarer-inn",
+    "title": "Wayfarer’s Inn",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Guest rooms",
+      "Check the two rooms from left to right. This inn is separate from Wayfarer’s Chapel.",
+      {
+        "id": "dq3.wayfarer-inn.1",
+        "text": "Left room dresser · Cypress Stick"
+      },
+      {
+        "id": "dq3.route.medals.38",
+        "text": "<b>Mini Medal #38</b> · Right room dresser"
+      },
+      "Rest until daylight and Zoom to Mur. If you already entered Mur on the snowfield trip, continue from the village arrival scene.",
+      "#Departure audit",
+      "<b>38 medals · 25 recruits · 62 bestiary entries</b> so far. Both dressers.",
+      "Next · Mur"
+    ]
+  },
+  {
+    "slug": "mur",
+    "title": "Mur",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#South entrance & inn",
+      {
+        "id": "dq3.mur.1",
+        "text": "See the village arrival scene on first entry"
+      },
+      {
+        "id": "dq3.mur.2",
+        "text": "South barrel · Magic Water"
+      },
+      {
+        "id": "dq3.mur.3",
+        "text": "Inn, left pot · 15 G"
+      },
+      {
+        "id": "dq3.mur.4",
+        "text": "Inn, right cabinet · Leather Kilt"
+      },
+      {
+        "id": "dq3.mur.5",
+        "text": "SE barrel beside the building · Training Togs"
+      },
+      {
+        "id": "dq3.mur.6",
+        "text": "Inside the SE building, pot · Angel Bell"
+      },
+      "#Northeast pier and family story",
+      {
+        "id": "dq3.route.friends.26",
+        "text": "Recruit · <b>Shella · Shell Slime</b> · NE stone pier"
+      },
+      "Enter the building at the NE end. Speak with the elder before checking upstairs.",
+      {
+        "id": "dq3.mur.8",
+        "text": "Talk to the old man about the visiting hero"
+      },
+      {
+        "id": "dq3.mur.9",
+        "text": "Go upstairs and speak with Peyta"
+      },
+      "#Shop building",
+      "Check both pots upstairs in the children’s room, then speak with the merchant downstairs during trading hours.",
+      {
+        "id": "dq3.route.medals.39",
+        "text": "<b>Mini Medal #39</b> · Upstairs left pot"
+      },
+      {
+        "id": "dq3.mur.11",
+        "text": "Upstairs right pot · Chimaera Wing"
+      },
+      {
+        "id": "dq3.mur.12",
+        "time": "day",
+        "text": "Receive <b>Ortega’s Helm</b> from the merchant"
+      },
+      "!Keep the helm for a later upgrade. The locked room in the shops contains a separate medal for the Ultimate Key tour.",
+      "#Church to west exit",
+      {
+        "id": "dq3.mur.13",
+        "text": "NW barrel near church · Seed of Defence"
+      },
+      {
+        "id": "dq3.mur.14",
+        "text": "Middle of church rug · Seed of Life"
+      },
+      {
+        "id": "dq3.mur.15",
+        "text": "Bag hanging from tree near west exit · Asbestos Earrings"
+      },
+      "#Departure audit",
+      "<b>39 medals · 26 recruits · 62 bestiary entries</b> so far. Ortega’s Helm and the children’s room pots. Recruits here · Shella.",
+      "Next · Aliahan · Ortega’s Helm"
+    ]
+  },
+  {
+    "slug": "aliahan-helm",
+    "title": "Aliahan · Ortega’s Helm",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Hero’s home",
+      "Zoom home with the helm. The family house is southwest of the castle.",
+      {
+        "id": "dq3.aliahan-helm.1",
+        "text": "Optional story · Speak with your mother to see the scene about Ortega"
+      },
+      "!The well is nearby. If you haven’t collected the 30- and 35-medal rewards, pick up the Staff of Resurrection and Weightlifter’s Belt on this visit.",
+      "Zoom to Alltrades Abbey and walk north to the tower.",
+      "#Departure audit",
+      "<b>39 medals · 26 recruits · 62 bestiary entries</b> so far. Family scene.",
+      "Next · Tower of Transcendence"
+    ]
+  },
+  {
+    "slug": "transcendence",
+    "title": "Tower of Transcendence",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#1F · Around the portal",
+      "!Bring Musk if you have no Monster Wrangler. Walk rather than dash on the ropes. The first rope is crossed east, the second west.",
+      "Head north from the entrance toward the central teleportal. Loot both sides before using any stairs. This dungeon is optional for the ship.",
+      {
+        "id": "dq3.transcendence.1",
+        "text": "South-central room chest · Sparring Suit"
+      },
+      {
+        "id": "dq3.transcendence.2",
+        "text": "North pot · Seed of Defence"
+      },
+      {
+        "id": "dq3.transcendence.3",
+        "text": "Second north pot · Seed of Magic"
+      },
+      {
+        "id": "dq3.route.bestiary.63",
+        "text": "Bestiary #063 · <b>Beakon</b>"
+      },
+      "!Metal Slimes also appear here. This is a convenient place to catch up after a vocation change.",
+      "#West stairs · Recruit and treasure only",
+      "Use the west staircase toward the southwest of 1F first. The far NW stairs are the main climb.",
+      {
+        "id": "dq3.route.friends.27",
+        "text": "Recruit · <b>Alutac · Catula</b> · 2F by the stairs · Use Musk or a Monster Wrangler"
+      },
+      {
+        "id": "dq3.transcendence.6",
+        "text": "Continue up to 3F · Dieamend chest"
+      },
+      "Descend both flights to 1F and take the far NW staircase.",
+      "#2F · First tightrope",
+      "Cross east in a straight line. Falling here is a setback. The intentional drop comes much later.",
+      {
+        "id": "dq3.transcendence.7",
+        "text": "Pot beyond the east end · Strong Medicine"
+      },
+      "Descend the nearby stairs and take the blue portal. Three stairways form the hub for the next detours.",
+      "#Three stairways",
+      {
+        "id": "dq3.route.medals.40",
+        "text": "<b>Mini Medal #40</b> · South branch · Climb to the isolated 3F chest"
+      },
+      "Return to the same three stairs. Climb the north branch twice, then retrace both flights after the chest.",
+      {
+        "id": "dq3.transcendence.9",
+        "text": "North branch · Silver Tiara"
+      },
+      "Back at the hub, take the middle stairs, then the southern stairs on the next floor. This is the route onward.",
+      {
+        "id": "dq3.transcendence.10",
+        "text": "3F southeast chest · 448 G"
+      },
+      "#High rope · Clear both ends before dropping",
+      "Climb the next two flights to the high rope. Cross west completely. Use the descending stairs at the far end first.",
+      {
+        "id": "dq3.transcendence.11",
+        "text": "4F western detour · Battle Fork"
+      },
+      "Return up to the rope’s west end. Take the upward flight to the highest chest.",
+      {
+        "id": "dq3.transcendence.12",
+        "text": "Top chest · Hermes’ Hat"
+      },
+      "#Hidden centre · Two deliberate drops",
+      "!Return to the high rope. Step off immediately left of the red banner. You should land on a central platform beside a pot. Take the seed before the next drop.",
+      {
+        "id": "dq3.transcendence.13",
+        "text": "4F central pot · Seed of Stamina"
+      },
+      "Drop from the right edge of the platform. Descend the nearby stairs and check the isolated chest to the right on 2F.",
+      {
+        "id": "dq3.transcendence.14",
+        "text": "Central 2F chest · <b>Words of Wisdom</b>"
+      },
+      "!The book lets an eligible companion become a Sage at the abbey. It is consumed on use. A level 20 Gadabout can become a Sage without spending it.",
+      "Leave by Evac or Zoom. If you’re ready to change vocations, the abbey is a short stop before Portoga.",
+      "#Departure audit",
+      "<b>40 medals · 27 recruits · 63 bestiary entries</b> so far. Hermes’ Hat, Battle Fork and Words of Wisdom. Recruits here · Alutac. New encounters · Beakon.",
+      "Next · Portoga · The ship"
+    ]
+  },
+  {
+    "slug": "portoga-ship",
+    "title": "Portoga · The ship",
+    "chapter": "Alltrades Abbey, Mur & the ship",
+    "lines": [
+      "#Royal handover",
+      "Zoom to Portoga. Return to the castle throne room with the Black Pepper from Alltrades Abbey.",
+      {
+        "id": "dq3.portoga-ship.1",
+        "text": "Story · Give the king the <b>Black Pepper</b> and receive the <b>ship</b> · Sea Legs achievement"
+      },
+      {
+        "id": "dq3.portoga-ship.2",
+        "text": "Story · Board at the dock south of the castle and sail out of town"
+      },
+      "!Your 40-medal reward at Mini Medal Manor is the Agility Gilet. The first offshore landmark is Portoga Lighthouse, directly south. It’s separate from the town beacon where you found #30.",
+      "#Departure audit",
+      "<b>40 medals · 27 recruits · 63 bestiary entries</b> so far. Ship unlocked.",
+      "Next · Portoga Lighthouse · Sail south from Portoga"
+    ]
   }
 ]
