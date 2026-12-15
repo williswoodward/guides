@@ -3,6 +3,8 @@ import pages from './dq3.json';
 import html from './index.txt';
 const ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
 for(const row of Object.values(lists).flat())ids.add(row.id);
+// Older guides recorded each of the three chest encounters separately.
+const chestIds=['dq3.pyramid.4','dq3.pyramid.5','dq3.pyramid.14'];
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
 export default {
  async fetch(req,env,ctx){
@@ -30,9 +32,11 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
    if(req.headers.get('Origin')!==url.origin || req.headers.get('Content-Type')!=='application/json')return new Response(null,{status:403});
    const {id,done}=await req.json().catch(()=>null)||{};
    if(!ids.has(id)||typeof done!=='boolean')return new Response(null,{status:400});
-   await db.prepare(done?'INSERT OR IGNORE INTO progress VALUES (?,?)':'DELETE FROM progress WHERE player=? AND objective=?').bind(email,id).run();
+   if(!done && id===chestIds[0]){
+    await db.prepare('DELETE FROM progress WHERE player=? AND objective IN (?,?,?)').bind(email,...chestIds).run();
+   }else await db.prepare(done?'INSERT OR IGNORE INTO progress VALUES (?,?)':'DELETE FROM progress WHERE player=? AND objective=?').bind(email,id).run();
   }else if(req.method!=='GET')return new Response(null,{status:405});
   const rows=await db.prepare('SELECT objective FROM progress WHERE player=?').bind(email).all();
-  return Response.json(rows.results.map(r=>r.objective),{headers});
+  return Response.json([...new Set(rows.results.map(r=>chestIds.includes(r.objective)?chestIds[0]:r.objective))],{headers});
  }
 };

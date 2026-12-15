@@ -752,9 +752,7 @@
       "id": "dq3.bestiary.37",
       "name": "Cannibox",
       "from": [
-        "dq3.pyramid.4",
-        "dq3.pyramid.5",
-        "dq3.pyramid.14"
+        "dq3.pyramid.4"
       ]
     },
     {
@@ -1391,6 +1389,734 @@
     {
       "id": "dq3.bestiary.163",
       "name": "Grand Dragon",
+      "from": []
+    }
+  ],
+  "friends": [
+    {
+      "id": "dq3.friend.1",
+      "name": "Splatrick · Slime",
+      "place": "Shrine of Promise · Story recruit",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.2",
+      "name": "Harry · Spiked Hare",
+      "place": "Romaria · Fountain NE · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.3",
+      "name": "Gobblebert · Antgobbler",
+      "place": "★ Romaria north canyon",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.4",
+      "name": "Trixie · Prestidigitator",
+      "place": "★ Khoryv west tree · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.5",
+      "name": "Hornbert · Spiked Hare",
+      "place": "★ South of Norvik–Faerie Village road · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.6",
+      "name": "Cloud · Cumaulus",
+      "place": "★ Snowy shore NE of Khoryv · Try night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.7",
+      "name": "Healie · Healslime",
+      "place": "Khoryv · Inn · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.8",
+      "name": "Bub · Bubble Slime",
+      "place": "Skyfell Tower · 2F east chest",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.9",
+      "name": "Edgar · Raven Lunatic",
+      "place": "Faerie Village · SW · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.10",
+      "name": "Antony · Antgobbler",
+      "place": "Underground Lake · B2 east",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.11",
+      "name": "Arthur · Restless Armour",
+      "place": "★ Far south of Asham · Try night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.12",
+      "name": "Smiley · Bag O' Laughs",
+      "place": "Asham · NW · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.13",
+      "name": "Fixer · Healslime",
+      "place": "★ Desert SW",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.14",
+      "name": "Mumsy · Mummy",
+      "place": "Ibis · Church · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.15",
+      "name": "Anjellica · Bubble Slime",
+      "place": "Ibis Palace · 2F west · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.16",
+      "name": "Hoodini · Prestidigitator",
+      "place": "★ Portoga north",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.17",
+      "name": "Marin · Seaslime",
+      "place": "Portoga · East pier · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.18",
+      "name": "Fluffy · Cumaulus",
+      "place": "★ Olivia’s Promontory SW",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.19",
+      "name": "Ribbert · Overtoad",
+      "place": "Baharata · SW exit",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.20",
+      "name": "Allan · Raven Lunatic",
+      "place": "★ Baharata SE",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.21",
+      "name": "Mush · Mushroom Mage",
+      "place": "★ Kidnapper’s Cave NW · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.22",
+      "name": "Lecter · Cannibox",
+      "place": "Kidnapper’s Cave · Third room west of entrance",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.23",
+      "name": "Percival · Restless Armour",
+      "place": "★ Alltrades Abbey far SE · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.24",
+      "name": "King Strong · Whackanape",
+      "place": "★ Mur NW · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.25",
+      "name": "Slimon · Slime",
+      "place": "Alltrades Abbey · NE · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.26",
+      "name": "Shella · Shell Slime",
+      "place": "Mur · NE pier",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.27",
+      "name": "Alutac · Catula",
+      "place": "Tower of Transcendence · 2F west stairs",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.28",
+      "name": "Schroominger · Mushroom Mage",
+      "place": "★ Portoga Lighthouse SW · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.29",
+      "name": "Jellie · Man O' War",
+      "place": "★ Beach west of Asham · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.30",
+      "name": "Snapper · Handsome Crab",
+      "place": "★ NW continent · Iceberg east of mountain ring · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.31",
+      "name": "Schwimmer · Seaslime",
+      "place": "★ Edina NW · Sea rocks · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.32",
+      "name": "Joe · Whackanape",
+      "place": "★ Wayfarer Shrine north · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.33",
+      "name": "Frosty · Firn Fiend",
+      "place": "★ SW ice island · Western iceberg · Dusk · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.34",
+      "name": "Healiza · Healslime",
+      "place": "★ Rocks SE of Lanson’s continent · Dusk · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.35",
+      "name": "Sting · Man O' War",
+      "place": "★ Reeve north · Sea rocks · Dusk · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.36",
+      "name": "Hel · Walking Corpse",
+      "place": "★ NE continent · Inlet maze, poison marsh · Night · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.37",
+      "name": "Zippy · Wyrtle",
+      "place": "★ Eastern sea · Rocks between continents · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.38",
+      "name": "Mercurio · Mermaniac",
+      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Night · Ship",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.39",
+      "name": "Whodoo · Heedoo Voodoo",
+      "place": "★ Theddon west · Across river · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.40",
+      "name": "Hades · Walking Corpse",
+      "place": "Theddon · NE building basement",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.41",
+      "name": "Sir Laugh-a-Lot · Bag O' Laughs",
+      "place": "Theddon · Inn · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.42",
+      "name": "Curie · Cureslime",
+      "place": "Lanson · East of shrine · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.43",
+      "name": "Forker · Imp",
+      "place": "Edina · NE room · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.44",
+      "name": "Rainey · Cumaulus",
+      "place": "Edina · East rooftop · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.45",
+      "name": "Luna · Catula",
+      "place": "Jipang · NE · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.46",
+      "name": "Amphoebe · Overtoad",
+      "place": "Jipang · SE rice paddy · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.47",
+      "name": "Torijammer · Slime",
+      "place": "Aliahan prison · Ultimate Key",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.48",
+      "name": "Steelie · Metal Slime",
+      "place": "Romarian Outpost · Ultimate Key",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.49",
+      "name": "Turgon · Wyrtle",
+      "place": "Lozamii · NW island · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.50",
+      "name": "Pinchy · Handsome Crab",
+      "place": "Lozamii · East island · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.51",
+      "name": "Prongley · Imp",
+      "place": "Pirates’ Den · NW room · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.52",
+      "name": "Baatholomewe · Rampage",
+      "place": "★ Pirates’ Den far north · Below mountains · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.53",
+      "name": "Ramsdale · Rampage",
+      "place": "Grimland · NW",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.54",
+      "name": "Hoodwink · Hoodlum",
+      "place": "★ NE continent · Oasis by NW lake",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.55",
+      "name": "Manny · Lump Shaman",
+      "place": "Eastern continents · South of land bridge",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.56",
+      "name": "Yum-yum · Cannibox",
+      "place": "Fifer’s Spire · Final area",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.57",
+      "name": "Croaker · Overtoad",
+      "place": "★ Gaia’s Navel west · Solo trial",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.58",
+      "name": "Bedivere · Restless Armour",
+      "place": "Gaia’s Navel · B1 side passage · Musk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.59",
+      "name": "Alice · Magmalice",
+      "place": "Orochi’s Lair · South dead end",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.60",
+      "name": "Youdoo · Heedoo Voodoo",
+      "place": "★ Wayfarer’s Chapel NW · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.61",
+      "name": "Lucy · Minidemon",
+      "place": "Manoza Castle · Roof",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.62",
+      "name": "Rocky · Rockbomb",
+      "place": "Manoza Cave · B2",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.63",
+      "name": "Balam · Minidemon",
+      "place": "Persistence · East horse · Night · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.64",
+      "name": "Chortley · Bag O' Laughs",
+      "place": "Reeve · Boy by horse · Night · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.65",
+      "name": "Blasty · Rockbomb",
+      "place": "Norvik · Man west of inn · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.66",
+      "name": "Hagatha · Crone Ranger",
+      "place": "Dreamer’s Tower · Near inn · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.67",
+      "name": "Maggie · Prestidigitator",
+      "place": "Path of Promise · Man by pits · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.68",
+      "name": "Shellvey · Imp",
+      "place": "Pyramid · 3F NW girl · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.69",
+      "name": "Merida · Mermaniac",
+      "place": "★ Romaria west · Island woman · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.70",
+      "name": "Silly · Silhouette",
+      "place": "Teleportal Shrine · Priest · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.71",
+      "name": "Damon · Imp",
+      "place": "★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.72",
+      "name": "Genghis · Lump Shaman",
+      "place": "Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.73",
+      "name": "Imhopep · Mummy",
+      "place": "Manoza · Cemetery man · Night · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.74",
+      "name": "Tenda · Squidzilla",
+      "place": "Ghost Ship · North",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.75",
+      "name": "Grim · Walking Corpse",
+      "place": "Ghost Ship · B1 NE",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.76",
+      "name": "Bernie · Magmalice",
+      "place": "Mt. Necrogond · Summit after Garboyle",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.77",
+      "name": "Trevor · Troll",
+      "place": "Maw of the Necrogond · L2 east room",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.78",
+      "name": "Death · Mimic",
+      "place": "Maw of the Necrogond · L3 southern dead end",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.79",
+      "name": "Oozey · Shell Slime",
+      "place": "Necrogond Shrine · NE · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.80",
+      "name": "Boris · Boreal Serpent",
+      "place": "★ Khoryv NE · Everbird",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.81",
+      "name": "Famine · Mimic",
+      "place": "★ Ibis east · Everbird",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.82",
+      "name": "Beaker · Elysium Bird",
+      "place": "★ Aliahan island west · Everbird",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.83",
+      "name": "Galahad · Restless Armour",
+      "place": "★ Persistence north · Everbird",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.84",
+      "name": "Jules · Goodybag",
+      "place": "Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.85",
+      "name": "Hoodunnit · Hoodlum",
+      "place": "★ Forest continent · Northern clearing · Everbird · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.86",
+      "name": "Armstrong · Armful",
+      "place": "Baramos’s Lair · NE waterside dead end · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.87",
+      "name": "Bobo · Ursa Major",
+      "place": "Castle of the Dragon Queen · West · Night",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.88",
+      "name": "Spellie · Prestidigitator",
+      "place": "Castle of the Dragon Queen · East · Day",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.89",
+      "name": "Meddie · Cureslime",
+      "place": "Castle of the Dragon Queen · West · Dusk",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.90",
+      "name": "Gootrude · Slime",
+      "place": "★ Tantegel NE · Boulder",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.91",
+      "name": "Spiner · Shell Slime",
+      "place": "Galen’s House · West lawn",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.92",
+      "name": "Shiela · She-Slime",
+      "place": "Tantegel · Castle gardens behind palace",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.93",
+      "name": "Torgon · Wyrtoise",
+      "place": "★ Alefgard · NW islet",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.94",
+      "name": "Cronus · Elysium Bird",
+      "place": "Alefgard · Island between eastern continents",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.95",
+      "name": "Inky · Squidzilla",
+      "place": "★ Alefgard · Inner sea SE rock",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.96",
+      "name": "Shelley · Seaslime",
+      "place": "★ Alefgard · SW continent, western inlet",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.97",
+      "name": "Armadeus · Armful",
+      "place": "Craggy Cave · B2 NW room",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.98",
+      "name": "Green Giant · Green Dragon",
+      "place": "★ Craggy Cave SE · Peninsula",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.99",
+      "name": "Polly · Chimaera",
+      "place": "★ Damdara SW · Desert",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.100",
+      "name": "Mike · Hocus-Poker",
+      "place": "Damdara · SW woman · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.101",
+      "name": "Lilith · Minidemon",
+      "place": "Cantlin · Behind sign south of west building",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.102",
+      "name": "Goldirox · Gold Golem",
+      "place": "★ Alefgard · Eastern continent, south plain",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.103",
+      "name": "Buddy · Chimaera",
+      "place": "Rimuldar · NW",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.104",
+      "name": "Casper · Silhouette",
+      "place": "Kol · Well",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.105",
+      "name": "Sabrina · Crone Ranger",
+      "place": "Quagmire Cave · Man on east side · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.106",
+      "name": "Triton · Mermaniac",
+      "place": "Tower of Rubiss · NPC beyond SW locked door · Ra’s Mirror",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.107",
+      "name": "Slinky · Chimaera",
+      "place": "Tower of Rubiss · 4F central room, upper route",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.108",
+      "name": "Abigoo · She-Slime",
+      "place": "Sanctum · NW",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.109",
+      "name": "Pearl · Goodybag",
+      "place": "Talontear Tunnel · NE",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.110",
+      "name": "Soaron · Infernal Serpent",
+      "place": "★ Zoma’s Citadel vicinity",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.111",
+      "name": "Quicksilver · Liquid Metal Slime",
+      "place": "Zoma’s Citadel · B3 pits",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.112",
+      "name": "Sky · Soaring Scourger",
+      "place": "Zoma’s Citadel · B3 main route, SW dead end",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.113",
+      "name": "Alloy · Metal Slime",
+      "place": "★ Heavens · Postgame overworld",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.114",
+      "name": "Scales · Green Dragon",
+      "place": "Heavens · Level 3 north-central room",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.115",
+      "name": "Oozebeth · She-Slime",
+      "place": "Heavens · Prison",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.116",
+      "name": "Mendy · Cureslime",
+      "place": "Cloudsgate Citadel · SE fountain",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.117",
+      "name": "Frantico · Franticore",
+      "place": "Citadel Tower · 4F",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.118",
+      "name": "Goobert · Slime",
+      "place": "Temple of Trials · South",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.119",
+      "name": "Barry Moss · Baramonster",
+      "place": "Temple of Trials · NW portal dungeon",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.120",
+      "name": "Goldie · Great Keeper",
+      "place": "Temple of Trials · NE trial, NW corner",
+      "from": []
+    },
+    {
+      "id": "dq3.friend.121",
+      "name": "Xenwrong · Xenlon",
+      "place": "Temple of Trials · Final path",
       "from": []
     }
   ]

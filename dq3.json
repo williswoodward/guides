@@ -22,12 +22,9 @@
       "At the second scales, go west. Heal before each lower chest. Peep can identify the traps.",
       {
         "id": "dq3.pyramid.4",
-        "text": "Lower pair · defeat the first <b>Cannibox</b>"
+        "text": "Defeat a <b>Cannibox</b> · Either lower chest counts for #037"
       },
-      {
-        "id": "dq3.pyramid.5",
-        "text": "Lower pair · defeat the second <b>Cannibox</b>"
-      },
+      "The other lower chest repeats the same fight. It’s optional for the bestiary.",
       {
         "id": "dq3.pyramid.6",
         "text": "Top chest · Unsealant"
@@ -68,10 +65,7 @@
         "id": "dq3.pyramid.13",
         "text": "Northeast pair · <b>Knuckledusters</b>"
       },
-      {
-        "id": "dq3.pyramid.14",
-        "text": "Southeast pair · defeat the third <b>Cannibox</b>"
-      },
+      "One southeast chest repeats the earlier trap. Use Peep to distinguish it from the Prayer Ring chest.",
       {
         "id": "dq3.pyramid.15",
         "text": "Southeast pair · <b>Prayer Ring</b> for MP recovery"
@@ -209,7 +203,7 @@
         "text": "Escape alive with the claws · <b>Finders Keepers</b> achievement"
       },
       "#Bestiary audit",
-      "The three Cannibox fights and both boss species are tracked above. Confirm these seven in Defeated Monsters. No extra grinding needed for entries you already have.",
+      "The chest encounter and both boss species are tracked above. Confirm these seven in Defeated Monsters. No extra grinding needed for entries you already have.",
       {
         "id": "dq3.pyramid.44",
         "text": "Overtoad"
@@ -239,7 +233,7 @@
         "text": "Grillerpillar"
       },
       "#Pyramid audit",
-      "<b>25 cumulative medals</b> · #24 west chest, #25 summit. Two empty chests, three Canniboxes, 14 guarded rewards, Magic Key, Prayer Ring, suit and Golden Claws. No separate shiny or secret spots inside.",
+      "<b>25 cumulative medals</b> · #24 west chest, #25 summit. Two empty chests, three trapped chests, 14 guarded rewards, Magic Key, Prayer Ring, suit and Golden Claws. No separate shiny or secret spots inside.",
       "!<b>Friendly monsters · 0 now.</b> Defer <b>Shellvey (Imp)</b> until Ra’s Mirror. Return to the girl in northwest 3F with the mirror. No time restriction listed.",
       "Next · Zoom to Aliahan for the castle treasury."
     ]
