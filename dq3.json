@@ -2721,12 +2721,12 @@
     "chapter": "Portoga & the black pepper",
     "lines": [
       "#Baharata bridge to the lone palm",
-      "Cross the bridge just east of Baharata and stop on the far bank. Look southeast of town for the lone palm tree that marks Allan’s secret spot. Use the palm to line yourself up instead of walking straight east across the region.",
+      "Walk SE from the bridge to the tip of the peninsula.",
       {
         "id": "dq3.baharata-east.1",
         "text": "On the world map north of the lone palm · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic"
       },
-      "If you missed the pickup, start at the palm and walk north until you see the glint on the ground. After collecting it, turn south and enter the palm clearing by day.",
+      "Enter the palm clearing by day.",
       {
         "id": "dq3.route.friends.20",
         "time": "day",
