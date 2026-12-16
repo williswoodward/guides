@@ -76,6 +76,15 @@ body:has(#mapBox[open]){overflow:hidden}
 .placeMaps{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0 9px}
 .placeMaps button.mapPin{border-radius:18px;font-size:12px}
 .spot legend .mapPin{margin-left:8px;vertical-align:middle}
+
+/* Gear annotations use icons as well as colour. */
+.gear-up{--ink:#08644a}.gear-use{--ink:#1856a5}.gear-kit{--ink:#773e91}
+.gear{display:inline;color:var(--ink);font-weight:650;text-decoration:underline dotted;text-underline-offset:3px;cursor:help;border-radius:3px;overflow-wrap:anywhere}
+.gear::before{content:attr(data-icon) "\202f";font-weight:800}
+.gear:focus-visible,.gear:hover,.gear[aria-expanded=true]{outline:2px solid var(--ink);outline-offset:1px;text-decoration:none}
+#gearNote{position:fixed;z-index:30;width:min(310px,calc(100vw - 24px));padding:11px 14px;background:#fffef9;color:#203b36;border:1px solid #889d9580;border-left:4px solid var(--ink);border-radius:9px;box-shadow:0 6px 24px #001c2233;font:14px/1.45 system-ui;pointer-events:none}
+#gearNote strong{display:block;color:var(--ink);margin-bottom:4px}
+@media(prefers-color-scheme:dark){.gear-up{--ink:#80e1b3}.gear-use{--ink:#9bcaff}.gear-kit{--ink:#e2b4fd}#gearNote{background:#182c29;color:#f0f6f1}}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -234,8 +243,213 @@ mapImage.onerror=()=>{mapStatus.textContent='Preview unavailable. Open the full 
 mapScale.onclick=()=>{wide=!wide;paintMap()};
 q('#mapClose').onclick=()=>mapBox.close();
 mapBox.onclick=e=>{if(e.target!==mapBox)return;const r=mapBox.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)mapBox.close()};
+
+// Equipment notes are independent of checkbox and collection IDs.
+// Upgrade markers follow the earliest pickup in the current route.
+const gearKinds={up:['↑','Upgrade'],use:['✦','Combat'],kit:['◆','Utility']};
+const gearCatalog=[
+ ["Copper Sword","up","+10 Attack. Give the Hero a single-target weapon for early fights."],
+ ["Scale Shield","up","+11 Defence, up from 4 on a Leather Shield. Pass the old shield to a companion."],
+ ["Bronze Shield","up","+15 Defence. Try it on the Hero, Thief or Monster Wrangler before the tower fight."],
+ ["Iron Lance","up","+24 Attack. Compare with your front line’s single-target weapons before buying gear."],
+ ["Steel Broadsword","up","+32 Attack for the Hero, Warrior or Martial Artist. Switch from a boomerang for lone enemies."],
+ ["Iron Claws","up","+27 Attack for a Martial Artist or Monster Wrangler. Keep a group weapon for crowds."],
+ ["Knuckledusters","up","+43 Attack for a Thief or Martial Artist. Good for focusing on one target."],
+ ["Golden Claws","up","+62 Attack for a Martial Artist. The extra encounters stop once you leave the Pyramid."],
+ ["Iron Axe","up","+37 Attack. An alternative to the Steel Broadsword for the Hero or Warrior."],
+ ["Full Plate Armour","up","+39 Defence for the Hero or Warrior. Against spells, check your lighter gear for damage reduction."],
+ ["Ortega’s Helm","up","Hero only. +36 Defence with protection against sleep, Dazzle and Sap. Keep it for the Auroral Helm."],
+ ["Fur Vest","up","+43 Defence and some breath protection. Try it on the Thief or Monster Wrangler."],
+ ["Battle Axe","up","+66 Attack for a Warrior or Martial Artist. Compare against your single-target weapon."],
+ ["Fire Claws","up","+80 Attack for a Monster Wrangler or Martial Artist. Use as an item in battle to cast Frizzle."],
+ ["Dragon Shield","up","+47 Defence for the Hero, Warrior or Thief. Cuts fire and ice breath by 25%. Save for Orochi."],
+ ["Magic Armour","up","+50 Defence and 33% less spell damage. A strong alternative to Full Plate for the Hero or Warrior."],
+ ["Magical Robes","up","+48 Defence and 33% less spell damage for a Priest or Sage. A good way to keep your healer standing."],
+ ["Assassin’s Dagger","up","+55 Attack for a Thief or Mage. A chance of an instant kill on normal attacks against susceptible foes."],
+ ["Phantom Mask","up","+34 Defence and a 1 in 8 dodge chance. Particularly useful on a Thief or Monster Wrangler."],
+ ["Thunderbolt Blade","up","+90 Attack for the Hero or Warrior. Use as an item to cast Boom against all enemies."],
+ ["Spiked Armour","up","+88 Defence for the Hero or Warrior. Returns damage to physical attackers. Swap to resistance gear for breath fights."],
+ ["Duplic Hat","up","Casts spells twice. Give it to a Sage, Mage or Priest who casts most turns. A second hat can cover your healer too."],
+ ["Flowing Dress","up","+75 Defence for a Mage or Sage. Cuts fire, ice and Bang spell damage and both breath types by 33%."],
+ ["Bastard Sword","up","+113 Attack for the Hero or Warrior. A strong single-target option until the Sword of Kings."],
+ ["Dragon Robe","up","+94 Defence for a Mage, Priest or Sage. Cuts fire and ice breath by 33%."],
+ ["Auroral Helm","up","Hero only. +76 Defence and 20% more damage from Zap spells. Excellent for Kazap."],
+ ["Sword of Kings","up","Hero only. +140 Attack. Use it as an item for Kaswoosh when you want wind damage without spending MP."],
+ ["Auroral Armour","up","Hero only. +118 Defence and 33% less damage from spells and breath. Keep it for the final battles."],
+ ["Hero’s Shield","up","Hero only. +85 Defence and 33% less damage from fire and ice breath."],
+ ["Shimmering Dress","up","+105 Defence and 33% less damage from spells and breath. Check who can wear it before the final battles."],
+ ["Dark Robe","up","+97 Defence and a 1 in 4 dodge chance for a Thief, Martial Artist or Gadabout."],
+ ["Goddess Shield","up","+84 Defence and 25% less damage from spells and breath. Prioritize your healer."],
+ ["Conqueror’s Axe","up","+162 Attack for a Warrior or Monster Wrangler. Save it for the axe and staff trial."],
+ ["Godbird Armour","up","Hero or Warrior. +147 Defence and restores 30–40 HP per turn. Compare with Auroral Armour for spell-heavy fights."],
+ ["Rubiss’s Sword","up","+206 Attack. Use as an item to cast Kazap against all enemies."],
+ ["Boomerang","use","Hits all enemies with a normal attack. Give it to a fast character for crowds and switch weapons for bosses."],
+ ["Edged Boomerang","use","Hits all enemies. +24 Attack compared with the basic Boomerang’s +11. A good fit for the Hero or Thief."],
+ ["Gusterang","use","+46 Attack. Wind damage to all enemies. Great on a fast Thief or Monster Wrangler. Switch if the numbers turn blue."],
+ ["Swallowtail","use","+52 Attack against the whole field, with extra damage against bugs. Use it when enemies resist the Gusterang’s wind."],
+ ["Flametang Boomerang","use","+65 Attack. Hits all enemies with fire. Keep Swallowtail handy for fire-resistant groups."],
+ ["Thorn Whip","use","Hits one enemy group. Use on a large pack of the same monster."],
+ ["Chain Whip","use","+27 Attack against one group. An upgrade from the Thorn Whip for a Thief or Monster Wrangler."],
+ ["Beastly Bullwhip","use","Monster Wrangler or Gadabout. Hits a group and gets bonus damage against beasts."],
+ ["Dragontail Whip","use","+62 Attack against a group. Extra damage against dragons. Keep it for dragon-heavy areas."],
+ ["Spiked Steel Whip","use","Hits a group. A backup for a second attacker if your Dragontail Whip is in use."],
+ ["Scourge Whip","use","+77 Attack against a group for the Warrior or Monster Wrangler."],
+ ["Empress Whip","use","+94 Attack against a group. Extra damage against humanoids."],
+ ["Gringham Whip","use","+118 Attack against a group. Keep a copy for the equipment check in the Temple of Trials."],
+ ["Holy Lance","use","Priest, Sage or Monster Wrangler. Extra damage against undead."],
+ ["Zombiesbane","use","+68 Attack with bonus damage against undead. A useful swap for crypts and undead bosses."],
+ ["Dragon Claws","use","+95 Attack with extra damage against dragons. Useful for a Thief or Monster Wrangler against Xenlon."],
+ ["Wizard’s Staff","use","Use as an item in battle to cast Frizz without spending MP."],
+ ["Snooze Stick","use","Use as an item to cast Snooze on a group. Buy time against enemies vulnerable to sleep."],
+ ["Staff of Antimagic","use","Use as an item to cast Fizzle. Try it on Dying Fires to block Whack and Swoosh."],
+ ["Staff of Sentencing","use","Use as an item to cast Woosh on a group without spending MP."],
+ ["Staff of Strife","use","Use as an item to cast Bounce. Spell reflection can interfere with friendly healing spells."],
+ ["Lightning Staff","use","Use as an item to cast Sizzle on a group for free. It deals Sizz damage."],
+ ["Sandstorm Spear","use","Use as an item to cast Dazzle against enemies that rely on physical hits."],
+ ["Orochi’s Sword","use","+70 Attack. Use as an item to cast Kasap and lower a group’s Defence for your physical attackers."],
+ ["Blizzard Blade","use","Use as an item to cast Crackle on a group. Ice is particularly effective against Baramos."],
+ ["Staff of Resurrection","use","Use as an item to cast Zing. Give it to someone other than your main healer as a backup revive. It can fail."],
+ ["Siren’s Sword","use","Use as an item to cast Fuddle against enemies susceptible to confusion."],
+ ["Sage’s Staff","use","Use as an item for free Midheal. Give a second character a healing option."],
+ ["Stormlord’s Sword","use","Use as an item to cast Kasizz on a group without spending MP."],
+ ["Sage’s Stone","use","Reusable party healing in battle. Give it to a fast ally and put a second copy on another character."],
+ ["Headsman’s Axe","use","Warrior only. High critical chance and an equal chance to miss. Useful against metal slimes."],
+ ["Poison Needle","use","Mage or Thief. Try normal attacks against metal slimes for a chance to kill instantly."],
+ ["Demon Spear","use","Normal attacks can kill susceptible targets instantly. A metal-hunting option for your Priest or Monster Wrangler."],
+ ["Rousing Ring","kit","Resists sleep. Give your healer one for the Pyramid and the Dying Fires in Theddon."],
+ ["Full Moon Ring","kit","Resists paralysis. Equip on your healer before Orochi so they can cure the others."],
+ ["Ring of Clarity","kit","Resists confusion. Put it on your healer before the Boss Troll fight."],
+ ["Torc of Truth","kit","Resists Dazzle. Give it to a physical attacker who needs to land normal hits."],
+ ["Banishing Bell","kit","Some protection against status ailments and stat reductions. A backup when you lack a more specific ring."],
+ ["Meteorite Bracer","kit","Doubles Agility. Give it to your healer to act early or to a boomerang user to clear crowds."],
+ ["Mercury’s Bandana","kit","+36 Agility. A second speed boost for the party. Use accessory slot 2 to preserve personality."],
+ ["Agility Ring","kit","+22 Agility. Use slot 2 to speed up a healer without changing personality."],
+ ["Agility Gilet","kit","+30 Agility. Try it on a Thief or Monster Wrangler when acting first matters more than defence."],
+ ["Mighty Armlet","kit","+16 Attack. Give it to a physical attacker in accessory slot 2 to preserve personality."],
+ ["Strength Ring","kit","+9 Attack. Use accessory slot 2 to avoid changing personality to Meathead."],
+ ["Aerofoil Earrings","kit","Cut Woosh damage by 25%. Equip for Swoosh in Theddon and the solo trial at Gaia’s Navel."],
+ ["Asbestos Earrings","kit","Cut fire spells and fire breath by 25%. Useful against Orochi and Garboyle."],
+ ["Anti-Freeze Earrings","kit","Cut ice spells and freezing breath by 25%. Keep for Zoma."],
+ ["Magic Shield","kit","Cuts spell damage by 25%. A good swap for Theddon or a spell-heavy dungeon."],
+ ["Ice Shield","kit","Cuts fire spells and fire breath by 25%. Equip for Orochi."],
+ ["Flame Shield","kit","Cuts ice spells and freezing breath by 25%. Useful against Zoma."],
+ ["Tempest Shield","kit","Cuts Bang-family spell damage by 25%. Useful against enemies casting Boom or Kaboom."],
+ ["Dragon Mail","kit","Cuts fire spells and fire breath by 33%. Try on the Hero, Warrior or Monster Wrangler."],
+ ["Hermes’ Hat","kit","Cuts Woosh damage by 33%. Useful against Swoosh in Theddon."],
+ ["Magical Skirt","kit","Cuts spell damage by 25%. Consider keeping it over a small Defence increase."],
+ ["Goddess Ring","kit","Restores 1 MP every 20 steps. Wear while exploring and swap before a boss."],
+ ["Prayer Ring","kit","Use to restore MP. It can break, so save a spare for long dungeons."],
+ ["Cloak of Evasion","kit","Adds a 1 in 8 dodge chance against physical attacks. Consider it for a fragile caster."],
+ ["Mirror Shield","kit","Can reflect incoming spells. Use with care if you depend on targeted healing."],
+ ["Somatic Staff","kit","High Attack for a caster, but normal attacks cost 3 MP. Swap it out to conserve MP."],
+ ["Mask of Implacability","kit","Cursed. The huge Defence bonus comes with constant confusion. Leave it unequipped."],
+ ["Double-edged Sword","kit","Cursed. You take a quarter of the damage you deal. Avoid it for sustained fights."],
+ ["Aurora Staff","use","Use as an item for Disruptive Wave. Remove enemy buffs without using up a caster’s MP."],
+ ["Staff of Rain","use","Keep for the story. In battle, use it as an item for Fizzle to shut down vulnerable spellcasters."],
+ ["Rune Staff","up","+39 Attack for a Priest, Mage or Sage. A stronger normal attack than the Wizard’s Staff, but keep that staff for free Frizz."],
+ ["Iron Helmet","up","+22 Defence. Check the Hero, Priest and Monster Wrangler for an upgrade before the gang fight."],
+ ["Silver Shield","up","+63 Defence. Compare with a Magic Shield before swapping. You’ll lose its spell protection."],
+ ["Sword of Ruin","kit","Cursed. Its high Attack comes with a chance of losing your turn. Keep your reliable weapon."],
+ ["Shield of Shame","kit","Cursed. It passes extra damage to a party member when you get hit. Leave it unequipped."],
+ ["Dieamend","kit","Put one in each character’s personal inventory. It breaks to absorb a lethal Whack or Thwack without using an accessory slot."]
+];
+const gearKey=name=>name.replaceAll("’","'").toLowerCase();
+const gearByName=new Map(gearCatalog.map(([name,kind,tip])=>[gearKey(name),{kind,tip}]));
+const gearEscape=s=>s.replace(/[.*+?^$()|[\]{}\\]/g,'\\$&');
+const gearMatch=new RegExp("\\b(?:"+[...gearByName.keys()].sort((a,b)=>b.length-a.length).map(gearEscape).join('|').replaceAll("'", "['’]")+")\\b",'gi');
+const firstGear=new Map();
+for(const page of pages)for(const line of page.lines){
+ if(!line.id)continue;
+ for(const [name] of line.text.matchAll(gearMatch)){
+  const key=gearKey(name);
+  if(!firstGear.has(key))firstGear.set(key,line.id)
+ }
+}
+// Later copies keep their purpose without pointing back to finished fights.
+const gearAfter={
+ 'theddon':{
+  'rousing ring':'Resists sleep. Prioritize a healer who can wake other party members.',
+  'staff of antimagic':'Use as an item to cast Fizzle. A fast ally can silence spellcasters while your healer stays free.',
+  'aerofoil earrings':'Cut Woosh damage by 25%. Useful for the solo fight in Gaia’s Navel.',
+  'magic shield':'Cuts spell damage by 25%. Keep for spell-heavy fights even if a plain shield offers more Defence.',
+  "hermes' hat":'Cuts Woosh damage by 33%. Swap it in against enemies using Swoosh or Kaswoosh.'
+ },
+ 'gaia-blue':{'aerofoil earrings':'Cut Woosh damage by 25%. Give to characters vulnerable to wind spells.'},
+ 'orochi-lair':{
+  'full moon ring':'Resists paralysis. Protect the ally who can cure it on the rest of your party.',
+  'ice shield':'Cuts fire spells and fire breath by 25%. Swap it in for a fire-heavy encounter.'
+ },
+ 'manoza-mirror':{'ring of clarity':'Resists confusion. Protect your healer or a hard-hitting ally who could hurt your party.'},
+ 'volcano':{'asbestos earrings':'Cut fire spells and fire breath by 25%. Swap them in against fire users.'},
+ 'baramos-throne':{'blizzard blade':'Use as an item to cast Crackle for free against a group. Avoid using it on Zoma.'},
+ 'zoma':{
+  'anti-freeze earrings':'Cut ice spells and freezing breath by 25%. Useful when you need to keep a healer alive.',
+  'blizzard blade':'Use as an item for free Crackle against an ice-weak group.'
+ }
+};
+function gearNotesFor(page){
+ const notes={};
+ for(const p of pages){
+  if(p===page)break;
+  if(gearAfter[p.slug])Object.assign(notes,gearAfter[p.slug])
+ }
+ return notes
+}
+const gearNote=document.createElement('div');
+gearNote.id='gearNote';gearNote.hidden=true;gearNote.setAttribute('role','tooltip');document.body.append(gearNote);
+let activeGear=null,pinnedGear=false;
+function closeGear(){
+ if(activeGear)activeGear.setAttribute('aria-expanded','false');
+ activeGear=null;pinnedGear=false;gearNote.hidden=true
+}
+function openGear(el,pin=false){
+ if(activeGear===el&&pinnedGear)return;
+ closeGear();
+ activeGear=el;pinnedGear=pin;el.setAttribute('aria-expanded','true');
+ const {kind}=gearByName.get(gearKey(el.textContent)),tip=el.getAttribute('aria-description');
+ const [icon,category]=gearKinds[kind];
+ const heading=document.createElement('strong');
+ heading.textContent=icon+' '+category+' · '+el.textContent;
+ gearNote.className='gear-'+kind;gearNote.replaceChildren(heading,tip);
+ gearNote.hidden=false;
+ const r=el.getBoundingClientRect(),w=gearNote.offsetWidth,h=gearNote.offsetHeight;
+ const top=r.bottom+h+9<=innerHeight-8?r.bottom+9:r.top-h-9;
+ gearNote.style.left=Math.max(12,Math.min(innerWidth-w-12,r.left+(r.width-w)/2))+'px';
+ gearNote.style.top=Math.max(8,Math.min(top,innerHeight-h-8))+'px'
+}
+function markGear(root,id,notes){
+ const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
+ while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a'))nodes.push(walk.currentNode);
+ for(const node of nodes){
+  const str=node.data,parts=[];let start=0;
+  for(const m of str.matchAll(gearMatch)){
+   const key=gearKey(m[0]),{kind,tip:base}=gearByName.get(key),tip=notes[key]||base;
+   if(kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat')continue;
+   if(['boomerang','edged boomerang','thorn whip','chain whip','strength ring','prayer ring','dieamend','banishing bell','wizard\'s staff'].includes(key)&&firstGear.get(key)!==id)continue;
+   const el=document.createElement('span'),[icon,title]=gearKinds[kind];
+   el.className='gear gear-'+kind;el.dataset.icon=icon;el.textContent=m[0];el.tabIndex=0;
+   el.setAttribute('role','button');el.setAttribute('aria-label',m[0]+' · '+title);
+   el.setAttribute('aria-description',tip);el.setAttribute('aria-expanded','false');
+   el.onpointerenter=e=>{if(e.pointerType==='mouse'&&!pinnedGear)openGear(el)};
+   el.onpointerleave=()=>{if(activeGear===el&&!pinnedGear&&document.activeElement!==el)closeGear()};
+   el.onfocus=()=>{if(el.matches(':focus-visible'))openGear(el)};
+   el.onblur=()=>{if(activeGear===el)closeGear()};
+   el.onclick=e=>{e.preventDefault();e.stopPropagation();if(activeGear===el&&pinnedGear)closeGear();else openGear(el,true)};
+   el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat)el.click()}};
+   parts.push(str.slice(start,m.index),el);start=m.index+m[0].length
+  }
+  if(parts.length)node.replaceWith(...parts,str.slice(start))
+ }
+}
+document.addEventListener('pointerdown',e=>{if(activeGear&&!activeGear.contains(e.target))closeGear()},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeGear()});
+window.addEventListener('scroll',closeGear,{passive:true});
+window.addEventListener('resize',closeGear);
+main.addEventListener('toggle',e=>{if(!e.target.open)closeGear()},true);
+
 function draw(){
- const i=menu.selectedIndex;main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot;
+ closeGear();
+ const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot;
  for(const l of pages[i].lines){
  if(!l.spot){branch=null;spot=null}
  else if(l.spot!==spot){
@@ -251,6 +465,7 @@ function draw(){
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit';if(bestiaryIds.has(l.id))el.classList.add('bestiary-entry')}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
+ if(l.id&&!bestiaryIds.has(l.id)&&!el.classList.contains("recruit"))markGear(el.querySelector("span"),l.id,gearNotes);
  addTime(el,l.time);(branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
@@ -259,6 +474,7 @@ function navigate(){location.hash=menu.value}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 const oldStops=new Map(pages.flatMap(p=>Object.entries(p.aliases||{}).map(([slug,id])=>[slug,{page:p.slug,id}])));
 function route(){
+ closeGear();
  if(mapBox.open)mapBox.close();
  anchor=null;
  if(locationKey)scrolls[locationKey]=window.scrollY;
