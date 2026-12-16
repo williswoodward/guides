@@ -218,7 +218,7 @@ function showMap(coords,note,kind){
  const url=place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):sparkleURL;
  mapWidth=place?1261*(lower?2496/2000:2999/2500):1261;
  points=kind==='sparkle'?coords:coords.map(([id,x,y])=>[id,x*1261/(lower?720:719),y*1261/(lower?720:719)]);
- q('#mapTitle').textContent=place?note:secret?'Secret spot · Map #'+n:(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
+ q('#mapTitle').textContent=place?note:secret?'Secret spot · Map #'+n:n===null?'Unnumbered sparkle · Approximate location':(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
  q('#mapNote').textContent=place?(lower?'Alefgard':'Main world')+' · Map #'+(lower?n-59:n):note;
  q('#mapSource').href=url;
  mapImage.alt=q('#mapTitle').textContent+' · Circled on the regional map';
