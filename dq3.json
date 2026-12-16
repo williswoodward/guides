@@ -1,8 +1,11 @@
 [
   {
     "slug": "opening",
-    "title": "Opening & Hero’s home",
+    "title": "Aliahan · Home, castle & town",
     "chapter": "Aliahan & the Path of Promise",
+    "places": [
+      1
+    ],
     "lines": [
       "#The voice",
       {
@@ -27,19 +30,6 @@
         "id": "dq3.opening.5",
         "text": "Downstairs barrel · Medicinal Herb"
       },
-      "#Departure audit",
-      "<b>0 medals · 0 recruits · 0 bestiary entries</b> so far.",
-      "Next · Aliahan Castle"
-    ],
-    "places": [
-      1
-    ]
-  },
-  {
-    "slug": "castle",
-    "title": "Aliahan Castle",
-    "chapter": "Aliahan & the Path of Promise",
-    "lines": [
       "#Aliahan Castle · 2F audience",
       "Follow your mother north to the castle.",
       {
@@ -95,19 +85,6 @@
         "id": "dq3.castle.12",
         "text": "Right barrel · 6 G"
       },
-      "#Departure audit",
-      "<b>1 medal · 0 recruits · 0 bestiary entries</b> so far.",
-      "Next · Aliahan"
-    ],
-    "places": [
-      1
-    ]
-  },
-  {
-    "slug": "town",
-    "title": "Aliahan",
-    "chapter": "Aliahan & the Path of Promise",
-    "lines": [
       "#Aliahan · Castle bridge & west side",
       {
         "id": "dq3.town.1",
@@ -196,17 +173,23 @@
         "time": "night"
       },
       "#Departure audit",
-      "<b>2 medals · 0 recruits · 0 bestiary entries</b> so far.",
-      "Next · Aliahan Island"
+      "<b>2 medals · 0 recruits · 0 bestiary entries</b> if fully cleared. Home, castle and town. Party assembled at Patty’s Place.",
+      "Next · Aliahan Island & Reeve"
     ],
-    "places": [
-      1
-    ]
+    "aliases": {
+      "castle": "dq3.castle.1",
+      "town": "dq3.town.1"
+    }
   },
   {
     "slug": "island",
-    "title": "Aliahan Island",
+    "title": "Aliahan Island & Reeve",
     "chapter": "Aliahan & the Path of Promise",
+    "places": [
+      1,
+      2,
+      5
+    ],
     "lines": [
       "#Aliahan Island · Western sparkles",
       "!<b>Gear</b> · Hover or tap a coloured name for advice. ↑ Upgrade at this stage · ✦ Combat use · ◆ Utility. Compare upgrades with your current equipment.",
@@ -394,21 +377,6 @@
         "id": "dq3.route.bestiary.11",
         "text": "Bestiary #011 · <b>Spiked Hare</b> · Rare in the east, also in the Path of Promise"
       },
-      "#Departure audit",
-      "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far. New encounters · Slime, Stark Raven, Bunicorn, Batterfly, Antnibbler, Toady, Bubble Slime, Prestidigitator, Waspion, Healslime, Spiked Hare.",
-      "Next · Reeve"
-    ],
-    "places": [
-      1,
-      2,
-      5
-    ]
-  },
-  {
-    "slug": "reeve",
-    "title": "Reeve",
-    "chapter": "Aliahan & the Path of Promise",
-    "lines": [
       "#Reeve · South & centre",
       {
         "id": "dq3.reeve.1",
@@ -449,17 +417,22 @@
         "text": "Ask the northern resident about the <b>Thief’s Key</b>"
       },
       "#Departure audit",
-      "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far.",
-      "Next · Shrine of the Plains & Promontory Passage"
+      "<b>2 medals · 0 recruits · 11 bestiary entries</b> if fully cleared. Island pickups, Reeve and the Thief’s Key lead.",
+      "Next · Shrine of the Plains & Dreamer’s Tower"
     ],
-    "places": [
-      5
-    ]
+    "aliases": {
+      "reeve": "dq3.reeve.1"
+    }
   },
   {
     "slug": "plains",
-    "title": "Shrine of the Plains & Promontory Passage",
+    "title": "Shrine of the Plains & Dreamer’s Tower",
     "chapter": "Aliahan & the Path of Promise",
+    "places": [
+      3,
+      2,
+      4
+    ],
     "lines": [
       "#Shrine of the Plains",
       "From Reeve go south into the forest to find the shrine.",
@@ -491,24 +464,6 @@
         "id": "dq3.promontory.4",
         "text": "South centre · 76 G"
       },
-      "#Departure audit",
-      "<b>3 medals · 0 recruits · 11 bestiary entries</b> so far.",
-      "Next · Dreamer’s Tower"
-    ],
-    "aliases": {
-      "promontory": "dq3.promontory.1"
-    },
-    "places": [
-      3,
-      2,
-      4
-    ]
-  },
-  {
-    "slug": "dreamers",
-    "title": "Dreamer’s Tower",
-    "chapter": "Aliahan & the Path of Promise",
-    "lines": [
       "#Dreamer’s Tower · B1 & 1F",
       "Continue to Dreamer’s Tower B1. No new enemies on this stretch.",
       "Take the central stairs up. The locked basement cache is easier to clear on your way back.",
@@ -583,17 +538,25 @@
         "text": "Castle dungeon, pot NE of the tower stairs · Strong Medicine"
       },
       "#Departure audit",
-      "<b>5 medals · 0 recruits · 11 bestiary entries</b> so far.",
-      "Next · Red doors & Little Shrine"
+      "<b>5 medals · 0 recruits · 11 bestiary entries</b> if fully cleared. Both approaches to Dreamer’s Tower and the Thief’s Key.",
+      "Next · Thief’s Key & Path of Promise"
     ],
-    "places": [
-      4
-    ]
+    "aliases": {
+      "promontory": "dq3.promontory.1",
+      "dreamers": "dq3.dreamers.1"
+    }
   },
   {
     "slug": "castle-red",
-    "title": "Red doors & Little Shrine",
+    "title": "Thief’s Key & Path of Promise",
     "chapter": "Aliahan & the Path of Promise",
+    "places": [
+      1,
+      5,
+      6,
+      7,
+      8
+    ],
     "lines": [
       "#Aliahan Castle · Thief’s Key sweep",
       "Coming from the tower passage, clear the east side first. Cross to the west rooms before leaving.",
@@ -641,25 +604,6 @@
         "id": "dq3.little.2",
         "text": "Other pot · Chimaera Wing"
       },
-      "#Departure audit",
-      "<b>6 medals · 0 recruits · 11 bestiary entries</b> so far.",
-      "Next · Path of Promise & arrival shrine"
-    ],
-    "aliases": {
-      "reeve-red": "dq3.reeve-red.1",
-      "little": "dq3.route.medals.6"
-    },
-    "places": [
-      1,
-      5,
-      6
-    ]
-  },
-  {
-    "slug": "path",
-    "title": "Path of Promise & arrival shrine",
-    "chapter": "Aliahan & the Path of Promise",
-    "lines": [
       "#Path of Promise · B1 sealed passage",
       {
         "id": "dq3.path.1",
@@ -747,21 +691,23 @@
         "text": "Recruit · <b>Splatrick · Slime</b> · Meet Monty on the story route"
       },
       "#Departure audit",
-      "<b>6 medals · 1 recruit · 13 bestiary entries</b> so far. Recruits here · Splatrick.",
-      "Next · Romaria"
+      "<b>6 medals · 1 recruit · 13 bestiary entries</b> if fully cleared. Red doors, Wrecking Ball, Path of Promise and the shrine.",
+      "Next · Romaria · Town, castle & arena"
     ],
     "aliases": {
+      "reeve-red": "dq3.reeve-red.1",
+      "little": "dq3.route.medals.6",
+      "path": "dq3.path.1",
       "promise": "dq3.promise.1"
-    },
-    "places": [
-      7,
-      8
-    ]
+    }
   },
   {
     "slug": "romaria",
-    "title": "Romaria",
+    "title": "Romaria · Town, castle & arena",
     "chapter": "Romaria & the Underground Lake",
+    "places": [
+      9
+    ],
     "lines": [
       "#Romaria · Shops & west house",
       "Continue north to Romaria.",
@@ -840,19 +786,6 @@
         "text": "Recruit · <b>Harry · Spiked Hare</b> · NE of main fountain · Night",
         "time": "night"
       },
-      "#Departure audit",
-      "<b>7 medals · 2 recruits · 13 bestiary entries</b> so far. Recruits here · Harry.",
-      "Next · Romaria Castle"
-    ],
-    "places": [
-      9
-    ]
-  },
-  {
-    "slug": "romaria-castle",
-    "title": "Romaria Castle",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Romaria Castle · 1F",
       {
         "id": "dq3.romaria-castle.1",
@@ -906,17 +839,22 @@
         "text": "Hear the king’s request for the crown"
       },
       "#Departure audit",
-      "<b>8 medals · 2 recruits · 13 bestiary entries</b> so far.",
-      "Next · Romaria · Outpost and northern road"
+      "<b>8 medals · 2 recruits · 13 bestiary entries</b> if fully cleared. Town, castle and the king’s request.",
+      "Next · Romarian Outpost to Khoryv"
     ],
-    "places": [
-      9
-    ]
+    "aliases": {
+      "romaria-castle": "dq3.romaria-castle.1"
+    }
   },
   {
     "slug": "romaria-fields",
-    "title": "Romaria · Outpost and northern road",
+    "title": "Romarian Outpost to Khoryv",
     "chapter": "Romaria & the Underground Lake",
+    "places": [
+      11,
+      10,
+      12
+    ],
     "lines": [
       "#West of Romaria",
       "Start west of Romaria for the outpost, then return past town to the canyon leading north.",
@@ -949,24 +887,6 @@
         "id": "dq3.road.2",
         "text": "NW barrel · Holy Water"
       },
-      "#Departure audit",
-      "<b>9 medals · 2 recruits · 15 bestiary entries</b> so far.",
-      "Next · Romarian canyon to Khoryv"
-    ],
-    "aliases": {
-      "outpost": "dq3.route.medals.9",
-      "road": "dq3.road.1"
-    },
-    "places": [
-      11,
-      10
-    ]
-  },
-  {
-    "slug": "northlands",
-    "title": "Romarian canyon to Khoryv",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Romarian canyon · Sparkles & clearings",
       "Walk north into the canyon from Romarian Road. Stay on the west side of the bridge. ★ marks a secret spot.",
       {
@@ -1055,20 +975,6 @@
         "id": "dq3.route.bestiary.15",
         "text": "Bestiary #015 · <b>Vladdy</b>"
       },
-      "#Departure audit",
-      "<b>10 medals · 3 recruits · 17 bestiary entries</b> if fully cleared.",
-      "Next · Khoryv"
-    ],
-    "places": [
-      10,
-      12
-    ]
-  },
-  {
-    "slug": "khoryv",
-    "title": "Khoryv",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Khoryv · Inn & item shop",
       "Enter Khoryv before heading west.",
       {
@@ -1127,17 +1033,25 @@
         "time": "night"
       },
       "#Departure audit",
-      "<b>12 medals · 4 recruits · 17 bestiary entries</b> if fully cleared. Khoryv shops and Healie.",
-      "Next · Khoryv to Skyfell Tower"
+      "<b>12 medals · 4 recruits · 17 bestiary entries</b> if fully cleared. Outpost, canyon, Khoryv and Healie.",
+      "Next · Skyfell Tower & the King’s Crown"
     ],
-    "places": [
-      12
-    ]
+    "aliases": {
+      "outpost": "dq3.route.medals.9",
+      "road": "dq3.road.1",
+      "northlands": "dq3.northlands.1",
+      "khoryv": "dq3.khoryv.1"
+    }
   },
   {
     "slug": "skyfell-fields",
-    "title": "Khoryv to Skyfell Tower",
+    "title": "Skyfell Tower & the King’s Crown",
     "chapter": "Romaria & the Underground Lake",
+    "places": [
+      12,
+      13,
+      9
+    ],
     "lines": [
       "#Khoryv · West peninsula and Skyfell",
       "Leave Khoryv at dusk. Walk west to the lone tree at the tip of the peninsula.",
@@ -1234,23 +1148,9 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>12 medals · 5 recruits · 18 bestiary entries</b> if fully cleared.",
-      "Next · Skyfell Tower"
-    ],
-    "places": [
-      12,
-      13
-    ]
-  },
-  {
-    "slug": "skyfell",
-    "title": "Skyfell Tower",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
+      "#Skyfell Tower · 1F & 2F",
       "Zoom back to Skyfell Tower and enter from the south.",
       "The crown quest is optional. Clear it now for a medal, a recruit and two boss entries.",
-      "#Skyfell Tower · 1F & 2F",
       {
         "id": "dq3.skyfell.1",
         "text": "Right branch from south entrance · Chain Sickle"
@@ -1341,19 +1241,6 @@
         "id": "dq3.skyfell.21",
         "text": "Recover the <b>King’s Crown</b> after the fight"
       },
-      "#Departure audit",
-      "<b>13 medals · 6 recruits · 21 bestiary entries</b> so far. Recruits here · Bub. New encounters · Funghoul, Robbin’ Oodlum, Robbin’ ‘Ood.",
-      "Next · Romaria · Crown return"
-    ],
-    "places": [
-      13
-    ]
-  },
-  {
-    "slug": "crown",
-    "title": "Romaria · Crown return",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Romaria Castle · Return the crown",
       {
         "id": "dq3.crown.1",
@@ -1379,17 +1266,24 @@
         "text": "Rank 2 · 1,600 G, Cloak of Evasion, Seed of Strength ×3, Seed of Stamina ×3"
       },
       "#Departure audit",
-      "<b>13 medals · 6 recruits · 21 bestiary entries</b> so far.",
-      "Next · Khoryv to Norvik · Snow coast"
+      "<b>13 medals · 6 recruits · 21 bestiary entries</b> if fully cleared. Skyfell Tower, crown returned and arena ranks 1–2.",
+      "Next · Norvik, Faerie Village & Underground Lake"
     ],
-    "places": [
-      9
-    ]
+    "aliases": {
+      "skyfell": "dq3.skyfell.1",
+      "crown": "dq3.crown.1"
+    }
   },
   {
     "slug": "norvik-coast",
-    "title": "Khoryv to Norvik · Snow coast",
+    "title": "Norvik, Faerie Village & Underground Lake",
     "chapter": "Romaria & the Underground Lake",
+    "places": [
+      12,
+      14,
+      15,
+      16
+    ],
     "lines": [
       "#Khoryv to Norvik · Snow coast",
       "Zoom to Khoryv. Follow the east forest around the mountains to the snow. Sweep west toward Norvik.",
@@ -1476,20 +1370,6 @@
         "id": "dq3.pyramid.48",
         "text": "Bestiary #025 · <b>Shade</b> · North of Khoryv"
       },
-      "#Departure audit",
-      "<b>13 medals · 7 recruits · 27 bestiary entries</b> if fully cleared.",
-      "Next · Norvik & the road to Faerie Village"
-    ],
-    "places": [
-      12,
-      14
-    ]
-  },
-  {
-    "slug": "norvik",
-    "title": "Norvik & the road to Faerie Village",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Norvik · East entrance & shops",
       "Enter Norvik from the east.",
       {
@@ -1601,20 +1481,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>14 medals · 8 recruits · 27 bestiary entries</b> if fully cleared. Norvik and the road west.",
-      "Next · Faerie Village"
-    ],
-    "places": [
-      14,
-      15
-    ]
-  },
-  {
-    "slug": "faerie",
-    "title": "Faerie Village",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Faerie Village · Queen & shops",
       {
         "id": "dq3.faerie.1",
@@ -1650,20 +1516,6 @@
         "text": "Recruit · <b>Edgar · Raven Lunatic</b> · SW village edge · Night",
         "time": "night"
       },
-      "#Departure audit",
-      "<b>16 medals · 9 recruits · 27 bestiary entries</b> so far. Recruits here · Edgar.",
-      "Next · Underground Lake & waking Norvik"
-    ],
-    "places": [
-      15,
-      16
-    ]
-  },
-  {
-    "slug": "lake",
-    "title": "Underground Lake & waking Norvik",
-    "chapter": "Romaria & the Underground Lake",
-    "lines": [
       "#Underground Lake · B1 stairs",
       "Head south from Faerie Village to the Underground Lake. Save the restricted shop for a later disguise.",
       {
@@ -1749,21 +1601,24 @@
         "text": "Use <b>Wakey Dust</b> in town to lift the sleeping curse"
       },
       "#Departure audit",
-      "<b>17 medals · 10 recruits · 30 bestiary entries</b> so far.",
-      "Next · Asham region"
+      "<b>17 medals · 10 recruits · 30 bestiary entries</b> if fully cleared. Dreamstone returned and Norvik awake.",
+      "Next · Asham · Road & town"
     ],
     "aliases": {
+      "norvik": "dq3.norvik.1",
+      "faerie": "dq3.faerie.1",
+      "lake": "dq3.lake.1",
       "wakey": "dq3.wakey.1",
       "awaken": "dq3.awaken.1"
-    },
-    "places": [
-      16
-    ]
+    }
   },
   {
     "slug": "asham-fields",
-    "title": "Asham region",
+    "title": "Asham · Road & town",
     "chapter": "Asham, Ibis & the Pyramid",
+    "places": [
+      17
+    ],
     "lines": [
       "#Asham region · East of the bridge",
       "Return to Romarian Road. Cross the eastern bridge and turn south. The brown hill holds both a sparkle and a separate clearing.",
@@ -1874,19 +1729,6 @@
         "id": "dq3.route.bestiary.30",
         "text": "Bestiary #030 · <b>Jackanape</b>"
       },
-      "#Departure audit",
-      "<b>18 medals · 11 recruits · 32 bestiary entries</b> so far. Recruits here · Arthur. New encounters · Vampire Cat, Jackanape.",
-      "Next · Asham"
-    ],
-    "places": [
-      17
-    ]
-  },
-  {
-    "slug": "asham",
-    "title": "Asham",
-    "chapter": "Asham, Ibis & the Pyramid",
-    "lines": [
       "#Asham by day · Northwest & shops",
       {
         "id": "dq3.route.friends.12",
@@ -1942,17 +1784,22 @@
         "time": "night"
       },
       "#Departure audit",
-      "<b>18 medals · 12 recruits · 32 bestiary entries</b> so far. Recruits here · Smiley.",
-      "Next · Ibis desert & Desert Shrine"
+      "<b>18 medals · 12 recruits · 32 bestiary entries</b> if fully cleared. Asham region and town. Arthur and Smiley.",
+      "Next · Ibis · Desert, town & palace"
     ],
-    "places": [
-      17
-    ]
+    "aliases": {
+      "asham": "dq3.route.friends.12"
+    }
   },
   {
     "slug": "desert",
-    "title": "Ibis desert & Desert Shrine",
+    "title": "Ibis · Desert, town & palace",
     "chapter": "Asham, Ibis & the Pyramid",
+    "places": [
+      19,
+      20,
+      21
+    ],
     "lines": [
       "#Ibis desert · Northeast approach",
       "Leave Asham southwest toward the sand. Ibis is in the southwest, the Pyramid in the northwest and the shrine by the southeastern swamp.",
@@ -2105,24 +1952,6 @@
         "id": "dq3.desert-shrine.4",
         "text": "Hear the clue about the Magic Key"
       },
-      "#Departure audit",
-      "<b>19 medals · 13 recruits · 35 bestiary entries</b> so far.",
-      "Next · Ibis"
-    ],
-    "aliases": {
-      "desert-shrine": "dq3.desert-shrine.1"
-    },
-    "places": [
-      19,
-      20,
-      21
-    ]
-  },
-  {
-    "slug": "ibis",
-    "title": "Ibis",
-    "chapter": "Asham, Ibis & the Pyramid",
-    "lines": [
       "#Ibis · West residential district",
       {
         "id": "dq3.route.medals.21",
@@ -2204,19 +2033,6 @@
         "text": "Recruit · <b>Mumsy · Mummy</b> · Near church · Night",
         "time": "night"
       },
-      "#Departure audit",
-      "<b>21 medals · 14 recruits · 35 bestiary entries</b> so far. Recruits here · Mumsy.",
-      "Next · Ibis Palace"
-    ],
-    "places": [
-      20
-    ]
-  },
-  {
-    "slug": "ibis-palace",
-    "title": "Ibis Palace",
-    "chapter": "Asham, Ibis & the Pyramid",
-    "lines": [
       "#Ibis Palace · Side entrances",
       "Continue into the palace while it’s dark for the throne and western 2F recruit.",
       "Before entering the main doors, check the right side of the southern entrance. Follow the columns around to the NW.",
@@ -2273,15 +2089,22 @@
         "time": "night"
       },
       "#Departure audit",
-      "<b>22 medals · 15 recruits · 35 bestiary entries</b> so far. Recruits here · Anjellica.",
+      "<b>22 medals · 15 recruits · 35 bestiary entries</b> if fully cleared. Desert Shrine, Ibis and the palace. Check the throne at night.",
       "Next · The Pyramid"
     ],
-    "places": [
-      20
-    ]
+    "aliases": {
+      "desert-shrine": "dq3.desert-shrine.1",
+      "ibis": "dq3.route.medals.21",
+      "ibis-palace": "dq3.ibis-palace.1"
+    }
   },
   {
+    "slug": "pyramid",
     "title": "The Pyramid",
+    "chapter": "Asham, Ibis & the Pyramid",
+    "places": [
+      21
+    ],
     "lines": [
       "Leave Ibis and walk north across the desert to the Pyramid.",
       "Starting count · 22 medals after Ibis Palace. Story steps are marked. Other rows cover full completion, including the optional claws run.",
@@ -2506,16 +2329,19 @@
       "#Pyramid audit",
       "<b>24 cumulative medals</b> · #23 west chest, #24 summit. Two empty chests, three trapped chests, 14 guarded rewards, Magic Key, Prayer Ring, suit and Golden Claws. No separate shiny or secret spots inside.",
       "!<b>Friendly monsters · 0 now.</b> Defer <b>Shellvey (Imp)</b> until Ra’s Mirror. Return to the girl in northwest 3F with the mirror. No time restriction listed.",
-      "Next · Magic Key · Aliahan, Romaria & Asham"
-    ],
-    "slug": "pyramid",
-    "chapter": "Asham, Ibis & the Pyramid",
-    "places": [
-      21
+      "Next · Magic Key · Castle treasuries & Asham"
     ]
   },
   {
-    "title": "Magic Key · Aliahan, Romaria & Asham",
+    "slug": "aliahan",
+    "title": "Magic Key · Castle treasuries & Asham",
+    "chapter": "Magic Key tour",
+    "places": [
+      1,
+      9,
+      17,
+      20
+    ],
     "lines": [
       "Zoom to Aliahan for the castle treasury, then Zoom to Romaria. Visit Asham and Ibis after dark.",
       "#Aliahan Castle · 1F",
@@ -2572,27 +2398,6 @@
         "id": "dq3.route.medals.27",
         "text": "<b>Mini Medal #26</b> · On the left side of the upper floor, stand on the upper-right of the four blue tiles and search"
       },
-      "#Departure audit",
-      "<b>26 medals · 15 recruits · 42 bestiary entries</b> so far. Backstage and upstairs medals, plus Look, No Pants!.",
-      "Next · Ibis Palace · Magic Key"
-    ],
-    "slug": "aliahan",
-    "chapter": "Magic Key tour",
-    "aliases": {
-      "romaria-key": "dq3.romaria-key.1",
-      "asham-key": "dq3.route.medals.26"
-    },
-    "places": [
-      1,
-      9,
-      17
-    ]
-  },
-  {
-    "slug": "ibis-key",
-    "title": "Ibis Palace · Magic Key",
-    "chapter": "Magic Key tour",
-    "lines": [
       "#Ibis Palace · West treasury",
       "Zoom to Ibis while it’s still dark and enter the palace through the front doors. If the guards block the treasure rooms, rest until night at the inn. Open the blue doors on the north side of 1F.",
       {
@@ -2651,17 +2456,23 @@
         "text": "Search behind her bed · <b>Recovery Ring</b>"
       },
       "#Departure audit",
-      "<b>27 medals · 15 recruits · 42 bestiary entries</b> so far. Eight vault chests and Recovery Ring.",
-      "Next · Romarian Outpost to Portoga"
+      "<b>27 medals · 15 recruits · 42 bestiary entries</b> if fully cleared. Aliahan, Romaria, Asham and both Ibis vaults.",
+      "Next · Portoga · Crossing, town & Royal Missive"
     ],
-    "places": [
-      20
-    ]
+    "aliases": {
+      "romaria-key": "dq3.romaria-key.1",
+      "asham-key": "dq3.route.medals.26",
+      "ibis-key": "dq3.ibis-key.1"
+    }
   },
   {
     "slug": "outpost-key",
-    "title": "Romarian Outpost to Portoga",
+    "title": "Portoga · Crossing, town & Royal Missive",
     "chapter": "Portoga & the black pepper",
+    "places": [
+      11,
+      22
+    ],
     "lines": [
       "#Romarian Outpost · Tunnel to Portoga",
       "Zoom to the outpost west of Romaria. Use the Magic Key to get through the previously blocked passage and descend to B1.",
@@ -2737,23 +2548,6 @@
         "id": "dq3.route.bestiary.38",
         "text": "Bestiary #038 · <b>Lump Wizard</b>"
       },
-      "#Departure audit",
-      "<b>27 medals · 16 recruits · 43 bestiary entries</b> so far. Three sparkles and one secret spot. Recruits here · Hoodini. New encounters · Lump Wizard.",
-      "Next · Portoga"
-    ],
-    "aliases": {
-      "portoga-region": "dq3.route.friends.16"
-    },
-    "places": [
-      11,
-      22
-    ]
-  },
-  {
-    "slug": "portoga",
-    "title": "Portoga",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#Portoga · North entrance & shop yard",
       "Start by the church and the northeast exit. Work through the locked northern building before moving south to the shops.",
       {
@@ -2815,19 +2609,6 @@
         "id": "dq3.portoga.13",
         "text": "Pier pot · Seed of Strength"
       },
-      "#Departure audit",
-      "<b>29 medals · 16 recruits · 43 bestiary entries</b> so far. Sparring Suit and Care Ring.",
-      "Next · Portoga Castle · Royal Missive"
-    ],
-    "places": [
-      22
-    ]
-  },
-  {
-    "slug": "portoga-castle",
-    "title": "Portoga Castle · Royal Missive",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#Portoga Castle · Audience & treasury",
       "From the western pier, head to Portoga Castle. Check outside the entrance before going in.",
       {
@@ -2864,17 +2645,25 @@
         "text": "Recruit · <b>Marin · Seaslime</b> · Rightmost stone pier · Use a Fading Jenny or a Monster Wrangler"
       },
       "#Departure audit",
-      "<b>29 medals · 17 recruits · 43 bestiary entries</b> if fully cleared. Royal Missive and Marin.",
-      "Next · Nordy’s Grotto · Royal Missive"
+      "<b>29 medals · 17 recruits · 43 bestiary entries</b> if fully cleared. Portoga registered and Royal Missive in hand.",
+      "Next · Nordy’s Grotto to Baharata"
     ],
-    "places": [
-      22
-    ]
+    "aliases": {
+      "portoga-region": "dq3.route.friends.16",
+      "portoga": "dq3.portoga.1",
+      "portoga-castle": "dq3.portoga-castle.1"
+    }
   },
   {
     "slug": "nordy",
-    "title": "Nordy’s Grotto · Royal Missive",
+    "title": "Nordy’s Grotto to Baharata",
     "chapter": "Portoga & the black pepper",
+    "places": [
+      17,
+      18,
+      23,
+      24
+    ],
     "lines": [
       "#East of Asham",
       "Zoom to Asham and walk east toward the grotto.",
@@ -2921,23 +2710,6 @@
         "id": "dq3.nordy-letter.2",
         "text": "Barrel before the eastern exit · Coagulant"
       },
-      "#Departure audit",
-      "<b>30 medals · 17 recruits · 43 bestiary entries</b> if fully cleared. Royal Missive delivered and eastern passage open.",
-      "Next · Western Baharata & Olivia’s Promontory"
-    ],
-    "aliases": {
-      "nordy-letter": "dq3.nordy-letter.1"
-    },
-    "places": [
-      17,
-      18
-    ]
-  },
-  {
-    "slug": "baharata-west",
-    "title": "Western Baharata & Olivia’s Promontory",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#Nordy’s Grotto to the northern coast",
       "Take the east exit from the grotto. Turn north for the first sparkle.",
       {
@@ -3000,23 +2772,6 @@
         "id": "dq3.olivia.1",
         "text": "NW wall bag · Prayer Ring"
       },
-      "#Departure audit",
-      "<b>30 medals · 18 recruits · 48 bestiary entries</b> so far. Prayer Ring.",
-      "Next · Baharata lakes & desert"
-    ],
-    "aliases": {
-      "olivia": "dq3.olivia.1"
-    },
-    "places": [
-      18,
-      23
-    ]
-  },
-  {
-    "slug": "baharata-lakes",
-    "title": "Baharata lakes & desert",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#South from Olivia’s Promontory",
       "Leave the teleportal for the Ultimate Key. Exit the inn at Olivia’s Promontory and walk south toward the first lake. Check just east of your path for a sparkle.",
       {
@@ -3152,20 +2907,6 @@
         "id": "dq3.route.bestiary.44",
         "text": "Bestiary #044 · <b>Antguzzler</b> · Southern part of the region"
       },
-      "#Departure audit",
-      "<b>31 medals · 18 recruits · 49 bestiary entries</b> so far. Six sparkles and two secret spots. New encounters · Antguzzler.",
-      "Next · Baharata"
-    ],
-    "places": [
-      23,
-      24
-    ]
-  },
-  {
-    "slug": "baharata",
-    "title": "Baharata",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#Baharata · Pepper shop & SW house",
       "Look for the pepper shop south of the equipment shop. Follow the conversation about the kidnapped girl before leaving town.",
       {
@@ -3219,17 +2960,25 @@
         "text": "Pot beside east exit · Medicinal Herb"
       },
       "#Departure audit",
-      "<b>33 medals · 19 recruits · 49 bestiary entries</b> so far. Kidnapping lead and both town medals. Recruits here · Ribbert.",
-      "Next · Eastern Baharata region"
+      "<b>33 medals · 19 recruits · 49 bestiary entries</b> if fully cleared. Eastern passage open, both lakes cleared and kidnapping lead confirmed.",
+      "Next · East of Baharata & Kidnapper’s Cave"
     ],
-    "places": [
-      24
-    ]
+    "aliases": {
+      "nordy-letter": "dq3.nordy-letter.1",
+      "baharata-west": "dq3.baharata-west.1",
+      "olivia": "dq3.olivia.1",
+      "baharata-lakes": "dq3.baharata-lakes.1",
+      "baharata": "dq3.baharata.1"
+    }
   },
   {
     "slug": "baharata-east",
-    "title": "Eastern Baharata region",
+    "title": "East of Baharata & Kidnapper’s Cave",
     "chapter": "Portoga & the black pepper",
+    "places": [
+      24,
+      25
+    ],
     "lines": [
       "#Baharata bridge to the lone palm",
       "Leave Baharata by day. Cross the bridge east of town, then walk SE to the tip of the peninsula.",
@@ -3325,20 +3074,6 @@
         "text": "Other NE barrel · Gold (641–642 G reported)",
         "spot": "Clearing NW of Kidnapper’s Cave"
       },
-      "#Departure audit",
-      "<b>33 medals · 21 recruits · 50 bestiary entries</b> so far. Four sparkles and two recruits. Recruits here · Allan, Mush. New encounters · Lump Mage.",
-      "Next · Kidnapper’s Cave & Baharata pepper shop"
-    ],
-    "places": [
-      24,
-      25
-    ]
-  },
-  {
-    "slug": "kidnappers",
-    "title": "Kidnapper’s Cave & Baharata pepper shop",
-    "chapter": "Portoga & the black pepper",
-    "lines": [
       "#Kidnapper’s Cave · B1 north row",
       "Return to the cave mouth. No need to cross the bridge again.",
       "On B1, use the entrance stairs to line up with the top row of rooms. Check that row from right to left, then follow the west wall south.",
@@ -3451,21 +3186,22 @@
         "text": "Speak to Gopal at the counter for the lead to Alltrades Abbey"
       },
       "#Departure audit",
-      "<b>34 medals · 22 recruits · 52 bestiary entries</b> so far. Both captives freed and four vault chests. Recruits here · Lecter. New encounters · Catula, Hoodie. Gopal’s lead to the abbey.",
-      "Next · Alltrades Abbey · Black Pepper"
+      "<b>34 medals · 22 recruits · 52 bestiary entries</b> if fully cleared. Allan, Mush and Lecter. Both captives freed and Gopal’s lead confirmed.",
+      "Next · Alltrades Abbey & Tower of Transcendence"
     ],
     "aliases": {
+      "kidnappers": "dq3.kidnappers.1",
       "baharata-return": "dq3.baharata-return.1"
-    },
-    "places": [
-      25,
-      24
-    ]
+    }
   },
   {
     "slug": "abbey",
-    "title": "Alltrades Abbey · Black Pepper",
+    "title": "Alltrades Abbey & Tower of Transcendence",
     "chapter": "Alltrades Abbey & the ship",
+    "places": [
+      26,
+      27
+    ],
     "lines": [
       "#Alltrades Abbey · Southern approach",
       "Zoom to Kidnapper’s Cave. Cross the bridge east, then turn north past the trees.",
@@ -3541,22 +3277,6 @@
         "id": "dq3.route.medals.37",
         "text": "<b>Mini Medal #36</b> · Ground at the corner of the NE statue"
       },
-      "#Departure audit",
-      "<b>36 medals · 23 recruits · 54 bestiary entries</b> if fully cleared. Black Pepper and both abbey medals.",
-      "Next · Tower of Transcendence"
-    ],
-    "aliases": {
-      "abbey-fields": "dq3.abbey-fields.1"
-    },
-    "places": [
-      26
-    ]
-  },
-  {
-    "slug": "transcendence",
-    "title": "Tower of Transcendence",
-    "chapter": "Alltrades Abbey & the ship",
-    "lines": [
       "#North from Alltrades",
       "Leave Alltrades Abbey and walk north. Stay on the north path at the eastern pass.",
       {
@@ -3648,17 +3368,23 @@
         "text": "Central 2F chest · <b>Words of Wisdom</b>"
       },
       "#Departure audit",
-      "<b>37 medals · 24 recruits · 55 bestiary entries</b> so far. Hermes’ Hat, Battle Fork and Words of Wisdom. Recruits here · Alutac. New encounters · Beakon.",
-      "Next · Portoga · Ship and lighthouse"
+      "<b>37 medals · 24 recruits · 55 bestiary entries</b> if fully cleared. Black Pepper, both abbey medals and Words of Wisdom.",
+      "Next · Portoga · The ship & Romaria Gulf"
     ],
-    "places": [
-      27
-    ]
+    "aliases": {
+      "abbey-fields": "dq3.abbey-fields.1",
+      "transcendence": "dq3.abbey-fields.5"
+    }
   },
   {
     "slug": "portoga-ship",
-    "title": "Portoga · Ship and lighthouse",
-    "chapter": "Alltrades Abbey & the ship",
+    "title": "Portoga · The ship & Romaria Gulf",
+    "chapter": "Ship & northern voyage",
+    "places": [
+      22,
+      30,
+      9
+    ],
     "lines": [
       "#Portoga Castle · Get the ship",
       "If you’re changing vocations, Zoom to Alltrades Abbey first. Then Zoom to Portoga and enter the castle throne room with the Black Pepper.",
@@ -3685,23 +3411,6 @@
         "id": "dq3.lighthouse.3",
         "text": "4F pot · Holy Water"
       },
-      "#Departure audit",
-      "<b>37 medals · 24 recruits · 55 bestiary entries</b> so far. Somatic Staff and both consumables. ",
-      "Next · Romaria Gulf"
-    ],
-    "aliases": {
-      "lighthouse": "dq3.lighthouse.1"
-    },
-    "places": [
-      22,
-      30
-    ]
-  },
-  {
-    "slug": "romaria-gulf",
-    "title": "Romaria Gulf",
-    "chapter": "Portoga to Romaria",
-    "lines": [
       "#Portoga Lighthouse · SW shore",
       "Make your first shore stop southwest of the lighthouse late in the day.",
       {
@@ -3855,18 +3564,22 @@
         "text": "Bestiary #051 · <b>King Squid</b>"
       },
       "#Departure audit",
-      "<b>37 medals · 26 recruits · 59 bestiary entries</b> so far. Two recruits and the Full Moon Ring. Return to #25 with Ra’s Mirror. Recruits · Schroominger, Jellie. New encounters · Seaslime, Man o’ War, Merman, King Squid.",
-      "Next · Tower river to Mur"
+      "<b>37 medals · 26 recruits · 59 bestiary entries</b> if fully cleared. Ship, lighthouse and gulf. Return to the island west of Romaria with Ra’s Mirror.",
+      "Next · Mur · Voyage, village & mountain pass"
     ],
-    "places": [
-      30,
-      9
-    ]
+    "aliases": {
+      "lighthouse": "dq3.lighthouse.1",
+      "romaria-gulf": "dq3.route.friends.28"
+    }
   },
   {
     "slug": "mur-sea",
-    "title": "Tower river to Mur",
-    "chapter": "Mur & Wayfarer’s Inn by ship",
+    "title": "Mur · Voyage, village & mountain pass",
+    "chapter": "Ship & northern voyage",
+    "places": [
+      27,
+      29
+    ],
     "lines": [
       "#Tower of Transcendence to the river mouth",
       "Zoom to the Tower of Transcendence and board at the river beside it. Check the water before heading east.",
@@ -3948,20 +3661,6 @@
           200
         ]
       },
-      "#Departure audit",
-      "<b>37 medals · 26 recruits · 59 bestiary entries</b> if fully cleared. Tower river, northern peninsula and Beastly Bullwhip.",
-      "Next · Mur · Ortega’s Helm"
-    ],
-    "places": [
-      27,
-      29
-    ]
-  },
-  {
-    "slug": "mur",
-    "title": "Mur · Ortega’s Helm",
-    "chapter": "Mur & Wayfarer’s Inn by ship",
-    "lines": [
       "#Mur · South entrance & inn",
       "Sail south to Mur on the snowy coast. Enter the village.",
       {
@@ -4032,19 +3731,6 @@
         "id": "dq3.mur.15",
         "text": "Bag hanging from tree near west exit · Asbestos Earrings"
       },
-      "#Departure audit",
-      "<b>38 medals · 27 recruits · 59 bestiary entries</b> if fully cleared. Ortega’s Helm and Shella.",
-      "Next · Mur snowfields & mountain pass"
-    ],
-    "places": [
-      29
-    ]
-  },
-  {
-    "slug": "mur-pass",
-    "title": "Mur snowfields & mountain pass",
-    "chapter": "Mur & Wayfarer’s Inn by ship",
-    "lines": [
       "#Mur · Northern snowfields",
       "Leave Mur by the west exit and walk NW into the snow.",
       {
@@ -4143,17 +3829,27 @@
         "text": "Bestiary #078 · <b>Vladiator</b>"
       },
       "#Departure audit",
-      "<b>39 medals · 28 recruits · 67 bestiary entries</b> if fully cleared. King Strong, the mountain pass and Staff of Sentencing.",
-      "Next · Wayfarer’s Inn & Aliahan"
+      "<b>39 medals · 28 recruits · 67 bestiary entries</b> if fully cleared. Ortega’s Helm, King Strong and Staff of Sentencing.",
+      "Next · Wayfarer’s Inn to Edina · Northern sea"
     ],
-    "places": [
-      29
-    ]
+    "aliases": {
+      "mur": "dq3.mur.1",
+      "mur-pass": "dq3.abbey-fields.10"
+    }
   },
   {
     "slug": "wayfarer-fields",
-    "title": "Wayfarer’s Inn & Aliahan",
-    "chapter": "Mur & Wayfarer’s Inn by ship",
+    "title": "Wayfarer’s Inn to Edina · Northern sea",
+    "chapter": "Ship & northern voyage",
+    "places": [
+      28,
+      1,
+      23,
+      37,
+      14,
+      15,
+      35
+    ],
     "lines": [
       "#Wayfarer’s Inn · Eastern peninsula",
       "From the Staff of Sentencing clearing, walk east to the first sparkle. Continue east to the second.",
@@ -4227,24 +3923,6 @@
         "id": "dq3.aliahan-helm.1",
         "text": "Optional story · Speak with your mother to see the scene about Ortega"
       },
-      "#Departure audit",
-      "<b>40 medals · 29 recruits · 67 bestiary entries</b> if fully cleared. Wayfarer’s Inn registered. Family visit complete.",
-      "Next · Olivia’s river & Shrine of the Dwarf"
-    ],
-    "aliases": {
-      "wayfarer-inn": "dq3.wayfarer-inn.1",
-      "aliahan-helm": "dq3.aliahan-helm.1"
-    },
-    "places": [
-      28,
-      1
-    ]
-  },
-  {
-    "slug": "olivia-sea",
-    "title": "Olivia’s river & Shrine of the Dwarf",
-    "chapter": "Northern and western coasts",
-    "lines": [
       "#SE from Olivia’s Promontory",
       "Zoom to Olivia’s Promontory. Exit the inn, board your ship and sail SE. Look for two sparkles, one on the water and one on land.",
       {
@@ -4295,23 +3973,6 @@
         "id": "dq3.dwarf.3",
         "text": "Search behind the throne by the window · Battle Axe"
       },
-      "#Departure audit",
-      "<b>40 medals · 29 recruits · 69 bestiary entries</b> so far. Battle Axe and the Ortega memory. ",
-      "Next · Northern sea · Icebergs"
-    ],
-    "aliases": {
-      "dwarf": "dq3.dwarf.1"
-    },
-    "places": [
-      23,
-      37
-    ]
-  },
-  {
-    "slug": "northern-ice",
-    "title": "Northern sea · Icebergs",
-    "chapter": "Northern and western coasts",
-    "lines": [
       "#NE from the Shrine of the Dwarf",
       "Sail NE from the Shrine of the Dwarf. Check the water beside the tiny white islet just off the snowy point for an iceberg. Enter at night for Snapper.",
       {
@@ -4439,19 +4100,6 @@
         "text": "Bestiary #054 · <b>Hades Condor</b>",
         "spot": "28 · Iceberg north of the circular mountains"
       },
-      "#Departure audit",
-      "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Gusterang, Ice Shield and Mercury’s Bandana. Recruits · Snapper. New encounters · Hades Condor.",
-      "Next · Khoryv & Norvik · Coast"
-    ],
-    "places": [
-      37
-    ]
-  },
-  {
-    "slug": "norvik-sea",
-    "title": "Khoryv & Norvik · Coast",
-    "chapter": "Northern and western coasts",
-    "lines": [
       "#Khoryv · North coast",
       "Follow the coastline west. Duck into the inlet NE of Khoryv, sail straight back out to the offshore sparkle, then continue west.",
       "!The Gusterang hits the whole enemy side. Equip it on a compatible attacker before the next long stretch of sailing.",
@@ -4539,21 +4187,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Four pots and both sheltered channels. ",
-      "Next · Edina & the western coast"
-    ],
-    "places": [
-      14,
-      15,
-      35
-    ]
-  },
-  {
-    "slug": "edina-sea",
-    "title": "Edina & the western coast",
-    "chapter": "Northern and western coasts",
-    "lines": [
       "#Edina · Nearby islands",
       "Sail west to the small island with a castle just off the coast.",
       {
@@ -4646,17 +4279,28 @@
         ]
       },
       "#Departure audit",
-      "<b>40 medals · 31 recruits · 70 bestiary entries</b> so far. Edina registered, both weapon chests cleared. Recruits · Schwimmer. ",
-      "Next · Aliahan to Lanson · Fading Jennies"
+      "<b>40 medals · 31 recruits · 70 bestiary entries</b> if fully cleared. Wayfarer’s Inn, the northern ice and Edina registered. Leave the inner town for the disguise.",
+      "Next · Lanson · Crossing, town & Fading Jennies"
     ],
-    "places": [
-      35
-    ]
+    "aliases": {
+      "wayfarer-inn": "dq3.wayfarer-inn.1",
+      "aliahan-helm": "dq3.aliahan-helm.1",
+      "olivia-sea": "dq3.olivia-sea.2",
+      "dwarf": "dq3.dwarf.1",
+      "northern-ice": "dq3.route.friends.30",
+      "norvik-sea": "dq3.norvik-sea.1",
+      "edina-sea": "dq3.edina-sea.1"
+    }
   },
   {
     "slug": "lanson-sea",
-    "title": "Aliahan to Lanson · Fading Jennies",
+    "title": "Lanson · Crossing, town & Fading Jennies",
     "chapter": "Edina & the Ultimate Key",
+    "places": [
+      1,
+      2,
+      33
+    ],
     "lines": [
       "#West from Aliahan",
       "Zoom to Aliahan and board your ship. Round the southern tip of the Promontory Passage peninsula and check the water just SW.",
@@ -4732,21 +4376,6 @@
         "id": "dq3.lanson-sea.4",
         "text": "Register Lanson for Zoom"
       },
-      "#Departure audit",
-      "<b>40 medals · 32 recruits · 70 bestiary entries</b> so far. Lanson registered and Recovery Ring secured. Recruits · Healiza. ",
-      "Next · Lanson · Island and town"
-    ],
-    "places": [
-      1,
-      2,
-      33
-    ]
-  },
-  {
-    "slug": "lanson-fields",
-    "title": "Lanson · Island and town",
-    "chapter": "Southern crossing to Lanson",
-    "lines": [
       "#Lanson · Island sparkles",
       "Leave Lanson on foot. Check the two land sparkles before shopping.",
       {
@@ -4840,20 +4469,25 @@
         "time": "dusk"
       },
       "#Departure audit",
-      "<b>41 medals · 33 recruits · 70 bestiary entries</b> if fully cleared. Fading Jennies and Magical Skirt. Sanctuary deferred. Recruits · Curie.",
-      "Next · Edina · Castle and gardens"
+      "<b>41 medals · 33 recruits · 70 bestiary entries</b> if fully cleared. Healiza and Curie. Check for two Fading Jennies or Fade before Edina.",
+      "Next · Edina Castle & the Ultimate Key"
     ],
     "aliases": {
+      "lanson-fields": "dq3.lanson-fields.1",
       "lanson": "dq3.lanson.1"
-    },
-    "places": [
-      33
-    ]
+    }
   },
   {
     "slug": "edina",
-    "title": "Edina · Castle and gardens",
+    "title": "Edina Castle & the Ultimate Key",
     "chapter": "Edina & the Ultimate Key",
+    "places": [
+      35,
+      29,
+      36,
+      1,
+      5
+    ],
     "lines": [
       "#Edina at night · Guard & ground floor",
       "In Lanson, rest until night and Zoom to Edina.",
@@ -4901,19 +4535,6 @@
         "id": "dq3.edina.9",
         "text": "SW garden, tucked-away pot · 23 G"
       },
-      "#Departure audit",
-      "<b>41 medals · 34 recruits · 70 bestiary entries</b> if fully cleared. Bedroom, west garden and both red rooms. Recruits · Forker.",
-      "Next · Edina · Boulder puzzle"
-    ],
-    "places": [
-      35
-    ]
-  },
-  {
-    "slug": "edina-puzzle",
-    "title": "Edina · Boulder puzzle",
-    "chapter": "Edina & the Ultimate Key",
-    "lines": [
       "#Edina Castle · B1 boulder puzzle",
       "Save with the nun in Edina, then take the stairs down on the west side of 1F.",
       "Label the original left, middle and right boulders A, B and C. North is toward the three blue diamonds. Each number counts pushes of that boulder. Walk around to change sides before pushing again.",
@@ -4957,19 +4578,6 @@
         "id": "dq3.edina-puzzle.9",
         "text": "Story · Open the chest for the <b>Bottomless Pot</b>"
       },
-      "#Departure audit",
-      "<b>41 medals · 34 recruits · 70 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
-      "Next · Edina · Daytime rooftop"
-    ],
-    "places": [
-      35
-    ]
-  },
-  {
-    "slug": "edina-roof",
-    "title": "Edina · Daytime rooftop",
-    "chapter": "Edina & the Ultimate Key",
-    "lines": [
       "#Edina by day · 2F to the roof",
       "Return upstairs to 1F and leave the castle. Rest until morning at an inn, then Zoom back to Edina. Use your second Fading Jenny or cast Fade at the guard.",
       "Inside, use the stairs going up by the western garden entrance. After the upstairs scene, exit south onto the roof. Go west first, then follow the parapet clockwise.",
@@ -5007,19 +4615,6 @@
         "id": "dq3.route.bestiary.77",
         "text": "Bestiary #077 · <b>Cureslime</b> · Defeat a wild Cureslime on the island"
       },
-      "#Departure audit",
-      "<b>42 medals · 35 recruits · 71 bestiary entries</b> if fully cleared. Seed of Agility and eastern courtyard. Recruits · Rainey. New encounters · Cureslime.",
-      "Next · Shallows Shrine & Mur storeroom"
-    ],
-    "places": [
-      35
-    ]
-  },
-  {
-    "slug": "shallows",
-    "title": "Shallows Shrine & Mur storeroom",
-    "chapter": "Edina & the Ultimate Key",
-    "lines": [
       "#Mur to Shallows Shrine",
       "With the Bottomless Pot, Zoom to Mur, exit and board your ship. Sail north toward the large ring of exposed rocks in the upper central ocean. From the Shrine of the Dwarf the same shoals lie to the east. Look for a ring with an open centre rather than a single secret-spot rock.",
       {
@@ -5046,23 +4641,6 @@
         "id": "dq3.route.medals.49",
         "text": "<b>Mini Medal #44</b> · Unlock the grey shop door and search the ground in the NE corner of the room"
       },
-      "#Departure audit",
-      "<b>44 medals · 35 recruits · 71 bestiary entries</b> if fully cleared. Shop storeroom.",
-      "Next · Aliahan prison & Reeve"
-    ],
-    "aliases": {
-      "mur-key": "dq3.route.medals.49"
-    },
-    "places": [
-      29,
-      36
-    ]
-  },
-  {
-    "slug": "aliahan-sea",
-    "title": "Aliahan prison & Reeve",
-    "chapter": "Aliahan & the Green Orb",
-    "lines": [
       "#Aliahan Castle · East prison",
       "Zoom to Aliahan. If it’s dark, rest until morning. Enter the castle and follow the east route past the armoury to the two grey cell doors.",
       {
@@ -5103,21 +4681,26 @@
         ]
       },
       "#Departure audit",
-      "<b>44 medals · 37 recruits · 71 bestiary entries</b> if fully cleared. Torijammer and Sting.",
-      "Next · Ibis coast to Wayfarer’s Shrine"
+      "<b>44 medals · 37 recruits · 71 bestiary entries</b> if fully cleared. Edina Castle, Bottomless Pot, Ultimate Key, Mur storeroom, Aliahan prison and Reeve.",
+      "Next · Wayfarer’s Shrine & Theddon · Green Orb"
     ],
     "aliases": {
+      "edina-puzzle": "dq3.edina-puzzle.1",
+      "edina-roof": "dq3.edina-roof.1",
+      "shallows": "dq3.shallows.1",
+      "mur-key": "dq3.route.medals.49",
+      "aliahan-sea": "dq3.aliahan-key.1",
       "aliahan-key": "dq3.aliahan-key.1"
-    },
-    "places": [
-      1,
-      5
-    ]
+    }
   },
   {
     "slug": "ibis-sea",
-    "title": "Ibis coast to Wayfarer’s Shrine",
-    "chapter": "Aliahan & the Green Orb",
+    "title": "Wayfarer’s Shrine & Theddon · Green Orb",
+    "chapter": "Wayfarer’s Shrine & the Green Orb",
+    "places": [
+      31,
+      32
+    ],
     "lines": [
       "#Ibis · West coast",
       "Zoom to Portoga and sail SW past the lighthouse. Look for two sparkles west of the Pyramid and take the eastern one first.",
@@ -5188,19 +4771,6 @@
         "text": "Other barrel · Sage’s Elixir",
         "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
       },
-      "#Departure audit",
-      "<b>44 medals · 37 recruits · 71 bestiary entries</b> if fully cleared. Ibis coast and two-bridge island.",
-      "Next · Wayfarer’s Shrine & island"
-    ],
-    "places": [
-      31
-    ]
-  },
-  {
-    "slug": "wayfarer-shrine",
-    "title": "Wayfarer’s Shrine & island",
-    "chapter": "Aliahan & the Green Orb",
-    "lines": [
       "#Wayfarer’s Shrine · Interior",
       "Land on the two-bridge island and walk to the shrine.",
       {
@@ -5287,22 +4857,6 @@
         "id": "dq3.route.bestiary.85",
         "text": "Bestiary #085 · <b>Infernal Armour</b>"
       },
-      "#Departure audit",
-      "<b>44 medals · 38 recruits · 74 bestiary entries</b> so far. Shell Armour and the north-bank clearing. Recruits · Joe. New encounters · Rampage, Crone, Infernal Armour.",
-      "Next · Theddon · River and Night Light"
-    ],
-    "aliases": {
-      "shrine-fields": "dq3.shrine-fields.1"
-    },
-    "places": [
-      31
-    ]
-  },
-  {
-    "slug": "theddon-fields",
-    "title": "Theddon · River and Night Light",
-    "chapter": "Aliahan & the Green Orb",
-    "lines": [
       "#Theddon · River approach",
       "Return to the ship at Wayfarer’s Shrine and sail a short way south. Turn east into the second inlet, the one with no bridge blocking it.",
       {
@@ -5359,20 +4913,6 @@
         "time": "day",
         "text": "Upstairs chest · <b>Night Light</b>"
       },
-      "#Departure audit",
-      "<b>44 medals · 39 recruits · 74 bestiary entries</b> if fully cleared. Night Light and Sir Laugh-a-Lot.",
-      "Next · Theddon · Night and Green Orb"
-    ],
-    "places": [
-      31,
-      32
-    ]
-  },
-  {
-    "slug": "theddon",
-    "title": "Theddon · Night and Green Orb",
-    "chapter": "Aliahan & the Green Orb",
-    "lines": [
       "#Theddon at night · NE ruins",
       "Step outside Theddon, use the Night Light and go straight back in. If it’s already night, stay in town.",
       "Go to the open building beyond the NE poison pool. Talk to the villagers before heading downstairs.",
@@ -5424,20 +4964,25 @@
         "text": "Speak to the prisoner again after the battle · <b>Green Orb</b>"
       },
       "#Departure audit",
-      "<b>45 medals · 40 recruits · 76 bestiary entries</b> if fully cleared. Hades and the Green Orb.",
-      "Next · Theddon coast to the southwestern ice island"
+      "<b>45 medals · 40 recruits · 76 bestiary entries</b> if fully cleared. Wayfarer’s Shrine, Night Light and Green Orb. Joe, Sir Laugh-a-Lot and Hades.",
+      "Next · Theddon coast & Shrine of the Everbird"
     ],
     "aliases": {
+      "wayfarer-shrine": "dq3.wayfarer-shrine.1",
+      "shrine-fields": "dq3.shrine-fields.1",
+      "theddon-fields": "dq3.ibis-sea.8",
+      "theddon": "dq3.theddon.1",
       "theddon-green": "dq3.theddon-green.1"
-    },
-    "places": [
-      32
-    ]
+    }
   },
   {
     "slug": "everbird-sea",
-    "title": "Theddon coast to the southwestern ice island",
-    "chapter": "Aliahan & the Green Orb",
+    "title": "Theddon coast & Shrine of the Everbird",
+    "chapter": "Wayfarer’s Shrine & the Green Orb",
+    "places": [
+      32,
+      47
+    ],
     "lines": [
       "#West of Theddon · After dark",
       "Leave Theddon. If it’s daylight, use the Night Light. Cross the river west of town and enter the lone tree.",
@@ -5577,20 +5122,6 @@
         "id": "dq3.route.bestiary.53",
         "text": "Bestiary #053 · <b>Mermaniac</b>"
       },
-      "#Departure audit",
-      "<b>46 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Whodoo, Frosty and the shrine approach.",
-      "Next · Shrine of the Everbird · Green Orb"
-    ],
-    "places": [
-      32,
-      47
-    ]
-  },
-  {
-    "slug": "everbird-land",
-    "title": "Shrine of the Everbird · Green Orb",
-    "chapter": "Aliahan & the Green Orb",
-    "lines": [
       "#Shrine of the Everbird · Ladder",
       "Enter the shrine with the Green Orb. Before climbing, walk into the top-right corner of the room.",
       {
@@ -5735,17 +5266,22 @@
         "spot": "41 · Mountain beach east of Theddon"
       },
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. 79 entries is on track if Boreal Serpent is still unchecked.",
-      "Next · Mur to Teleportal Shrine"
+      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. Whodoo, Frosty and the ice shrine. 79 entries is on track if Boreal Serpent is still unchecked.",
+      "Next · Teleportal Shrine & founding Merchantburg"
     ],
-    "places": [
-      47
-    ]
+    "aliases": {
+      "everbird-land": "dq3.route.medals.53"
+    }
   },
   {
     "slug": "grimland-sea",
-    "title": "Mur to Teleportal Shrine",
+    "title": "Teleportal Shrine & founding Merchantburg",
     "chapter": "Eastern coast & Merchantburg",
+    "places": [
+      29,
+      40,
+      38
+    ],
     "lines": [
       "#Mur to the snowy point",
       "Zoom to Mur, board your ship and check the inlet immediately south of town.",
@@ -5906,20 +5442,6 @@
         "id": "dq3.grimland-sea.14",
         "text": "Register Teleportal Shrine for Zoom"
       },
-      "#Departure audit",
-      "<b>47 medals · 43 recruits · 80 bestiary entries</b> if fully cleared. Mercurio and Teleportal Shrine.",
-      "Next · Merchantburg · Founding"
-    ],
-    "places": [
-      29,
-      40
-    ]
-  },
-  {
-    "slug": "merchantburg",
-    "title": "Merchantburg · Founding",
-    "chapter": "Eastern coast & Merchantburg",
-    "lines": [
       "#Merchantburg · Find the settlement",
       "Follow the east coast south from the shrine. Look for the small settlement against the mountains. Its initial map label is three question marks.",
       {
@@ -5964,17 +5486,21 @@
         "text": "Bestiary #066 · <b>Battering Ram</b>"
       },
       "#Departure audit",
-      "<b>47 medals · 43 recruits · 83 bestiary entries</b> if fully cleared. Spare Merchant settled and party restored. New encounters · Belisha Beakon, Heedoo Voodoo, Battering Ram.",
-      "Next · Merchantburg to Persistence"
+      "<b>47 medals · 43 recruits · 83 bestiary entries</b> if fully cleared. Mercurio, Teleportal Shrine and the new town. Regular party restored.",
+      "Next · Persistence · Town & river channels"
     ],
-    "places": [
-      38
-    ]
+    "aliases": {
+      "merchantburg": "dq3.merchant-coast.1"
+    }
   },
   {
     "slug": "merchant-coast",
-    "title": "Merchantburg to Persistence",
+    "title": "Persistence · Town & river channels",
     "chapter": "Eastern coast & Merchantburg",
+    "places": [
+      38,
+      39
+    ],
     "lines": [
       "#East from Merchantburg",
       "With your regular party restored, leave the new town and head east.",
@@ -6062,20 +5588,6 @@
         "id": "dq3.merchant-coast.9",
         "text": "Register Persistence for Zoom"
       },
-      "#Departure audit",
-      "<b>47 medals · 43 recruits · 83 bestiary entries</b> if fully cleared. Persistence registered.",
-      "Next · Persistence"
-    ],
-    "places": [
-      38,
-      39
-    ]
-  },
-  {
-    "slug": "persistence-town",
-    "title": "Persistence",
-    "chapter": "Eastern coast & Merchantburg",
-    "lines": [
       "#Persistence · Inn to the southeast house",
       {
         "id": "dq3.persistence-town.1",
@@ -6134,19 +5646,6 @@
         "id": "dq3.route.bestiary.65",
         "text": "Bestiary #065 · <b>Lump Shaman</b>"
       },
-      "#Departure audit",
-      "<b>48 medals · 43 recruits · 85 bestiary entries</b> if fully cleared. Lightning Staff. New encounters · Toxic Zombie, Lump Shaman.",
-      "Next · Persistence · River maze"
-    ],
-    "places": [
-      39
-    ]
-  },
-  {
-    "slug": "persistence-inlets",
-    "title": "Persistence · River maze",
-    "chapter": "Eastern coast & Merchantburg",
-    "lines": [
       "#Persistence · NE marsh at night",
       "Rest until night at the inn in Persistence, then board the ship outside town.",
       "Take the NE channels to the purple marsh. Land and enter the clearing while it’s dark.",
@@ -6319,17 +5818,25 @@
         ]
       },
       "#Departure audit",
-      "<b>49 medals · 44 recruits · 85 bestiary entries</b> if fully cleared. Western beach, Zombiesbane and Hel.",
-      "Next · Ultimate Key · Romaria to the outpost"
+      "<b>49 medals · 44 recruits · 85 bestiary entries</b> if fully cleared. Persistence, Lightning Staff, Hel and the river channels.",
+      "Next · Ultimate Key · Romaria & the teleportals"
     ],
-    "places": [
-      39
-    ]
+    "aliases": {
+      "persistence-town": "dq3.persistence-town.1",
+      "persistence-inlets": "dq3.persistence-inlets.1"
+    }
   },
   {
     "slug": "romaria-ultimate",
-    "title": "Ultimate Key · Romaria to the outpost",
+    "title": "Ultimate Key · Romaria & the teleportals",
     "chapter": "Ultimate Key tour",
+    "places": [
+      9,
+      11,
+      40,
+      23,
+      38
+    ],
     "lines": [
       "#Romaria Castle · SW basement",
       "Zoom to Romaria by day and enter the castle.",
@@ -6360,23 +5867,6 @@
         "id": "dq3.outpost-ultimate.2",
         "text": "Search the ground NW of the portal · Coagulant"
       },
-      "#Departure audit",
-      "<b>50 medals · 45 recruits · 85 bestiary entries</b> if fully cleared. Portal room and Coagulant. Recruits · Steelie.",
-      "Next · Teleportal Shrine, Olivia & Merchantburg"
-    ],
-    "aliases": {
-      "outpost-ultimate": "dq3.route.friends.48"
-    },
-    "places": [
-      9,
-      11
-    ]
-  },
-  {
-    "slug": "teleportal",
-    "title": "Teleportal Shrine, Olivia & Merchantburg",
-    "chapter": "Ultimate Key tour",
-    "lines": [
       "#Teleportal Shrine · Square pool",
       {
         "id": "dq3.outpost-ultimate.3",
@@ -6431,22 +5921,23 @@
       },
       "#Departure audit",
       "<b>52 medals · 45 recruits · 86 bestiary entries</b> if fully cleared. 85 is on track without #069, or 84 if Boreal Serpent is also pending. Yellow Orb deferred.",
-      "Next · Pirates’ Den coast to Lozamii"
+      "Next · Eastern crossing & Lozamii"
     ],
     "aliases": {
+      "outpost-ultimate": "dq3.route.friends.48",
+      "teleportal": "dq3.outpost-ultimate.3",
       "olivia-key": "dq3.route.medals.52",
       "merchantburg-shop": "dq3.merchantburg-shop.1"
-    },
-    "places": [
-      40,
-      23,
-      38
-    ]
+    }
   },
   {
     "slug": "pirate-sea",
-    "title": "Pirates’ Den coast to Lozamii",
+    "title": "Eastern crossing & Lozamii",
     "chapter": "Lozamii, Red Orb & eastern mountains",
+    "places": [
+      43,
+      34
+    ],
     "lines": [
       "#Merchantburg · Sail south",
       "Board on the coast beside your Merchant’s town. Sail south into the gulf.",
@@ -6539,23 +6030,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>52 medals · 46 recruits · 86 bestiary entries</b> so far. Lozamii registered and the far corner checked. ",
-      "Next · Lozamii"
-    ],
-    "aliases": {
-      "lozamii-sea": "dq3.lozamii-sea.1"
-    },
-    "places": [
-      43,
-      34
-    ]
-  },
-  {
-    "slug": "lozamii",
-    "title": "Lozamii",
-    "chapter": "Lozamii, Red Orb & eastern mountains",
-    "lines": [
       "#Lozamii at dusk · SE house",
       "Rest until dusk at an inn and Zoom to Lozamii for Pinchy.",
       "!Friendly names vary with recruitment order. Use the species and location to identify each recruit.",
@@ -6617,17 +6091,21 @@
         "time": "night"
       },
       "#Departure audit",
-      "<b>53 medals · 48 recruits · 86 bestiary entries</b> if fully cleared. 10,000 G. Recruits · Pinchy, Turgon.",
-      "Next · Pirates’ Den · Red Orb"
+      "<b>53 medals · 48 recruits · 86 bestiary entries</b> if fully cleared. Pirates’ Den registered, Lozamii cleared. Zippy, Pinchy and Turgon.",
+      "Next · Pirates’ Den & mountains · Red Orb"
     ],
-    "places": [
-      34
-    ]
+    "aliases": {
+      "lozamii-sea": "dq3.lozamii-sea.1",
+      "lozamii": "dq3.route.friends.50"
+    }
   },
   {
     "slug": "pirates-red",
-    "title": "Pirates’ Den · Red Orb",
+    "title": "Pirates’ Den & mountains · Red Orb",
     "chapter": "Lozamii, Red Orb & eastern mountains",
+    "places": [
+      43
+    ],
     "lines": [
       "#Pirates’ Den by day · Storeroom",
       "Rest until morning and Zoom to Pirates’ Den.",
@@ -6693,19 +6171,6 @@
         "id": "dq3.pirates-red.10",
         "text": "Examine the red glow · <b>Red Orb</b>"
       },
-      "#Departure audit",
-      "<b>55 medals · 49 recruits · 86 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
-      "Next · Pirates’ Den · Southern forest"
-    ],
-    "places": [
-      43
-    ]
-  },
-  {
-    "slug": "pirates-forest",
-    "title": "Pirates’ Den · Southern forest",
-    "chapter": "Lozamii, Red Orb & eastern mountains",
-    "lines": [
       "#South of Pirates’ Den",
       "Leave Pirates’ Den on foot. If it’s already late, rest until dawn and Zoom back for Baatholomewe. Walk south from the entrance for the first sparkle.",
       {
@@ -6779,6 +6244,7 @@
         ]
       },
       "#Regional encounters",
+      "Check these four encounters here and as you continue around the mountains.",
       "!When a Smackanape appears, switch off auto-battle. Leave one alive and defend until it calls an Elysium Bird. Defeat the bird before finishing the fight.",
       {
         "id": "dq3.route.bestiary.87",
@@ -6796,19 +6262,6 @@
         "id": "dq3.route.bestiary.72",
         "text": "Bestiary #072 · <b>Voodoogooder</b>"
       },
-      "#Departure audit",
-      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Battle-axe, Holy Talisman and Baatholomewe. Check for all four encounters during the next sweep as well.",
-      "Next · Eastern mountains & poison pools"
-    ],
-    "places": [
-      43
-    ]
-  },
-  {
-    "slug": "east-mountains",
-    "title": "Eastern mountains & poison pools",
-    "chapter": "Lozamii, Red Orb & eastern mountains",
-    "lines": [
       "#Pirates’ Den · Western mountain slopes",
       "Start at the sparkle just north of Baatholomewe’s boulder. Round the lowest point of the mountains to the west.",
       {
@@ -6903,17 +6356,24 @@
         ]
       },
       "#Departure audit",
-      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Mountain ring, stone circle and poison pools.",
-      "Next · Pirates’ Den to the central sea"
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Red Orb, basement chests, Prongley and Baatholomewe.",
+      "Next · Central sea to Fifer’s Spire"
     ],
-    "places": [
-      43
-    ]
+    "aliases": {
+      "pirates-forest": "dq3.pirates-forest.1",
+      "east-mountains": "dq3.east-mountains.1"
+    }
   },
   {
     "slug": "fifer-sea",
-    "title": "Pirates’ Den to the central sea",
+    "title": "Central sea to Fifer’s Spire",
     "chapter": "Fifer’s Spire & Blue Orb",
+    "places": [
+      43,
+      1,
+      29,
+      42
+    ],
     "lines": [
       "#Beach west of Pirates’ Den",
       "Zoom to Pirates’ Den and board on the west side for the coastal route.",
@@ -7021,20 +6481,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Both beaches and the Rune Staff.",
-      "Next · Central sea to Fifer’s Spire"
-    ],
-    "places": [
-      43,
-      1
-    ]
-  },
-  {
-    "slug": "jipang-east",
-    "title": "Central sea to Fifer’s Spire",
-    "chapter": "Fifer’s Spire & Blue Orb",
-    "lines": [
       "#Sea rocks SE of Mur",
       "Sail NW from the coastal sparkle to the rock cluster SE of Mur.",
       {
@@ -7085,18 +6531,20 @@
         "text": "Register Fifer’s Spire just north of the equator"
       },
       "#Departure audit",
-      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Fifer’s Spire registered.",
-      "Next · Fifer’s Spire · NW lake, desert & land bridge"
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Both beaches, Rune Staff and Fifer’s Spire registered.",
+      "Next · Fifer’s Spire · Region, tower & Echo Flute"
     ],
-    "places": [
-      29,
-      42
-    ]
+    "aliases": {
+      "jipang-east": "dq3.jipang-east.5"
+    }
   },
   {
     "slug": "fifer-approach",
-    "title": "Fifer’s Spire · NW lake, desert & land bridge",
+    "title": "Fifer’s Spire · Region, tower & Echo Flute",
     "chapter": "Fifer’s Spire & Blue Orb",
+    "places": [
+      42
+    ],
     "lines": [
       "#Fifer’s Spire · NW coast",
       "Leave the tower on foot. Keep the ship parked for this whole section. Walk NW between the mountains and the sea to the clearing.",
@@ -7229,22 +6677,6 @@
         "text": "Being a Better Person",
         "spot": "Clearing south of the land bridge"
       },
-      "#Departure audit",
-      "<b>57 medals · 52 recruits · 90 bestiary entries</b> if fully cleared. Hoodwink and Manny.",
-      "Next · Fifer’s Spire · Lower floors"
-    ],
-    "aliases": {
-      "east-desert": "dq3.east-desert.1"
-    },
-    "places": [
-      42
-    ]
-  },
-  {
-    "slug": "fifer-lower",
-    "title": "Fifer’s Spire · Lower floors",
-    "chapter": "Fifer’s Spire & Blue Orb",
-    "lines": [
       "#Fifer’s Spire · 1F inner ring",
       "Zoom back to Fifer’s Spire and enter.",
       "Go through the north red door. Follow the inner ring NW.",
@@ -7280,19 +6712,6 @@
         "id": "dq3.route.bestiary.71",
         "text": "Bestiary #071 · <b>Lethal Armour</b>"
       },
-      "#Departure audit",
-      "<b>57 medals · 52 recruits · 92 bestiary entries</b> if fully cleared. Four chests. Check for Hoodlum and Lethal Armour as you climb.",
-      "Next · Fifer’s Spire · Rope drop"
-    ],
-    "places": [
-      42
-    ]
-  },
-  {
-    "slug": "fifer-ropes",
-    "title": "Fifer’s Spire · Rope drop",
-    "chapter": "Fifer’s Spire & Blue Orb",
-    "lines": [
       "#Fifer’s Spire · 4F to the 5F ropes",
       "From the Hen’s Tooth chest, take the same stairs back up to 4F. Head east. Pass the staircase on the east side without taking it, then turn north. Climb the northern stairs to 5F.",
       "The thin lines on the map are ropes you can walk across. Start with the westernmost rope and walk back along each rope after checking its chest.",
@@ -7332,17 +6751,23 @@
         "text": "Platform chest · <b>Echo Flute</b>"
       },
       "#Departure audit",
-      "<b>58 medals · 53 recruits · 92 bestiary entries</b> if fully cleared. Echo Flute and Yum-yum.",
-      "Next · Lanson trial & Gaia’s Navel B1–B2"
+      "<b>58 medals · 53 recruits · 92 bestiary entries</b> if fully cleared. Hoodwink, Manny and Yum-yum. Echo Flute collected.",
+      "Next · Lanson & Gaia’s Navel · Blue Orb"
     ],
-    "places": [
-      42
-    ]
+    "aliases": {
+      "east-desert": "dq3.east-desert.1",
+      "fifer-lower": "dq3.fifer-lower.2",
+      "fifer-ropes": "dq3.fifer-ropes.2"
+    }
   },
   {
     "slug": "lanson-trial",
-    "title": "Lanson trial & Gaia’s Navel B1–B2",
+    "title": "Lanson & Gaia’s Navel · Blue Orb",
     "chapter": "Fifer’s Spire & Blue Orb",
+    "places": [
+      33,
+      46
+    ],
     "lines": [
       "#Lanson · North sanctuary",
       "Evac out and Zoom to Lanson. Rest until morning.",
@@ -7429,28 +6854,10 @@
         "id": "dq3.gaia-upper.16",
         "text": "Climb the NW stairs and follow the passage to the chest · 3,640 G"
       },
-      "#Departure audit",
-      "<b>58 medals · 55 recruits · 92 bestiary entries</b> if fully cleared. Bedivere, Earthenwear and 3,640 G.",
-      "Next · Gaia’s Navel · Blue Orb"
-    ],
-    "aliases": {
-      "gaia-upper": "dq3.route.friends.58"
-    },
-    "places": [
-      33,
-      46
-    ]
-  },
-  {
-    "slug": "gaia-blue",
-    "title": "Gaia’s Navel · Blue Orb",
-    "chapter": "Fifer’s Spire & Blue Orb",
-    "lines": [
       "#Gaia’s Navel · B3 orb chamber",
       "Return to B2. Walk east and descend the NE stairs.",
       "At the first fork on B3, go north past the stone faces. Stop when you see the orb.",
       "!Restore HP and MP. Equip spell protection against fire and wind. Magic Shield, Asbestos Earrings and Aerofoil Earrings are useful here.",
-      "#Solo boss fight",
       "!<b>Lightning</b> · Madvlad and Chiromancer both take ×1.5 from Zap spells. Use Zapple or Lightning Slash.",
       "Take out Madvlad first and kill replacements quickly to protect your MP. Heal early while fighting alone.",
       {
@@ -7476,17 +6883,23 @@
         "text": "Other chest · Spirit Bracer"
       },
       "#Departure audit",
-      "<b>59 medals · 55 recruits · 94 bestiary entries</b> if fully cleared. Blue Orb and Spirit Bracer. Madvlad and Chiromancer registered.",
-      "Next · Wayfarer’s Inn to Jipang"
+      "<b>59 medals · 55 recruits · 94 bestiary entries</b> if fully cleared. Bedivere, Croaker, Earthenwear and the Blue Orb. Check Madvlad and Chiromancer.",
+      "Next · Jipang & Orochi’s Lair · Purple Orb"
     ],
-    "places": [
-      46
-    ]
+    "aliases": {
+      "gaia-upper": "dq3.route.friends.58",
+      "gaia-blue": "dq3.route.bestiary.151"
+    }
   },
   {
     "slug": "jipang-sea",
-    "title": "Wayfarer’s Inn to Jipang",
+    "title": "Jipang & Orochi’s Lair · Purple Orb",
     "chapter": "Jipang & the Purple Orb",
+    "places": [
+      28,
+      44,
+      45
+    ],
     "lines": [
       "#Lanson to Wayfarer’s Inn",
       "Return to Lanson and reunite with your party.",
@@ -7576,20 +6989,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>59 medals · 55 recruits · 94 bestiary entries</b> so far. Jipang registered and five pots checked. ",
-      "Next · Jipang · Village"
-    ],
-    "places": [
-      28,
-      44
-    ]
-  },
-  {
-    "slug": "jipang",
-    "title": "Jipang · Village",
-    "chapter": "Jipang & the Purple Orb",
-    "lines": [
       "#Jipang at dusk · East entrance",
       "Rest until dusk at an inn, then Zoom back to Jipang.",
       "Check the NE corner first while the light lasts. Turn north immediately from the east entrance. Use a Fading Jenny or Fade before rounding the NE house if you lack a Monster Wrangler.",
@@ -7653,19 +7052,6 @@
         "text": "Recruit · <b>Amphoebe · Overtoad</b> · Night · Between the SE paddies",
         "time": "night"
       },
-      "#Departure audit",
-      "<b>60 medals · 57 recruits · 94 bestiary entries</b> if fully cleared. Yayoi found and eight village pickups plus the two shrine pots. Recruits · Luna, Amphoebe.",
-      "Next · Jipang · Palace"
-    ],
-    "places": [
-      44
-    ]
-  },
-  {
-    "slug": "jipang-palace",
-    "title": "Jipang · Palace",
-    "chapter": "Jipang & the Purple Orb",
-    "lines": [
       "#Jipang Palace · North steps & kitchen",
       "Rest until morning at an inn and Zoom back to Jipang for the palace audience.",
       "Approach the central palace at the north end. At the top of its wide staircase turn left before going indoors.",
@@ -7700,19 +7086,6 @@
         "time": "day",
         "text": "Story · Return to the middle of the building for the scene with <b>Pimiko</b>"
       },
-      "#Departure audit",
-      "<b>61 medals · 57 recruits · 94 bestiary entries</b> if fully cleared. Pimiko audience and Dragon Scale. Orochi deferred.",
-      "Next · Orochi’s Lair & Purple Orb"
-    ],
-    "places": [
-      44
-    ]
-  },
-  {
-    "slug": "orochi-lair",
-    "title": "Orochi’s Lair & Purple Orb",
-    "chapter": "Jipang & the Purple Orb",
-    "lines": [
       "#Orochi’s Lair · B1 forks",
       "Leave the palace and walk east from Jipang into the volcano. Take the first south branch.",
       {
@@ -7779,21 +7152,26 @@
         "text": "Finish the palace scene · Dieamend, Yggdrasil Leaf and Agility Ring"
       },
       "#Departure audit",
-      "<b>62 medals · 58 recruits · 96 bestiary entries</b> if fully cleared. Purple Orb and Orochi’s Sword. Both battles share one Bestiary entry.",
-      "Next · Merchantburg inn & Wayfarer’s Chapel"
+      "<b>62 medals · 58 recruits · 96 bestiary entries</b> if fully cleared. Jipang, both Orochi battles and the Purple Orb. Both fights share one Bestiary entry.",
+      "Next · Merchantburg to Manoza · Town & castle"
     ],
     "aliases": {
+      "jipang": "dq3.route.friends.45",
+      "jipang-palace": "dq3.jipang-palace.1",
+      "orochi-lair": "dq3.orochi-lair.2",
       "orochi-purple": "dq3.orochi-purple.3"
-    },
-    "places": [
-      44,
-      45
-    ]
+    }
   },
   {
     "slug": "merchantburg-inn",
-    "title": "Merchantburg inn & Wayfarer’s Chapel",
+    "title": "Merchantburg to Manoza · Town & castle",
     "chapter": "Manoza & Ra’s Mirror",
+    "places": [
+      38,
+      48,
+      49,
+      50
+    ],
     "lines": [
       "#Merchantburg · Inn and shop",
       "Zoom to the town named after your Merchant.",
@@ -7879,24 +7257,6 @@
         "id": "dq3.manoza-approach.13",
         "text": "Enter Manoza, watch the funeral, then exit and re-enter"
       },
-      "#Departure audit",
-      "<b>63 medals · 59 recruits · 97 bestiary entries</b> if fully cleared. Youdoo and Ursa Major. Manoza registered for Zoom.",
-      "Next · Manoza · Town"
-    ],
-    "aliases": {
-      "manoza-approach": "dq3.manoza-approach.1"
-    },
-    "places": [
-      38,
-      48,
-      49
-    ]
-  },
-  {
-    "slug": "manoza-town",
-    "title": "Manoza · Town",
-    "chapter": "Manoza & Ra’s Mirror",
-    "lines": [
       "#Manoza · Inn to cemetery",
       {
         "id": "dq3.manoza-town.1",
@@ -7973,19 +7333,6 @@
         "id": "dq3.manoza-town.24",
         "text": "West end of the path · Search the south edge of the tree’s circular base · Seed of Agility"
       },
-      "#Departure audit",
-      "<b>64 medals · 59 recruits · 97 bestiary entries</b> if fully cleared. Cemetery, arena, shops and castle grounds cleared.",
-      "Next · Manoza Castle · Rooftop"
-    ],
-    "places": [
-      49
-    ]
-  },
-  {
-    "slug": "manoza-castle",
-    "title": "Manoza Castle · Rooftop",
-    "chapter": "Manoza & Ra’s Mirror",
-    "lines": [
       "#Manoza Castle · Kitchen to north garden",
       "Walk east across the courtyard and unlock the side entrance by day. Start in the kitchen.",
       {
@@ -8031,19 +7378,6 @@
         "id": "dq3.manoza-castle.16",
         "text": "Speak to the king to enter the prison"
       },
-      "#Departure audit",
-      "<b>65 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Lucy and the bedroom loot. Remember the east tower route for the night visit.",
-      "Next · Manoza · Prison and southern hills"
-    ],
-    "places": [
-      49
-    ]
-  },
-  {
-    "slug": "manoza-jail",
-    "title": "Manoza · Prison and southern hills",
-    "chapter": "Manoza & Ra’s Mirror",
-    "lines": [
       "#Manoza Castle · Prison",
       "Unlock your cell with the Ultimate Key. Enter the cell directly north.",
       {
@@ -8108,18 +7442,24 @@
         ]
       },
       "#Departure audit",
-      "<b>66 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Real king found. Southern hills and SW clearing.",
-      "Next · Manoza Cave · Chest trails"
+      "<b>66 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Merchantburg inn, Wayfarer’s Chapel, Manoza and the castle prison.",
+      "Next · Manoza Cave · Ra’s Mirror & Boss Troll"
     ],
-    "places": [
-      49,
-      50
-    ]
+    "aliases": {
+      "manoza-approach": "dq3.manoza-approach.1",
+      "manoza-town": "dq3.manoza-town.1",
+      "manoza-castle": "dq3.route.medals.67",
+      "manoza-jail": "dq3.route.medals.68"
+    }
   },
   {
     "slug": "manoza-cave",
-    "title": "Manoza Cave · Chest trails",
+    "title": "Manoza Cave · Ra’s Mirror & Boss Troll",
     "chapter": "Manoza & Ra’s Mirror",
+    "places": [
+      50,
+      49
+    ],
     "lines": [
       "#Manoza Cave · B1",
       "Continue SE to the cave.",
@@ -8200,19 +7540,6 @@
         "id": "dq3.route.friends.62",
         "text": "Recruit · <b>Rocky · Rockbomb</b> · B2 · Where the path splits north and south"
       },
-      "#Departure audit",
-      "<b>67 medals · 61 recruits · 99 bestiary entries</b> if fully cleared. 15 chests so far, including six Mimics. Rocky, Shadow and Mimic.",
-      "Next · Ra’s Mirror & Boss Troll"
-    ],
-    "places": [
-      50
-    ]
-  },
-  {
-    "slug": "manoza-mirror",
-    "title": "Ra’s Mirror & Boss Troll",
-    "chapter": "Manoza & Ra’s Mirror",
-    "lines": [
       "#Manoza Cave · B2 south trail",
       "Follow the southern path and count from the first chest.",
       {
@@ -8291,21 +7618,23 @@
         "text": "Finish the scene · <b>Mod Rod</b>, Mighty Armlet and Elfin Elixir"
       },
       "#Departure audit",
-      "<b>67 medals · 62 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod and Imhopep. The cemetery recruit is already counted for the mirror tour.",
-      "Next · Ra’s Mirror · Disguised monsters"
+      "<b>67 medals · 62 recruits · 101 bestiary entries</b> if fully cleared. Ra’s Mirror, the cemetery recruit, Boss Troll and the Mod Rod.",
+      "Next · Disguised monsters & the Yellow Orb"
     ],
     "aliases": {
+      "manoza-mirror": "dq3.manoza-mirror.2",
       "manoza-troll": "dq3.route.friends.73"
-    },
-    "places": [
-      50,
-      49
-    ]
+    }
   },
   {
     "slug": "mirror-tour",
-    "title": "Ra’s Mirror · Disguised monsters",
+    "title": "Disguised monsters & the Yellow Orb",
     "chapter": "Ra’s Mirror & the Yellow Orb",
+    "places": [
+      15,
+      40,
+      38
+    ],
     "lines": [
       "#Night visits · Persistence, Reeve & Pirates’ Den",
       "Zoom to Persistence at night, then visit Reeve and Pirates’ Den. Use the Night Light outside each town if needed. Talk to each target with Ra’s Mirror in the bag.",
@@ -8324,7 +7653,7 @@
         "text": "Recruit · <b>Genghis · Lump Shaman</b> · Pirates’ Den · Woman in western north room · Night · Ra’s Mirror",
         "time": "night"
       },
-      "!Imhopep was on the Boss Troll page. If you missed him, visit the NW corner of Manoza cemetery at night.",
+      "!Imhopep was in Manoza before the Boss Troll fight. If you missed him, visit the NW corner of Manoza cemetery at night.",
       "#Towers and towns",
       "Zoom to Norvik.",
       {
@@ -8380,22 +7709,8 @@
         "id": "dq3.route.friends.71",
         "text": "Recruit · <b>Damon · Imp</b> · ★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror"
       },
-      "#Departure audit",
-      "<b>67 medals · 72 recruits · 101 bestiary entries</b> if fully cleared.",
-      "Next · Merchantburg · Yellow Orb"
-    ],
-    "places": [
-      15,
-      40
-    ]
-  },
-  {
-    "slug": "yellow-orb",
-    "title": "Merchantburg · Yellow Orb",
-    "chapter": "Ra’s Mirror & the Yellow Orb",
-    "lines": [
       "#Merchantburg · Cabaret stage",
-      "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the inn expansion page for earlier loot.",
+      "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the Merchantburg inn steps at the start of the Manoza visit for earlier loot.",
       {
         "id": "dq3.yellow-orb.1",
         "text": "SE cabaret · Drawers left of the stage · Rabbit Ears"
@@ -8433,17 +7748,20 @@
         "text": "NW mansion · Search behind the chair for the <b>Yellow Orb</b>"
       },
       "#Departure audit",
-      "<b>67 medals · 72 recruits · 101 bestiary entries</b> if fully cleared.",
+      "<b>67 medals · 72 recruits · 101 bestiary entries</b> if fully cleared. Disguised recruits and the Yellow Orb.",
       "Next · Grimland · Mod Rod trade"
     ],
-    "places": [
-      38
-    ]
+    "aliases": {
+      "yellow-orb": "dq3.yellow-orb.1"
+    }
   },
   {
     "slug": "grimland-town",
     "title": "Grimland · Mod Rod trade",
     "chapter": "Ghost Ship & Necrogond",
+    "places": [
+      41
+    ],
     "lines": [
       "#Crossing to Grimland",
       "!Before trading the Mod Rod, visit Faerie Village west of Norvik. Transform into a form the shopkeeper accepts. Stock up on Elfin Elixirs if affordable. You can win a replacement rod at the arena later.",
@@ -8591,16 +7909,19 @@
       },
       "#Departure audit",
       "<b>69 medals · 73 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod traded for the Boatman’s Bone.",
-      "Next · Ghost Ship · Upper deck"
-    ],
-    "places": [
-      41
+      "Next · Ghost Ship & Shrine of Shackles"
     ]
   },
   {
     "slug": "ghost-deck",
-    "title": "Ghost Ship · Upper deck",
+    "title": "Ghost Ship & Shrine of Shackles",
     "chapter": "Ghost Ship & Necrogond",
+    "places": [
+      9,
+      51,
+      23,
+      52
+    ],
     "lines": [
       "#Romaria · Inland sea",
       "Zoom to Romaria and restock before boarding the Ghost Ship.",
@@ -8628,20 +7949,6 @@
         "id": "dq3.route.bestiary.93",
         "text": "Bestiary #093 · <b>Minidemon</b>"
       },
-      "#Departure audit",
-      "<b>69 medals · 74 recruits · 102 bestiary entries</b> if fully cleared.",
-      "Next · Ghost Ship · Hold"
-    ],
-    "places": [
-      9,
-      51
-    ]
-  },
-  {
-    "slug": "ghost-hold",
-    "title": "Ghost Ship · Hold",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#Ghost Ship · B1",
       "Descend below deck. Check the NE corner before entering the treasury.",
       {
@@ -8685,19 +7992,6 @@
         "id": "dq3.ghost-hold.8",
         "text": "South end of the hold · Examine the glow for the <b>Lovers’ Locket</b>"
       },
-      "#Departure audit",
-      "<b>70 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
-      "Next · Olivia’s passage & Shrine of Shackles"
-    ],
-    "places": [
-      51
-    ]
-  },
-  {
-    "slug": "shackles",
-    "title": "Olivia’s passage & Shrine of Shackles",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#West from Olivia’s Promontory",
       "Zoom to Olivia’s Promontory. Sail west into the current with the locket. Use it if prompted.",
       {
@@ -8779,18 +8073,25 @@
         ]
       },
       "#Departure audit",
-      "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
-      "Next · Lanson to Mt. Necrogond"
+      "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared. Lovers’ Locket and Mountaincleaver.",
+      "Next · Mt. Necrogond, the Maw & Silver Orb"
     ],
-    "places": [
-      23,
-      52
-    ]
+    "aliases": {
+      "ghost-hold": "dq3.route.friends.75",
+      "shackles": "dq3.shackles.1"
+    }
   },
   {
     "slug": "theddon-sea",
-    "title": "Lanson to Mt. Necrogond",
+    "title": "Mt. Necrogond, the Maw & Silver Orb",
     "chapter": "Ghost Ship & Necrogond",
+    "places": [
+      33,
+      53,
+      54,
+      55,
+      47
+    ],
     "lines": [
       "#North from Lanson",
       "Zoom to Lanson. Sail NE around the island to the sparkle off its NE corner.",
@@ -8848,23 +8149,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared. Mt. Necrogond registered and river cleared.",
-      "Next · Mt. Necrogond · Garboyle"
-    ],
-    "aliases": {
-      "asham-river": "dq3.asham-river.1"
-    },
-    "places": [
-      33,
-      53
-    ]
-  },
-  {
-    "slug": "volcano",
-    "title": "Mt. Necrogond · Garboyle",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#Mt. Necrogond · Summit",
       "Zoom back to Mt. Necrogond with the Mountaincleaver. Equip fire resistance and climb directly to the crater.",
       "!<b>Garboyle</b> · Use ice breath (×1.5), Crack spells (×1.4) or Woosh spells (×1.3). The Hero can use Zapple (×1.2). Avoid fire.",
@@ -8913,19 +8197,6 @@
         "id": "dq3.route.bestiary.97",
         "text": "Bestiary #097 · <b>Freezing Fog</b>"
       },
-      "#Departure audit",
-      "<b>71 medals · 76 recruits · 105 bestiary entries</b> if fully cleared.",
-      "Next · Maw of the Necrogond · First ascent"
-    ],
-    "places": [
-      53
-    ]
-  },
-  {
-    "slug": "maw-halls",
-    "title": "Maw of the Necrogond · First ascent",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#Maw of the Necrogond · L1",
       "Restock MP recovery items before entering the Maw.",
       "On B1, cross the bridge west and climb to L1. Go north to the top of the map, then east into the NE corner.",
@@ -8986,19 +8257,6 @@
         "id": "dq3.route.friends.78",
         "text": "Recruit · <b>Death · Mimic</b> · Return to the ladder and follow the south passage to the end"
       },
-      "#Departure audit",
-      "<b>71 medals · 78 recruits · 109 bestiary entries</b> if fully cleared.",
-      "Next · Maw of the Necrogond · Pit and rivers"
-    ],
-    "places": [
-      54
-    ]
-  },
-  {
-    "slug": "maw-rivers",
-    "title": "Maw of the Necrogond · Pit and rivers",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#Maw of the Necrogond · L3 east ledge",
       "From the south passage, return to the ladder on L3. Walk east to the cliff and step off the edge. You’ll land in a room on L2.",
       {
@@ -9048,19 +8306,6 @@
         "id": "dq3.route.bestiary.95",
         "text": "Bestiary #095 · <b>Wyrtoise</b>"
       },
-      "#Departure audit",
-      "<b>72 medals · 78 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Necrogond Shrine · Silver Orb"
-    ],
-    "places": [
-      54
-    ]
-  },
-  {
-    "slug": "silver-orb",
-    "title": "Necrogond Shrine · Silver Orb",
-    "chapter": "Ghost Ship & Necrogond",
-    "lines": [
       "#Necrogond Shrine · Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
@@ -9104,18 +8349,29 @@
         "text": "Confirm all six orbs are placed and awaken Ramia"
       },
       "#Departure audit",
-      "<b>73 medals · 79 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Ramia · Western mountains"
+      "<b>73 medals · 79 recruits · 110 bestiary entries</b> if fully cleared. Volcano, Maw, Silver Orb and Ramia.",
+      "Next · Ramia · Western mountains & southern ice"
     ],
-    "places": [
-      55,
-      47
-    ]
+    "aliases": {
+      "asham-river": "dq3.asham-river.1",
+      "volcano": "dq3.route.bestiary.155",
+      "maw-halls": "dq3.maw-halls.1",
+      "maw-rivers": "dq3.maw-rivers.1",
+      "silver-orb": "dq3.silver-orb.1"
+    }
   },
   {
     "slug": "flight-west",
-    "title": "Ramia · Western mountains",
+    "title": "Ramia · Western mountains & southern ice",
     "chapter": "Everbird world tour",
+    "places": [
+      35,
+      12,
+      20,
+      24,
+      26,
+      47
+    ],
     "lines": [
       "#Edina to Khoryv",
       "Fly between the marked regions. Land on open ground and check the clearings on foot.",
@@ -9269,21 +8525,6 @@
           538
         ]
       },
-      "#Departure audit",
-      "<b>73 medals · 81 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Ramia · Eastern peaks and ice islands"
-    ],
-    "places": [
-      35,
-      12,
-      20
-    ]
-  },
-  {
-    "slug": "flight-east",
-    "title": "Ramia · Eastern peaks and ice islands",
-    "chapter": "Everbird world tour",
-    "lines": [
       "#Baharata and Alltrades",
       {
         "id": "dq3.flight-east.1",
@@ -9416,18 +8657,24 @@
       },
       "#Departure audit",
       "<b>74 medals · 82 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Ramia · Manoza to Grimland"
+      "Next · Ramia · Manoza, Grimland & Great Forest"
     ],
-    "places": [
-      24,
-      26,
-      47
-    ]
+    "aliases": {
+      "flight-east": "dq3.flight-east.1"
+    }
   },
   {
     "slug": "flight-manoza",
-    "title": "Ramia · Manoza to Grimland",
+    "title": "Ramia · Manoza, Grimland & Great Forest",
     "chapter": "Everbird world tour",
+    "places": [
+      49,
+      39,
+      41,
+      38,
+      58,
+      37
+    ],
     "lines": [
       "#Manoza circuit",
       {
@@ -9548,21 +8795,6 @@
           ]
         ]
       },
-      "#Departure audit",
-      "<b>76 medals · 83 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Merchantburg · Final visit"
-    ],
-    "places": [
-      49,
-      39,
-      41
-    ]
-  },
-  {
-    "slug": "merchant-final",
-    "title": "Merchantburg · Final visit",
-    "chapter": "Everbird world tour",
-    "lines": [
       "#Merchantburg · After the uprising",
       "Visit the NW house. Find your Merchant at Patty’s Place in Aliahan after the farewell.",
       "!Save four Epic Aprons for the postgame. The town shop sells them.",
@@ -9588,19 +8820,6 @@
         "text": "Recruit · <b>Jules · Goodybag</b> · Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
         "time": "night"
       },
-      "#Departure audit",
-      "<b>76 medals · 84 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Dragon Queen’s mountain ring"
-    ],
-    "places": [
-      38
-    ]
-  },
-  {
-    "slug": "ring-mountains",
-    "title": "Dragon Queen’s mountain ring",
-    "chapter": "Everbird world tour",
-    "lines": [
       "#Dragon Queen’s castle · Outer peaks",
       "Fly to the ring of peaks on the NW continent. Start SW and follow the west slope north. Leave the castle until after Baramos.",
       {
@@ -9675,19 +8894,6 @@
         "id": "dq3.route.bestiary.76",
         "text": "Bestiary #076 · <b>Rockbomb</b>"
       },
-      "#Departure audit",
-      "<b>76 medals · 84 recruits · 112 bestiary entries</b> if fully cleared.",
-      "Next · Great Forest · Dwarf shrine"
-    ],
-    "places": [
-      58
-    ]
-  },
-  {
-    "slug": "great-forest",
-    "title": "Great Forest · Dwarf shrine",
-    "chapter": "Everbird world tour",
-    "lines": [
       "#Great Forest · North edge",
       "Fly east to the forest south of the Shrine of the Dwarf. Land on the NW mesa by day.",
       {
@@ -9843,16 +9049,23 @@
       },
       "#Departure audit",
       "<b>77 medals · 85 recruits · 112 bestiary entries</b> if fully cleared.",
-      "Next · Baramos’s Lair · Jail and east tower"
+      "Next · Baramos’s Lair & the Dragon Queen"
     ],
-    "places": [
-      37
-    ]
+    "aliases": {
+      "merchant-final": "dq3.merchant-final.1",
+      "ring-mountains": "dq3.ring-mountains.1",
+      "great-forest": "dq3.great-forest.1"
+    }
   },
   {
     "slug": "baramos-east",
-    "title": "Baramos’s Lair · Jail and east tower",
+    "title": "Baramos’s Lair & the Dragon Queen",
     "chapter": "Baramos & the descent",
+    "places": [
+      56,
+      58,
+      57
+    ],
     "lines": [
       "#Baramos’s Lair at night · Outer grounds",
       "Fly NW from Necrogond Shrine. Land outside and use the Night Light. Take the east exit from the grounds into B1.",
@@ -9890,19 +9103,6 @@
         "id": "dq3.route.bestiary.102",
         "text": "Bestiary #102 · <b>Leger-de-man</b>"
       },
-      "#Departure audit",
-      "<b>78 medals · 86 recruits · 114 bestiary entries</b> if fully cleared.",
-      "Next · Baramos’s Lair · Throne room"
-    ],
-    "places": [
-      56
-    ]
-  },
-  {
-    "slug": "baramos-throne",
-    "title": "Baramos’s Lair · Throne room",
-    "chapter": "Baramos & the descent",
-    "lines": [
       "#Baramos’s Lair · Waterfall detour",
       "Use Safe Passage across the damage tiles. Take Central Tower’s SE exit and follow the roof east. Descend to South-East Tower.",
       {
@@ -9945,19 +9145,6 @@
         "id": "dq3.route.bestiary.156",
         "text": "Bestiary #156 · <b>Baramos</b>"
       },
-      "#Departure audit",
-      "<b>79 medals · 86 recruits · 115 bestiary entries</b> if fully cleared.",
-      "Next · Dragon Queen · Sphere of Light"
-    ],
-    "places": [
-      56
-    ]
-  },
-  {
-    "slug": "dragon-queen",
-    "title": "Dragon Queen · Sphere of Light",
-    "chapter": "Baramos & the descent",
-    "lines": [
       "#Aliahan and Portoga",
       {
         "id": "dq3.dragon-queen.1",
@@ -10004,18 +9191,23 @@
         "text": "Reach West Tantegel Harbour in Alefgard"
       },
       "#Departure audit",
-      "<b>80 medals · 89 recruits · 115 bestiary entries</b> if fully cleared.",
-      "Next · West Tantegel Harbour"
+      "<b>80 medals · 89 recruits · 115 bestiary entries</b> if fully cleared. Baramos defeated and Sphere of Light collected.",
+      "Next · West Tantegel Harbour & Galen’s House"
     ],
-    "places": [
-      58,
-      57
-    ]
+    "aliases": {
+      "baramos-throne": "dq3.baramos-throne.1",
+      "dragon-queen": "dq3.dragon-queen.1"
+    }
   },
   {
     "slug": "west-harbour",
-    "title": "West Tantegel Harbour",
+    "title": "West Tantegel Harbour & Galen’s House",
     "chapter": "Alefgard · Tantegel",
+    "places": [
+      60,
+      63,
+      62
+    ],
     "lines": [
       "#West Tantegel Harbour · House to pier",
       {
@@ -10084,20 +9276,6 @@
         "id": "dq3.route.bestiary.106",
         "text": "Bestiary #106 · <b>Infernal Serpent</b>"
       },
-      "#Departure audit",
-      "<b>82 medals · 89 recruits · 120 bestiary entries</b> if fully cleared.",
-      "Next · Galen’s House & northern desert"
-    ],
-    "places": [
-      60,
-      63
-    ]
-  },
-  {
-    "slug": "galen",
-    "title": "Galen’s House & northern desert",
-    "chapter": "Alefgard · Tantegel",
-    "lines": [
       "#Galen’s House · NW tip",
       "Enter Galen’s House at the far NW point. Check the west lawn first.",
       {
@@ -10166,17 +9344,19 @@
       },
       "#Departure audit",
       "<b>83 medals · 90 recruits · 120 bestiary entries</b> if fully cleared.",
-      "Next · Tantegel · Eastern foothills"
+      "Next · Tantegel · Foothills, town & castle"
     ],
-    "places": [
-      63,
-      62
-    ]
+    "aliases": {
+      "galen": "dq3.route.friends.91"
+    }
   },
   {
     "slug": "tantegel-east",
-    "title": "Tantegel · Eastern foothills",
+    "title": "Tantegel · Foothills, town & castle",
     "chapter": "Alefgard · Tantegel",
+    "places": [
+      61
+    ],
     "lines": [
       "#Tantegel · NE foothills",
       "Enter Tantegel to register Zoom. Leave town and follow the gap NE between the mountains.",
@@ -10213,19 +9393,6 @@
         "id": "dq3.tantegel-east.6",
         "text": "Follow the foothills to their NE tip · Seed of Stamina, Unsealant ×3"
       },
-      "#Departure audit",
-      "<b>83 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
-      "Next · Tantegel · Town"
-    ],
-    "places": [
-      61
-    ]
-  },
-  {
-    "slug": "tantegel",
-    "title": "Tantegel · Town",
-    "chapter": "Alefgard · Tantegel",
-    "lines": [
       "#Tantegel · Shop & church",
       "Zoom back to Tantegel.",
       {
@@ -10298,19 +9465,6 @@
         "id": "dq3.tantegel.16",
         "text": "Right of castle door · Grass meets stone · Ring of Clarity"
       },
-      "#Departure audit",
-      "<b>84 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
-      "Next · Tantegel Castle · Sunstone"
-    ],
-    "places": [
-      61
-    ]
-  },
-  {
-    "slug": "tantegel-castle",
-    "title": "Tantegel Castle · Sunstone",
-    "chapter": "Alefgard · Tantegel",
-    "lines": [
       "#Tantegel Castle · 1F",
       {
         "id": "dq3.tantegel-castle.1",
@@ -10370,17 +9524,22 @@
         "text": "East basement pot · Full Moon Ring"
       },
       "#Departure audit",
-      "<b>85 medals · 92 recruits · 120 bestiary entries</b> if fully cleared.",
+      "<b>85 medals · 92 recruits · 120 bestiary entries</b> if fully cleared. Tantegel town, castle and Sunstone.",
       "Next · Alefgard · Northern islands"
     ],
-    "places": [
-      61
-    ]
+    "aliases": {
+      "tantegel": "dq3.tantegel.1",
+      "tantegel-castle": "dq3.tantegel-castle.1"
+    }
   },
   {
     "slug": "sea-north",
     "title": "Alefgard · Northern islands",
     "chapter": "Alefgard · Sea circuit",
+    "places": [
+      63,
+      70
+    ],
     "lines": [
       "#Galen’s coast",
       "Zoom to Galen’s House and board nearby. Sail clockwise. Land for beach pickups.",
@@ -10485,16 +9644,15 @@
       "#Departure audit",
       "<b>86 medals · 93 recruits · 124 bestiary entries</b> if fully cleared.",
       "Next · Quagmire Cave & Alefgard’s inner sea"
-    ],
-    "places": [
-      63,
-      70
     ]
   },
   {
     "slug": "sea-inner",
     "title": "Quagmire Cave & Alefgard’s inner sea",
     "chapter": "Alefgard · Sea circuit",
+    "places": [
+      71
+    ],
     "lines": [
       "#Northern islands to Quagmire Cave",
       {
@@ -10626,16 +9784,17 @@
       },
       "#Departure audit",
       "<b>88 medals · 96 recruits · 124 bestiary entries</b> if fully cleared.",
-      "Next · Sanctum coast & Staff of Rain"
-    ],
-    "places": [
-      71
+      "Next · Southern coast & Staff of Rain"
     ]
   },
   {
     "slug": "sea-south",
-    "title": "Sanctum coast & Staff of Rain",
+    "title": "Southern coast & Staff of Rain",
     "chapter": "Alefgard · Sea circuit",
+    "places": [
+      68,
+      67
+    ],
     "lines": [
       "#Alefgard · Outer coast",
       "Retrace the eastern strait and turn south along the outside coast.",
@@ -10769,20 +9928,21 @@
       },
       "#Departure audit",
       "<b>90 medals · 97 recruits · 124 bestiary entries</b> if fully cleared. Sanctum registered and Staff of Rain collected.",
-      "Next · Craggy Cave"
+      "Next · Craggy Cave & Damdara"
     ],
     "aliases": {
       "rain-staff": "dq3.route.medals.92"
-    },
-    "places": [
-      68,
-      67
-    ]
+    }
   },
   {
     "slug": "craggy",
-    "title": "Craggy Cave",
+    "title": "Craggy Cave & Damdara",
     "chapter": "Alefgard · Southern towns",
+    "places": [
+      64,
+      65,
+      17
+    ],
     "lines": [
       "#Craggy Cave · B1",
       "Zoom to Tantegel or sail north to the harbour and walk to town. Head SW from Tantegel to the cave. Inside, go east and turn south at the fork.",
@@ -10848,19 +10008,6 @@
         "id": "dq3.route.bestiary.114",
         "text": "Bestiary #114 · <b>Ursa Mega</b>"
       },
-      "#Departure audit",
-      "<b>91 medals · 98 recruits · 125 bestiary entries</b> if fully cleared.",
-      "Next · Damdara · Desert circuit"
-    ],
-    "places": [
-      64
-    ]
-  },
-  {
-    "slug": "damdara-fields",
-    "title": "Damdara · Desert circuit",
-    "chapter": "Alefgard · Southern towns",
-    "lines": [
       "#From Craggy Cave",
       {
         "id": "dq3.damdara-fields.1",
@@ -10963,20 +10110,6 @@
         "id": "dq3.route.bestiary.116",
         "text": "Bestiary #116 · <b>Chimaera</b>"
       },
-      "#Departure audit",
-      "<b>91 medals · 100 recruits · 127 bestiary entries</b> if fully cleared.",
-      "Next · Damdara · Orichalcum"
-    ],
-    "places": [
-      64,
-      65
-    ]
-  },
-  {
-    "slug": "damdara",
-    "title": "Damdara · Orichalcum",
-    "chapter": "Alefgard · Southern towns",
-    "lines": [
       "#Damdara · Inn & shops",
       "Zoom to Damdara. Go upstairs at the inn.",
       {
@@ -11047,17 +10180,20 @@
       },
       "#Departure audit",
       "<b>92 medals · 101 recruits · 127 bestiary entries</b> if fully cleared.",
-      "Next · Road to Cantlin"
+      "Next · Road to Cantlin & town"
     ],
-    "places": [
-      65,
-      17
-    ]
+    "aliases": {
+      "damdara-fields": "dq3.damdara-fields.1",
+      "damdara": "dq3.damdara.1"
+    }
   },
   {
     "slug": "cantlin-fields",
-    "title": "Road to Cantlin",
+    "title": "Road to Cantlin & town",
     "chapter": "Alefgard · Southern towns",
+    "places": [
+      66
+    ],
     "lines": [
       "#East from Damdara",
       "Zoom back to Damdara. Head east along the south side of the mountains toward Cantlin.",
@@ -11086,19 +10222,6 @@
         "id": "dq3.route.bestiary.117",
         "text": "Bestiary #117 · <b>Troobloovoodoo</b>"
       },
-      "#Departure audit",
-      "<b>92 medals · 101 recruits · 128 bestiary entries</b> if fully cleared.",
-      "Next · Cantlin · Broken Blade"
-    ],
-    "places": [
-      66
-    ]
-  },
-  {
-    "slug": "cantlin",
-    "title": "Cantlin · Broken Blade",
-    "chapter": "Alefgard · Southern towns",
-    "lines": [
       "#Cantlin · NW corner to west house",
       {
         "id": "dq3.cantlin.1",
@@ -11190,16 +10313,20 @@
       },
       "#Departure audit",
       "<b>93 medals · 102 recruits · 128 bestiary entries</b> if fully cleared.",
-      "Next · Cantlin to Rimuldar"
+      "Next · Rimuldar · Approach & town"
     ],
-    "places": [
-      66
-    ]
+    "aliases": {
+      "cantlin": "dq3.cantlin.1"
+    }
   },
   {
     "slug": "rimuldar-fields",
-    "title": "Cantlin to Rimuldar",
+    "title": "Rimuldar · Approach & town",
     "chapter": "Alefgard · Southern towns",
+    "places": [
+      66,
+      72
+    ],
     "lines": [
       "#North of Cantlin",
       "Walk north toward the desert and explore its western side first.",
@@ -11293,20 +10420,6 @@
         "id": "dq3.rimuldar-fields.13",
         "text": "Far side of eastern mountains · Seed of Luck, Medicinal Herb ×2, Dieamend"
       },
-      "#Departure audit",
-      "<b>95 medals · 103 recruits · 129 bestiary entries</b> if fully cleared.",
-      "Next · Rimuldar · Outer bridges"
-    ],
-    "places": [
-      66,
-      72
-    ]
-  },
-  {
-    "slug": "rimuldar",
-    "title": "Rimuldar · Outer bridges",
-    "chapter": "Alefgard · Southern towns",
-    "lines": [
       "#Rimuldar · Outer ring",
       "Follow the outside edge before taking the bridges into town.",
       {
@@ -11382,16 +10495,22 @@
       },
       "#Departure audit",
       "<b>96 medals · 104 recruits · 129 bestiary entries</b> if fully cleared.",
-      "Next · Kol · Northern continent"
+      "Next · Kol & the legendary equipment"
     ],
-    "places": [
-      72
-    ]
+    "aliases": {
+      "rimuldar": "dq3.rimuldar.1"
+    }
   },
   {
     "slug": "kol-fields",
-    "title": "Kol · Northern continent",
+    "title": "Kol & the legendary equipment",
     "chapter": "Kol & the legendary equipment",
+    "places": [
+      71,
+      69,
+      46,
+      37
+    ],
     "lines": [
       "#Quagmire Cave to Kol · North coast",
       "Zoom to Quagmire Cave and board outside. Sail up the west coast to the NW tip.",
@@ -11446,20 +10565,6 @@
         "id": "dq3.kol-fields.10",
         "text": "West of southern peaks · Boxer Shorts, Hardwood Headwear, Oomph Powder ×2"
       },
-      "#Departure audit",
-      "<b>96 medals · 104 recruits · 129 bestiary entries</b> if fully cleared.",
-      "Next · Kol · Faerie Flute"
-    ],
-    "places": [
-      71,
-      69
-    ]
-  },
-  {
-    "slug": "kol",
-    "title": "Kol · Faerie Flute",
-    "chapter": "Kol & the legendary equipment",
-    "lines": [
       "#Kol · Hot springs",
       "Zoom back to Kol.",
       {
@@ -11512,19 +10617,6 @@
         "id": "dq3.kol.10",
         "text": "Speak to the swordsmith upstairs about his missing hammer"
       },
-      "#Departure audit",
-      "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared.",
-      "Next · Auroral Helm & Sword of Kings"
-    ],
-    "places": [
-      69
-    ]
-  },
-  {
-    "slug": "legendary-gear",
-    "title": "Auroral Helm & Sword of Kings",
-    "chapter": "Kol & the legendary equipment",
-    "lines": [
       "#Auroral Helm · Reeve to Lanson",
       {
         "id": "dq3.legendary-gear.4",
@@ -11549,19 +10641,22 @@
         "text": "Kol · Item shop 2F · Bring the hammer, Damdara’s Orichalcum and Cantlin’s Broken Blade to the smith for the Sword of Kings"
       },
       "#Departure audit",
-      "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared.",
-      "Next · Tower of Rubiss · Front stairs"
+      "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared. Faerie Flute, Auroral Helm and Sword of Kings.",
+      "Next · Tower of Rubiss & the Rainbow Drop"
     ],
-    "places": [
-      46,
-      37,
-      69
-    ]
+    "aliases": {
+      "kol": "dq3.kol.1",
+      "legendary-gear": "dq3.legendary-gear.4"
+    }
   },
   {
     "slug": "rubiss-front",
-    "title": "Tower of Rubiss · Front stairs",
+    "title": "Tower of Rubiss & the Rainbow Drop",
     "chapter": "Rubiss & the Rainbow Drop",
+    "places": [
+      70,
+      68
+    ],
     "lines": [
       "#Tower of Rubiss · 1F",
       "Bring the Faerie Flute from Kol. Zoom to the tower NW of Kol. Open the SW door with Ra’s Mirror in your bag.",
@@ -11623,19 +10718,6 @@
         "id": "dq3.route.bestiary.119",
         "text": "Bestiary #119 · <b>Hocus Chimaera</b>"
       },
-      "#Departure audit",
-      "<b>97 medals · 106 recruits · 131 bestiary entries</b> if fully cleared.",
-      "Next · Freeing Rubiss & the Rainbow Drop"
-    ],
-    "places": [
-      70
-    ]
-  },
-  {
-    "slug": "rubiss-rear",
-    "title": "Freeing Rubiss & the Rainbow Drop",
-    "chapter": "Rubiss & the Rainbow Drop",
-    "lines": [
       "#Tower of Rubiss · NE stairs to 3F",
       "From the 2F treasury, head east to the NE staircase and climb to 3F. Follow the passage south and take the SE stairs up to 4F.",
       {
@@ -11694,21 +10776,21 @@
         "text": "Speak to the priest for the <b>Rainbow Drop</b>"
       },
       "#Departure audit",
-      "<b>99 medals · 108 recruits · 133 bestiary entries</b> if fully cleared.",
+      "<b>99 medals · 108 recruits · 133 bestiary entries</b> if fully cleared. Auroral Armour, Rubiss and the Rainbow Drop.",
       "Next · Talontear Tunnel · Hero’s Shield"
     ],
     "aliases": {
+      "rubiss-rear": "dq3.rubiss-rear.1",
       "sanctum": "dq3.route.friends.108"
-    },
-    "places": [
-      70,
-      68
-    ]
+    }
   },
   {
     "slug": "talontear",
     "title": "Talontear Tunnel · Hero’s Shield",
     "chapter": "Rubiss & the Rainbow Drop",
+    "places": [
+      62
+    ],
     "lines": [
       "#Talontear Tunnel · B1",
       "Zoom to Talontear Tunnel NW of Tantegel for the Hero’s Shield.",
@@ -11772,16 +10854,19 @@
       },
       "#Departure audit",
       "<b>100 medals · 109 recruits · 136 bestiary entries</b> if fully cleared.",
-      "Next · Rainbow bridge & throne"
-    ],
-    "places": [
-      62
+      "Next · Zoma’s Citadel · Bridge to final battle"
     ]
   },
   {
     "slug": "zoma-gate",
-    "title": "Rainbow bridge & throne",
+    "title": "Zoma’s Citadel · Bridge to final battle",
     "chapter": "Zoma’s Citadel",
+    "places": [
+      72,
+      73,
+      74,
+      61
+    ],
     "lines": [
       "#NW of Rimuldar",
       "Retrace the stairs and rest outside. Zoom to Aliahan to claim the 100-medal Goddess Shield, then Zoom to Rimuldar.",
@@ -11828,21 +10913,6 @@
         "id": "dq3.zoma-gate.6",
         "text": "Search behind the throne. Press the button, then descend the stairs that appear."
       },
-      "#Departure audit",
-      "<b>101 medals · 110 recruits · 136 bestiary entries</b> if fully cleared.",
-      "Next · Zoma’s Citadel · Lower floors"
-    ],
-    "places": [
-      72,
-      73,
-      74
-    ]
-  },
-  {
-    "slug": "zoma-depths",
-    "title": "Zoma’s Citadel · Lower floors",
-    "chapter": "Zoma’s Citadel",
-    "lines": [
       "#Zoma’s Citadel · B2 landing",
       "From the B2 landing, take the stairs down to B3 before heading north onto the arrow tiles. Walk west to the wall and turn north.",
       {
@@ -11929,22 +10999,8 @@
         "id": "dq3.zoma-depths.11",
         "text": "Treasury · Shimmering Dress"
       },
-      "#Departure audit",
-      "<b>102 medals · 112 recruits · 141 bestiary entries</b> if fully cleared.",
-      "Next · Zoma · Final battles"
-    ],
-    "places": [
-      74
-    ]
-  },
-  {
-    "slug": "zoma",
-    "title": "Zoma · Final battles",
-    "chapter": "Zoma’s Citadel",
-    "lines": [
-      "#Zoma’s Citadel · Before the altar",
+      "#Zoma’s Citadel · Three guardians",
       "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories. Save before the boss sequence.",
-      "#Three guardians",
       "!<b>King Hydra</b> · No elemental weakness. Use dragon-slaying attacks or gear. Frizz, Sizz and fire breath do nothing.",
       "Use breath protection against King Hydra. Keep damage high between heals.",
       {
@@ -11952,7 +11008,7 @@
         "text": "Bestiary #158 · <b>King Hydra</b>"
       },
       "!<b>Soul of Baramos</b> · Use lightning (×1.3) or ice (×1.2). Bang deals just 10% damage.",
-      "The Soul of Baramos returns. Protect against sudden death. Its Bestiary entry was on the Rubiss page.",
+      "The Soul of Baramos returns. Protect against sudden death. Its Bestiary entry was at the Tower of Rubiss.",
       {
         "id": "dq3.zoma.1",
         "text": "Defeat the Soul of Baramos rematch"
@@ -11985,18 +11041,21 @@
         "text": "Watch the credits and save the cleared adventure"
       },
       "#Departure audit",
-      "<b>102 medals · 112 recruits · 144 bestiary entries</b> if fully cleared.",
-      "Next · Heavens · First three rooms"
+      "<b>102 medals · 112 recruits · 144 bestiary entries</b> if fully cleared. Citadel treasury, Zoma and cleared adventure saved.",
+      "Next · Heavens · Dragon Queen’s castle to the jail"
     ],
-    "places": [
-      74,
-      61
-    ]
+    "aliases": {
+      "zoma-depths": "dq3.zoma-depths.3",
+      "zoma": "dq3.route.bestiary.158"
+    }
   },
   {
     "slug": "heavens",
-    "title": "Heavens · First three rooms",
+    "title": "Heavens · Dragon Queen’s castle to the jail",
     "chapter": "Postgame · Heavens",
+    "places": [
+      58
+    ],
     "lines": [
       "#Dragon Queen’s castle",
       "Load the marked clear save. Return to the stained glass at the back of the Dragon Queen’s castle and enter the new light. The new area appears as ???.",
@@ -12059,19 +11118,6 @@
         "id": "dq3.heavens.12",
         "text": "Second SE branch · Mountaincleaver"
       },
-      "#Departure audit",
-      "<b>102 medals · 114 recruits · 144 bestiary entries</b> if fully cleared.",
-      "Next · Heavens · Pyramid to prison"
-    ],
-    "places": [
-      58
-    ]
-  },
-  {
-    "slug": "heavens-jail",
-    "title": "Heavens · Pyramid to prison",
-    "chapter": "Postgame · Heavens",
-    "lines": [
       "#Room 4 · Pyramid",
       {
         "id": "dq3.route.medals.103",
@@ -12141,13 +11187,21 @@
       },
       "#Departure audit",
       "<b>105 medals · 115 recruits · 150 bestiary entries</b> if fully cleared.",
-      "Next · Cloudsgate · Three riddles"
-    ]
+      "Next · Cloudsgate & Citadel Tower · Xenlon"
+    ],
+    "aliases": {
+      "heavens-jail": "dq3.route.medals.103"
+    }
   },
   {
     "slug": "cloudsgate",
-    "title": "Cloudsgate · Three riddles",
+    "title": "Cloudsgate & Citadel Tower · Xenlon",
     "chapter": "Postgame · Heavens",
+    "places": [
+      32,
+      66,
+      34
+    ],
     "lines": [
       "#Cloudsgate Citadel · Three riddles",
       "Continue through the dungeon to Cloudsgate. Register it for Zoom before leaving for rewards.",
@@ -12182,21 +11236,6 @@
         "id": "dq3.cloudsgate.4",
         "text": "Lozamii · East house next to the telescope user · Sage’s Stone"
       },
-      "#Departure audit",
-      "<b>106 medals · 116 recruits · 150 bestiary entries</b> if fully cleared.",
-      "Next · Citadel Tower · Xenlon"
-    ],
-    "places": [
-      32,
-      66,
-      34
-    ]
-  },
-  {
-    "slug": "citadel-tower",
-    "title": "Citadel Tower · Xenlon",
-    "chapter": "Postgame · Heavens",
-    "lines": [
       "#Citadel Tower · Upper floors",
       "Return to the NE room in Cloudsgate and report back. Split the Sage’s Stones between two characters before climbing the tower.",
       {
@@ -12245,14 +11284,22 @@
         "text": "Win within 35 turns · Choose the blank line below the visible wishes to open the Temple of Trials"
       },
       "#Departure audit",
-      "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared.",
-      "Next · Trial supplies & arena"
-    ]
+      "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared. Three riddles and first Xenlon wish.",
+      "Next · Temple of Trials · Preparation & hub"
+    ],
+    "aliases": {
+      "citadel-tower": "dq3.route.medals.107"
+    }
   },
   {
     "slug": "trial-prep",
-    "title": "Trial supplies & arena",
-    "chapter": "Postgame · Heavens",
+    "title": "Temple of Trials · Preparation & hub",
+    "chapter": "Temple of Trials",
+    "places": [
+      15,
+      72,
+      59
+    ],
     "lines": [
       "#Temple of Trials · Supplies",
       "Keep the four display items. The supply trial takes its items, so stash gear you want to keep and bring spares.",
@@ -12301,20 +11348,6 @@
         "id": "dq3.trial-prep.11",
         "text": "Rimuldar · Flame Armour ×4"
       },
-      "#Departure audit",
-      "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared.",
-      "Next · Temple of Trials · Hub"
-    ],
-    "places": [
-      15,
-      72
-    ]
-  },
-  {
-    "slug": "trial-hub",
-    "title": "Temple of Trials · Hub",
-    "chapter": "Temple of Trials",
-    "lines": [
       "#Temple of Trials · Arrival",
       "!Keep extra MP items for battles. Take four eligible weapons for each northern trial. Check everyone’s vocation can equip one before flying out.",
       "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Go south from the centre with Fading Jenny ready.",
@@ -12392,16 +11425,19 @@
       },
       "#Departure audit",
       "<b>108 medals · 118 recruits · 161 bestiary entries</b> if fully cleared.",
-      "Next · NW trial · Claws and boomerangs"
+      "Next · Temple of Trials · NW & NE wings"
     ],
-    "places": [
-      59
-    ]
+    "aliases": {
+      "trial-hub": "dq3.route.friends.118"
+    }
   },
   {
     "slug": "trial-nw",
-    "title": "NW trial · Claws and boomerangs",
+    "title": "Temple of Trials · NW & NE wings",
     "chapter": "Temple of Trials",
+    "places": [
+      59
+    ],
     "lines": [
       "#NW trial · West half",
       "!Equip every active character with claws or a boomerang before entering. Ineligible characters are vulnerable to instant defeat. Save before testing the portals.",
@@ -12478,19 +11514,6 @@
         "id": "dq3.trial-nw.13",
         "text": "Win both waves and light the NW pedestal"
       },
-      "#Departure audit",
-      "<b>109 medals · 119 recruits · 162 bestiary entries</b> if fully cleared.",
-      "Next · NE trial · Axes and staves"
-    ],
-    "places": [
-      59
-    ]
-  },
-  {
-    "slug": "trial-ne",
-    "title": "NE trial · Axes and staves",
-    "chapter": "Temple of Trials",
-    "lines": [
       "#NE trial · Entrance",
       "!Switch every party member to an axe or staff before entering. Check the equipment again after changing vocations.",
       "Descend just east of the entrance. Check both chests and return upstairs.",
@@ -12575,17 +11598,20 @@
         "text": "Light the NE pedestal and return to the hub"
       },
       "#Departure audit",
-      "<b>110 medals · 120 recruits · 162 bestiary entries</b> if fully cleared.",
+      "<b>110 medals · 120 recruits · 162 bestiary entries</b> if fully cleared. Both northern trials and their pedestals.",
       "Next · Grand Dragon & final checklist"
     ],
-    "places": [
-      59
-    ]
+    "aliases": {
+      "trial-ne": "dq3.trial-ne.1"
+    }
   },
   {
     "slug": "grand-dragon",
     "title": "Grand Dragon & final checklist",
     "chapter": "Temple of Trials",
+    "places": [
+      59
+    ],
     "lines": [
       "#Temple of Trials · North door",
       "Confirm five pedestals are lit. Restore normal equipment outside the restricted wings. Enter the north passage.",
@@ -12653,9 +11679,6 @@
     ],
     "aliases": {
       "final-audit": "dq3.final-audit.1"
-    },
-    "places": [
-      59
-    ]
+    }
   }
 ]
