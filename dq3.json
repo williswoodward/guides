@@ -4102,10 +4102,10 @@
         ]
       },
       "#Back toward the northern mountains",
-      "Find the iceberg directly north of the mountain ring. All three items are hidden on the ground. Use the central boulder to orient yourself.",
+      "Enter the iceberg north of the mountain ring. Start at your ship. All three items are hidden on the ground. <a href=\"https://www.youtube.com/watch?v=pIJQdDV_hpI&t=1353s\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the three pickups at 22:33 ↗</a>",
       {
         "id": "dq3.northern-ice.11",
-        "text": "NW of the boat, right bank of the tiny inlet · <b>Gustarang</b>",
+        "text": "<b>Gusterang</b> · From the boat, take a few steps NW. Search the ice immediately right of the little notch of water.",
         "spot": "28 · Iceberg north of the circular mountains"
       },
       {
@@ -4115,7 +4115,7 @@
       },
       {
         "id": "dq3.northern-ice.13",
-        "text": "East of the boulder near the NE edge · Mercury’s Bandana",
+        "text": "Mercury’s Bandana · From the central boulder, go right and slightly up. Search near the outer edge.",
         "spot": "28 · Iceberg north of the circular mountains"
       },
       {
@@ -4123,9 +4123,9 @@
         "text": "Bestiary #054 · <b>Hades Condor</b>",
         "spot": "28 · Iceberg north of the circular mountains"
       },
-      "!The Gustarang hits the whole enemy side. Equip it on a compatible attacker before the next long stretch of sailing.",
+      "!The Gusterang hits the whole enemy side. Equip it on a compatible attacker before the next long stretch of sailing.",
       "#Departure audit",
-      "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Gustarang, Ice Shield and Mercury’s Bandana. Recruits · Snapper. New encounters · Hades Condor.",
+      "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Gusterang, Ice Shield and Mercury’s Bandana. Recruits · Snapper. New encounters · Hades Condor.",
       "Next · Khoryv & Norvik · Coast"
     ]
   },
