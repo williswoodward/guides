@@ -313,17 +313,17 @@
       ]
     },
     {
-      "id": "dq3.medals.42",
-      "name": "Theddon south · Secret spot #55, NW of central boulder",
-      "from": [
-        "dq3.route.medals.42"
-      ]
-    },
-    {
       "id": "dq3.medals.43",
       "name": "Theddon · Centre of NE poison pool",
       "from": [
         "dq3.route.medals.43"
+      ]
+    },
+    {
+      "id": "dq3.medals.42",
+      "name": "Theddon south · Secret spot #55, NW of central boulder",
+      "from": [
+        "dq3.route.medals.42"
       ]
     },
     {
@@ -2256,20 +2256,20 @@
       "time": "day"
     },
     {
-      "id": "dq3.friend.39",
-      "name": "Whodoo · Heedoo Voodoo",
-      "place": "★ Theddon west · Across river · Night · Musk",
-      "from": [
-        "dq3.route.friends.39"
-      ],
-      "time": "night"
-    },
-    {
       "id": "dq3.friend.40",
       "name": "Hades · Walking Corpse",
       "place": "Theddon · NE building basement · Night",
       "from": [
         "dq3.route.friends.40"
+      ],
+      "time": "night"
+    },
+    {
+      "id": "dq3.friend.39",
+      "name": "Whodoo · Heedoo Voodoo",
+      "place": "★ Theddon west · Across river · Night · Musk",
+      "from": [
+        "dq3.route.friends.39"
       ],
       "time": "night"
     },
