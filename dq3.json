@@ -40,7 +40,7 @@
     "title": "Aliahan Castle",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#Audience · 2F",
+      "#Aliahan Castle · 2F audience",
       "Follow your mother north to the castle.",
       {
         "id": "dq3.castle.1",
@@ -108,7 +108,7 @@
     "title": "Aliahan",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#Castle bridge & west side",
+      "#Aliahan · Castle bridge & west side",
       {
         "id": "dq3.town.1",
         "text": "West exterior of castle · Hidden Medicinal Herb"
@@ -208,7 +208,7 @@
     "title": "Aliahan Island",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#Shiny spots · Western circuit",
+      "#Aliahan Island · Western sparkles",
       "Start outside Aliahan. Cross the western bridge and work along the sand before turning north toward Reeve.",
       {
         "id": "dq3.island.1",
@@ -407,7 +407,7 @@
     "title": "Reeve",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#South & centre",
+      "#Reeve · South & centre",
       {
         "id": "dq3.reeve.1",
         "text": "SE hayfield, NW corner · Medicinal Herb"
@@ -507,7 +507,7 @@
     "title": "Dreamer’s Tower",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#B1 & 1F",
+      "#Dreamer’s Tower · B1 & 1F",
       "Continue to Dreamer’s Tower B1. No new enemies on this stretch.",
       "Take the central stairs up. The locked basement cache is easier to clear on your way back.",
       {
@@ -593,7 +593,7 @@
     "title": "Red doors & Little Shrine",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#Thief’s Key sweep",
+      "#Aliahan Castle · Thief’s Key sweep",
       "Coming from the tower passage, clear the east side first. Cross to the west rooms before leaving.",
       {
         "id": "dq3.castle-red.1",
@@ -658,7 +658,7 @@
     "title": "Path of Promise & arrival shrine",
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
-      "#B1 · Sealed passage",
+      "#Path of Promise · B1 sealed passage",
       {
         "id": "dq3.path.1",
         "text": "Use the <b>Wrecking Ball</b> at the blocking wall"
@@ -761,7 +761,7 @@
     "title": "Romaria",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Shops & west house",
+      "#Romaria · Shops & west house",
       "Continue north to Romaria.",
       "!Friendly monster names depend on recruitment order. Match the species and location when checking your roster.",
       {
@@ -851,7 +851,7 @@
     "title": "Romaria Castle",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#1F · Southeast to northwest",
+      "#Romaria Castle · 1F",
       {
         "id": "dq3.romaria-castle.1",
         "text": "SE room pot · Dazzle-me-not"
@@ -965,7 +965,7 @@
     "title": "Romarian canyon to Khoryv",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Canyon · Shiny spots and secret clearings",
+      "#Romarian canyon · Sparkles & clearings",
       "From Romarian Road, go north into the canyon. Save the eastern bridge until Norvik is awake. ★ marks a secret spot.",
       {
         "id": "dq3.northlands.1",
@@ -1067,7 +1067,7 @@
     "title": "Khoryv",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Inn & item shop",
+      "#Khoryv · Inn & item shop",
       "Enter Khoryv before heading west.",
       {
         "id": "dq3.khoryv.1",
@@ -1246,7 +1246,7 @@
     "lines": [
       "Enter the tower from the south.",
       "The crown quest is optional. Clear it now for a medal, a recruit and two boss entries.",
-      "#1F & 2F",
+      "#Skyfell Tower · 1F & 2F",
       {
         "id": "dq3.skyfell.1",
         "text": "Right branch from south entrance · Chain Sickle"
@@ -1349,7 +1349,7 @@
     "title": "Romaria · Crown return",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Castle and arena",
+      "#Romaria Castle · Return the crown",
       {
         "id": "dq3.crown.1",
         "text": "Return the crown to the king"
@@ -1386,7 +1386,7 @@
     "title": "Khoryv to Norvik · Snow coast",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Northern sweep · Snow coast",
+      "#Khoryv to Norvik · Snow coast",
       "Zoom to Khoryv. Follow the east forest around the mountains to the snow. Sweep west toward Norvik.",
       {
         "id": "dq3.northlands.22",
@@ -1485,7 +1485,7 @@
     "title": "Norvik & the road to Faerie Village",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#East entrance & shops",
+      "#Norvik · East entrance & shops",
       "Enter Norvik from the east.",
       {
         "id": "dq3.norvik.1",
@@ -1610,7 +1610,7 @@
     "title": "Faerie Village",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#Village circuit",
+      "#Faerie Village · Queen & shops",
       {
         "id": "dq3.faerie.1",
         "text": "East entrance pot · 66 G"
@@ -1659,7 +1659,7 @@
     "title": "Underground Lake & waking Norvik",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "#B1 · Two ways down",
+      "#Underground Lake · B1 stairs",
       "Head south from Faerie Village to the Underground Lake. Save the restricted shop for a later disguise.",
       {
         "id": "dq3.lake.1",
@@ -1760,7 +1760,7 @@
     "title": "Asham region",
     "chapter": "Asham, Ibis & the Pyramid",
     "lines": [
-      "#East of the bridge",
+      "#Asham region · East of the bridge",
       "Return to Romarian Road. Cross the eastern bridge and turn south. The brown hill holds both a sparkle and a separate clearing.",
       {
         "id": "dq3.asham-fields.1",
@@ -1882,7 +1882,7 @@
     "title": "Asham",
     "chapter": "Asham, Ibis & the Pyramid",
     "lines": [
-      "#Day · Northwest and shops",
+      "#Asham by day · Northwest & shops",
       {
         "id": "dq3.route.friends.12",
         "text": "Recruit · <b>Smiley · Bag O' Laughs</b> · NW streets · Day",
@@ -1949,7 +1949,7 @@
     "title": "Ibis desert & Desert Shrine",
     "chapter": "Asham, Ibis & the Pyramid",
     "lines": [
-      "#Northeast approach",
+      "#Ibis desert · Northeast approach",
       "Leave Asham southwest toward the sand. Ibis is in the southwest, the Pyramid in the northwest and the shrine by the southeastern swamp.",
       {
         "id": "dq3.desert.1",
@@ -2118,7 +2118,7 @@
     "title": "Ibis",
     "chapter": "Asham, Ibis & the Pyramid",
     "lines": [
-      "#West residential district",
+      "#Ibis · West residential district",
       {
         "id": "dq3.route.medals.21",
         "text": "<b>Mini Medal #20</b> · Middle stone in the SW cemetery group"
@@ -2212,7 +2212,7 @@
     "title": "Ibis Palace",
     "chapter": "Asham, Ibis & the Pyramid",
     "lines": [
-      "#Surroundings · Side entrances",
+      "#Ibis Palace · Side entrances",
       "Continue into the palace while it’s dark for the throne and western 2F recruit.",
       "Before the main doors, explore the isolated right side near the southern entrance. Then wrap around to the northwest beyond the columns.",
       {
@@ -2281,7 +2281,7 @@
       "Leave Ibis and walk north across the desert to the Pyramid.",
       "Starting count · 22 medals after Ibis Palace. Story steps are marked. Other rows cover full completion, including the optional claws run.",
       "!When a <b>Mummy</b> appears, switch to manual tactics. Leave one alive and defend until it calls a <b>Walking Corpse</b>. Kill the summon before the Mummy. Mummy Boys are a different enemy.",
-      "#1F · Main entrance",
+      "#Pyramid · 1F main entrance",
       "Use the front door. Skirt the grey scales of justice at both crossroads. Save the drop for your second trip. Spells work above ground.",
       "At the first scales, sweep west, then cross back around the edge to the east.",
       {
@@ -2587,7 +2587,7 @@
     "title": "Ibis Palace · Magic Key",
     "chapter": "Magic Key tour",
     "lines": [
-      "#1F · West treasury",
+      "#Ibis Palace · West treasury",
       "Zoom to Ibis while it’s still dark and enter the palace through the front doors. If the guards block the treasure rooms, rest until night at the inn. Open the blue doors on the north side of 1F.",
       {
         "id": "dq3.ibis-key.1",
@@ -2657,7 +2657,7 @@
     "title": "Romarian Outpost to Portoga",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Tunnel to Portoga",
+      "#Romarian Outpost · Tunnel to Portoga",
       "Zoom to the outpost west of Romaria. Use the Magic Key to get through the previously blocked passage and descend to B1.",
       {
         "id": "dq3.outpost-key.1",
@@ -2748,7 +2748,7 @@
     "title": "Portoga",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#North entrance & shop yard",
+      "#Portoga · North entrance & shop yard",
       "Start by the church and the northeast exit. Work through the locked northern building before moving south to the shops.",
       {
         "id": "dq3.portoga.1",
@@ -2822,7 +2822,7 @@
     "title": "Portoga Castle · Royal Missive",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Audience & treasury",
+      "#Portoga Castle · Audience & treasury",
       "Visit the castle for the Royal Missive before heading east of Asham.",
       {
         "id": "dq3.portoga-castle.1",
@@ -2850,7 +2850,7 @@
         "id": "dq3.portoga-castle.6",
         "text": "Story · Speak to the king for the <b>Royal Missive</b> and the black pepper request"
       },
-      "#Waterfront · Night",
+      "#Portoga waterfront · Night",
       "Return outside to the three stone piers in front of the castle. If necessary, rest until night at the town inn.",
       {
         "id": "dq3.route.friends.17",
@@ -2883,7 +2883,7 @@
           ]
         ]
       },
-      "#Entrance and well",
+      "#Nordy’s Grotto · Entrance & well",
       {
         "id": "dq3.route.medals.19",
         "text": "<b>Mini Medal #30</b> · Barrel"
@@ -2932,7 +2932,7 @@
     "title": "Western Baharata & Olivia’s Promontory",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Grotto exit to the northern coast",
+      "#Nordy’s Grotto to the northern coast",
       "Take the east exit from the grotto. Turn north for the first sparkle.",
       {
         "id": "dq3.baharata-west.1",
@@ -3011,7 +3011,7 @@
     "title": "Baharata lakes & desert",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#South from the inn",
+      "#South from Olivia’s Promontory",
       "Leave the teleportal for the Ultimate Key. Exit the inn at Olivia’s Promontory and walk south toward the first lake. Check just east of your path for a sparkle.",
       {
         "id": "dq3.baharata-lakes.1",
@@ -3160,7 +3160,7 @@
     "title": "Baharata",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#Pepper shop & southwest house",
+      "#Baharata · Pepper shop & SW house",
       "Look for the pepper shop south of the equipment shop. Follow the conversation about the kidnapped girl before leaving town.",
       {
         "id": "dq3.baharata.1",
@@ -3333,7 +3333,7 @@
     "title": "Kidnapper’s Cave & Baharata pepper shop",
     "chapter": "Portoga & the black pepper",
     "lines": [
-      "#B1 · North row",
+      "#Kidnapper’s Cave · B1 north row",
       "Return to the cave mouth. No need to cross the bridge again.",
       "Use the entrance stairs as your landmark in this grid of similar rooms. Sweep the north edge from right to left, then work south down the west edge. The southeast staircase advances the story.",
       "!The B1 directions identify rooms relative to the map. The exact turns through the connecting doorways are unverified. Keep the floor map open when matching the grid.",
@@ -3459,7 +3459,7 @@
     "title": "Alltrades Abbey · Black Pepper",
     "chapter": "Alltrades Abbey & the ship",
     "lines": [
-      "#Southern approach",
+      "#Alltrades Abbey · Southern approach",
       "Zoom to Kidnapper’s Cave. Cross the bridge east, then turn north past the trees.",
       "From the sparkle NE of the cave bridge, walk NW for the armour. Follow the coast east, then turn NW to Alltrades Abbey.",
       {
@@ -3492,7 +3492,7 @@
         "id": "dq3.route.bestiary.59",
         "text": "Bestiary #059 · <b>Whackanape</b>"
       },
-      "#Outside & merchant",
+      "#Alltrades Abbey · Grounds & merchant",
       "Enter the abbey and save with the nun. At night, check the NE grounds for Slimon. By day, collect the pepper first and rest downstairs until night before leaving.",
       "Speak to the travelling merchant on 1F.",
       {
@@ -3563,7 +3563,7 @@
         ]
       },
       "Enter the tower and climb to the <b>Words of Wisdom</b>. You’ll return to Portoga after the climb.",
-      "#1F · Around the portal",
+      "#Tower of Transcendence · 1F portal",
       "!Bring Musk if you have no Monster Wrangler. Walk rather than dash on the ropes. The first rope is crossed east, the second west.",
       "Head north from the entrance toward the central teleportal. Loot both sides before using any stairs. This dungeon is optional for the ship.",
       {
@@ -3652,7 +3652,7 @@
     "title": "Portoga · Ship and lighthouse",
     "chapter": "Alltrades Abbey & the ship",
     "lines": [
-      "#Royal handover",
+      "#Portoga Castle · Get the ship",
       "If you’re changing vocations, Zoom to Alltrades Abbey first. Then Zoom to Portoga and enter the castle throne room with the Black Pepper.",
       {
         "id": "dq3.portoga-ship.1",
@@ -3695,7 +3695,7 @@
     "title": "Romaria Gulf",
     "chapter": "Portoga to Romaria",
     "lines": [
-      "#Lighthouse shore",
+      "#Portoga Lighthouse · SW shore",
       "Make your first shore stop southwest of the lighthouse late in the day.",
       {
         "id": "dq3.route.friends.28",
@@ -3861,7 +3861,7 @@
     "title": "Tower river to Mur",
     "chapter": "Mur & Wayfarer’s Inn by ship",
     "lines": [
-      "#Tower to the river mouth",
+      "#Tower of Transcendence to the river mouth",
       "Zoom to the Tower of Transcendence and board at the river beside it. Check the water before heading east.",
       {
         "id": "dq3.mur-sea.1",
@@ -3955,7 +3955,7 @@
     "title": "Mur · Ortega’s Helm",
     "chapter": "Mur & Wayfarer’s Inn by ship",
     "lines": [
-      "#South entrance & inn",
+      "#Mur · South entrance & inn",
       "Sail south to Mur on the snowy coast. Enter the village.",
       {
         "id": "dq3.mur.1",
@@ -4038,7 +4038,7 @@
     "title": "Mur snowfields & mountain pass",
     "chapter": "Mur & Wayfarer’s Inn by ship",
     "lines": [
-      "#Northern snowfields",
+      "#Mur · Northern snowfields",
       "Leave Mur by the west exit and walk NW into the snow.",
       {
         "id": "dq3.abbey-fields.10",
@@ -4148,7 +4148,7 @@
     "title": "Wayfarer’s Inn & Aliahan",
     "chapter": "Mur & Wayfarer’s Inn by ship",
     "lines": [
-      "#Eastern peninsula",
+      "#Wayfarer’s Inn · Eastern peninsula",
       "From the Staff of Sentencing clearing, walk east to the first sparkle. Continue east to the second.",
       {
         "id": "dq3.wayfarer-fields.2",
@@ -4305,7 +4305,7 @@
     "title": "Northern sea · Icebergs",
     "chapter": "Northern and western coasts",
     "lines": [
-      "#East of the mountain ring",
+      "#NE from the Shrine of the Dwarf",
       "Sail NE from the Shrine of the Dwarf. Check the water beside the tiny white islet just off the snowy point for an iceberg. Enter at night for Snapper.",
       {
         "id": "dq3.route.friends.30",
@@ -4445,7 +4445,7 @@
     "title": "Khoryv & Norvik · Coast",
     "chapter": "Northern and western coasts",
     "lines": [
-      "#North shore",
+      "#Khoryv · North coast",
       "Follow the coastline west. Duck into the inlet NE of Khoryv, sail straight back out to the offshore sparkle, then continue west.",
       "!The Gusterang hits the whole enemy side. Equip it on a compatible attacker before the next long stretch of sailing.",
       {
@@ -4547,7 +4547,7 @@
     "title": "Edina & the western coast",
     "chapter": "Northern and western coasts",
     "lines": [
-      "#Island circuit",
+      "#Edina · Nearby islands",
       "Sail west to the small island with a castle just off the coast.",
       {
         "id": "dq3.edina-sea.1",
@@ -4740,7 +4740,7 @@
     "title": "Lanson · Island and town",
     "chapter": "Southern crossing to Lanson",
     "lines": [
-      "#Southern continent · Land pickups",
+      "#Lanson · Island sparkles",
       "Leave Lanson on foot. Check the two land sparkles before shopping.",
       {
         "id": "dq3.lanson-fields.1",
@@ -4787,7 +4787,7 @@
         "id": "dq3.lanson.5",
         "text": "Bedroom drawer · Magical Skirt"
       },
-      "#Central tent & eastern shop",
+      "#Lanson · Item tent & eastern shop",
       "Search around the tree between the NW house and the item tent, then buy supplies before changing the time.",
       {
         "id": "dq3.lanson.6",
@@ -4848,7 +4848,7 @@
     "title": "Edina · Castle and gardens",
     "chapter": "Edina & the Ultimate Key",
     "lines": [
-      "#Night · Guard and ground floor",
+      "#Edina at night · Guard & ground floor",
       "In Lanson, rest until night and Zoom to Edina.",
       "!Can’t cast Fade? You’ll need two Fading Jennies. If you’re short, buy them at Lanson’s central item tent by day (300 G each), then rest until night and Zoom back.",
       "Just before the guard, use one Fading Jenny or cast Fade. Walk straight through while invisible. Save the second Jenny for morning.",
@@ -4907,7 +4907,7 @@
     "title": "Edina · Boulder puzzle",
     "chapter": "Edina & the Ultimate Key",
     "lines": [
-      "#B1 · Set up the lanes",
+      "#Edina Castle · B1 boulder puzzle",
       "Save with the nun in Edina, then take the stairs down on the west side of 1F.",
       "Label the original left, middle and right boulders A, B and C. North is toward the three blue diamonds. Each number counts pushes of that boulder. Walk around to change sides before pushing again.",
       "!Start with untouched rocks. You cannot pull a rock back from a wall. If the layout no longer matches, reload the save at the nun before continuing.",
@@ -4963,7 +4963,7 @@
     "title": "Edina · Daytime rooftop",
     "chapter": "Edina & the Ultimate Key",
     "lines": [
-      "#2F to the eastern roof",
+      "#Edina by day · 2F to the roof",
       "Return upstairs to 1F and leave the castle. Rest until morning at an inn, then Zoom back to Edina. Use your second Fading Jenny or cast Fade at the guard.",
       "Inside, use the stairs going up by the western garden entrance. After the upstairs scene, exit south onto the roof. Go west first, then follow the parapet clockwise.",
       {
@@ -5013,13 +5013,13 @@
     "title": "Shallows Shrine & Mur storeroom",
     "chapter": "Edina & the Ultimate Key",
     "lines": [
-      "#Northern ocean",
+      "#Mur to Shallows Shrine",
       "With the Bottomless Pot, Zoom to Mur, exit and board your ship. Sail north toward the large ring of exposed rocks in the upper central ocean. From the Shrine of the Dwarf the same shoals lie to the east. Look for a ring with an open centre rather than a single secret-spot rock.",
       {
         "id": "dq3.shallows.1",
         "text": "Story · At the shoals use the <b>Bottomless Pot</b> from your inventory to raise the shrine"
       },
-      "#Raised shrine",
+      "#Shallows Shrine · Ultimate Key",
       "Enter and approach the lone chest. Check the tile immediately behind it before leaving the chamber.",
       {
         "id": "dq3.shallows.2",
@@ -5113,7 +5113,7 @@
     "title": "Ibis coast to Wayfarer’s Shrine",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
-      "#West of the desert",
+      "#Ibis · West coast",
       "Zoom to Portoga and sail SW past the lighthouse. Look for two sparkles west of the Pyramid and take the eastern one first.",
       {
         "id": "dq3.ibis-sea.1",
@@ -5149,7 +5149,7 @@
           ]
         ]
       },
-      "#Two-bridge island",
+      "#Wayfarer’s Shrine · Two-bridge island",
       "Sail south to the island with two bridges. Check the water SW of Wayfarer’s Shrine, then land there.",
       {
         "id": "dq3.ibis-sea.4",
@@ -5195,7 +5195,7 @@
     "title": "Wayfarer’s Shrine & island",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
-      "#Shrine interior",
+      "#Wayfarer’s Shrine · Interior",
       "Land on the two-bridge island and walk to the shrine.",
       {
         "id": "dq3.wayfarer-shrine.1",
@@ -5297,7 +5297,7 @@
     "title": "Theddon · River and coast",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
-      "#Theddon river",
+      "#Theddon · River approach",
       "Return to the ship at Wayfarer’s Shrine and sail a short way south. Turn east into the second inlet, the one with no bridge blocking it.",
       {
         "id": "dq3.ibis-sea.8",
@@ -5326,7 +5326,7 @@
         "id": "dq3.ibis-sea.11",
         "text": "Enter Theddon to register Zoom"
       },
-      "#Day · Get the Night Light",
+      "#Theddon by day · Get the Night Light",
       "If you arrive at night, sleep at the inn. By day, begin inside the inn.",
       {
         "id": "dq3.route.friends.41",
@@ -5353,7 +5353,7 @@
         "text": "Upstairs chest · <b>Night Light</b>"
       },
       "Leave town. Use the Night Light before crossing west to the tree.",
-      "#Western bank · After dark",
+      "#West of Theddon · After dark",
       {
         "id": "dq3.route.friends.39",
         "spot": "54 · Tree west of Theddon",
@@ -5429,7 +5429,7 @@
     "title": "Theddon · Night and Green Orb",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
-      "#Night · Northeast ruins",
+      "#Theddon at night · NE ruins",
       "Zoom back to Theddon. Use the Night Light outside before entering.",
       "Go to the open building beyond the NE poison pool. Talk to the villagers before heading downstairs.",
       {
@@ -5547,7 +5547,7 @@
         "text": "Second pot · Yggdrasil Leaf",
         "spot": "35 · Iceberg off the western shore"
       },
-      "#Green Orb shrine",
+      "#Shrine of the Everbird · Green Orb",
       "Land on the ice and walk to the shrine near the centre.",
       {
         "id": "dq3.everbird-sea.5",
@@ -5904,7 +5904,7 @@
     "title": "Merchantburg · Founding",
     "chapter": "Eastern coast & Merchantburg",
     "lines": [
-      "#Mountain settlement",
+      "#Merchantburg · Find the settlement",
       "Follow the east coast south from the shrine. Look for the small settlement against the mountains. Its initial map label is three question marks.",
       {
         "id": "dq3.merchant-coast.1",
@@ -5917,7 +5917,7 @@
         "text": "Bring a spare Merchant to the settlement"
       },
       "!Pick a name you like. It becomes part of the town name. The Merchant stays behind for most of the town’s development. No training or valuable gear is needed.",
-      "#Eastern continent · ???",
+      "#Merchantburg · Return to ???",
       "Zoom to ??? on the eastern coast near the mountains. If you missed it, sail west from Portoga across the map edge, then slightly north along the shore.",
       {
         "id": "dq3.merchantburg.2",
@@ -5960,7 +5960,7 @@
     "title": "Merchantburg to Persistence",
     "chapter": "Eastern coast & Merchantburg",
     "lines": [
-      "#East from the settlement",
+      "#East from Merchantburg",
       "With your regular party restored, leave the new town and head east.",
       {
         "id": "dq3.merchant-coast.2",
@@ -6131,7 +6131,7 @@
     "title": "Persistence · River maze",
     "chapter": "Eastern coast & Merchantburg",
     "lines": [
-      "#Northeast marsh at night",
+      "#Persistence · NE marsh at night",
       "Take the NE channels to the purple marsh. Land and enter the clearing while it’s dark.",
       {
         "id": "dq3.persistence-inlets.1",
@@ -6360,7 +6360,7 @@
     "title": "Teleportal Shrine, Olivia & Merchantburg",
     "chapter": "Ultimate Key tour",
     "lines": [
-      "#Square pool",
+      "#Teleportal Shrine · Square pool",
       {
         "id": "dq3.outpost-ultimate.3",
         "text": "Story route · Step onto the portal to Teleportal Shrine"
@@ -6371,7 +6371,7 @@
         "text": "<b>Mini Medal #51</b> · Search along the pond’s northern edge"
       },
       "!The disguised priest and the cat in the offshore rocks east of here require Ra’s Mirror. Neither is a recruit on this visit.",
-      "#Outside · Night hunt",
+      "#Teleportal Shrine · Night hunt",
       "Step outside onto land and use the Night Light if necessary. Search on the island around the shrine. Put fast attackers on manual orders. Multi-hit attacks give several chances to deal chip damage before the target flees.",
       {
         "id": "dq3.route.bestiary.69",
@@ -6431,7 +6431,7 @@
     "title": "Pirates’ Den coast to Lozamii",
     "chapter": "Lozamii, Red Orb & eastern mountains",
     "lines": [
-      "#Between the eastern continents",
+      "#Merchantburg · Sail south",
       "Board on the coast beside your Merchant’s town. Sail south into the gulf.",
       "Look for the lone rocks north of Wayfarer’s Chapel. Match recruits by species if the names differ.",
       {
@@ -6449,7 +6449,7 @@
         "text": "Barrel · Tortoise Shell",
         "spot": "51 · Central gulf rocks"
       },
-      "#East coast of the southeastern continent",
+      "#East coast to Pirates’ Den",
       "Pick up the northern cache before tracing the east coastline south toward the pirate settlement.",
       {
         "id": "dq3.pirate-sea.3",
@@ -6495,7 +6495,7 @@
         "text": "Pot · Hermes’ Hat",
         "spot": "52 · Rocks between the cape and Lozamii"
       },
-      "#Tiny island and outer sea",
+      "#Lozamii · Island & outer sea",
       {
         "id": "dq3.lozamii-sea.3",
         "text": "Approach to Lozamii · Bronze Knife ×3, Turban ×2",
@@ -6539,7 +6539,7 @@
     "title": "Lozamii",
     "chapter": "Lozamii, Red Orb & eastern mountains",
     "lines": [
-      "#Dusk · Southeast house",
+      "#Lozamii at dusk · SE house",
       "Rest until dusk at an inn and Zoom to Lozamii for Pinchy.",
       "!Friendly names vary with recruitment order. Use the species and location to identify each recruit.",
       "Cross the bridges to the southeast house. Stay outside and circle to the top-left corner of its outer wall.",
@@ -6612,7 +6612,7 @@
     "title": "Pirates’ Den · Red Orb",
     "chapter": "Lozamii, Red Orb & eastern mountains",
     "lines": [
-      "#Day · Entrance to the storeroom",
+      "#Pirates’ Den by day · Storeroom",
       "Rest until morning and Zoom to Pirates’ Den.",
       "Visit while the pirates are away. Start with the pair of barrels just northwest of the entrance.",
       {
@@ -6689,7 +6689,7 @@
     "title": "Pirates’ Den · Southern forest",
     "chapter": "Lozamii, Red Orb & eastern mountains",
     "lines": [
-      "#South of the hideout",
+      "#South of Pirates’ Den",
       "Leave Pirates’ Den on foot. If it’s already late, rest until dawn and Zoom back for Baatholomewe. Walk south from the entrance for the first sparkle.",
       {
         "id": "dq3.pirates-forest.1",
@@ -6792,7 +6792,7 @@
     "title": "Eastern mountains & poison pools",
     "chapter": "Lozamii, Red Orb & eastern mountains",
     "lines": [
-      "#West side of the range",
+      "#Pirates’ Den · Western mountain slopes",
       "Start at the sparkle just north of Baatholomewe’s boulder. Round the lowest point of the mountains to the west.",
       {
         "id": "dq3.east-mountains.1",
@@ -6897,7 +6897,7 @@
     "title": "Pirates’ Den to the central sea",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#Isolated beach",
+      "#Beach west of Pirates’ Den",
       "Zoom to Pirates’ Den and board on the west side for the coastal route.",
       "Check both sparkles on the beach west of Pirates’ Den before sailing toward the equator.",
       {
@@ -7017,7 +7017,7 @@
     "title": "Central sea to Fifer’s Spire",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#Northwest to the rocks",
+      "#Sea rocks SE of Mur",
       "Sail NW from the coastal sparkle to the rock cluster SE of Mur.",
       {
         "id": "dq3.jipang-east.5",
@@ -7080,7 +7080,7 @@
     "title": "Fifer’s Spire · Desert, lake & land bridge",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#NW from the tower",
+      "#NW from Fifer’s Spire",
       "Zoom to Fifer’s Spire and walk NW toward the first clearing.",
       {
         "id": "dq3.fifer-approach.2",
@@ -7217,7 +7217,7 @@
     "title": "Fifer’s Spire · Lower floors",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#1F · Inner ring",
+      "#Fifer’s Spire · 1F inner ring",
       "Zoom back to Fifer’s Spire and enter.",
       "Go through the north red door. Follow the inner ring NW.",
       {
@@ -7264,7 +7264,7 @@
     "title": "Fifer’s Spire · Rope drop",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#5F · West to east",
+      "#Fifer’s Spire · 5F west to east",
       "Start at the west rope. Retrace your steps after opening each chest.",
       {
         "id": "dq3.fifer-ropes.2",
@@ -7416,7 +7416,7 @@
     "title": "Gaia’s Navel · Blue Orb",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#B3 · Orb chamber",
+      "#Gaia’s Navel · B3 orb chamber",
       "Return to B2. Walk east and descend the NE stairs.",
       "Skip the south branch at the first fork. Follow the other passage toward the orb. Stop before approaching it.",
       "!Restore HP and MP. Equip spell protection against fire and wind. Magic Shield, Asbestos Earrings and Aerofoil Earrings are useful here.",
@@ -7559,7 +7559,7 @@
     "title": "Jipang · Village",
     "chapter": "Jipang & the Purple Orb",
     "lines": [
-      "#Dusk · East entrance",
+      "#Jipang at dusk · East entrance",
       "Rest until dusk at an inn, then Zoom back to Jipang.",
       "Check the NE corner first while the light lasts. Turn north immediately from the east entrance. Use a Fading Jenny or Fade before rounding the NE house if you lack a Monster Wrangler.",
       {
@@ -7635,7 +7635,7 @@
     "title": "Jipang · Palace",
     "chapter": "Jipang & the Purple Orb",
     "lines": [
-      "#North steps & kitchen",
+      "#Jipang Palace · North steps & kitchen",
       "Rest until morning at an inn and Zoom back to Jipang for the palace audience.",
       "Approach the central palace at the north end. At the top of its wide staircase turn left before going indoors.",
       {
@@ -7682,7 +7682,7 @@
     "title": "Orochi’s Lair & Purple Orb",
     "chapter": "Jipang & the Purple Orb",
     "lines": [
-      "#B1 · First two forks",
+      "#Orochi’s Lair · B1 forks",
       "Leave the palace and walk east from Jipang into the volcano. Take the first south branch.",
       {
         "id": "dq3.orochi-lair.2",
@@ -7731,7 +7731,7 @@
         "id": "dq3.route.bestiary.153",
         "text": "Bestiary #153 · <b>Orochi</b>"
       },
-      "#Rematch · Palace",
+      "#Jipang Palace · Orochi rematch",
       "Follow Orochi through the portal. Heal and save before speaking to the wounded ruler in Jipang.",
       {
         "id": "dq3.orochi-purple.7",
@@ -7774,7 +7774,7 @@
         "text": "SW shop · Upstairs pot · 434 G"
       },
       "Check the ground beside the lamp east of the church while you’re here.",
-      "#Set up the dusk recruit",
+      "#Teleportal Shrine to Wayfarer’s Chapel",
       "Rest at an inn until dusk. Zoom to Teleportal Shrine and take the east portal to Wayfarer’s Chapel.",
       "#Wayfarer’s Chapel · Dusk",
       {
@@ -7824,7 +7824,7 @@
         "text": "Same clearing · Magic Water"
       },
       "!If it’s already night, rest until dusk and return through the chapel. The Night Light skips dusk.",
-      "#Around the mountain",
+      "#Mountain path to Manoza",
       "Follow the mountain counterclockwise toward Manoza. Watch for Ursa Major on this walk or on the later cave trip.",
       "Before entering Manoza, collect the sparkle just east of town.",
       {
@@ -7864,7 +7864,7 @@
     "title": "Manoza · Town",
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
-      "#Inn to cemetery",
+      "#Manoza · Inn to cemetery",
       {
         "id": "dq3.manoza-town.1",
         "text": "Inn · Left drawer on the north wall · Boxer Shorts"
@@ -7953,7 +7953,7 @@
     "title": "Manoza Castle · Rooftop",
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
-      "#Kitchen to north garden",
+      "#Manoza Castle · Kitchen to north garden",
       "Walk east across the courtyard and unlock the side entrance. Enter by day. Save the throne room until after the roof.",
       {
         "id": "dq3.route.medals.67",
@@ -8011,7 +8011,7 @@
     "title": "Manoza · Prison and southern hills",
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
-      "#Prison",
+      "#Manoza Castle · Prison",
       "Unlock your cell with the Ultimate Key. Enter the cell directly north.",
       {
         "id": "dq3.route.medals.68",
@@ -8031,7 +8031,7 @@
         "text": "Opposite cell · NW pot · Fading Jenny"
       },
       "Exit east and follow the passage to the cemetery.",
-      "#SW clearing",
+      "#Manoza · SW clearing",
       "Leave town. Walk SW to the secret spot.",
       {
         "id": "dq3.manoza-jail.10",
@@ -8088,7 +8088,7 @@
     "title": "Manoza Cave · Chest trails",
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
-      "#B1",
+      "#Manoza Cave · B1",
       "Continue SE to the cave.",
       {
         "id": "dq3.manoza-cave.1",
@@ -8180,7 +8180,7 @@
     "title": "Ra’s Mirror & Boss Troll",
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
-      "#B2 · South trail",
+      "#Manoza Cave · B2 south trail",
       "Follow the southern path and count from the first chest.",
       {
         "id": "dq3.manoza-mirror.2",
@@ -8239,7 +8239,7 @@
         "text": "Recruit · <b>Imhopep · Mummy</b> · Night · Disguised as the man in the cemetery",
         "time": "night"
       },
-      "#Back to the bedroom",
+      "#Manoza Castle · King’s bedroom",
       "!Keep the Mod Rod for the Faerie Village shop before trading it in Grimland.",
       "Use the castle’s east side door. Climb the NE tower twice, drop off its SW corner and cross the roof to the bedroom.",
       "!Equip Rings of Clarity against confusion. Heal and save before approaching the bed.",
@@ -8273,7 +8273,7 @@
     "title": "Ra’s Mirror · Disguised monsters",
     "chapter": "Ra’s Mirror & the Yellow Orb",
     "lines": [
-      "#Night visits",
+      "#Night visits · Persistence, Reeve & Pirates’ Den",
       "Zoom to Persistence at night, then visit Reeve and Pirates’ Den. Use the Night Light outside each town if needed. Talk to each target with Ra’s Mirror in the bag.",
       {
         "id": "dq3.route.friends.63",
@@ -8358,7 +8358,7 @@
     "title": "Merchantburg · Yellow Orb",
     "chapter": "Ra’s Mirror & the Yellow Orb",
     "lines": [
-      "#Cabaret stage",
+      "#Merchantburg · Cabaret stage",
       "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the inn expansion page for earlier loot.",
       {
         "id": "dq3.yellow-orb.1",
@@ -8451,7 +8451,7 @@
         "id": "dq3.grimland-sea.3",
         "text": "Enter Grimland and register Zoom"
       },
-      "#West side of town",
+      "#Grimland · West side of town",
       "Start at the SW brazier.",
       {
         "id": "dq3.route.medals.59",
@@ -8568,7 +8568,7 @@
       "#Romaria · Inland sea",
       "Zoom to Romaria and restock before boarding the Ghost Ship.",
       "Sail SE into the inland sea. Use the Boatman’s Bone for a bearing and sail into the Ghost Ship.",
-      "#North to south",
+      "#Ghost Ship · Upper deck",
       {
         "id": "dq3.route.friends.74",
         "text": "Recruit · <b>Tenda · Squidzilla</b> · Night · Ghost Ship · North",
@@ -8605,7 +8605,7 @@
     "title": "Ghost Ship · Hold",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#B1",
+      "#Ghost Ship · B1",
       "Descend below deck. Check the NE corner before entering the treasury.",
       {
         "id": "dq3.route.friends.75",
@@ -8661,7 +8661,7 @@
     "title": "Olivia’s passage & Shrine of Shackles",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#West through the channel",
+      "#West from Olivia’s Promontory",
       "Zoom to Olivia’s Promontory. Sail west into the current with the locket. Use it if prompted.",
       {
         "id": "dq3.shackles.1",
@@ -8674,7 +8674,7 @@
           ]
         ]
       },
-      "#Shrine prison",
+      "#Shrine of Shackles · Prison",
       {
         "id": "dq3.route.medals.71",
         "text": "<b>Mini Medal #71</b> · Shrine of Shackles · NW pot"
@@ -8828,7 +8828,7 @@
     "title": "Mt. Necrogond · Garboyle",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#Summit",
+      "#Mt. Necrogond · Summit",
       "Zoom back to Mt. Necrogond with the Mountaincleaver. Equip fire resistance and climb directly to the crater.",
       "!Heal before approaching the rim. Use Insulatle against breath, Magic Barrier against spells and keep a healer free each round.",
       {
@@ -8888,7 +8888,7 @@
     "title": "Maw of the Necrogond · First ascent",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#L1",
+      "#Maw of the Necrogond · L1",
       "Restock MP recovery items before entering the Maw.",
       "Clear the branches before climbing. Return to the main junction after each dead end.",
       {
@@ -8958,7 +8958,7 @@
     "title": "Maw of the Necrogond · Pit and rivers",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#L2 · Lower pit room",
+      "#Maw of the Necrogond · L2 pit room",
       "Go to the centre dead end and drop into the pit.",
       {
         "id": "dq3.maw-rivers.1",
@@ -9019,7 +9019,7 @@
     "title": "Necrogond Shrine · Silver Orb",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#Beyond the Maw",
+      "#Necrogond Shrine · Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
         "text": "Outside the shrine · Banishing Bell, Dragontail Whip",
@@ -9521,7 +9521,7 @@
     "title": "Merchantburg · Final visit",
     "chapter": "Everbird world tour",
     "lines": [
-      "#After the uprising",
+      "#Merchantburg · After the uprising",
       "Visit the NW house. Find your Merchant at Patty’s Place in Aliahan after the farewell.",
       "!Save four Epic Aprons for the postgame. The town shop sells them.",
       {
@@ -9559,7 +9559,7 @@
     "title": "Dragon Queen’s mountain ring",
     "chapter": "Everbird world tour",
     "lines": [
-      "#Outside the clouds",
+      "#Dragon Queen’s castle · Outer peaks",
       "Fly to the ring of peaks on the NW continent. Start SW and follow the west slope north. Leave the castle until after Baramos.",
       {
         "id": "dq3.ring-mountains.1",
@@ -9646,7 +9646,7 @@
     "title": "Great Forest · Dwarf shrine",
     "chapter": "Everbird world tour",
     "lines": [
-      "#North edge",
+      "#Great Forest · North edge",
       "Fly east to the forest south of the Shrine of the Dwarf. Land on the NW mesa by day.",
       {
         "id": "dq3.great-forest.1",
@@ -9812,7 +9812,7 @@
     "title": "Baramos’s Lair · Jail and east tower",
     "chapter": "Baramos & the descent",
     "lines": [
-      "#Outer grounds · Night",
+      "#Baramos’s Lair at night · Outer grounds",
       "Fly NW from Necrogond Shrine. Land outside and use the Night Light. Take the east exit from the grounds into B1.",
       {
         "id": "dq3.route.medals.78",
@@ -9860,7 +9860,7 @@
     "title": "Baramos’s Lair · Throne room",
     "chapter": "Baramos & the descent",
     "lines": [
-      "#Waterfall detour",
+      "#Baramos’s Lair · Waterfall detour",
       "Use Safe Passage across the damage tiles. Take Central Tower’s SE exit and follow the roof east. Descend to South-East Tower.",
       {
         "id": "dq3.baramos-throne.1",
@@ -9923,7 +9923,7 @@
         "id": "dq3.dragon-queen.2",
         "text": "Portoga · Speak to the couple on the SE pier for Siren’s Sword"
       },
-      "#Castle in the mountain ring",
+      "#Dragon Queen’s castle · Mountain ring",
       "Fly inside the cleared ring. Start by day on the east side of the entrance.",
       {
         "id": "dq3.route.friends.88",
@@ -9973,7 +9973,7 @@
     "title": "West Tantegel Harbour",
     "chapter": "Alefgard · Tantegel",
     "lines": [
-      "#House to pier",
+      "#West Tantegel Harbour · House to pier",
       {
         "id": "dq3.west-harbour.1",
         "text": "Indoor drawer · Chain Mail"
@@ -10054,7 +10054,7 @@
     "title": "Galen’s House & northern desert",
     "chapter": "Alefgard · Tantegel",
     "lines": [
-      "#NW tip",
+      "#Galen’s House · NW tip",
       "Enter Galen’s House at the far NW point. Check the west lawn first.",
       {
         "id": "dq3.route.friends.91",
@@ -10133,7 +10133,7 @@
     "title": "Tantegel · Eastern foothills",
     "chapter": "Alefgard · Tantegel",
     "lines": [
-      "#From town to the NE point",
+      "#Tantegel · NE foothills",
       "Enter Tantegel to register Zoom. Leave town and follow the gap NE between the mountains.",
       {
         "id": "dq3.tantegel-east.1",
@@ -10181,7 +10181,7 @@
     "title": "Tantegel · Town",
     "chapter": "Alefgard · Tantegel",
     "lines": [
-      "#Shop and church",
+      "#Tantegel · Shop & church",
       "Zoom back to Tantegel.",
       {
         "id": "dq3.tantegel.1",
@@ -10266,7 +10266,7 @@
     "title": "Tantegel Castle · Sunstone",
     "chapter": "Alefgard · Tantegel",
     "lines": [
-      "#1F",
+      "#Tantegel Castle · 1F",
       {
         "id": "dq3.tantegel-castle.1",
         "text": "Speak to the king"
@@ -10451,7 +10451,7 @@
     "title": "Quagmire Cave & Alefgard’s inner sea",
     "chapter": "Alefgard · Sea circuit",
     "lines": [
-      "#Down the island chain",
+      "#Northern islands to Quagmire Cave",
       {
         "id": "dq3.sea-inner.1",
         "text": "SE of northern island · Holy Water ×3, Holy Lance, Silk Robe"
@@ -10592,7 +10592,7 @@
     "title": "Sanctum coast & Staff of Rain",
     "chapter": "Alefgard · Sea circuit",
     "lines": [
-      "#Outer coast",
+      "#Alefgard · Outer coast",
       "Retrace the eastern strait and turn south along the outside coast.",
       {
         "id": "dq3.sea-south.1",
@@ -10739,7 +10739,7 @@
     "title": "Craggy Cave",
     "chapter": "Alefgard · Southern towns",
     "lines": [
-      "#B1",
+      "#Craggy Cave · B1",
       "Zoom to Tantegel or sail north to the harbour and walk to town. Head SW from Tantegel to the cave. Save the NE staircase for last.",
       {
         "id": "dq3.craggy.1",
@@ -10926,7 +10926,7 @@
     "title": "Damdara · Orichalcum",
     "chapter": "Alefgard · Southern towns",
     "lines": [
-      "#Inn and shops",
+      "#Damdara · Inn & shops",
       "Zoom to Damdara. Go upstairs at the inn.",
       {
         "id": "dq3.damdara.1",
@@ -11048,7 +11048,7 @@
     "title": "Cantlin · Broken Blade",
     "chapter": "Alefgard · Southern towns",
     "lines": [
-      "#NW corner to west house",
+      "#Cantlin · NW corner to west house",
       {
         "id": "dq3.cantlin.1",
         "text": "NW pot · 67 G"
@@ -11256,7 +11256,7 @@
     "title": "Rimuldar · Outer bridges",
     "chapter": "Alefgard · Southern towns",
     "lines": [
-      "#Outer ring",
+      "#Rimuldar · Outer ring",
       "Follow the outside edge before taking the bridges into town.",
       {
         "id": "dq3.rimuldar.1",
@@ -11342,7 +11342,7 @@
     "title": "Kol · Northern continent",
     "chapter": "Kol & the legendary equipment",
     "lines": [
-      "#North coast",
+      "#Quagmire Cave to Kol · North coast",
       "Zoom to Quagmire Cave and board outside. Sail up the west coast to the NW tip.",
       {
         "id": "dq3.kol-fields.1",
@@ -11409,7 +11409,7 @@
     "title": "Kol · Faerie Flute",
     "chapter": "Kol & the legendary equipment",
     "lines": [
-      "#Hot springs",
+      "#Kol · Hot springs",
       "Zoom back to Kol.",
       {
         "id": "dq3.kol.1",
@@ -11512,7 +11512,7 @@
     "title": "Tower of Rubiss · Front stairs",
     "chapter": "Rubiss & the Rainbow Drop",
     "lines": [
-      "#1F",
+      "#Tower of Rubiss · 1F",
       "Bring the Faerie Flute from Kol. Zoom to the tower NW of Kol. Open the SW door with Ra’s Mirror in your bag.",
       {
         "id": "dq3.route.friends.106",
@@ -11583,7 +11583,7 @@
     "title": "Freeing Rubiss & the Rainbow Drop",
     "chapter": "Rubiss & the Rainbow Drop",
     "lines": [
-      "#Armour detour",
+      "#Tower of Rubiss · Armour detour",
       "On 3F take the SE stairs first. This route ends on 4F.",
       {
         "id": "dq3.rubiss-rear.1",
@@ -11656,7 +11656,7 @@
     "title": "Talontear Tunnel · Hero’s Shield",
     "chapter": "Rubiss & the Rainbow Drop",
     "lines": [
-      "#B1",
+      "#Talontear Tunnel · B1",
       "Zoom to Talontear Tunnel NW of Tantegel for the Hero’s Shield.",
       "!Spells are sealed here, including Evac. Stock healing items and keep enough for the walk back. Use healing abilities where available.",
       {
@@ -11749,7 +11749,7 @@
         "id": "dq3.zoma-gate.2",
         "text": "Same clearing · Seed of Defence, Seed of Life, Seed of Strength"
       },
-      "#1F · Side trip first",
+      "#Zoma’s Citadel · 1F side trip",
       "Take a staircase down to B1. Avoid the repeating centre stairs.",
       {
         "id": "dq3.zoma-gate.3",
@@ -11787,7 +11787,7 @@
     "title": "Zoma’s Citadel · Lower floors",
     "chapter": "Zoma’s Citadel",
     "lines": [
-      "#B2 to the separate pit room",
+      "#Zoma’s Citadel · B2 pit room",
       {
         "id": "dq3.zoma-depths.1",
         "text": "NW room · Scourge Whip"
@@ -11883,7 +11883,7 @@
     "title": "Zoma · Final battles",
     "chapter": "Zoma’s Citadel",
     "lines": [
-      "#Before the altar",
+      "#Zoma’s Citadel · Before the altar",
       "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories. Save before the boss sequence.",
       "#Three guardians",
       "Use breath protection against King Hydra. Keep damage high between heals.",
@@ -11945,7 +11945,7 @@
         "id": "dq3.route.friends.113",
         "text": "Recruit · <b>Alloy · Metal Slime</b> · NE clearing on the ??? world map"
       },
-      "#Room 1",
+      "#Heavens · Room 1",
       {
         "id": "dq3.heavens.2",
         "text": "West branch · Mimic"
@@ -12086,7 +12086,7 @@
     "title": "Cloudsgate · Three riddles",
     "chapter": "Postgame · Heavens",
     "lines": [
-      "#Citadel",
+      "#Cloudsgate Citadel · Three riddles",
       "Continue through the dungeon to Cloudsgate. Register it for Zoom before leaving for rewards.",
       {
         "id": "dq3.route.friends.116",
@@ -12134,7 +12134,7 @@
     "title": "Citadel Tower · Xenlon",
     "chapter": "Postgame · Heavens",
     "lines": [
-      "#Upper floors",
+      "#Citadel Tower · Upper floors",
       "Return to the NE room in Cloudsgate and report back. Split the Sage’s Stones between two characters before climbing the tower.",
       {
         "id": "dq3.route.medals.107",
@@ -12190,7 +12190,7 @@
     "title": "Trial supplies & arena",
     "chapter": "Postgame · Heavens",
     "lines": [
-      "#Before entering",
+      "#Temple of Trials · Supplies",
       "Keep the four display items. The supply trial takes its items, so stash gear you want to keep and bring spares.",
       {
         "id": "dq3.trial-prep.1",
@@ -12251,7 +12251,7 @@
     "title": "Temple of Trials · Hub",
     "chapter": "Temple of Trials",
     "lines": [
-      "#Arrival",
+      "#Temple of Trials · Arrival",
       "!Keep extra MP items for battles. Take four eligible weapons for each northern trial. Check everyone’s vocation can equip one before flying out.",
       "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Go south from the centre with Fading Jenny ready.",
       {
@@ -12339,7 +12339,7 @@
     "title": "NW trial · Claws and boomerangs",
     "chapter": "Temple of Trials",
     "lines": [
-      "#West half",
+      "#NW trial · West half",
       "!Equip every active character with claws or a boomerang before entering. Ineligible characters are vulnerable to instant defeat. Save before testing the portals.",
       {
         "id": "dq3.trial-nw.1",
@@ -12426,7 +12426,7 @@
     "title": "NE trial · Axes and staves",
     "chapter": "Temple of Trials",
     "lines": [
-      "#Entrance",
+      "#NE trial · Entrance",
       "!Switch every party member to an axe or staff before entering. Check the equipment again after changing vocations.",
       "Descend just east of the entrance. Check both chests and return upstairs.",
       {
@@ -12521,7 +12521,7 @@
     "title": "Grand Dragon & final checklist",
     "chapter": "Temple of Trials",
     "lines": [
-      "#North door",
+      "#Temple of Trials · North door",
       "Confirm five pedestals are lit. Restore normal equipment outside the restricted wings. Enter the north passage.",
       {
         "id": "dq3.route.friends.121",
