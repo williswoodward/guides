@@ -1,5 +1,8 @@
 # Walkthrough directions
 
+- Keep a complete dungeon or regional visit on one guide page, including adjacent floors, bosses and pickups. Use collapsible headings within the page. Split only unusually large areas at a clear change of route or objective. Keep one departure audit at the end.
+- When combining pages, preserve objective IDs and link each retired slug to its first objective in the merged page’s aliases. Keep older aliases, map locations and encounter notes intact.
+
 - Write for a first visit. Give the next action using what the player can see or already knows. If a visible pickup is out of reach, say so briefly. Explain the route or mechanic for reaching it when the player can use it.
 
 - At forks and staircases, identify the choice by floor, position, direction or a visible landmark. Describe what to pass and where to turn. Never identify an unexplored path by its outcome, such as “the dead-end stairs” or “the route onward.”
