@@ -6865,6 +6865,7 @@
           ]
         ]
       },
+      "!Stop at #177 for now. You’ll walk through the desert from Fifer’s Spire and finish at this land bridge when you recruit Manny.",
       "#Two stops below the poison pools",
       "Locate the purple patches on the region map. Use their southern edge as your reference and sweep from west to east without crossing the poison.",
       {
@@ -7207,6 +7208,7 @@
           ]
         ]
       },
+      "!Leave #244 on the raised sand east of here for Ramia. Continue SW to Manny. If you missed #177 on the Pirates’ Den route, grab it on the way across the land bridge.",
       "#South across the land bridge · Night",
       "From the sand, walk SW across the narrow strip of land connecting the two continents. Stay on foot. Where the mountains meet the west coast, use the Night Light if needed and enter the clearing.",
       {
@@ -9455,7 +9457,7 @@
       },
       {
         "id": "dq3.flight-manoza.4",
-        "text": "NE desert beach across the ridge · Aerofoil Earrings, Seed of Agility",
+        "text": "Fly NE from Manoza to the raised sand east of #176, near the land bridge · Aerofoil Earrings, Seed of Agility",
         "sparkles": [
           [
             244,
