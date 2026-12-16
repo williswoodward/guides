@@ -5647,7 +5647,7 @@
       },
       {
         "id": "dq3.route.bestiary.92",
-        "text": "Bestiary #092 · <b>Boreal Serpent</b>"
+        "text": "Bestiary #092 · <b>Boreal Serpent</b> · Rare (2.8%). <b>Don’t wait for it.</b> If it hasn’t appeared by the time you finish the island, leave it unchecked and move on."
       },
       "Board and sail just north of the ice island for the sparkle off its eastern half.",
       {
@@ -5728,7 +5728,7 @@
         "spot": "41 · Mountain beach east of Theddon"
       },
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. Shrine visited and island cleared.",
+      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. 79 entries is on track if Boreal Serpent is still unchecked.",
       "Next · Mur to Teleportal Shrine"
     ],
     "places": [
@@ -8504,6 +8504,7 @@
         "text": "Chest in the southeast corner · Magic Armour"
       },
       "#Island circuit",
+      "!Still missing Boreal Serpent #092? Use Log Kill if you defeat one while exploring Grimland. Keep moving if it doesn’t appear.",
       "Leave town on foot. Head west to the secret spot, then south to the southwest sparkle. Finish by following the south side around to the east.",
       {
         "id": "dq3.grimland-town.6",
@@ -9842,6 +9843,7 @@
         "id": "dq3.baramos-east.2",
         "text": "Search by the NE rocks · Flowing Dress"
       },
+      "!Boreal Serpent #092 can appear in Baramos’s Lair. If you skipped it on the ice island, use Log Kill when you defeat one.",
       "#East Tower",
       "Climb the eastern entrance to the roof. Cross to the next stairs and descend into Central Tower.",
       {
