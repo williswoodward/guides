@@ -7083,7 +7083,7 @@
       },
       "#Departure audit",
       "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Fifer’s Spire registered.",
-      "Next · Fifer’s Spire · Desert, lake & land bridge"
+      "Next · Fifer’s Spire · NW lake, desert & land bridge"
     ],
     "places": [
       29,
@@ -7092,22 +7092,11 @@
   },
   {
     "slug": "fifer-approach",
-    "title": "Fifer’s Spire · Desert, lake & land bridge",
+    "title": "Fifer’s Spire · NW lake, desert & land bridge",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#NW from Fifer’s Spire",
-      "Zoom to Fifer’s Spire and walk NW toward the first clearing.",
-      {
-        "id": "dq3.fifer-approach.2",
-        "text": "NW of tower · Dieamend, Medicinal Herb ×3, Moonwort Bulb ×2",
-        "sparkles": [
-          [
-            171,
-            968,
-            467
-          ]
-        ]
-      },
+      "#Fifer’s Spire · NW coast",
+      "Leave the tower on foot. Keep the ship parked for this whole section. Walk NW between the mountains and the sea to the clearing.",
       {
         "id": "dq3.fifer-approach.3",
         "text": "Central pot · Chimaera Wing",
@@ -7123,8 +7112,79 @@
         "text": "Search under the tree NW of the pot · 2,834 G",
         "spot": "Clearing NW of Fifer’s Spire"
       },
-      "#Low hills and sand",
-      "Head for the low hills NW of the desert.",
+      "Continue a short way NW along the coast to the sparkle.",
+      {
+        "id": "dq3.fifer-approach.2",
+        "text": "NW of tower · Dieamend, Medicinal Herb ×3, Moonwort Bulb ×2",
+        "sparkles": [
+          [
+            171,
+            968,
+            467
+          ]
+        ]
+      },
+      "#Fifer’s Spire · Lake on the snowy peninsula",
+      "Follow the coast NW until the land opens out. Keep the mountains on your right and head north to the small lake just inside the snowy coast. Walk around its south end to the trees on the west bank.",
+      "Use Padfoot before entering the trees unless you have a Monster Wrangler.",
+      {
+        "id": "dq3.fifer-approach.9",
+        "text": "Search the point of land jutting into the lake · Iron Axe",
+        "secret": [
+          54,
+          518,
+          225
+        ],
+        "spot": "Oasis · Trees on the west bank of the lake"
+      },
+      {
+        "id": "dq3.route.medals.61",
+        "text": "<b>Mini Medal #57</b> · Search the NW boulder",
+        "spot": "Oasis · Trees on the west bank of the lake"
+      },
+      {
+        "id": "dq3.route.friends.54",
+        "text": "Recruit · <b>Hoodwink · Hoodlum</b> · NE corner",
+        "spot": "Oasis · Trees on the west bank of the lake"
+      },
+      "Leave the oasis and walk NE through the forest between the sea and the mountains. Continue past the north end of the snow to the sparkle at the foot of the mountains.",
+      {
+        "id": "dq3.fifer-approach.7",
+        "text": "Forest north of the lake · Seed of Luck ×2, Seed of Strength ×2",
+        "sparkles": [
+          [
+            170,
+            973,
+            324
+          ]
+        ]
+      },
+      "#Fifer’s Spire · SE to the desert",
+      "Zoom to Fifer’s Spire. Walk SE along the narrow coastal path with the mountains on your left. Turn east around the end of the ridge.",
+      {
+        "id": "dq3.east-desert.4",
+        "text": "South side of the central mountains · Special Medicine, Dazzle-me-not ×4, 300 G",
+        "sparkles": [
+          [
+            173,
+            1091,
+            533
+          ]
+        ]
+      },
+      "Walk SE to the trees near the east coast.",
+      {
+        "id": "dq3.east-desert.3",
+        "text": "Forest north of the desert · Medicinal Herb, Strong Medicine ×2, Seed of Life",
+        "sparkles": [
+          [
+            174,
+            1127,
+            550
+          ]
+        ]
+      },
+      "Turn SW to the low hills on the west side of the desert.",
       {
         "id": "dq3.east-desert.1",
         "text": "Low hills northwest of the sand · Scale Shield, Chain Whip, Wayfarer’s Clothes",
@@ -7138,7 +7198,7 @@
       },
       {
         "id": "dq3.east-desert.2",
-        "text": "Turn southeast onto the sand · Angel Bell, Prayer Ring, Sandstorm Spear",
+        "text": "Walk SE onto the sand · Angel Bell, Prayer Ring, Sandstorm Spear",
         "sparkles": [
           [
             176,
@@ -7147,76 +7207,23 @@
           ]
         ]
       },
-      "#North into the forest",
-      "Walk north off the sand into the trees. Check the forest first, then use the central mountain range as your next landmark.",
-      {
-        "id": "dq3.east-desert.3",
-        "text": "Forest north of the desert · Medicinal Herb, Strong Medicine ×2, Seed of Life",
-        "sparkles": [
-          [
-            174,
-            1127,
-            550
-          ]
-        ]
-      },
-      {
-        "id": "dq3.east-desert.4",
-        "text": "South side of the central mountains · Special Medicine, Dazzle-me-not ×4, 300 G",
-        "sparkles": [
-          [
-            173,
-            1091,
-            533
-          ]
-        ]
-      },
-      "#NW lake",
-      "Continue NW to the lake near the coast.",
-      {
-        "id": "dq3.fifer-approach.7",
-        "text": "Forest NW of the last mountain · Seed of Luck ×2, Seed of Strength ×2",
-        "sparkles": [
-          [
-            170,
-            973,
-            324
-          ]
-        ]
-      },
-      "Enter the trees on the west bank of the lake. Use Padfoot before approaching the monster.",
-      {
-        "id": "dq3.fifer-approach.9",
-        "text": "Oasis on the west bank · Search the point of land jutting into the lake · Iron Axe",
-        "secret": [
-          54,
-          518,
-          225
-        ]
-      },
-      {
-        "id": "dq3.route.medals.61",
-        "text": "<b>Mini Medal #57</b> · Search the NW boulder"
-      },
-      {
-        "id": "dq3.route.friends.54",
-        "text": "Recruit · <b>Hoodwink · Hoodlum</b> · NE corner · Use Padfoot or a Monster Wrangler"
-      },
-      "#Night · Land bridge",
-      "Zoom back to the tower. Use the Night Light outside. Walk SE to the narrow strip joining the continents. Enter the clearing just south of it where the mountains meet the water.",
+      "#South across the land bridge · Night",
+      "From the sand, walk SW across the narrow strip of land connecting the two continents. Stay on foot. Where the mountains meet the west coast, use the Night Light if needed and enter the clearing.",
       {
         "id": "dq3.route.friends.55",
-        "text": "Recruit · <b>Manny · Lump Shaman</b> · Night · Inside the clearing",
+        "text": "Recruit · <b>Manny · Lump Shaman</b> · Night",
         "time": "night",
         "secret": [
           56,
           615,
           360
-        ]
+        ],
+        "spot": "Clearing south of the land bridge"
       },
       {
         "id": "dq3.fifer-approach.15",
-        "text": "Same clearing · Being a Better Person"
+        "text": "Being a Better Person",
+        "spot": "Clearing south of the land bridge"
       },
       "#Departure audit",
       "<b>57 medals · 52 recruits · 90 bestiary entries</b> if fully cleared. Hoodwink and Manny.",
