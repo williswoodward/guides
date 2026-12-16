@@ -609,14 +609,14 @@
     },
     {
       "id": "dq3.medals.97",
-      "name": "Quagmire Cave · Southern dead end",
+      "name": "Quagmire Cave · End of the south passage",
       "from": [
         "dq3.route.medals.97"
       ]
     },
     {
       "id": "dq3.medals.87",
-      "name": "Alefgard inner sea · SE dead-end secret spot",
+      "name": "Alefgard inner sea · Rocks at the end of the SE channel",
       "from": [
         "dq3.route.medals.87"
       ]
@@ -2414,7 +2414,7 @@
     {
       "id": "dq3.friend.59",
       "name": "Alice · Magmalice",
-      "place": "Orochi’s Lair · South dead end",
+      "place": "Orochi’s Lair · B1 · East passage at the fork south of the stairs",
       "from": [
         "dq3.route.friends.59"
       ]
@@ -2581,7 +2581,7 @@
     {
       "id": "dq3.friend.78",
       "name": "Death · Mimic",
-      "place": "Maw of the Necrogond · L3 southern dead end",
+      "place": "Maw of the Necrogond · L3 · South passage from the ladder",
       "from": [
         "dq3.route.friends.78"
       ]
@@ -2649,7 +2649,7 @@
     {
       "id": "dq3.friend.86",
       "name": "Armstrong · Armful",
-      "place": "Baramos’s Lair · NE waterside dead end · Night",
+      "place": "Baramos’s Lair · NE end of the waterfront · Night",
       "from": [
         "dq3.route.friends.86"
       ],
@@ -2861,7 +2861,7 @@
     {
       "id": "dq3.friend.112",
       "name": "Sky · Soaring Scourger",
-      "place": "Zoma’s Citadel · B3 main route, SW dead end",
+      "place": "Zoma’s Citadel · B3 · End of the SW passage beyond the arrow tiles",
       "from": [
         "dq3.route.friends.112"
       ]
