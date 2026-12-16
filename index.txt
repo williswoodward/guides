@@ -263,6 +263,7 @@ const gearCatalog=[
  ["Battle Axe","up","+66 Attack for a Warrior or Martial Artist. Compare against your single-target weapon."],
  ["Fire Claws","up","+80 Attack for a Monster Wrangler or Martial Artist. Use as an item in battle to cast Frizzle."],
  ["Dragon Shield","up","+47 Defence for the Hero, Warrior or Thief. Cuts fire and ice breath by 25%. Save for Orochi."],
+ ["Earthenwear","up","+68 Defence for the Hero, Warrior or Monster Wrangler. Strong against physical hits. Keep your old armour if it reduces spell or breath damage for bosses."],
  ["Magic Armour","up","+50 Defence and 33% less spell damage. A strong alternative to Full Plate for the Hero or Warrior."],
  ["Magical Robes","up","+48 Defence and 33% less spell damage for a Priest or Sage. A good way to keep your healer standing."],
  ["Assassin’s Dagger","up","+55 Attack for a Thief or Mage. A chance of an instant kill on normal attacks against susceptible foes."],
