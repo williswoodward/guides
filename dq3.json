@@ -7250,17 +7250,18 @@
         "id": "dq3.fifer-lower.2",
         "text": "NW chest · Doh-hican"
       },
-      "#2F · Two detours",
-      "Take the SW stairs up. Return to 1F after each chest.",
+      "#Fifer’s Spire · Four stairs on 1F",
+      "Walk to the centre of 1F. The two left staircases lead to chests. Return to 1F after each.",
       {
         "id": "dq3.fifer-lower.5",
-        "text": "2F north chest · Iron Claws"
+        "text": "SW stairs (bottom left) · 2F north chest · Iron Claws"
       },
       {
         "id": "dq3.fifer-lower.6",
-        "text": "Back on 1F, take the NW stairs up · 2F east chest · Edged Boomerang"
+        "text": "NW stairs (top left) · 2F east chest · Edged Boomerang"
       },
-      "Return to 1F. Take the remaining route up through 2F to 3F.",
+      "Skip the NE stairs (top right) · Empty dead end.",
+      "Take the <b>SE stairs (bottom right)</b>. On 2F, walk west, then north to the NW staircase up to 3F.",
       "#3F to 4F",
       "Leave the isolated central platform for the drop from 5F. Climb to 4F. Go west past the first stairs, then turn south.",
       {
