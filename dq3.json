@@ -6380,20 +6380,19 @@
         "id": "dq3.outpost-ultimate.3",
         "text": "Story route · Step onto the portal to Teleportal Shrine"
       },
-      "From the arrival pad, go to the pond in the middle. Do not take the upper portal until you’ve checked the pool and the optional night encounter.",
+      "From the arrival pad, check the pond in the middle before taking the upper portal.",
       {
         "id": "dq3.route.medals.51",
         "text": "<b>Mini Medal #51</b> · Search along the pond’s northern edge"
       },
       "!The disguised priest and the cat in the offshore rocks east of here require Ra’s Mirror. Neither is a recruit on this visit.",
-      "#Teleportal Shrine · Night hunt",
-      "Step outside onto land and use the Night Light if necessary. Search on the island around the shrine. Put fast attackers on manual orders. Multi-hit attacks give several chances to deal chip damage before the target flees.",
+      "#Teleportal Shrine · Skip the slime grind",
+      "!<b>Keep moving.</b> The regional encounter table lists about 2.7% (roughly 1 sighting per 37 battles), and it can flee. No need to wait for night or leave the shrine.",
       {
         "id": "dq3.route.bestiary.69",
-        "time": "night",
-        "text": "Bestiary #069 · <b>Liquid Metal Slime</b> · Optional early hunt · Defeat one before it escapes"
+        "text": "Bestiary #069 · <b>Liquid Metal Slime</b> · Check only if defeated. Otherwise leave unchecked for later."
       },
-      "Return inside after the hunt. If you postpone it, leave its box empty. A later kill counts for the same bestiary entry.",
+      "If you do try, walk on the island outside the shrine. Use manual orders and multi-hit attacks. Return inside for the upper portal.",
       {
         "id": "dq3.teleportal.3",
         "text": "Take the upper teleportal to Olivia’s Promontory"
@@ -6428,7 +6427,7 @@
         "text": "Confirm the first item shop has opened"
       },
       "#Departure audit",
-      "<b>52 medals · 45 recruits · 86 bestiary entries</b> if fully cleared. First shop. Yellow Orb deferred.",
+      "<b>52 medals · 45 recruits · 86 bestiary entries</b> if fully cleared. 85 is on track without #069, or 84 if Boreal Serpent is also pending. Yellow Orb deferred.",
       "Next · Pirates’ Den coast to Lozamii"
     ],
     "aliases": {
@@ -11537,6 +11536,7 @@
     "lines": [
       "#Tower of Rubiss · 1F",
       "Bring the Faerie Flute from Kol. Zoom to the tower NW of Kol. Open the SW door with Ra’s Mirror in your bag.",
+      "!Still missing #069? Liquid Metal Slimes can appear in groups on 1F and 5F. Use Log Kill if you defeat one during the climb.",
       {
         "id": "dq3.route.friends.106",
         "text": "Recruit · <b>Triton · Mermaniac</b> · Tower of Rubiss · NPC beyond SW locked door · Ra’s Mirror"
