@@ -4806,9 +4806,9 @@
       {
         "id": "dq3.lanson.8",
         "time": "day",
-        "text": "Buy <b>three Fading Jennies</b> at the item tent unless already stocked or able to cast Fade"
+        "text": "Buy <b>2 Fading Jennies for Edina</b> at the central item tent · 300 G each, 600 G total. Skip if you can cast Fade or already have two."
       },
-      "!Allow one for each entry into Edina and a spare for Jipang. A Monster Wrangler helps with recruits but does not bypass Edina’s guard.",
+      "!Use one for tonight’s entry and save the second for the morning rooftop visit. Optional · Buy a third for Jipang if you have neither Fade nor a Monster Wrangler.",
       {
         "id": "dq3.lanson.9",
         "text": "Equipment shop east of the tent, pot · Seed of Luck"
@@ -4837,7 +4837,7 @@
         "text": "Recruit · <b>Curie · Cureslime</b> · Dusk · Among trees east of the shrine, just beyond the chest",
         "time": "dusk"
       },
-      "!Leave the sanctuary for the solo trial. Rest at the inn until night, then Zoom to Edina.",
+      "!Before leaving, check for two Fading Jennies or Fade. Rest until night, then Zoom to Edina. Save the sanctuary for the solo trial.",
       "#Departure audit",
       "<b>41 medals · 33 recruits · 70 bestiary entries</b> if fully cleared. Fading Jennies and Magical Skirt. Sanctuary deferred. Recruits · Curie.",
       "Next · Edina · Castle and gardens"
@@ -4855,7 +4855,8 @@
     "chapter": "Edina & the Ultimate Key",
     "lines": [
       "#Night · Guard and ground floor",
-      "At night, use a Fading Jenny or cast Fade just before the guard. Walk straight through while invisible.",
+      "!Missing Fading Jennies and can’t cast Fade? Zoom to Lanson by day. Buy two at the central item tent (600 G total), rest until night and Zoom back to Edina.",
+      "Just before the guard, use one Fading Jenny or cast Fade. Walk straight through while invisible. Save the second Jenny for morning.",
       {
         "id": "dq3.edina.1",
         "text": "Story · Pass the gatekeeper and enter the castle"
@@ -4954,7 +4955,7 @@
         "id": "dq3.edina-puzzle.9",
         "text": "Story · Open the chest for the <b>Bottomless Pot</b>"
       },
-      "Return upstairs to 1F. For the roof recruit, leave and rest until morning at a town with an inn. Zoom back to Edina and use your second Fading Jenny at the guard.",
+      "Return upstairs to 1F. For the roof recruit, leave and rest until morning at a town with an inn. Zoom back to Edina and use your second Fading Jenny or cast Fade at the guard.",
       "#Departure audit",
       "<b>41 medals · 34 recruits · 70 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
       "Next · Edina · Daytime rooftop"
