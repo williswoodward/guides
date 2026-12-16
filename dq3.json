@@ -203,31 +203,80 @@
       "Start outside Aliahan. Cross the western bridge and work along the sand before turning north toward Reeve.",
       {
         "id": "dq3.island.1",
-        "text": "Town exit · Medicinal Herb, Antidotal Herb, Seed of Stamina"
+        "text": "Town exit · Medicinal Herb, Antidotal Herb, Seed of Stamina",
+        "sparkles": [
+          [
+            1,
+            835,
+            1089
+          ]
+        ]
       },
       {
         "id": "dq3.island.2",
-        "text": "SW of town · Cypress Stick, Holy Water ×2"
+        "text": "SW of town · Cypress Stick, Holy Water ×2",
+        "sparkles": [
+          [
+            2,
+            824,
+            1110
+          ]
+        ]
       },
       {
         "id": "dq3.island.3",
-        "text": "Across bridge · Dazzle-me-not ×3, Medicinal Herb ×2, Seed of Strength"
+        "text": "Across bridge · Dazzle-me-not ×3, Medicinal Herb ×2, Seed of Strength",
+        "sparkles": [
+          [
+            3,
+            809,
+            1031
+          ]
+        ]
       },
       {
         "id": "dq3.island.4",
-        "text": "Farther west · Oaken Club, Pot Lid, 43 G"
+        "text": "Farther west · Oaken Club, Pot Lid, 43 G",
+        "sparkles": [
+          [
+            4,
+            781,
+            1052
+          ]
+        ]
       },
       {
         "id": "dq3.island.5",
-        "text": "Western sand · Training Togs, Leather Hat, Copper Sword"
+        "text": "Western sand · Training Togs, Leather Hat, Copper Sword",
+        "sparkles": [
+          [
+            5,
+            754,
+            1062
+          ]
+        ]
       },
       {
         "id": "dq3.island.6",
-        "text": "Far west · Antidotal Herb ×3, Seed of Magic, Dazzle-me-not"
+        "text": "Far west · Antidotal Herb ×3, Seed of Magic, Dazzle-me-not",
+        "sparkles": [
+          [
+            6,
+            707,
+            1027
+          ]
+        ]
       },
       {
         "id": "dq3.island.7",
-        "text": "North of western peaks · Chimaera Wing, Strong Medicine, Seed of Luck ×2"
+        "text": "North of western peaks · Chimaera Wing, Strong Medicine, Seed of Luck ×2",
+        "sparkles": [
+          [
+            7,
+            748,
+            983
+          ]
+        ]
       },
       {
         "id": "dq3.island.8",
@@ -238,7 +287,14 @@
       "Loop east via the hill, then south past the lake. If you’re underlevelled, combine this leg with the trip to the Path of Promise.",
       {
         "id": "dq3.island.9",
-        "text": "NE hill · Chimaera Wing, Coagulant"
+        "text": "NE hill · Chimaera Wing, Coagulant",
+        "sparkles": [
+          [
+            8,
+            910,
+            958
+          ]
+        ]
       },
       {
         "id": "dq3.island.10",
@@ -252,11 +308,25 @@
       },
       {
         "id": "dq3.island.12",
-        "text": "Lake’s east shore · Seed of Agility, Antidotal Herb ×3, Seed of Strength"
+        "text": "Lake’s east shore · Seed of Agility, Antidotal Herb ×3, Seed of Strength",
+        "sparkles": [
+          [
+            9,
+            881,
+            1038
+          ]
+        ]
       },
       {
         "id": "dq3.island.13",
-        "text": "Far SE · Holy Water ×2, Tangleweb"
+        "text": "Far SE · Holy Water ×2, Tangleweb",
+        "sparkles": [
+          [
+            10,
+            863,
+            1128
+          ]
+        ]
       },
       "#First encounters",
       {
@@ -840,7 +910,14 @@
       "Start north of Romarian Road. Stay on this side of the eastern bridge until Norvik is awake. ★ marks a secret spot.",
       {
         "id": "dq3.northlands.1",
-        "text": "North of road · Antidotal Herb ×2, Moonwort Bulb ×3"
+        "text": "North of road · Antidotal Herb ×2, Moonwort Bulb ×3",
+        "sparkles": [
+          [
+            11,
+            265,
+            379
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.2",
@@ -854,7 +931,14 @@
       },
       {
         "id": "dq3.northlands.4",
-        "text": "Canyon · Seed of Luck, Medicinal Herb ×2, Strong Medicine"
+        "text": "Canyon · Seed of Luck, Medicinal Herb ×2, Strong Medicine",
+        "sparkles": [
+          [
+            13,
+            267,
+            304
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.5",
@@ -868,7 +952,14 @@
       },
       {
         "id": "dq3.northlands.7",
-        "text": "NE of road, above east bridge · Copper Sword ×2, Leather Armour ×2, Scale Shield"
+        "text": "NE of road, above east bridge · Copper Sword ×2, Leather Armour ×2, Scale Shield",
+        "sparkles": [
+          [
+            12,
+            329,
+            368
+          ]
+        ]
       },
       {
         "id": "dq3.route.medals.10",
@@ -969,11 +1060,25 @@
       "Leave Khoryv at dusk. Walk west to the lone tree at the tip of the peninsula.",
       {
         "id": "dq3.northlands.12",
-        "text": "Forest beyond west mountain · Unsealant ×2, Strong Medicine ×2, Chimaera Wing"
+        "text": "Forest beyond west mountain · Unsealant ×2, Strong Medicine ×2, Chimaera Wing",
+        "sparkles": [
+          [
+            15,
+            242,
+            166
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.13",
-        "text": "Peninsula woods · Iron Apron, Turban, Seed of Agility ×2"
+        "text": "Peninsula woods · Iron Apron, Turban, Seed of Agility ×2",
+        "sparkles": [
+          [
+            14,
+            210,
+            224
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.14",
@@ -993,7 +1098,14 @@
       "Circle from far south of Skyfell Tower back toward the tower.",
       {
         "id": "dq3.northlands.17",
-        "text": "Far south · Chimaera Wing ×2, Seed of Magic, Seed of Strength ×2"
+        "text": "Far south · Chimaera Wing ×2, Seed of Magic, Seed of Strength ×2",
+        "sparkles": [
+          [
+            18,
+            112,
+            386
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.18",
@@ -1007,11 +1119,25 @@
       },
       {
         "id": "dq3.northlands.20",
-        "text": "SW of tower · Tangleweb, Dazzle-me-not ×3, Moonwort Bulb"
+        "text": "SW of tower · Tangleweb, Dazzle-me-not ×3, Moonwort Bulb",
+        "sparkles": [
+          [
+            17,
+            139,
+            321
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.21",
-        "text": "North of tower · Antidotal Herb ×4, Medicinal Herb ×3"
+        "text": "North of tower · Antidotal Herb ×4, Medicinal Herb ×3",
+        "sparkles": [
+          [
+            16,
+            163,
+            277
+          ]
+        ]
       },
       "Enter the tower from the south.",
       "#Departure audit",
@@ -1163,15 +1289,36 @@
       "Zoom to Khoryv. Follow the east forest around the mountains to the snow. Sweep west toward Norvik.",
       {
         "id": "dq3.northlands.22",
-        "text": "East of Khoryv · 244 G, Antidotal Herb ×4, Hardwood Headwear"
+        "text": "East of Khoryv · 244 G, Antidotal Herb ×4, Hardwood Headwear",
+        "sparkles": [
+          [
+            21,
+            403,
+            176
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.23",
-        "text": "NE woods beyond peaks · Seed of Wisdom ×2, Seed of Stamina ×3"
+        "text": "NE woods beyond peaks · Seed of Wisdom ×2, Seed of Stamina ×3",
+        "sparkles": [
+          [
+            20,
+            340,
+            122
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.24",
-        "text": "Far NE snowy peninsula · Leather Cape, Iron Lance, Yggdrasil Leaf"
+        "text": "Far NE snowy peninsula · Leather Cape, Iron Lance, Yggdrasil Leaf",
+        "sparkles": [
+          [
+            22,
+            500,
+            105
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.25",
@@ -1185,7 +1332,14 @@
       },
       {
         "id": "dq3.northlands.27",
-        "text": "North of Khoryv · Wayfarer’s Clothes, Feathered Cap, Coagulant ×3"
+        "text": "North of Khoryv · Wayfarer’s Clothes, Feathered Cap, Coagulant ×3",
+        "sparkles": [
+          [
+            19,
+            305,
+            146
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.17",
@@ -1285,11 +1439,25 @@
       "#Norvik to Faerie Village · Day",
       {
         "id": "dq3.northlands.34",
-        "text": "West of Norvik · 374 G, Hardwood Headwear, Holy Water ×3"
+        "text": "West of Norvik · 374 G, Hardwood Headwear, Holy Water ×3",
+        "sparkles": [
+          [
+            23,
+            246,
+            84
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.35",
-        "text": "South of the route between settlements · Moonwort Bulb ×2, Seed of Life"
+        "text": "South of the route between settlements · Moonwort Bulb ×2, Seed of Life",
+        "sparkles": [
+          [
+            24,
+            212,
+            136
+          ]
+        ]
       },
       {
         "id": "dq3.northlands.36",
@@ -1304,7 +1472,14 @@
       },
       {
         "id": "dq3.northlands.38",
-        "text": "SE of Faerie Village · Seed of Wisdom, Dazzle-me-not ×3"
+        "text": "SE of Faerie Village · Seed of Wisdom, Dazzle-me-not ×3",
+        "sparkles": [
+          [
+            25,
+            176,
+            151
+          ]
+        ]
       },
       "#Departure audit",
       "<b>14 medals · 8 recruits · 27 bestiary entries</b> if fully cleared. Norvik and the road west.",
@@ -1464,11 +1639,25 @@
       "Cross east, then turn south. The brown hill holds both a sparkle and a separate clearing.",
       {
         "id": "dq3.asham-fields.1",
-        "text": "South of bridge · Seeds of Magic and Life, Unsealant ×2"
+        "text": "South of bridge · Seeds of Magic and Life, Unsealant ×2",
+        "sparkles": [
+          [
+            26,
+            331,
+            444
+          ]
+        ]
       },
       {
         "id": "dq3.asham-fields.2",
-        "text": "Hill SE of bridge · Chain Mail, Holy Water ×3, Thorn Whip"
+        "text": "Hill SE of bridge · Chain Mail, Holy Water ×3, Thorn Whip",
+        "sparkles": [
+          [
+            27,
+            392,
+            436
+          ]
+        ]
       },
       {
         "id": "dq3.asham-fields.3",
@@ -1487,20 +1676,48 @@
       },
       {
         "id": "dq3.asham-fields.6",
-        "text": "NW of town · Feathered Cap ×2, Turban ×4, Silk Robe"
+        "text": "NW of town · Feathered Cap ×2, Turban ×4, Silk Robe",
+        "sparkles": [
+          [
+            28,
+            395,
+            508
+          ]
+        ]
       },
       "#Southern circuit",
       {
         "id": "dq3.asham-fields.7",
-        "text": "SW grassland · Chimaera Wing, Leather Cape, Silver Rosary"
+        "text": "SW grassland · Chimaera Wing, Leather Cape, Silver Rosary",
+        "sparkles": [
+          [
+            30,
+            404,
+            594
+          ]
+        ]
       },
       {
         "id": "dq3.asham-fields.8",
-        "text": "SW woods · Antidotal Herb ×4, Seed of Strength"
+        "text": "SW woods · Antidotal Herb ×4, Seed of Strength",
+        "sparkles": [
+          [
+            31,
+            363,
+            609
+          ]
+        ]
       },
       {
         "id": "dq3.asham-fields.9",
-        "text": "Far south · Boxer Shorts ×2, Iron Claws, Training Togs"
+        "text": "Far south · Boxer Shorts ×2, Iron Claws, Training Togs",
+        "sparkles": [
+          [
+            32,
+            392,
+            642
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.11",
@@ -1595,7 +1812,14 @@
       "Leave Asham southwest toward the sand. Ibis is in the southwest, the Pyramid in the northwest and the shrine by the southeastern swamp.",
       {
         "id": "dq3.desert.1",
-        "text": "Grass NE of desert · Unsealant ×2, Antidotal Herb ×4, Special Medicine"
+        "text": "Grass NE of desert · Unsealant ×2, Antidotal Herb ×4, Special Medicine",
+        "sparkles": [
+          [
+            33,
+            308,
+            570
+          ]
+        ]
       },
       {
         "id": "dq3.desert.2",
@@ -1614,16 +1838,42 @@
       },
       {
         "id": "dq3.desert.5",
-        "text": "NE of Pyramid · Copper Sword ×3, Scale Shield ×2, Leather Armour ×2"
+        "text": "NE of Pyramid · Copper Sword ×3, Scale Shield ×2, Leather Armour ×2",
+        "sparkles": [
+          [
+            40,
+            217,
+            555
+          ]
+        ]
       },
       "#West & central dunes",
       {
         "id": "dq3.desert.6",
-        "text": "West-central sparkle · Leather Cape, Scholar’s Cap, Wizard’s Staff"
+        "text": "West-central sparkle · Leather Cape, Scholar’s Cap, Wizard’s Staff",
+        "sparkles": [
+          [
+            39,
+            145,
+            641
+          ]
+        ]
       },
       {
         "id": "dq3.desert.7",
-        "text": "Central cache · Gold Chain, Ruby Wristband, Primm’s Primer, Loving Living, 774 G, Garish Garb"
+        "text": "Central cache · Gold Chain, Ruby Wristband, Primm’s Primer, Loving Living, 774 G, Garish Garb",
+        "sparkles": [
+          [
+            37,
+            225,
+            634
+          ],
+          [
+            38,
+            253,
+            634
+          ]
+        ]
       },
       {
         "id": "dq3.desert.8",
@@ -1638,15 +1888,36 @@
       "#East toward Desert Shrine",
       {
         "id": "dq3.desert.10",
-        "text": "East desert NE of Ibis · 343 G, 228 G, 520 G"
+        "text": "East desert NE of Ibis · 343 G, 228 G, 520 G",
+        "sparkles": [
+          [
+            36,
+            263,
+            677
+          ]
+        ]
       },
       {
         "id": "dq3.desert.11",
-        "text": "SW of poison swamp · Chimaera Wing ×2, Seed of Wisdom, Musk"
+        "text": "SW of poison swamp · Chimaera Wing ×2, Seed of Wisdom, Musk",
+        "sparkles": [
+          [
+            35,
+            280,
+            728
+          ]
+        ]
       },
       {
         "id": "dq3.desert.12",
-        "text": "North of shrine · Seed of Strength, Moonwort Bulb ×2"
+        "text": "North of shrine · Seed of Strength, Moonwort Bulb ×2",
+        "sparkles": [
+          [
+            34,
+            301,
+            677
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.31",
@@ -2247,15 +2518,36 @@
       "Start east of the clearing. Follow the east side of the mountain south, then sweep the southwest corner before entering town.",
       {
         "id": "dq3.portoga-region.4",
-        "text": "NE of mountains · Strong Medicine, Dazzle-me-not ×3"
+        "text": "NE of mountains · Strong Medicine, Dazzle-me-not ×3",
+        "sparkles": [
+          [
+            41,
+            131,
+            420
+          ]
+        ]
       },
       {
         "id": "dq3.portoga-region.5",
-        "text": "NE of Portoga · Leather Kilt, Musk, Poison Needle"
+        "text": "NE of Portoga · Leather Kilt, Musk, Poison Needle",
+        "sparkles": [
+          [
+            42,
+            165,
+            445
+          ]
+        ]
       },
       {
         "id": "dq3.portoga-region.6",
-        "text": "SW corner of the region · Seed of Agility ×2, Angel Bell"
+        "text": "SW corner of the region · Seed of Agility ×2, Angel Bell",
+        "sparkles": [
+          [
+            43,
+            85,
+            485
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.38",
@@ -2394,7 +2686,14 @@
       "#East of Asham",
       {
         "id": "dq3.asham-fields.11",
-        "text": "SW of Nordy’s Grotto · Tangleweb, Medicinal Herb ×2"
+        "text": "SW of Nordy’s Grotto · Tangleweb, Medicinal Herb ×2",
+        "sparkles": [
+          [
+            29,
+            431,
+            519
+          ]
+        ]
       },
       "#Entrance and well",
       {
@@ -2445,7 +2744,14 @@
       "#Grotto exit to the northern coast",
       {
         "id": "dq3.baharata-west.1",
-        "text": "Shiny spot just north of the exit · Fur Hood, Leather Kilt, Chain Whip"
+        "text": "Shiny spot just north of the exit · Fur Hood, Leather Kilt, Chain Whip",
+        "sparkles": [
+          [
+            45,
+            518,
+            469
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.18",
@@ -2456,7 +2762,14 @@
       "Keep to the western side until the coast. The building at the northern tip is a short inn stop, covered next.",
       {
         "id": "dq3.baharata-west.3",
-        "text": "North of the clearing · Medicinal Herb ×3, Yggdrasil Leaf, Strong Medicine ×2"
+        "text": "North of the clearing · Medicinal Herb ×3, Yggdrasil Leaf, Strong Medicine ×2",
+        "sparkles": [
+          [
+            47,
+            424,
+            402
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.43",
@@ -2502,13 +2815,27 @@
       "Olivia’s Promontory is the inn you just left. Look southeast of the inn, north of Nordy’s Grotto. Stay on land.",
       {
         "id": "dq3.baharata-lakes.1",
-        "text": "Sparkle north of Nordy’s Grotto, east of the route up to the inn · Moonwort Bulb ×4, Seed of Strength ×2, Seed of Luck"
+        "text": "Sparkle north of Nordy’s Grotto, east of the route up to the inn · Moonwort Bulb ×4, Seed of Strength ×2, Seed of Luck",
+        "sparkles": [
+          [
+            46,
+            462,
+            397
+          ]
+        ]
       },
       "#First lake · northeast corner",
       "Continue south to the first lake. At its top-right corner, collect both the outdoor sparkle and the nearby secret spot before heading west.",
       {
         "id": "dq3.baharata-lakes.2",
-        "text": "Sparkle by the rocks · Leather Armour and 422 G"
+        "text": "Sparkle by the rocks · Leather Armour and 422 G",
+        "sparkles": [
+          [
+            44,
+            447,
+            513
+          ]
+        ]
       },
       {
         "id": "dq3.baharata-lakes.3",
@@ -2524,15 +2851,36 @@
       "Walk west across the top of the first lake. At its northwest corner, turn south and keep the water on your left.",
       {
         "id": "dq3.baharata-lakes.5",
-        "text": "NW lakeshore · Iron Apron, Boxer Shorts, Turban"
+        "text": "NW lakeshore · Iron Apron, Boxer Shorts, Turban",
+        "sparkles": [
+          [
+            48,
+            507,
+            555
+          ]
+        ]
       },
       {
         "id": "dq3.baharata-lakes.6",
-        "text": "Continue south past the first lake · Sparkle west of the gap between the lakes · Dazzle-me-not ×2, Angel Bell ×3"
+        "text": "Continue south past the first lake · Sparkle west of the gap between the lakes · Dazzle-me-not ×2, Angel Bell ×3",
+        "sparkles": [
+          [
+            49,
+            458,
+            631
+          ]
+        ]
       },
       {
         "id": "dq3.baharata-lakes.7",
-        "text": "Head south into the desert · Sparkle near the middle of its northern edge · Seed of Defence, Seed of Agility ×2"
+        "text": "Head south into the desert · Sparkle near the middle of its northern edge · Seed of Defence, Seed of Agility ×2",
+        "sparkles": [
+          [
+            50,
+            442,
+            725
+          ]
+        ]
       },
       "South of the sparkle, check all five pots in the desert clearing. Two are empty. Their order is unverified.",
       {
@@ -2564,11 +2912,25 @@
       "Head east out of the sand toward town, then check the shoreline south of town before going in.",
       {
         "id": "dq3.baharata-lakes.13",
-        "text": "Between sand and town · Antidotal Herb ×4, 321 G, Boomerang"
+        "text": "Between sand and town · Antidotal Herb ×4, 321 G, Boomerang",
+        "sparkles": [
+          [
+            51,
+            506,
+            762
+          ]
+        ]
       },
       {
         "id": "dq3.baharata-lakes.14",
-        "text": "Southern beach · Tangleweb, Special Medicine ×2"
+        "text": "Southern beach · Tangleweb, Special Medicine ×2",
+        "sparkles": [
+          [
+            52,
+            555,
+            837
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.44",
@@ -2651,7 +3013,14 @@
       "Walk SE from the bridge to the tip of the peninsula.",
       {
         "id": "dq3.baharata-east.1",
-        "text": "On the world map north of the lone palm · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic"
+        "text": "On the world map north of the lone palm · Medicinal Herb, Moonwort Bulb ×4, Seed of Magic",
+        "sparkles": [
+          [
+            53,
+            641,
+            797
+          ]
+        ]
       },
       "Enter the palm clearing by day.",
       {
@@ -2669,12 +3038,26 @@
       "Leave Allan’s clearing and continue south until the land ends.",
       {
         "id": "dq3.baharata-east.4",
-        "text": "Southern tip · Antidotal Herb ×2, Seed of Stamina, Seed of Wisdom ×2"
+        "text": "Southern tip · Antidotal Herb ×2, Seed of Stamina, Seed of Wisdom ×2",
+        "sparkles": [
+          [
+            54,
+            659,
+            844
+          ]
+        ]
       },
       "Turn back north along the eastern cliff, keeping the edge on your right. Follow it out to the easternmost dead end.",
       {
         "id": "dq3.baharata-east.5",
-        "text": "Eastern dead end · 772 G, Divine Dagger ×2, Magical Skirt"
+        "text": "Eastern dead end · 772 G, Divine Dagger ×2, Magical Skirt",
+        "sparkles": [
+          [
+            55,
+            700,
+            759
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.42",
@@ -2683,7 +3066,14 @@
       "Follow the cliff northwest. Before crossing west toward the cave, check beyond the trees just NE of that bridge.",
       {
         "id": "dq3.baharata-east.7",
-        "text": "NE of cave bridge · Strong Medicine ×3, Unsealant ×2"
+        "text": "NE of cave bridge · Strong Medicine ×3, Unsealant ×2",
+        "sparkles": [
+          [
+            56,
+            651,
+            706
+          ]
+        ]
       },
       "Cross the northern bridge west, then circle behind the cave entrance after dark.",
       {
@@ -2839,11 +3229,25 @@
       "From the sparkle NE of the cave bridge, walk NW for the armour. Follow the coast east, then turn NW to Alltrades Abbey.",
       {
         "id": "dq3.abbey-fields.1",
-        "text": "South of abbey · Bronze Shield, Iron Lance, Bronze Knife ×2"
+        "text": "South of abbey · Bronze Shield, Iron Lance, Bronze Knife ×2",
+        "sparkles": [
+          [
+            57,
+            639,
+            678
+          ]
+        ]
       },
       {
         "id": "dq3.abbey-fields.2",
-        "text": "SE of abbey · Dieamend, Seed of Luck ×2, Seed of Defence ×2"
+        "text": "SE of abbey · Dieamend, Seed of Luck ×2, Seed of Defence ×2",
+        "sparkles": [
+          [
+            59,
+            667,
+            678
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.58",
@@ -2911,7 +3315,14 @@
       "#North from Alltrades",
       {
         "id": "dq3.abbey-fields.5",
-        "text": "North of abbey toward the tower · Medicinal Herb ×4, Antidotal Herb ×5, Black Pyjamas"
+        "text": "North of abbey toward the tower · Medicinal Herb ×4, Antidotal Herb ×5, Black Pyjamas",
+        "sparkles": [
+          [
+            58,
+            615,
+            611
+          ]
+        ]
       },
       "Enter the tower and climb to the <b>Words of Wisdom</b>. You’ll return to Portoga after the climb.",
       "#1F · Around the portal",
@@ -3062,41 +3473,97 @@
       "Reboard and turn back toward Portoga. Sweep east across the gulf, using Romaria’s coastline to line up the first island.",
       {
         "id": "dq3.romaria-gulf.4",
-        "text": "Off Portoga · 326 G, Full Moon Ring, Silver Rosary"
+        "text": "Off Portoga · 326 G, Full Moon Ring, Silver Rosary",
+        "sparkles": [
+          [
+            67,
+            154,
+            491
+          ]
+        ]
       },
       {
         "id": "dq3.romaria-gulf.5",
-        "text": "Sea west of Romaria · Copper Sword ×3, Divine Dagger, Bronze Knife ×2"
+        "text": "Sea west of Romaria · Copper Sword ×3, Divine Dagger, Bronze Knife ×2",
+        "sparkles": [
+          [
+            68,
+            206,
+            428
+          ]
+        ]
       },
       {
         "id": "dq3.romaria-gulf.6",
-        "text": "Island west of Romaria · Antidotal Herb ×2, Medicinal Herb, Dieamend"
+        "text": "Island west of Romaria · Antidotal Herb ×2, Medicinal Herb, Dieamend",
+        "sparkles": [
+          [
+            69,
+            218,
+            470
+          ]
+        ]
       },
       "!Secret spot #25 on this island holds Merida, disguised as a woman. Wait for Ra’s Mirror. No other reward requires landing inside that clearing now.",
       "#Southern and eastern islands",
       "Sail south to the next island.",
       {
         "id": "dq3.romaria-gulf.7",
-        "text": "Southern island · Wayfarer’s Clothes, Pot Lid, Cower Ring (cursed)"
+        "text": "Southern island · Wayfarer’s Clothes, Pot Lid, Cower Ring (cursed)",
+        "sparkles": [
+          [
+            70,
+            279,
+            510
+          ]
+        ]
       },
       "Sail east to the island with two sparkles.",
       {
         "id": "dq3.romaria-gulf.8",
-        "text": "Eastern island · Oaken Club ×2, Cypress Stick"
+        "text": "Eastern island · Oaken Club ×2, Cypress Stick",
+        "sparkles": [
+          [
+            71,
+            292,
+            492
+          ]
+        ]
       },
       {
         "id": "dq3.romaria-gulf.9",
-        "text": "Same island, other sparkle · Plain Clothes ×2, Antidotal Herb, Poison Needle"
+        "text": "Same island, other sparkle · Plain Clothes ×2, Antidotal Herb, Poison Needle",
+        "sparkles": [
+          [
+            72,
+            315,
+            508
+          ]
+        ]
       },
       "#Beach below the mountains",
       "From the two-sparkle island, sail toward the east shore of the gulf. Land on the strip of sand between the water and the mountains.",
       {
         "id": "dq3.romaria-gulf.10",
-        "text": "First beach sparkle · Leather Kilt, Thorn Whip, Restless Heart"
+        "text": "First beach sparkle · Leather Kilt, Thorn Whip, Restless Heart",
+        "sparkles": [
+          [
+            74,
+            355,
+            533
+          ]
+        ]
       },
       {
         "id": "dq3.romaria-gulf.11",
-        "text": "Second sparkle · Leather Shield, Turban"
+        "text": "Second sparkle · Leather Shield, Turban",
+        "sparkles": [
+          [
+            73,
+            343,
+            549
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.29",
@@ -3141,12 +3608,26 @@
       "Board by the Tower of Transcendence. Check the water before heading east.",
       {
         "id": "dq3.mur-sea.1",
-        "text": "Water beside the tower · Training Togs, 641 G, Tough Guy Tattoo"
+        "text": "Water beside the tower · Training Togs, 641 G, Tough Guy Tattoo",
+        "sparkles": [
+          [
+            195,
+            668,
+            532
+          ]
+        ]
       },
       "Follow the river east. Watch the left bank for the landing west of Mur.",
       {
         "id": "dq3.mur-sea.2",
-        "text": "Inlet sparkle · Wayfarer’s Clothes, 122 G, Silver Tiara"
+        "text": "Inlet sparkle · Wayfarer’s Clothes, 122 G, Silver Tiara",
+        "sparkles": [
+          [
+            194,
+            708,
+            502
+          ]
+        ]
       },
       {
         "id": "dq3.mur-sea.3",
@@ -3167,12 +3648,26 @@
       "At the river mouth, land on the grassy point to your right.",
       {
         "id": "dq3.abbey-fields.9",
-        "text": "Grassy peninsula far north of Mur · Tangleweb ×3, Antidotal Herb ×2, Seed of Wisdom ×2"
+        "text": "Grassy peninsula far north of Mur · Tangleweb ×3, Antidotal Herb ×2, Seed of Wisdom ×2",
+        "sparkles": [
+          [
+            66,
+            757,
+            417
+          ]
+        ]
       },
       "Sail NE to the sparkle, then north to the rocks.",
       {
         "id": "dq3.mur-sea.6",
-        "text": "Sea sparkle · Magic Water ×4, Holy Water ×2, Magic Shield"
+        "text": "Sea sparkle · Magic Water ×4, Holy Water ×2, Magic Shield",
+        "sparkles": [
+          [
+            193,
+            780,
+            385
+          ]
+        ]
       },
       {
         "id": "dq3.mur-sea.7",
@@ -3273,7 +3768,14 @@
       "Walk NW from Mur into the snow.",
       {
         "id": "dq3.abbey-fields.10",
-        "text": "Snow NW of Mur · Rabbit Tail, Fur Vest"
+        "text": "Snow NW of Mur · Rabbit Tail, Fur Vest",
+        "sparkles": [
+          [
+            65,
+            774,
+            490
+          ]
+        ]
       },
       "Go west from the snowy sparkle to the unusual tree.",
       {
@@ -3290,11 +3792,25 @@
       "Head SW of Mur. Follow the pass west to the seed sparkle.",
       {
         "id": "dq3.abbey-fields.6",
-        "text": "Walk all the way west into the mountains · Seed of Life ×2, Seed of Agility"
+        "text": "Walk all the way west into the mountains · Seed of Life ×2, Seed of Agility",
+        "sparkles": [
+          [
+            64,
+            671,
+            579
+          ]
+        ]
       },
       {
         "id": "dq3.abbey-fields.7",
-        "text": "Double back east toward the lake · Boomerang ×2, Musk ×2, Diary of a Hardman"
+        "text": "Double back east toward the lake · Boomerang ×2, Musk ×2, Diary of a Hardman",
+        "sparkles": [
+          [
+            63,
+            723,
+            598
+          ]
+        ]
       },
       {
         "id": "dq3.abbey-fields.8",
@@ -3349,11 +3865,25 @@
       "From the Staff of Sentencing clearing, walk east to the first sparkle. Continue east to the second.",
       {
         "id": "dq3.wayfarer-fields.2",
-        "text": "West of the tip · Copper Sword, Cypress Stick ×3, Fur Hood"
+        "text": "West of the tip · Copper Sword, Cypress Stick ×3, Fur Hood",
+        "sparkles": [
+          [
+            62,
+            758,
+            626
+          ]
+        ]
       },
       {
         "id": "dq3.wayfarer-fields.3",
-        "text": "Eastern dead end · Strong Medicine ×3, Special Medicine ×2, Seed of Strength ×2"
+        "text": "Eastern dead end · Strong Medicine ×3, Special Medicine ×2, Seed of Strength ×2",
+        "sparkles": [
+          [
+            61,
+            802,
+            627
+          ]
+        ]
       },
       "Turn SW to the clearing west of the inn. If it’s daytime, rest at the inn until night first.",
       {
@@ -3382,7 +3912,14 @@
       "Leave the inn and head SW for the last sparkle. Stop there instead of walking back to the abbey.",
       {
         "id": "dq3.wayfarer-fields.1",
-        "text": "SW of the inn · Dragon Scale, Steel Broadsword, 429 G"
+        "text": "SW of the inn · Dragon Scale, Steel Broadsword, 429 G",
+        "sparkles": [
+          [
+            60,
+            696,
+            729
+          ]
+        ]
       },
       "#Aliahan · Hero’s home",
       "Zoom home with the helm. The family house is southwest of the castle.",
@@ -3410,12 +3947,26 @@
       "Zoom to Olivia’s Promontory. Exit the inn, board your ship and sail SE. Look for two sparkles, one on the water and one on land.",
       {
         "id": "dq3.olivia-sea.2",
-        "text": "Sparkle on the water · Copper Sword ×3, Chain Sickle ×2, 2,180 G"
+        "text": "Sparkle on the water · Copper Sword ×3, Chain Sickle ×2, 2,180 G",
+        "sparkles": [
+          [
+            123,
+            490,
+            390
+          ]
+        ]
       },
       "Land on the small isolated beach beside the water sparkle.",
       {
         "id": "dq3.olivia-sea.1",
-        "text": "Sparkle on the sand · Dazzle-me-not, Seed of Magic"
+        "text": "Sparkle on the sand · Dazzle-me-not, Seed of Magic",
+        "sparkles": [
+          [
+            124,
+            517,
+            411
+          ]
+        ]
       },
       "#NE to the open sea",
       "Reboard and take the channel heading NE. Follow it out to sea.",
@@ -3482,31 +4033,73 @@
       "Follow the inlet into the snowy coast for two sparkles. Retrace the channel to open water before turning north.",
       {
         "id": "dq3.northern-ice.5",
-        "text": "Inlet cache · Seed of Life, Special Medicine ×2, Seed of Wisdom"
+        "text": "Inlet cache · Seed of Life, Special Medicine ×2, Seed of Wisdom",
+        "sparkles": [
+          [
+            116,
+            568,
+            147
+          ]
+        ]
       },
       {
         "id": "dq3.northern-ice.6",
-        "text": "Second cache · Strong Medicine ×2, Moonwort Bulb ×3, Seed of Stamina ×2"
+        "text": "Second cache · Strong Medicine ×2, Moonwort Bulb ×3, Seed of Stamina ×2",
+        "sparkles": [
+          [
+            117,
+            564,
+            167
+          ]
+        ]
       },
-      "#Far north · Map seam",
-      "Sail all the way to the far NE corner of the world map. Stop just west of the long white island above the chain of small islands.",
+      "#Open sea · From the ice island to the snowy cape",
+      "Sail NE across open water toward the long white island in the far NE corner of the world map. Stop west of its tip.",
       {
         "id": "dq3.northern-ice.7",
-        "text": "Water just west of the long white island · Chimaera Wing ×3, Holy Water ×2, Magic Water ×4"
+        "text": "Water just west of the long white island · Chimaera Wing ×3, Holy Water ×2, Magic Water ×4",
+        "sparkles": [
+          [
+            120,
+            792,
+            84
+          ]
+        ]
       },
       {
         "id": "dq3.northern-ice.8",
-        "text": "Just NW of that sparkle · Iron Armour, Iron Axe"
+        "text": "Sail NW toward the top edge · Iron Armour, Iron Axe",
+        "sparkles": [
+          [
+            119,
+            738,
+            34
+          ]
+        ]
       },
+      "Sail SW from the Iron Axe to the pointed tip of the snowy cape. Look just east of the tip, almost directly north of the tiny island by Snapper’s iceberg.",
       {
         "id": "dq3.northern-ice.9",
-        "text": "Sail west from the Iron Axe to the water north of the Shrine of the Dwarf, near the top edge · Chain Sickle, Black Pyjamas, Black Bandana"
+        "text": "Chain Sickle, Black Pyjamas, Black Bandana",
+        "sparkles": [
+          [
+            118,
+            668,
+            129
+          ]
+        ]
       },
-      "If you miss it, check <a href=\"https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-sparkly-spots.png\" target=\"_blank\" rel=\"noopener noreferrer\">sparkle #118 on the numbered map</a>. The Iron Axe is #119.",
-      "Line up directly north of the Shrine of the Dwarf. Sail across the map edge until you appear at the bottom. Pick up the sparkle, then reverse across the seam.",
+      "Now sail NW to line up above the Shrine of the Dwarf. Cross the top edge and look for the sparkle near the bottom edge. Sail back south across the seam afterward.",
       {
         "id": "dq3.northern-ice.10",
-        "text": "Southern map edge on the shrine’s longitude · 2,137 G, Staff of Antimagic"
+        "text": "Near the bottom edge, just east of the map’s midpoint · 2,137 G, Staff of Antimagic",
+        "sparkles": [
+          [
+            94,
+            634,
+            1203
+          ]
+        ]
       },
       "#Back toward the northern mountains",
       "Find the iceberg directly north of the mountain ring. All three items are hidden on the ground. Use the central boulder to orient yourself.",
@@ -3545,15 +4138,36 @@
       "Follow the coastline west. Duck into the inlet NE of Khoryv, sail straight back out to the offshore sparkle, then continue west.",
       {
         "id": "dq3.norvik-sea.1",
-        "text": "Inlet NE of Khoryv · 426 G, Angel Bell ×2"
+        "text": "Inlet NE of Khoryv · 426 G, Angel Bell ×2",
+        "sparkles": [
+          [
+            115,
+            394,
+            110
+          ]
+        ]
       },
       {
         "id": "dq3.norvik-sea.2",
-        "text": "Far north of the inlet · Asbestos Earrings, 137 G"
+        "text": "Far north of the inlet · Asbestos Earrings, 137 G",
+        "sparkles": [
+          [
+            114,
+            388,
+            14
+          ]
+        ]
       },
       {
         "id": "dq3.norvik-sea.3",
-        "text": "West of the earrings, just east of due north from Khoryv · 348 G, Wayfarer’s Clothes, Fur Hood"
+        "text": "West of the earrings, just east of due north from Khoryv · 348 G, Wayfarer’s Clothes, Fur Hood",
+        "sparkles": [
+          [
+            113,
+            342,
+            41
+          ]
+        ]
       },
       "#Norvik to Faerie Village",
       {
@@ -3580,11 +4194,25 @@
       "Check the sheltered water on the same stretch of coast before going around toward Edina.",
       {
         "id": "dq3.norvik-sea.8",
-        "text": "Narrow inlet between the settlements · Seed of Defence, Strong Medicine ×3, Seed of Luck ×2"
+        "text": "Narrow inlet between the settlements · Seed of Defence, Strong Medicine ×3, Seed of Luck ×2",
+        "sparkles": [
+          [
+            112,
+            190,
+            105
+          ]
+        ]
       },
       {
         "id": "dq3.norvik-sea.9",
-        "text": "Gulf SE of Faerie Village · Dieamend ×2, 834 G"
+        "text": "Gulf SE of Faerie Village · Dieamend ×2, 834 G",
+        "sparkles": [
+          [
+            110,
+            209,
+            166
+          ]
+        ]
       },
       "Look for Edina on the island northwest of the coast. Enter its exterior to register the destination, then return to the ship.",
       "#Departure audit",
@@ -3617,11 +4245,35 @@
       "Check the island directly west of Edina, then go northwest toward the offshore rock formation.",
       {
         "id": "dq3.edina-sea.4",
-        "text": "Western island · Silver Tiara, Silk Robe, Silver Rosary, Care Ring, Snooze Stick, The Saddest Story Ever Told"
+        "text": "Western island · Silver Tiara, Silk Robe, Silver Rosary, Care Ring, Snooze Stick, The Saddest Story Ever Told",
+        "sparkles": [
+          [
+            106,
+            49,
+            232
+          ],
+          [
+            107,
+            76,
+            215
+          ],
+          [
+            108,
+            50,
+            199
+          ]
+        ]
       },
       {
         "id": "dq3.edina-sea.5",
-        "text": "NW of that island · 357 G, 984 G, Magic Water ×3"
+        "text": "NW of that island · 357 G, 984 G, Magic Water ×3",
+        "sparkles": [
+          [
+            109,
+            18,
+            180
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.31",
@@ -3632,15 +4284,36 @@
       "Take the sparkle north of the rocks before turning south. Use Skyfell Tower and the outpost as east–west landmarks.",
       {
         "id": "dq3.edina-sea.7",
-        "text": "Far NW of Edina · Aerofoil Earrings, 732 G, Silver Platter"
+        "text": "Far NW of Edina · Aerofoil Earrings, 732 G, Silver Platter",
+        "sparkles": [
+          [
+            111,
+            50,
+            49
+          ]
+        ]
       },
       {
         "id": "dq3.edina-sea.8",
-        "text": "Due west of Skyfell Tower · 227 G, Iron Apron, 1,060 G"
+        "text": "Due west of Skyfell Tower · 227 G, Iron Apron, 1,060 G",
+        "sparkles": [
+          [
+            105,
+            84,
+            303
+          ]
+        ]
       },
       {
         "id": "dq3.edina-sea.9",
-        "text": "Isolated beach by Romarian Outpost · Seed of Strength, Dazzle-me-not ×2, Seed of Stamina"
+        "text": "Isolated beach by Romarian Outpost · Seed of Strength, Dazzle-me-not ×2, Seed of Stamina",
+        "sparkles": [
+          [
+            104,
+            176,
+            347
+          ]
+        ]
       },
       "#Departure audit",
       "<b>40 medals · 31 recruits · 70 bestiary entries</b> so far. Edina registered, both weapon chests cleared. Recruits · Schwimmer. ",
@@ -3653,24 +4326,52 @@
     "chapter": "Northern and western coasts",
     "lines": [
       "#West of the desert",
-      "Stay offshore until level with the Pyramid. There are two distinct sparkles here. Their combined haul is Plain Clothes ×2, Bronze Knife, Pointy Hat, Gold Chain, Iron Lance and Wayfarer’s Clothes ×2. The split between them is unverified.",
+      "Sail south to the two sparkles west of the Pyramid. Take the eastern one first.",
       {
         "id": "dq3.ibis-sea.1",
-        "text": "First sparkle west of the Pyramid"
+        "text": "Eastern sparkle · Plain Clothes ×2, Bronze Knife, Pointy Hat",
+        "sparkles": [
+          [
+            75,
+            41,
+            589
+          ]
+        ]
       },
       {
         "id": "dq3.ibis-sea.2",
-        "text": "Second sparkle west of the Pyramid"
+        "text": "Western sparkle · Gold Chain, Iron Lance, Wayfarer’s Clothes ×2",
+        "sparkles": [
+          [
+            76,
+            13,
+            590
+          ]
+        ]
       },
       {
         "id": "dq3.ibis-sea.3",
-        "text": "Due west of Ibis · Rabbit Ears, Garter, Rabbit Tail"
+        "text": "Due west of Ibis · Rabbit Ears, Garter, Rabbit Tail",
+        "sparkles": [
+          [
+            77,
+            58,
+            730
+          ]
+        ]
       },
       "#Two-bridge island",
       "Sail south to the island with two bridges. Check the water SW of Wayfarer’s Shrine, then land there.",
       {
         "id": "dq3.ibis-sea.4",
-        "text": "SW of the shrine · 378 G, Aerofoil Earrings"
+        "text": "SW of the shrine · 378 G, Aerofoil Earrings",
+        "sparkles": [
+          [
+            81,
+            98,
+            800
+          ]
+        ]
       },
       {
         "id": "dq3.ibis-sea.5",
@@ -3712,11 +4413,25 @@
       "Start from the shrine. Sweep the two NW sparkles outward, then use the bridge to reach the north bank and the NE pickup.",
       {
         "id": "dq3.shrine-fields.1",
-        "text": "NW of shrine · Coagulant ×2, Special Medicine"
+        "text": "NW of shrine · Coagulant ×2, Special Medicine",
+        "sparkles": [
+          [
+            79,
+            118,
+            738
+          ]
+        ]
       },
       {
         "id": "dq3.shrine-fields.2",
-        "text": "Further NW · Antidotal Herb ×2, Moonwort Bulb ×4, Seed of Strength"
+        "text": "Further NW · Antidotal Herb ×2, Moonwort Bulb ×4, Seed of Strength",
+        "sparkles": [
+          [
+            78,
+            76,
+            684
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.32",
@@ -3727,7 +4442,14 @@
       "#Bridge to southeast clearing",
       {
         "id": "dq3.shrine-fields.4",
-        "text": "NE beyond the bridge · Dazzle-me-not ×2, Seed of Stamina, Seed of Defence ×2"
+        "text": "NE beyond the bridge · Dazzle-me-not ×2, Seed of Stamina, Seed of Defence ×2",
+        "sparkles": [
+          [
+            80,
+            203,
+            781
+          ]
+        ]
       },
       {
         "id": "dq3.shrine-fields.5",
@@ -3770,7 +4492,14 @@
       "!Squidzilla can hit hard this early. Heal between encounters. A Thief’s Assassin’s Stab can occasionally end the fight immediately.",
       {
         "id": "dq3.everbird-sea.1",
-        "text": "NW of the ice island · Full Plate Armour, Iron Mask"
+        "text": "NW of the ice island · Full Plate Armour, Iron Mask",
+        "sparkles": [
+          [
+            87,
+            130,
+            1117
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.33",
@@ -3796,7 +4525,14 @@
       },
       {
         "id": "dq3.everbird-sea.6",
-        "text": "North of the island, slightly east · 441 G, Elfin Elixir"
+        "text": "North of the island, slightly east · 441 G, Elfin Elixir",
+        "sparkles": [
+          [
+            88,
+            311,
+            1086
+          ]
+        ]
       },
       {
         "id": "dq3.everbird-sea.7",
@@ -3826,7 +4562,14 @@
       "#Northwestern approach",
       {
         "id": "dq3.lanson-sea.1",
-        "text": "NW of Lanson’s continent · 272 G, Sage’s Elixir"
+        "text": "NW of Lanson’s continent · 272 G, Sage’s Elixir",
+        "sparkles": [
+          [
+            90,
+            424,
+            964
+          ]
+        ]
       },
       {
         "id": "dq3.lanson-sea.2",
@@ -3846,11 +4589,25 @@
       },
       {
         "id": "dq3.lanson-sea.5",
-        "text": "NE sea · Chain Sickle ×2, Copper Sword ×3, Bronze Shield"
+        "text": "NE sea · Chain Sickle ×2, Copper Sword ×3, Bronze Shield",
+        "sparkles": [
+          [
+            91,
+            605,
+            963
+          ]
+        ]
       },
       {
         "id": "dq3.lanson-sea.6",
-        "text": "Eastern water · Iron Claws, Training Togs"
+        "text": "Eastern water · Iron Claws, Training Togs",
+        "sparkles": [
+          [
+            92,
+            646,
+            1063
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.34",
@@ -3865,7 +4622,14 @@
       "#Southward detour",
       {
         "id": "dq3.lanson-sea.9",
-        "text": "Sail far south from the middle of the southern coast · Silver Tiara, Magical Skirt"
+        "text": "Sail far south from the middle of the southern coast · Silver Tiara, Magical Skirt",
+        "sparkles": [
+          [
+            93,
+            537,
+            1164
+          ]
+        ]
       },
       "Zoom back to Lanson. Walk to the two sparkles before shopping.",
       "#Departure audit",
@@ -3882,11 +4646,25 @@
       "Zoom to Lanson on the southern continent shaped like Australia. Both new sparkles are on land. The Iron Claws and Training Togs offshore were covered on the sailing route.",
       {
         "id": "dq3.lanson-fields.1",
-        "text": "North to NE of town · Chimaera Wing, Tangleweb ×2, Magic Water"
+        "text": "North to NE of town · Chimaera Wing, Tangleweb ×2, Magic Water",
+        "sparkles": [
+          [
+            96,
+            542,
+            1036
+          ]
+        ]
       },
       {
         "id": "dq3.lanson-fields.2",
-        "text": "SE of town · Leather Armour, Leather Shield, Iron Lance"
+        "text": "SE of town · Leather Armour, Leather Shield, Iron Lance",
+        "sparkles": [
+          [
+            95,
+            568,
+            1100
+          ]
+        ]
       },
       "Return to town in daylight while the central item stall is open. The next destination requires invisibility.",
       "#Lanson · West side by day",
@@ -4184,7 +4962,14 @@
       "Sail to the southern tip of the Promontory Passage peninsula. Check both the water and the secret spot.",
       {
         "id": "dq3.aliahan-sea.1",
-        "text": "SW of Promontory Passage · Holy Water ×3, 249 G, Tortoise Shell"
+        "text": "SW of Promontory Passage · Holy Water ×3, 249 G, Tortoise Shell",
+        "sparkles": [
+          [
+            97,
+            751,
+            1154
+          ]
+        ]
       },
       {
         "id": "dq3.aliahan-sea.2",
@@ -4200,15 +4985,36 @@
       "Follow Aliahan’s south coast east, then turn north until level with Little Shrine. Keep going to the isolated beach and the small offshore island.",
       {
         "id": "dq3.aliahan-sea.4",
-        "text": "Due east of Little Shrine · 116 G, Ten Ton Toupee (cursed), 228 G"
+        "text": "Due east of Little Shrine · 116 G, Ten Ton Toupee (cursed), 228 G",
+        "sparkles": [
+          [
+            101,
+            1004,
+            1054
+          ]
+        ]
       },
       {
         "id": "dq3.aliahan-sea.5",
-        "text": "Isolated NE beach · Antidotal Herb, Copper Sword, 350 G"
+        "text": "Isolated NE beach · Antidotal Herb, Copper Sword, 350 G",
+        "sparkles": [
+          [
+            100,
+            950,
+            969
+          ]
+        ]
       },
       {
         "id": "dq3.aliahan-sea.6",
-        "text": "Small island NE of Aliahan · Iron Claws, Cower Ring, Cat Suit"
+        "text": "Small island NE of Aliahan · Iron Claws, Cower Ring, Cat Suit",
+        "sparkles": [
+          [
+            99,
+            942,
+            854
+          ]
+        ]
       },
       "#North of Reeve",
       "Time the final stretch for dusk. The sea rocks are due north of Reeve, separate from the tree west of town.",
@@ -4221,7 +5027,14 @@
       "#Western exit",
       {
         "id": "dq3.aliahan-sea.8",
-        "text": "NW of Reeve · Magic Water ×3, Sage’s Elixir, 431 G"
+        "text": "NW of Reeve · Magic Water ×3, Sage’s Elixir, 431 G",
+        "sparkles": [
+          [
+            98,
+            769,
+            848
+          ]
+        ]
       },
       "Zoom to Wayfarer’s Shrine on the two-bridge island.",
       "#Departure audit",
@@ -4241,11 +5054,25 @@
       "From Wayfarer’s Shrine sail south. Turn east into the second inlet, the one with no bridge blocking it.",
       {
         "id": "dq3.ibis-sea.8",
-        "text": "Inlet mouth · Iron Helmet, Bronze Shield"
+        "text": "Inlet mouth · Iron Helmet, Bronze Shield",
+        "sparkles": [
+          [
+            82,
+            154,
+            858
+          ]
+        ]
       },
       {
         "id": "dq3.ibis-sea.9",
-        "text": "East beach · Seed of Agility, Antidotal Herb ×3, Seed of Stamina"
+        "text": "East beach · Seed of Agility, Antidotal Herb ×3, Seed of Stamina",
+        "sparkles": [
+          [
+            83,
+            207,
+            877
+          ]
+        ]
       },
       "Follow the channel to town.",
       {
@@ -4299,12 +5126,26 @@
       "#From the river mouth to the south coast",
       {
         "id": "dq3.ibis-sea.10",
-        "text": "River west of Theddon · Dieamend ×2"
+        "text": "River west of Theddon · Dieamend ×2",
+        "sparkles": [
+          [
+            84,
+            169,
+            953
+          ]
+        ]
       },
       "Follow the west branch SW to its end. Land south of the river, then walk east along the coast.",
       {
         "id": "dq3.theddon-fields.4",
-        "text": "SW of Theddon · Wayfarer’s Clothes, Scale Shield, Boomerang"
+        "text": "SW of Theddon · Wayfarer’s Clothes, Scale Shield, Boomerang",
+        "sparkles": [
+          [
+            86,
+            167,
+            984
+          ]
+        ]
       },
       "The coastal clearing is south to southeast of town. Look for the large central rock inside. This is separate from the mountain beach with Mercury’s Bandana.",
       {
@@ -4405,7 +5246,14 @@
       "Leave the shrine on foot. Keep the ship where it is. Start southwest of the building and work up the west side.",
       {
         "id": "dq3.everbird-land.2",
-        "text": "Southwest of the shrine · Dieamend ×2"
+        "text": "Southwest of the shrine · Dieamend ×2",
+        "sparkles": [
+          [
+            208,
+            248,
+            1226
+          ]
+        ]
       },
       "Turn north and enter the cluster of ice rocks on land. Frosty’s iceberg was offshore.",
       {
@@ -4425,7 +5273,14 @@
       },
       {
         "id": "dq3.everbird-land.3",
-        "text": "Leave the rocks and follow the north shore east · Fur Vest, Fur Hood"
+        "text": "Leave the rocks and follow the north shore east · Fur Vest, Fur Hood",
+        "sparkles": [
+          [
+            207,
+            310,
+            1191
+          ]
+        ]
       },
       "#Island encounters",
       {
@@ -4455,11 +5310,25 @@
       },
       {
         "id": "dq3.theddon-sea.2",
-        "text": "Isolated south beach · Medicinal Herb ×2, Special Medicine"
+        "text": "Isolated south beach · Medicinal Herb ×2, Special Medicine",
+        "sparkles": [
+          [
+            85,
+            198,
+            1004
+          ]
+        ]
       },
       {
         "id": "dq3.theddon-sea.3",
-        "text": "East beach beside the mountain · Medicinal Herb ×2, Tangleweb, Seed of Defence"
+        "text": "East beach beside the mountain · Medicinal Herb ×2, Tangleweb, Seed of Defence",
+        "sparkles": [
+          [
+            89,
+            351,
+            949
+          ]
+        ]
       },
       {
         "id": "dq3.theddon-sea.4",
@@ -4474,7 +5343,14 @@
       "#Baharata coast",
       {
         "id": "dq3.theddon-sea.6",
-        "text": "Island south of Baharata · Moonwort Bulb ×2, Strong Medicine, Seed of Agility ×2"
+        "text": "Island south of Baharata · Moonwort Bulb ×2, Strong Medicine, Seed of Agility ×2",
+        "sparkles": [
+          [
+            203,
+            566,
+            870
+          ]
+        ]
       },
       "Before continuing east, take the long river northwest toward the desert.",
       "#Necrogond & Asham · Desert landing",
@@ -4487,11 +5363,25 @@
       "Return to the boat. Follow the water toward Asham, pulling in on the east bank for the beach cache before continuing upstream.",
       {
         "id": "dq3.asham-river.2",
-        "text": "Eastern beach · Oomph Powder, Medicinal Herb ×2, 532 G"
+        "text": "Eastern beach · Oomph Powder, Medicinal Herb ×2, 532 G",
+        "sparkles": [
+          [
+            204,
+            425,
+            643
+          ]
+        ]
       },
       {
         "id": "dq3.asham-river.3",
-        "text": "River near Asham · Turban, 1,258 G, Musk ×4"
+        "text": "River near Asham · Turban, 1,258 G, Musk ×4",
+        "sparkles": [
+          [
+            205,
+            430,
+            602
+          ]
+        ]
       },
       "Use Zoom to Wayfarer’s Inn on the eastern peninsula. Choose the inn, not the two-bridge shrine.",
       "#Departure audit",
@@ -4511,11 +5401,25 @@
       "From Wayfarer’s Inn, board and head SW to the first island. Work east to Jipang.",
       {
         "id": "dq3.jipang-sea.1",
-        "text": "SW island · Medicinal Herb ×4, Dazzle-me-not"
+        "text": "SW island · Medicinal Herb ×4, Dazzle-me-not",
+        "sparkles": [
+          [
+            202,
+            723,
+            741
+          ]
+        ]
       },
       {
         "id": "dq3.jipang-sea.2",
-        "text": "South island · Seed of Magic, Unsealant ×2, Yggdrasil Leaf"
+        "text": "South island · Seed of Magic, Unsealant ×2, Yggdrasil Leaf",
+        "sparkles": [
+          [
+            201,
+            747,
+            759
+          ]
+        ]
       },
       {
         "id": "dq3.jipang-sea.3",
@@ -4525,7 +5429,14 @@
       "On the first island NE of the inn, check the sparkle outside and the clearing separately. Inspect all five pots inside. The pot order is unverified.",
       {
         "id": "dq3.jipang-sea.4",
-        "text": "First NE island · Divine Dagger, Leather Kilt, Holy Water ×6"
+        "text": "First NE island · Divine Dagger, Leather Kilt, Holy Water ×6",
+        "sparkles": [
+          [
+            200,
+            782,
+            699
+          ]
+        ]
       },
       {
         "id": "dq3.jipang-sea.5",
@@ -4555,7 +5466,14 @@
       "#Outer island",
       {
         "id": "dq3.jipang-sea.10",
-        "text": "Next island farther NE · Top Hat, Anti-Freeze Earrings, 3,014 G"
+        "text": "Next island farther NE · Top Hat, Anti-Freeze Earrings, 3,014 G",
+        "sparkles": [
+          [
+            199,
+            801,
+            671
+          ]
+        ]
       },
       "Zoom to Jipang for a straight eastbound line into the central ocean.",
       "#Departure audit",
@@ -4572,7 +5490,14 @@
       "Keep the same latitude as Jipang. The sparkle and the rock clearing are separate pickups.",
       {
         "id": "dq3.jipang-east.1",
-        "text": "Mid-ocean sparkle · Rune Staff, Scholar’s Cap, Magical Robes"
+        "text": "Mid-ocean sparkle · Rune Staff, Scholar’s Cap, Magical Robes",
+        "sparkles": [
+          [
+            198,
+            883,
+            698
+          ]
+        ]
       },
       {
         "id": "dq3.jipang-east.2",
@@ -4619,18 +5544,39 @@
       "#Toward Mur",
       {
         "id": "dq3.jipang-east.10",
-        "text": "SE of Mur · 654 G, 1,289 G, Smart Suit"
+        "text": "SE of Mur · 654 G, 1,289 G, Smart Suit",
+        "sparkles": [
+          [
+            196,
+            876,
+            561
+          ]
+        ]
       },
       {
         "id": "dq3.jipang-east.11",
-        "text": "Inlet immediately south of Mur · 245 G, 798 G, Leather Cape"
+        "text": "Inlet immediately south of Mur · 245 G, 798 G, Leather Cape",
+        "sparkles": [
+          [
+            197,
+            775,
+            601
+          ]
+        ]
       },
       "Follow the east coast of Mur north past the rocks you cleared on the tower river trip.",
       "#Approach to Grimland",
       "Use the large central forest and the edge of the snow to locate the last sparkle before the crossing. Leave the nearby shallows until you have the Bottomless Pot.",
       {
         "id": "dq3.mur-sea.8",
-        "text": "NE of the forest, east of the snow · Staff of Antimagic, Cloak of Evasion"
+        "text": "NE of the forest, east of the snow · Staff of Antimagic, Cloak of Evasion",
+        "sparkles": [
+          [
+            122,
+            711,
+            267
+          ]
+        ]
       },
       "Find the large ice island in the northeast of the world map. Approach from the SW, keeping north of the central reef.",
       "#Departure audit",
@@ -4646,11 +5592,25 @@
       "#The ice island",
       {
         "id": "dq3.grimland-sea.1",
-        "text": "SW of island, north of reef · Ring of Clarity, Torc of Truth ×2, Hen’s Tooth"
+        "text": "SW of island, north of reef · Ring of Clarity, Torc of Truth ×2, Hen’s Tooth",
+        "sparkles": [
+          [
+            121,
+            826,
+            196
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.2",
-        "text": "NW isolated beach · Silver Cuirass, Battle Fork"
+        "text": "NW isolated beach · Silver Cuirass, Battle Fork",
+        "sparkles": [
+          [
+            166,
+            897,
+            88
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.3",
@@ -4658,25 +5618,70 @@
       },
       {
         "id": "dq3.grimland-sea.4",
-        "text": "East of island · Magic Water ×2, Holy Water ×2, Oomph Powder"
+        "text": "East of island · Magic Water ×2, Holy Water ×2, Oomph Powder",
+        "sparkles": [
+          [
+            165,
+            1144,
+            74
+          ]
+        ]
       },
       "#Small islands · West to east",
       "Line up the chain north of the eastern continent. Count islands from the west, including the second island even though this route has no pickup there.",
       {
         "id": "dq3.grimland-sea.5",
-        "text": "First island · <b>Dragon Shield</b>, <b>Dragontail Whip</b>, Dragon Scale, Leg Warmers"
+        "text": "First island · <b>Dragon Shield</b>, <b>Dragontail Whip</b>, Dragon Scale, Leg Warmers",
+        "sparkles": [
+          [
+            162,
+            909,
+            250
+          ],
+          [
+            163,
+            925,
+            228
+          ],
+          [
+            164,
+            887,
+            229
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.6",
-        "text": "Third island · Coagulant ×3, Tangleweb ×2"
+        "text": "Third island · Coagulant ×3, Tangleweb ×2",
+        "sparkles": [
+          [
+            161,
+            981,
+            252
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.7",
-        "text": "Fourth island · Seed of Agility ×2, Strong Medicine"
+        "text": "Fourth island · Seed of Agility ×2, Strong Medicine",
+        "sparkles": [
+          [
+            160,
+            1031,
+            275
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.8",
-        "text": "Water beside the fourth island · Ten Ton Toupee, Party Dress, Sledgehammer"
+        "text": "Water beside the fourth island · Ten Ton Toupee, Party Dress, Sledgehammer",
+        "sparkles": [
+          [
+            159,
+            1019,
+            245
+          ]
+        ]
       },
       "!Keep the Dragon Shield for breath attacks and the whip for dragon encounters. Leave the cursed toupee unequipped.",
       {
@@ -4698,11 +5703,25 @@
       "Land east of the small islands. Clear the two west sparkles and register Teleportal Shrine before continuing south.",
       {
         "id": "dq3.grimland-sea.12",
-        "text": "Western cache · Moonwort Bulb ×4, Seed of Defence"
+        "text": "Western cache · Moonwort Bulb ×4, Seed of Defence",
+        "sparkles": [
+          [
+            158,
+            1018,
+            224
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.13",
-        "text": "Second west-side cache · Holy Water ×2, Divine Dagger, Banishing Bell"
+        "text": "Second west-side cache · Holy Water ×2, Divine Dagger, Banishing Bell",
+        "sparkles": [
+          [
+            157,
+            1074,
+            218
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-sea.14",
@@ -4786,33 +5805,82 @@
       "With your regular party restored, leave the new town and head east.",
       {
         "id": "dq3.merchant-coast.2",
-        "text": "East of ??? · 483 G, Full Plate Armour, Iron Helmet ×2"
+        "text": "East of ??? · 483 G, Full Plate Armour, Iron Helmet ×2",
+        "sparkles": [
+          [
+            138,
+            1238,
+            357
+          ]
+        ]
       },
       {
         "id": "dq3.merchant-coast.3",
-        "text": "SE of ??? beyond the mountains · Chimaera Wing ×2, Magic Water ×3"
+        "text": "SE of ??? beyond the mountains · Chimaera Wing ×2, Magic Water ×3",
+        "sparkles": [
+          [
+            137,
+            1241,
+            462
+          ]
+        ]
       },
       "#Entrance to the river maze",
       "Turn into the broad inlet leading toward Persistence. Use the first fork and the island with a bridge as landmarks. Sweep the eastern bank now so you can leave by Zoom later.",
       {
         "id": "dq3.merchant-coast.4",
-        "text": "Mouth of inlet · Gold Chain, 224 G, Rousing Ring"
+        "text": "Mouth of inlet · Gold Chain, 224 G, Rousing Ring",
+        "sparkles": [
+          [
+            139,
+            1178,
+            557
+          ]
+        ]
       },
       {
         "id": "dq3.merchant-coast.5",
-        "text": "First fork · Holy Water ×2, Silver Platter"
+        "text": "First fork · Holy Water ×2, Silver Platter",
+        "sparkles": [
+          [
+            140,
+            1146,
+            509
+          ]
+        ]
       },
       {
         "id": "dq3.merchant-coast.6",
-        "text": "Eastern channel, east bank · Strong Medicine ×2, Tangleweb"
+        "text": "Eastern channel, east bank · Strong Medicine ×2, Tangleweb",
+        "sparkles": [
+          [
+            141,
+            1173,
+            451
+          ]
+        ]
       },
       {
         "id": "dq3.merchant-coast.7",
-        "text": "Second landing on that bank · Seed of Stamina ×2, Moonwort Bulb ×2, Seed of Agility"
+        "text": "Second landing on that bank · Seed of Stamina ×2, Moonwort Bulb ×2, Seed of Agility",
+        "sparkles": [
+          [
+            142,
+            1168,
+            424
+          ]
+        ]
       },
       {
         "id": "dq3.merchant-coast.8",
-        "text": "Middle island with bridge · Boomerang, Leather Kilt"
+        "text": "Middle island with bridge · Boomerang, Leather Kilt",
+        "sparkles": [
+          [
+            144,
+            1120,
+            442
+          ]
+        ]
       },
       "Enter Persistence inside the C-shaped mountains. Clear the houses now and rest until night at the inn before sailing again.",
       {
@@ -4901,7 +5969,14 @@
       "Take the NE channels to the purple marsh. Land and enter the clearing while it’s dark.",
       {
         "id": "dq3.persistence-inlets.1",
-        "text": "Poison marsh · Fur Vest, Doh-hican"
+        "text": "Poison marsh · Fur Vest, Doh-hican",
+        "sparkles": [
+          [
+            143,
+            1130,
+            374
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.36",
@@ -4923,29 +5998,81 @@
       "Continue to the northernmost beach. Sweep the far north before coming back down the west side of the C-shaped mountains.",
       {
         "id": "dq3.persistence-inlets.5",
-        "text": "Isolated northern beach · Moonwort Bulb ×3, Special Medicine, Seed of Luck"
+        "text": "Isolated northern beach · Moonwort Bulb ×3, Special Medicine, Seed of Luck",
+        "sparkles": [
+          [
+            145,
+            1103,
+            336
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.6",
-        "text": "Far north cluster · Light Shield, Zombiesbane, Iron Armour, Dragon Scale"
+        "text": "Far north cluster · Light Shield, Zombiesbane, Iron Armour, Dragon Scale",
+        "sparkles": [
+          [
+            146,
+            1123,
+            318
+          ],
+          [
+            147,
+            1100,
+            302
+          ],
+          [
+            148,
+            1084,
+            318
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.7",
-        "text": "NW of the northern beach · Torc of Truth, Pointy Hat"
+        "text": "NW of the northern beach · Torc of Truth, Pointy Hat",
+        "sparkles": [
+          [
+            149,
+            1068,
+            338
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.8",
-        "text": "Landing NW of the C-shaped range · Seed of Defence, Dieamend"
+        "text": "Landing NW of the C-shaped range · Seed of Defence, Dieamend",
+        "sparkles": [
+          [
+            150,
+            1022,
+            355
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.9",
-        "text": "Land at the western end of the inlet · Seed of Magic, Dieamend"
+        "text": "Land at the western end of the inlet · Seed of Magic, Dieamend",
+        "sparkles": [
+          [
+            155,
+            1009,
+            422
+          ]
+        ]
       },
       "#Western beach · Medal detour",
       "Zoom to Persistence to bring the ship back nearby. From the river mouth south of town, count the channels heading west. Take the fourth westward branch to the isolated beach and enter the rock clearing. Look for the Iron Lance sparkle. The separate clearing beside it contains the medal.",
       {
         "id": "dq3.persistence-inlets.10",
-        "text": "Beach sparkle · Iron Lance, Leather Cape"
+        "text": "Beach sparkle · Iron Lance, Leather Cape",
+        "sparkles": [
+          [
+            156,
+            1003,
+            398
+          ]
+        ]
       },
       {
         "id": "dq3.route.medals.41",
@@ -4956,19 +6083,47 @@
       "Return to the branching water. Use the mountains along the south edge as your guide. Take the western pickup first, then move southeast through the forest. Cross one river north for the next strip.",
       {
         "id": "dq3.persistence-inlets.12",
-        "text": "South branch, NW cache · Musk ×3, Chimaera Wing, 464 G"
+        "text": "South branch, NW cache · Musk ×3, Chimaera Wing, 464 G",
+        "sparkles": [
+          [
+            154,
+            1043,
+            451
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.13",
-        "text": "Forested land immediately north of the southern mountains · Medicinal Herb ×2, Seed of Defence, Seed of Wisdom"
+        "text": "Forested land immediately north of the southern mountains · Medicinal Herb ×2, Seed of Defence, Seed of Wisdom",
+        "sparkles": [
+          [
+            153,
+            1077,
+            469
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.14",
-        "text": "Next strip north · Unsealant ×2, Dazzle-me-not ×2"
+        "text": "Next strip north · Unsealant ×2, Dazzle-me-not ×2",
+        "sparkles": [
+          [
+            151,
+            1059,
+            428
+          ]
+        ]
       },
       {
         "id": "dq3.persistence-inlets.15",
-        "text": "Water west of the C-shaped mountains · 319 G, Magic Water ×2, Aerofoil Earrings"
+        "text": "Water west of the C-shaped mountains · 319 G, Magic Water ×2, Aerofoil Earrings",
+        "sparkles": [
+          [
+            152,
+            1023,
+            378
+          ]
+        ]
       },
       "Zoom to Romaria by day. After the key tour, resume sailing from your Merchant’s town.",
       "#Departure audit",
@@ -5106,11 +6261,25 @@
       "Pick up the northern cache before tracing the east coastline south toward the pirate settlement.",
       {
         "id": "dq3.pirate-sea.3",
-        "text": "Water north of continent · Silk Robe, Magic Armour, Hermes’ Hat"
+        "text": "Water north of continent · Silk Robe, Magic Armour, Hermes’ Hat",
+        "sparkles": [
+          [
+            192,
+            1189,
+            627
+          ]
+        ]
       },
       {
         "id": "dq3.pirate-sea.4",
-        "text": "Sea NE of Pirates’ Den · Top Hat, Smart Suit, 132 G"
+        "text": "Sea NE of Pirates’ Den · Top Hat, Smart Suit, 132 G",
+        "sparkles": [
+          [
+            191,
+            1185,
+            977
+          ]
+        ]
       },
       {
         "id": "dq3.pirate-sea.5",
@@ -5132,7 +6301,14 @@
       "#Tiny island and outer sea",
       {
         "id": "dq3.lozamii-sea.3",
-        "text": "Approach to Lozamii · Bronze Knife ×3, Turban ×2"
+        "text": "Approach to Lozamii · Bronze Knife ×3, Turban ×2",
+        "sparkles": [
+          [
+            102,
+            1083,
+            1129
+          ]
+        ]
       },
       {
         "id": "dq3.lozamii-sea.4",
@@ -5140,7 +6316,14 @@
       },
       {
         "id": "dq3.lozamii-sea.5",
-        "text": "Far SE corner of world map · 578 G, 896 G, Mask of Implacability"
+        "text": "Far SE corner of world map · 578 G, 896 G, Mask of Implacability",
+        "sparkles": [
+          [
+            103,
+            1221,
+            1199
+          ]
+        ]
       },
       "Rest until dusk at an inn and Zoom to Lozamii. Go straight to Pinchy.",
       "#Departure audit",
@@ -5304,7 +6487,14 @@
       "Start in the morning for Baatholomewe. If it’s already late, rest until dawn and Zoom back to Pirates’ Den. Walk south from the entrance for the first sparkle.",
       {
         "id": "dq3.pirates-forest.1",
-        "text": "South of the den · Antidotal Herb, Seed of Life"
+        "text": "South of the den · Antidotal Herb, Seed of Life",
+        "sparkles": [
+          [
+            188,
+            1107,
+            1055
+          ]
+        ]
       },
       "#Northwest into the trees",
       "Double back to the hideout, then walk northwest to the lone tree. Inside, take the chest and head toward the left exit.",
@@ -5321,7 +6511,14 @@
       "Leave the clearing and keep going northwest through the forest.",
       {
         "id": "dq3.pirates-forest.2",
-        "text": "Forest sparkle northwest of the lone tree · Strong Medicine ×2, Seed of Agility ×2"
+        "text": "Forest sparkle northwest of the lone tree · Strong Medicine ×2, Seed of Agility ×2",
+        "sparkles": [
+          [
+            187,
+            1083,
+            980
+          ]
+        ]
       },
       "#North to the mountains",
       "Turn northeast toward the bottom point of the mountain range. Watch for the boulder where the forest ends, just south of the mountain sparkle.",
@@ -5338,7 +6535,14 @@
       },
       {
         "id": "dq3.pirates-forest.3",
-        "text": "Walk north from the boulder to the forest edge at the foot of the mountains · Seed of Strength, Dazzle-me-not ×2, Seed of Defence"
+        "text": "Walk north from the boulder to the forest edge at the foot of the mountains · Seed of Strength, Dazzle-me-not ×2, Seed of Defence",
+        "sparkles": [
+          [
+            182,
+            1106,
+            916
+          ]
+        ]
       },
       "#Regional encounters",
       "!When a Smackanape appears, switch off auto-battle. Leave one alive and defend until it calls an Elysium Bird. Defeat the bird before finishing the fight.",
@@ -5372,7 +6576,14 @@
       "Start at the sparkle just north of Baatholomewe’s boulder. Round the lowest point of the mountains to the west.",
       {
         "id": "dq3.east-mountains.1",
-        "text": "West of the mountain tip · Seed of Wisdom, Seed of Agility"
+        "text": "West of the mountain tip · Seed of Wisdom, Seed of Agility",
+        "sparkles": [
+          [
+            181,
+            1059,
+            884
+          ]
+        ]
       },
       "Walk northwest to the ring of rocks. Enter it, take the chest, then continue northwest outside.",
       {
@@ -5381,27 +6592,72 @@
       },
       {
         "id": "dq3.east-mountains.3",
-        "text": "West of the range, northwest of the rocks · Sparring Suit, Chain Sickle, Strong Medicine ×3"
+        "text": "West of the range, northwest of the rocks · Sparring Suit, Chain Sickle, Strong Medicine ×3",
+        "sparkles": [
+          [
+            180,
+            999,
+            805
+          ]
+        ]
       },
       "#Around the north end",
       "Keep the mountains on your right. Follow their western edge north, then turn east as the peaks end.",
       {
         "id": "dq3.east-mountains.4",
-        "text": "Northwest corner of the range · Seed of Defence, Moonwort Bulb ×2"
+        "text": "Northwest corner of the range · Seed of Defence, Moonwort Bulb ×2",
+        "sparkles": [
+          [
+            178,
+            1033,
+            676
+          ]
+        ]
       },
       {
         "id": "dq3.east-mountains.5",
-        "text": "North side of the range · Antidotal Herb ×3, Seed of Life, Seed of Defence ×2"
+        "text": "North side of the range · Antidotal Herb ×3, Seed of Life, Seed of Defence ×2",
+        "sparkles": [
+          [
+            177,
+            1070,
+            626
+          ]
+        ]
       },
       "#Two stops below the poison pools",
       "Locate the purple patches on the region map. Use their southern edge as your reference and sweep from west to east without crossing the poison.",
       {
         "id": "dq3.east-mountains.6",
-        "text": "Forest clearing directly south of the pools · Iron Apron, Scale Shield, Thief’s Turban, Morning Star"
+        "text": "Forest clearing directly south of the pools · Iron Apron, Scale Shield, Thief’s Turban, Morning Star",
+        "sparkles": [
+          [
+            183,
+            1161,
+            899
+          ],
+          [
+            184,
+            1145,
+            883
+          ],
+          [
+            185,
+            1126,
+            899
+          ]
+        ]
       },
       {
         "id": "dq3.east-mountains.7",
-        "text": "Continue east until southeast of the pools · Medicinal Herb ×3, Steel Broadsword, Holy Water"
+        "text": "Continue east until southeast of the pools · Medicinal Herb ×3, Steel Broadsword, Holy Water",
+        "sparkles": [
+          [
+            186,
+            1172,
+            850
+          ]
+        ]
       },
       "Zoom to Pirates’ Den and board on the west side for the coastal route.",
       "#Departure audit",
@@ -5418,16 +6674,37 @@
       "Check both sparkles on the beach west of Pirates’ Den before sailing toward the equator.",
       {
         "id": "dq3.fifer-sea.1",
-        "text": "First beach cache · Wayfarer’s Clothes, Scholar’s Specs"
+        "text": "First beach cache · Wayfarer’s Clothes, Scholar’s Specs",
+        "sparkles": [
+          [
+            189,
+            1070,
+            1021
+          ]
+        ]
       },
       {
         "id": "dq3.fifer-sea.2",
-        "text": "Second beach cache · Feathered Cap, Bronze Knife, 1,276 G"
+        "text": "Second beach cache · Feathered Cap, Bronze Knife, 1,276 G",
+        "sparkles": [
+          [
+            190,
+            1062,
+            1001
+          ]
+        ]
       },
       "#Equator and snow peninsula",
       {
         "id": "dq3.fifer-sea.3",
-        "text": "Sea NW of the SE continent near the equator · Poison Needle, Chain Mail, Chain Whip"
+        "text": "Sea NW of the SE continent near the equator · Poison Needle, Chain Mail, Chain Whip",
+        "sparkles": [
+          [
+            179,
+            995,
+            660
+          ]
+        ]
       },
       {
         "id": "dq3.fifer-sea.4",
@@ -5435,12 +6712,26 @@
       },
       {
         "id": "dq3.fifer-sea.5",
-        "text": "Water west of the spire · Silver Rosary, Holy Lance, Copper Sword ×2"
+        "text": "Water west of the spire · Silver Rosary, Holy Lance, Copper Sword ×2",
+        "sparkles": [
+          [
+            172,
+            924,
+            481
+          ]
+        ]
       },
       "Continue toward the western snowy peninsula of the northeastern continent. Check the sparkle north of the snow and the offshore rocks separately.",
       {
         "id": "dq3.fifer-sea.6",
-        "text": "North of snow peninsula · Fur Vest, Sledgehammer"
+        "text": "North of snow peninsula · Fur Vest, Sledgehammer",
+        "sparkles": [
+          [
+            169,
+            859,
+            354
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.38",
@@ -5468,7 +6759,14 @@
       "Walk NW from Fifer’s Spire.",
       {
         "id": "dq3.fifer-approach.2",
-        "text": "NW of tower · Dieamend, Medicinal Herb ×3, Moonwort Bulb ×2"
+        "text": "NW of tower · Dieamend, Medicinal Herb ×3, Moonwort Bulb ×2",
+        "sparkles": [
+          [
+            171,
+            968,
+            467
+          ]
+        ]
       },
       {
         "id": "dq3.fifer-approach.3",
@@ -5482,27 +6780,62 @@
       "Head for the low hills NW of the desert.",
       {
         "id": "dq3.east-desert.1",
-        "text": "Low hills northwest of the sand · Scale Shield, Chain Whip, Wayfarer’s Clothes"
+        "text": "Low hills northwest of the sand · Scale Shield, Chain Whip, Wayfarer’s Clothes",
+        "sparkles": [
+          [
+            175,
+            1077,
+            569
+          ]
+        ]
       },
       {
         "id": "dq3.east-desert.2",
-        "text": "Turn southeast onto the sand · Angel Bell, Prayer Ring, Sandstorm Spear"
+        "text": "Turn southeast onto the sand · Angel Bell, Prayer Ring, Sandstorm Spear",
+        "sparkles": [
+          [
+            176,
+            1104,
+            589
+          ]
+        ]
       },
       "#North into the forest",
       "Walk north off the sand into the trees. Check the forest first, then use the central mountain range as your next landmark.",
       {
         "id": "dq3.east-desert.3",
-        "text": "Forest north of the desert · Medicinal Herb, Strong Medicine ×2, Seed of Life"
+        "text": "Forest north of the desert · Medicinal Herb, Strong Medicine ×2, Seed of Life",
+        "sparkles": [
+          [
+            174,
+            1127,
+            550
+          ]
+        ]
       },
       {
         "id": "dq3.east-desert.4",
-        "text": "South side of the central mountains · Special Medicine, Dazzle-me-not ×4, 300 G"
+        "text": "South side of the central mountains · Special Medicine, Dazzle-me-not ×4, 300 G",
+        "sparkles": [
+          [
+            173,
+            1091,
+            533
+          ]
+        ]
       },
       "#NW lake",
       "Continue NW to the lake near the coast.",
       {
         "id": "dq3.fifer-approach.7",
-        "text": "Forest NW of the last mountain · Seed of Luck ×2, Seed of Strength ×2"
+        "text": "Forest NW of the last mountain · Seed of Luck ×2, Seed of Strength ×2",
+        "sparkles": [
+          [
+            170,
+            973,
+            324
+          ]
+        ]
       },
       "Enter the trees on the west bank of the lake. Use Padfoot before approaching the monster.",
       {
@@ -5644,7 +6977,14 @@
       "Walk toward Gaia’s Navel. Check NE of the entrance, then continue west past the cave.",
       {
         "id": "dq3.lanson-trial.6",
-        "text": "NE of the cave · Iron Lance, Chain Mail"
+        "text": "NE of the cave · Iron Lance, Chain Mail",
+        "sparkles": [
+          [
+            206,
+            471,
+            1028
+          ]
+        ]
       },
       "Enter the clearing west of the cave by day.",
       {
@@ -5974,11 +7314,25 @@
       "Exit the chapel. Walk west to the first sparkle, then NW toward the water.",
       {
         "id": "dq3.manoza-approach.3",
-        "text": "West of the chapel · Dazzle-me-not, Medicinal Herb ×2"
+        "text": "West of the chapel · Dazzle-me-not, Medicinal Herb ×2",
+        "sparkles": [
+          [
+            209,
+            1164,
+            748
+          ]
+        ]
       },
       {
         "id": "dq3.manoza-approach.4",
-        "text": "NW dead end by the water · Medicinal Herb, Seed of Strength, Seed of Luck ×2"
+        "text": "NW dead end by the water · Medicinal Herb, Seed of Strength, Seed of Luck ×2",
+        "sparkles": [
+          [
+            210,
+            1137,
+            727
+          ]
+        ]
       },
       "Enter the nearby secret spot before nightfall.",
       {
@@ -6000,7 +7354,14 @@
       "Before entering Manoza, collect the sparkle just east of town.",
       {
         "id": "dq3.manoza-jail.17",
-        "text": "East of town · Seed of Agility ×2, Seed of Wisdom, Tangleweb ×3"
+        "text": "East of town · Seed of Agility ×2, Seed of Wisdom, Tangleweb ×3",
+        "sparkles": [
+          [
+            211,
+            1096,
+            744
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.88",
@@ -6203,11 +7564,25 @@
       "Head east through the low hills south of town toward the poison swamp.",
       {
         "id": "dq3.manoza-jail.15",
-        "text": "Low hills · Antidotal Herb ×3, Unsealant"
+        "text": "Low hills · Antidotal Herb ×3, Unsealant",
+        "sparkles": [
+          [
+            212,
+            1083,
+            804
+          ]
+        ]
       },
       {
         "id": "dq3.manoza-jail.16",
-        "text": "SE of town · Poison swamp · Magical Robes, Staff of Sentencing"
+        "text": "SE of town · Poison swamp · Magical Robes, Staff of Sentencing",
+        "sparkles": [
+          [
+            213,
+            1127,
+            795
+          ]
+        ]
       },
       "Continue SE to the cave.",
       "#Departure audit",
@@ -6558,11 +7933,25 @@
       },
       {
         "id": "dq3.grimland-town.7",
-        "text": "Southwest side of the island · Fur Hood, Leather Kilt, Oomph Powder ×2"
+        "text": "Southwest side of the island · Fur Hood, Leather Kilt, Oomph Powder ×2",
+        "sparkles": [
+          [
+            168,
+            901,
+            138
+          ]
+        ]
       },
       {
         "id": "dq3.grimland-town.8",
-        "text": "East side of the island · Seed of Luck, Seed of Strength"
+        "text": "East side of the island · Seed of Luck, Seed of Strength",
+        "sparkles": [
+          [
+            167,
+            984,
+            112
+          ]
+        ]
       },
       "Restock before boarding the Ghost Ship.",
       "#Departure audit",
@@ -6667,7 +8056,14 @@
       "Zoom to Olivia’s Promontory. Sail west into the current with the locket. Use it if prompted.",
       {
         "id": "dq3.shackles.1",
-        "text": "Water west of the shrine island · Iron Helmet ×2, Iron Mask, Raging Bull Helm"
+        "text": "Water west of the shrine island · Iron Helmet ×2, Iron Mask, Raging Bull Helm",
+        "sparkles": [
+          [
+            214,
+            358,
+            353
+          ]
+        ]
       },
       "#Shrine prison",
       {
@@ -6694,19 +8090,47 @@
       "Sail north from the shrine. After the fourth pickup, Zoom straight to Mt. Necrogond.",
       {
         "id": "dq3.shackles.2",
-        "text": "First bend · Holy Talisman, Fading Jenny ×2"
+        "text": "First bend · Holy Talisman, Fading Jenny ×2",
+        "sparkles": [
+          [
+            215,
+            419,
+            198
+          ]
+        ]
       },
       {
         "id": "dq3.shackles.3",
-        "text": "Upstream · Flametang Boomerang"
+        "text": "Upstream · Flametang Boomerang",
+        "sparkles": [
+          [
+            216,
+            455,
+            190
+          ]
+        ]
       },
       {
         "id": "dq3.shackles.4",
-        "text": "Further upstream · Angel's Robe"
+        "text": "Further upstream · Angel's Robe",
+        "sparkles": [
+          [
+            217,
+            454,
+            168
+          ]
+        ]
       },
       {
         "id": "dq3.shackles.5",
-        "text": "Last glint · Sage’s Elixir ×2, Silver Tiara"
+        "text": "Last glint · Sage’s Elixir ×2, Silver Tiara",
+        "sparkles": [
+          [
+            218,
+            495,
+            169
+          ]
+        ]
       },
       "#Departure audit",
       "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
@@ -6737,11 +8161,25 @@
       "#New path south",
       {
         "id": "dq3.volcano.2",
-        "text": "South of the volcano · Dazzle-me-not, Seed of Luck, Fading Jenny"
+        "text": "South of the volcano · Dazzle-me-not, Seed of Luck, Fading Jenny",
+        "sparkles": [
+          [
+            219,
+            517,
+            231
+          ]
+        ]
       },
       {
         "id": "dq3.volcano.3",
-        "text": "Poison marsh · Antidotal Herb ×2, Tangleweb, Seed of Life"
+        "text": "Poison marsh · Antidotal Herb ×2, Tangleweb, Seed of Life",
+        "sparkles": [
+          [
+            220,
+            298,
+            946
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.96",
@@ -6937,19 +8375,47 @@
       "Fly between the marked regions. Land on open ground and check the clearings on foot.",
       {
         "id": "dq3.flight-west.1",
-        "text": "N of Edina · Holy Lance, Sage's Elixir"
+        "text": "N of Edina · Holy Lance, Sage's Elixir",
+        "sparkles": [
+          [
+            233,
+            99,
+            178
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.2",
-        "text": "NE of Skyfell Tower · Antidotal Herb ×3, Moonwort Bulb, Seed of Strength"
+        "text": "NE of Skyfell Tower · Antidotal Herb ×3, Moonwort Bulb, Seed of Strength",
+        "sparkles": [
+          [
+            232,
+            184,
+            257
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.3",
-        "text": "E of Skyfell Tower · Coagulant, Unsealant, Special Medicine ×3"
+        "text": "E of Skyfell Tower · Coagulant, Unsealant, Special Medicine ×3",
+        "sparkles": [
+          [
+            231,
+            192,
+            306
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.4",
-        "text": "NW of Portoga · Bronze Knife ×3, 1,560 G, Staff of Resurrection"
+        "text": "NW of Portoga · Bronze Knife ×3, 1,560 G, Staff of Resurrection",
+        "sparkles": [
+          [
+            230,
+            103,
+            456
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.80",
@@ -6961,7 +8427,14 @@
       },
       {
         "id": "dq3.flight-west.6",
-        "text": "SE of Khoryv · Mountain gap · Antidotal Herb ×3, Moonwort Bulb, Dazzle-me-not"
+        "text": "SE of Khoryv · Mountain gap · Antidotal Herb ×3, Moonwort Bulb, Dazzle-me-not",
+        "sparkles": [
+          [
+            234,
+            364,
+            249
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.7",
@@ -6970,7 +8443,14 @@
       "#Ibis to Necrogond",
       {
         "id": "dq3.flight-west.8",
-        "text": "Plateau E of Ibis · Seed of Luck ×2, Yggdrasil Leaf"
+        "text": "Plateau E of Ibis · Seed of Luck ×2, Yggdrasil Leaf",
+        "sparkles": [
+          [
+            227,
+            255,
+            708
+          ]
+        ]
       },
       "Use the Night Light before entering the plateau clearing.",
       {
@@ -6988,15 +8468,36 @@
       },
       {
         "id": "dq3.flight-west.11",
-        "text": "NW of Theddon · Moonwort Bulb, Medicinal Herb ×2, Seed of Strength"
+        "text": "NW of Theddon · Moonwort Bulb, Medicinal Herb ×2, Seed of Strength",
+        "sparkles": [
+          [
+            225,
+            163,
+            892
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.12",
-        "text": "SE of Theddon · 465 G, 845 G, Magical Robes"
+        "text": "SE of Theddon · 465 G, 845 G, Magical Robes",
+        "sparkles": [
+          [
+            224,
+            246,
+            977
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.13",
-        "text": "SE of the Maw · Moonwort Bulb ×2, Seed of Stamina, Medicinal Herb ×2"
+        "text": "SE of the Maw · Moonwort Bulb ×2, Seed of Stamina, Medicinal Herb ×2",
+        "sparkles": [
+          [
+            226,
+            281,
+            948
+          ]
+        ]
       },
       {
         "id": "dq3.flight-west.14",
@@ -7015,15 +8516,36 @@
       "#Baharata and Alltrades",
       {
         "id": "dq3.flight-east.1",
-        "text": "NW of Wayfarer’s Shrine · Moonwort Bulb ×3, Seed of Agility ×2"
+        "text": "NW of Wayfarer’s Shrine · Moonwort Bulb ×3, Seed of Agility ×2",
+        "sparkles": [
+          [
+            229,
+            86,
+            614
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.2",
-        "text": "SW of Baharata · Angel Bell ×2, Musk ×3"
+        "text": "SW of Baharata · Angel Bell ×2, Musk ×3",
+        "sparkles": [
+          [
+            239,
+            548,
+            852
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.3",
-        "text": "NW of Baharata · Moonwort Bulb ×2, Antidotal Herb ×2, Seed of Stamina"
+        "text": "NW of Baharata · Moonwort Bulb ×2, Antidotal Herb ×2, Seed of Stamina",
+        "sparkles": [
+          [
+            238,
+            508,
+            646
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.4",
@@ -7035,7 +8557,14 @@
       },
       {
         "id": "dq3.flight-east.6",
-        "text": "E of Alltrades · Mountain gap · Seed of Strength, The Champion's Code"
+        "text": "E of Alltrades · Mountain gap · Seed of Strength, The Champion's Code",
+        "sparkles": [
+          [
+            240,
+            694,
+            647
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.7",
@@ -7043,20 +8572,48 @@
       },
       {
         "id": "dq3.flight-east.8",
-        "text": "N of Mur · Antidotal Herb ×2, Seed of Life"
+        "text": "N of Mur · Antidotal Herb ×2, Seed of Life",
+        "sparkles": [
+          [
+            241,
+            780,
+            467
+          ]
+        ]
       },
       "#South polar flight",
       {
         "id": "dq3.flight-east.9",
-        "text": "W of Everbird shrine · Fading Jenny ×2, Seed of Wisdom"
+        "text": "W of Everbird shrine · Fading Jenny ×2, Seed of Wisdom",
+        "sparkles": [
+          [
+            221,
+            213,
+            1184
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.10",
-        "text": "E of Everbird shrine · Seed of Defence, Seed of Luck"
+        "text": "E of Everbird shrine · Seed of Defence, Seed of Luck",
+        "sparkles": [
+          [
+            222,
+            333,
+            1212
+          ]
+        ]
       },
       {
         "id": "dq3.flight-east.11",
-        "text": "SW of Lanson · Antidotal Herb, Seed of Defence ×2"
+        "text": "SW of Lanson · Antidotal Herb, Seed of Defence ×2",
+        "sparkles": [
+          [
+            223,
+            464,
+            1092
+          ]
+        ]
       },
       "Land on the west plateau of Aliahan island.",
       {
@@ -7084,11 +8641,25 @@
       "#Manoza circuit",
       {
         "id": "dq3.flight-manoza.1",
-        "text": "SE of Manoza · Full Plate Armour, Steel Broadsword, 2,214 G"
+        "text": "SE of Manoza · Full Plate Armour, Steel Broadsword, 2,214 G",
+        "sparkles": [
+          [
+            246,
+            1092,
+            775
+          ]
+        ]
       },
       {
         "id": "dq3.flight-manoza.2",
-        "text": "NW mountain gap · Fading Jenny, Medicinal Herb, Duplic Hat"
+        "text": "NW mountain gap · Fading Jenny, Medicinal Herb, Duplic Hat",
+        "sparkles": [
+          [
+            245,
+            1026,
+            732
+          ]
+        ]
       },
       {
         "id": "dq3.flight-manoza.3",
@@ -7100,11 +8671,25 @@
       },
       {
         "id": "dq3.flight-manoza.4",
-        "text": "NE desert beach across the ridge · Aerofoil Earrings, Seed of Agility"
+        "text": "NE desert beach across the ridge · Aerofoil Earrings, Seed of Agility",
+        "sparkles": [
+          [
+            244,
+            1145,
+            579
+          ]
+        ]
       },
       {
         "id": "dq3.flight-manoza.5",
-        "text": "E of Manoza Cave · Strong Medicine ×3, Seed of Stamina, Seed of Defence"
+        "text": "E of Manoza Cave · Strong Medicine ×3, Seed of Stamina, Seed of Defence",
+        "sparkles": [
+          [
+            247,
+            1203,
+            824
+          ]
+        ]
       },
       "#Northern flight",
       "Land in the clearing north of Persistence.",
@@ -7122,11 +8707,25 @@
       },
       {
         "id": "dq3.flight-manoza.7",
-        "text": "NW of Fifer’s Spire · Hill SW of lake · Seed of Stamina, Antidotal Herb ×2, Seed of Strength"
+        "text": "NW of Fifer’s Spire · Hill SW of lake · Seed of Stamina, Antidotal Herb ×2, Seed of Strength",
+        "sparkles": [
+          [
+            242,
+            899,
+            414
+          ]
+        ]
       },
       {
         "id": "dq3.flight-manoza.8",
-        "text": "E of Grimland · Fur Hood, Leather Kilt, 600 G"
+        "text": "E of Grimland · Fur Hood, Leather Kilt, 600 G",
+        "sparkles": [
+          [
+            243,
+            1028,
+            122
+          ]
+        ]
       },
       {
         "id": "dq3.flight-manoza.9",
@@ -7134,7 +8733,14 @@
       },
       {
         "id": "dq3.flight-manoza.10",
-        "text": "Mesa SW of Asham · Dieamend, 2 Seeds of Strength, 300 G"
+        "text": "Mesa SW of Asham · Dieamend, 2 Seeds of Strength, 300 G",
+        "sparkles": [
+          [
+            228,
+            426,
+            641
+          ]
+        ]
       },
       "#Departure audit",
       "<b>76 medals · 83 recruits · 110 bestiary entries</b> if fully cleared.",
@@ -7185,15 +8791,36 @@
       "Fly to the ring of peaks on the NW continent. Start SW and follow the west slope north. Leave the castle until after Baramos.",
       {
         "id": "dq3.ring-mountains.1",
-        "text": "SW coast · Medicinal Herb, Seed of Wisdom, Seed of Magic"
+        "text": "SW coast · Medicinal Herb, Seed of Wisdom, Seed of Magic",
+        "sparkles": [
+          [
+            128,
+            404,
+            325
+          ]
+        ]
       },
       {
         "id": "dq3.ring-mountains.2",
-        "text": "SW plateau · Special Medicine, Seed of Defence"
+        "text": "SW plateau · Special Medicine, Seed of Defence",
+        "sparkles": [
+          [
+            235,
+            421,
+            281
+          ]
+        ]
       },
       {
         "id": "dq3.ring-mountains.3",
-        "text": "SW mountain rim · Strong Medicine, Special Medicine"
+        "text": "SW mountain rim · Strong Medicine, Special Medicine",
+        "sparkles": [
+          [
+            127,
+            473,
+            277
+          ]
+        ]
       },
       {
         "id": "dq3.ring-mountains.4",
@@ -7201,11 +8828,25 @@
       },
       {
         "id": "dq3.ring-mountains.5",
-        "text": "NW corner · Spirit Bracer, Dieamend"
+        "text": "NW corner · Spirit Bracer, Dieamend",
+        "sparkles": [
+          [
+            126,
+            462,
+            208
+          ]
+        ]
       },
       {
         "id": "dq3.ring-mountains.6",
-        "text": "NE snowfield · 132 G, 468 G, Cloak of Evasion"
+        "text": "NE snowfield · 132 G, 468 G, Cloak of Evasion",
+        "sparkles": [
+          [
+            125,
+            598,
+            200
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.75",
@@ -7229,15 +8870,36 @@
       "Fly east to the forest south of the Shrine of the Dwarf. Land on the NW mesa by day.",
       {
         "id": "dq3.great-forest.1",
-        "text": "NW mesa · Wayfarer's Clothes, Chimaera Wing ×2, Magic Water ×2"
+        "text": "NW mesa · Wayfarer's Clothes, Chimaera Wing ×2, Magic Water ×2",
+        "sparkles": [
+          [
+            236,
+            517,
+            348
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.2",
-        "text": "NW woods · Abracadabracus, Epic Apron"
+        "text": "NW woods · Abracadabracus, Epic Apron",
+        "sparkles": [
+          [
+            136,
+            553,
+            350
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.3",
-        "text": "North woods · Moonwort Bulb, Medicinal Herb, Seed of Defence"
+        "text": "North woods · Moonwort Bulb, Medicinal Herb, Seed of Defence",
+        "sparkles": [
+          [
+            130,
+            620,
+            337
+          ]
+        ]
       },
       "Enter the boulder clearing just east of the north edge with Ra’s Mirror.",
       {
@@ -7255,11 +8917,25 @@
       },
       {
         "id": "dq3.great-forest.6",
-        "text": "NE woods · Iron Armour, Iron Shield, Dieamend"
+        "text": "NE woods · Iron Armour, Iron Shield, Dieamend",
+        "sparkles": [
+          [
+            129,
+            651,
+            312
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.7",
-        "text": "East woods · Unsealant ×3, Special Medicine"
+        "text": "East woods · Unsealant ×3, Special Medicine",
+        "sparkles": [
+          [
+            131,
+            670,
+            337
+          ]
+        ]
       },
       "#Centre and south",
       {
@@ -7268,23 +8944,58 @@
       },
       {
         "id": "dq3.great-forest.9",
-        "text": "SE woods · Moonwort Bulb ×2, Seed of Wisdom, Strong Medicine"
+        "text": "SE woods · Moonwort Bulb ×2, Seed of Wisdom, Strong Medicine",
+        "sparkles": [
+          [
+            133,
+            662,
+            418
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.10",
-        "text": "Second SE sparkle · Seed of Stamina, Seed of Luck ×2"
+        "text": "Second SE sparkle · Seed of Stamina, Seed of Luck ×2",
+        "sparkles": [
+          [
+            132,
+            666,
+            390
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.11",
-        "text": "SE peninsula · Medicinal Herb ×3, Dazzle-me-not ×2"
+        "text": "SE peninsula · Medicinal Herb ×3, Dazzle-me-not ×2",
+        "sparkles": [
+          [
+            135,
+            715,
+            451
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.12",
-        "text": "South edge just east of centre · Antidotal Herb ×3, Seed of Life ×2"
+        "text": "South edge just east of centre · Antidotal Herb ×3, Seed of Life ×2",
+        "sparkles": [
+          [
+            134,
+            651,
+            482
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.13",
-        "text": "SW mesa · Full Moon Ring, Dragon Scale, Ruby Wristband"
+        "text": "SW mesa · Full Moon Ring, Dragon Scale, Ruby Wristband",
+        "sparkles": [
+          [
+            237,
+            590,
+            469
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.14",

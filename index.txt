@@ -57,6 +57,22 @@ body:has(#killBox[open]){overflow:hidden}
 }
 @media(max-width:580px){#overall{font-size:0!important}#overall::after{content:attr(data-compact);font-size:11px}}
 @media(max-width:370px){#collectionCounts{flex-direction:column;gap:0}#medalCount:not(:empty)::after{display:none}}
+.mapped{display:flex;align-items:center;border-bottom:1px solid #82908533;gap:4px}
+.mapped>label{flex:1;min-width:0;border:0}
+button.mapPin,#mapBox button{width:auto;margin:0;color:inherit;background:transparent;border:1px solid #82908580;line-height:1;font-size:13px;font-weight:650;min-height:36px}
+button.mapPin{display:inline-flex;align-items:center;gap:4px;padding:5px 8px;flex:none}
+button.mapPin:hover,#mapBox button:hover{background:#35867220}
+#mapBox{width:min(490px,94vw);max-height:90dvh;box-sizing:border-box;padding:14px;border:1px solid #81988c;border-radius:14px;color:inherit;background:#faf9f3}
+#mapBox::backdrop{background:#081e1ccc}
+body:has(#mapBox[open]){overflow:hidden}
+#mapBox .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#mapBox .bar:last-child{font-size:13px;margin-top:12px}
+#mapView{position:relative;overflow:hidden;aspect-ratio:6/5;border-radius:8px;background:#172e2a}
+#mapView img{position:absolute;max-width:none;height:auto}
+#mapView i{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:3px solid #fff258;box-shadow:0 0 0 2px #172e2a,inset 0 0 0 1px #172e2a;pointer-events:none}
+#mapNote{font-size:14px}
+@media(prefers-color-scheme:dark){#mapBox{background:#162523}}
+@media(pointer:coarse){button.mapPin,#mapBox button{min-height:44px}}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -64,6 +80,13 @@ body:has(#killBox[open]){overflow:hidden}
 <div id="killTitle"><strong id="killHeading">Log a kill</strong><span id="killTotal"></span><button type="button" id="killClose">Done</button></div>
 <input id="killQuery" type="search" placeholder="Monster name or number" aria-label="Monster name or number" autocomplete="off" autofocus>
 <div id="killError" role="alert"></div><div id="killResults"></div></dialog>
+<dialog id="mapBox" aria-labelledby="mapTitle" aria-describedby="mapNote">
+<div class="bar"><strong id="mapTitle"></strong><button type="button" id="mapClose" autofocus>Close</button></div>
+<p id="mapNote"></p>
+<div id="mapView" hidden><img id="mapImage" alt="Numbered overworld map with selected sparkles circled" referrerpolicy="no-referrer"></div>
+<p id="mapStatus" role="status"></p>
+<div class="bar"><a id="mapSource" href="https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-sparkly-spots.png" rel="noopener noreferrer" target="_blank">Realm of Darkness · Full map ↗</a><button type="button" id="mapScale">Zoom out</button></div>
+</dialog>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
 const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('main + button'),statusLine=q('#status');
@@ -142,6 +165,50 @@ function count(){
  q('progress').max=boxes.length;q('progress').value=n;
  for(const d of main.querySelectorAll('details'))if(d.querySelector('input'))d.querySelector('summary span').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length||'';
 }
+const mapBox=q('#mapBox'),mapImage=q('#mapImage'),mapView=q('#mapView'),mapStatus=q('#mapStatus'),mapScale=q('#mapScale');
+let points=[],wide=false;
+function mappedRow(label,coords){
+ const row=document.createElement('div'),pin=document.createElement('button');
+ row.className='mapped';pin.className='mapPin';pin.type='button';
+ pin.setAttribute('aria-haspopup','dialog');
+ pin.setAttribute('aria-label','Show map for '+label.textContent);
+ pin.innerHTML='<svg width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 7c0 4-6 10-6 10S2 11 2 7a6 6 0 1 1 12 0Z"/><circle cx="8" cy="7" r="2"/></svg>Map';
+ pin.onclick=()=>showMap(coords,label.textContent);
+ row.append(label,pin);return row
+}
+// Marker centres measured in a 1261-unit square. Clamp the crop at the map edges.
+function cropFor(coords,wide){
+ const size=wide?660:312,height=size*5/6;
+ const start=(axis,span)=>Math.max(0,Math.min(1261-span,coords.reduce((s,c)=>s+c[axis],0)/coords.length-span/2));
+ return {size,height,x:start(1,size),y:start(2,height)}
+}
+function paintMap(){
+ const {size,height,x,y}=cropFor(points,wide);
+ mapImage.style.cssText='width:'+126100/size+'%;left:'+-100*x/size+'%;top:'+-100*y/height+'%';
+ mapView.querySelectorAll('i').forEach(node=>node.remove());
+ for(const [,cx,cy] of points){
+  const ring=document.createElement('i');
+  ring.style.cssText='left:'+100*(cx-x)/size+'%;top:'+100*(cy-y)/height+'%;width:'+4800/size+'%;height:'+3500/height+'%';
+  mapView.append(ring)
+ }
+ mapScale.textContent=wide?'Zoom in':'Zoom out'
+}
+function showMap(coords,note){
+ points=coords;wide=false;
+ q('#mapTitle').textContent=(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
+ q('#mapNote').textContent=note;
+ paintMap();
+ if(!mapImage.naturalWidth){
+  mapView.hidden=mapScale.hidden=true;mapStatus.hidden=false;mapStatus.textContent='Loading map…';
+  mapImage.src=q('#mapSource').href
+ }
+ mapBox.showModal()
+}
+mapImage.onload=()=>{mapStatus.hidden=true;mapView.hidden=mapScale.hidden=false};
+mapImage.onerror=()=>{mapStatus.textContent='Preview unavailable. Open the full map and look for the number above.'};
+mapScale.onclick=()=>{wide=!wide;paintMap()};
+q('#mapClose').onclick=()=>mapBox.close();
+mapBox.onclick=e=>{if(e.target!==mapBox)return;const r=mapBox.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)mapBox.close()};
 function draw(){
  const i=menu.selectedIndex;main.replaceChildren();let group=main,branch,spot;
  for(const l of pages[i].lines){
@@ -158,7 +225,7 @@ function draw(){
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit';if(bestiaryIds.has(l.id))el.classList.add('bestiary-entry')}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
- addTime(el,l.time);(branch||group).append(el)}
+ addTime(el,l.time);(branch||group).append(l.sparkles?mappedRow(el,l.sparkles):el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
@@ -166,6 +233,7 @@ function navigate(){location.hash=menu.value}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 const oldStops=new Map(pages.flatMap(p=>Object.entries(p.aliases||{}).map(([slug,id])=>[slug,{page:p.slug,id}])));
 function route(){
+ if(mapBox.open)mapBox.close();
  anchor=null;
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
@@ -276,7 +344,7 @@ function refreshKills(){
  q('#killNone').hidden=visible>0
 }
 function openKills(){
- if(killBox.open)return;
+ if(killBox.open||mapBox.open)return;
  if(!killResults.children.length){
   for(const [i,row] of beasts.entries()){
    const label=document.createElement('label');
@@ -301,7 +369,7 @@ killQuery.onkeydown=e=>{
  }
 };
 window.addEventListener('keydown',e=>{
- if(killBox.open)return;
+ if(killBox.open||mapBox.open)return;
  if(e.key.toLowerCase()==='b'&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.isComposing&&!e.target.isContentEditable&&!e.target.closest?.('select,textarea,input:not([type=checkbox]),[role=textbox]')){
   e.preventDefault();openKills();return
  }
