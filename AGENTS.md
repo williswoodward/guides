@@ -1,5 +1,7 @@
 # Walkthrough directions
 
+- End each route section on its last objective before the departure audit. Start the next section with the travel from that objective, including any required exits, rest, time changes, Zoom or boarding instructions. Combine overlapping directions into one opening step.
+
 - Never use a named location as a navigation landmark until the walkthrough has taken the player there. A destination can be named on first approach, but the player must be able to find it without knowing where it is.
 - Previously visited places are good landmarks. Use them whenever they make the route clearer. A Zoom destination is useful once unlocked.
 - Start each leg from the previous pickup, exit, or landing.
