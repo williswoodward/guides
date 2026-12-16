@@ -1,5 +1,7 @@
 # Walkthrough directions
 
+- Write for a first visit. Give the next action using what the player can see or already knows. If a visible pickup is out of reach, say so briefly. Explain the route or mechanic for reaching it when the player can use it.
+
 - Name the destination in the opening heading and whenever the route enters a different location. Include time of day when it matters. Within the same location, keep room and floor headings short.
 
 - End each route section on its last objective before the departure audit. Start the next section with the travel from that objective, including any required exits, rest, time changes, Zoom or boarding instructions. Combine overlapping directions into one opening step.
