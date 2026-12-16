@@ -4102,10 +4102,10 @@
         ]
       },
       "#Back toward the northern mountains",
-      "Enter the iceberg north of the mountain ring. Start at your ship. All three items are hidden on the ground. <a href=\"https://www.youtube.com/watch?v=pIJQdDV_hpI&t=1353s\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the three pickups at 22:33 ↗</a>",
+      "Enter the iceberg north of the mountain ring. All three items are hidden on the ground. <a href=\"https://www.youtube.com/watch?v=pIJQdDV_hpI&t=1353s\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the three pickups at 22:33 ↗</a>",
       {
         "id": "dq3.northern-ice.11",
-        "text": "<b>Gusterang</b> · From the boat, take a few steps NW. Search the ice immediately right of the little notch of water.",
+        "text": "<b>Gusterang</b> · Find the small inlet cut into the ice. Search the ground immediately to its right.",
         "spot": "28 · Iceberg north of the circular mountains"
       },
       {
