@@ -392,7 +392,10 @@ function gearNotesFor(page){
  const notes={};
  for(const p of pages){
   if(p===page)break;
-  if(gearAfter[p.slug])Object.assign(notes,gearAfter[p.slug])
+  // Merged sections retain earlier route milestones as deep links.
+  for(const key of [p.slug,...Object.keys(p.aliases||{})]){
+   if(gearAfter[key])Object.assign(notes,gearAfter[key])
+  }
  }
  return notes
 }
@@ -452,6 +455,7 @@ function draw(){
  closeGear();
  const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot;
  for(const l of pages[i].lines){
+ if(typeof l==='string'&&l.startsWith('Next · '))continue; // The navigation button already shows this title.
  if(!l.spot){branch=null;spot=null}
  else if(l.spot!==spot){
   spot=l.spot;
