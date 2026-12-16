@@ -5283,7 +5283,7 @@
       },
       "#Departure audit",
       "<b>44 medals · 38 recruits · 74 bestiary entries</b> so far. Shell Armour and the north-bank clearing. Recruits · Joe. New encounters · Rampage, Crone, Infernal Armour.",
-      "Next · Theddon · River and coast"
+      "Next · Theddon · River and Night Light"
     ],
     "aliases": {
       "shrine-fields": "dq3.shrine-fields.1"
@@ -5294,7 +5294,7 @@
   },
   {
     "slug": "theddon-fields",
-    "title": "Theddon · River and coast",
+    "title": "Theddon · River and Night Light",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
       "#Theddon · River approach",
@@ -5326,6 +5326,7 @@
         "id": "dq3.ibis-sea.11",
         "text": "Enter Theddon to register Zoom"
       },
+      "!The quest marker leads to the Green Orb. Get the Night Light by day, then open the northern jail with the Ultimate Key at night. The prisoner starts a boss fight.",
       "#Theddon by day · Get the Night Light",
       "If you arrive at night, sleep at the inn. By day, begin inside the inn.",
       {
@@ -5352,71 +5353,8 @@
         "time": "day",
         "text": "Upstairs chest · <b>Night Light</b>"
       },
-      "Leave town. Use the Night Light before crossing west to the tree.",
-      "#West of Theddon · After dark",
-      {
-        "id": "dq3.route.friends.39",
-        "spot": "54 · Tree west of Theddon",
-        "text": "Recruit · <b>Whodoo · Heedoo Voodoo</b> · Night · Use Musk before approaching unless a Monster Wrangler is present",
-        "time": "night",
-        "secret": [
-          31,
-          98,
-          534
-        ]
-      },
-      {
-        "id": "dq3.theddon-fields.2",
-        "spot": "54 · Tree west of Theddon",
-        "text": "Pot · Full Moon Ring"
-      },
-      {
-        "id": "dq3.theddon-fields.3",
-        "spot": "54 · Tree west of Theddon",
-        "text": "Other pot · Musk"
-      },
-      "#From the river mouth to the south coast",
-      {
-        "id": "dq3.ibis-sea.10",
-        "text": "River west of Theddon · Dieamend ×2",
-        "sparkles": [
-          [
-            84,
-            169,
-            953
-          ]
-        ]
-      },
-      "Follow the west branch SW to its end. Land south of the river, then walk east along the coast.",
-      {
-        "id": "dq3.theddon-fields.4",
-        "text": "SW of Theddon · Wayfarer’s Clothes, Scale Shield, Boomerang",
-        "sparkles": [
-          [
-            86,
-            167,
-            984
-          ]
-        ]
-      },
-      "The coastal clearing is south to southeast of town. Look for the large central rock inside. This is separate from the mountain beach with Mercury’s Bandana.",
-      {
-        "id": "dq3.theddon-fields.5",
-        "spot": "55 · Coastal clearing south of Theddon",
-        "text": "Barrel right of the boulder · Pot Lid",
-        "secret": [
-          30,
-          130,
-          571
-        ]
-      },
-      {
-        "id": "dq3.route.medals.42",
-        "spot": "55 · Coastal clearing south of Theddon",
-        "text": "<b>Mini Medal #45</b> · Search bare ground immediately NW of the central boulder"
-      },
       "#Departure audit",
-      "<b>45 medals · 40 recruits · 74 bestiary entries</b> if fully cleared. Night Light, two clearings and both recruits.",
+      "<b>44 medals · 39 recruits · 74 bestiary entries</b> if fully cleared. Night Light and Sir Laugh-a-Lot.",
       "Next · Theddon · Night and Green Orb"
     ],
     "places": [
@@ -5430,7 +5368,7 @@
     "chapter": "Aliahan & the Green Orb",
     "lines": [
       "#Theddon at night · NE ruins",
-      "Zoom back to Theddon. Use the Night Light outside before entering.",
+      "Step outside Theddon, use the Night Light and go straight back in. If it’s already night, stay in town.",
       "Go to the open building beyond the NE poison pool. Talk to the villagers before heading downstairs.",
       {
         "id": "dq3.theddon.1",
@@ -5440,7 +5378,7 @@
       "!Use Safe Passage if available or heal after crossing the poison. The pool and pot can also be searched by day.",
       {
         "id": "dq3.route.medals.43",
-        "text": "<b>Mini Medal #46</b> · Stand in the middle of the large NE poison pool and search"
+        "text": "<b>Mini Medal #45</b> · Stand in the middle of the large NE poison pool and search"
       },
       {
         "id": "dq3.theddon.3",
@@ -5479,8 +5417,8 @@
         "text": "Speak to the prisoner again after the battle · <b>Green Orb</b>"
       },
       "#Departure audit",
-      "<b>46 medals · 41 recruits · 76 bestiary entries</b> if fully cleared. Hades and the Green Orb.",
-      "Next · Southwestern ice island"
+      "<b>45 medals · 40 recruits · 76 bestiary entries</b> if fully cleared. Hades and the Green Orb.",
+      "Next · Theddon coast to the southwestern ice island"
     ],
     "aliases": {
       "theddon-green": "dq3.theddon-green.1"
@@ -5491,12 +5429,75 @@
   },
   {
     "slug": "everbird-sea",
-    "title": "Southwestern ice island",
+    "title": "Theddon coast to the southwestern ice island",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
+      "#West of Theddon · After dark",
+      "Leave Theddon after the jail fight. If it’s daylight, use the Night Light. Cross the river west of town and enter the lone tree.",
+      {
+        "id": "dq3.route.friends.39",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Recruit · <b>Whodoo · Heedoo Voodoo</b> · Night · Use Musk before approaching unless a Monster Wrangler is present",
+        "time": "night",
+        "secret": [
+          31,
+          98,
+          534
+        ]
+      },
+      {
+        "id": "dq3.theddon-fields.2",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Pot · Full Moon Ring"
+      },
+      {
+        "id": "dq3.theddon-fields.3",
+        "spot": "54 · Tree west of Theddon",
+        "text": "Other pot · Musk"
+      },
+      "#From the river mouth to the south coast",
+      "Board your ship and check the river west of town.",
+      {
+        "id": "dq3.ibis-sea.10",
+        "text": "River west of Theddon · Dieamend ×2",
+        "sparkles": [
+          [
+            84,
+            169,
+            953
+          ]
+        ]
+      },
+      "Follow the west branch SW to its end. Land south of the river, then walk east along the coast.",
+      {
+        "id": "dq3.theddon-fields.4",
+        "text": "SW of Theddon · Wayfarer’s Clothes, Scale Shield, Boomerang",
+        "sparkles": [
+          [
+            86,
+            167,
+            984
+          ]
+        ]
+      },
+      "The coastal clearing is south to southeast of town. Look for the large central rock inside. This is separate from the mountain beach with Mercury’s Bandana.",
+      {
+        "id": "dq3.theddon-fields.5",
+        "spot": "55 · Coastal clearing south of Theddon",
+        "text": "Barrel right of the boulder · Pot Lid",
+        "secret": [
+          30,
+          130,
+          571
+        ]
+      },
+      {
+        "id": "dq3.route.medals.42",
+        "spot": "55 · Coastal clearing south of Theddon",
+        "text": "<b>Mini Medal #46</b> · Search bare ground immediately NW of the central boulder"
+      },
       "#South from Theddon",
-      "With the Green Orb, board at Theddon and follow the coast south.",
-      "Check the isolated beach just south of town.",
+      "Return to the ship and follow the coast to the isolated beach just south of Theddon.",
       {
         "id": "dq3.theddon-sea.2",
         "text": "Isolated south beach · Medicinal Herb ×2, Special Medicine",
@@ -5563,10 +5564,11 @@
         "text": "Bestiary #053 · <b>Mermaniac</b>"
       },
       "#Departure audit",
-      "<b>46 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Frosty and the shrine approach.",
+      "<b>46 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Whodoo, Frosty and the shrine approach.",
       "Next · Shrine of the Everbird · Green Orb"
     ],
     "places": [
+      32,
       47
     ]
   },
