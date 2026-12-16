@@ -1,5 +1,7 @@
 # Walkthrough directions
 
+- Name the destination in the opening heading and whenever the route enters a different location. Include time of day when it matters. Within the same location, keep room and floor headings short.
+
 - End each route section on its last objective before the departure audit. Start the next section with the travel from that objective, including any required exits, rest, time changes, Zoom or boarding instructions. Combine overlapping directions into one opening step.
 
 - Never use a named location as a navigation landmark until the walkthrough has taken the player there. A destination can be named on first approach, but the player must be able to find it without knowing where it is.
