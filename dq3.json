@@ -5509,13 +5509,20 @@
           ]
         ]
       },
-      "Turn SW into open water toward the ice island at the bottom left of the world map.",
+      "From beach #85, sail west around the southern tip, then NW into open water. Look about halfway between the west coast and the left edge of the map, level with #86.",
       {
         "id": "dq3.theddon-sea.1",
-        "text": "Far SW of Theddon · Knuckledusters, 515 G"
+        "text": "Off the west coast SW of Theddon · Knuckledusters, 515 G",
+        "sparkles": [
+          [
+            null,
+            74,
+            982
+          ]
+        ]
       },
       "!Squidzilla can hit hard this early. Heal between encounters. A Thief’s Assassin’s Stab can occasionally end the fight immediately.",
-      "Sail south toward the iceberg off the island’s west shore.",
+      "Sail SE toward the ice island at the bottom left of the world map. Take sparkle #87 before continuing south to the iceberg.",
       {
         "id": "dq3.everbird-sea.1",
         "text": "NW of the ice island · Full Plate Armour, Iron Mask",
