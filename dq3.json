@@ -3093,7 +3093,7 @@
       {
         "id": "dq3.baharata-lakes.8",
         "text": "Pot · 513 G",
-        "spot": "Small desert SW of Baharata",
+        "spot": "Desert clearing SW of Baharata",
         "secret": [
           18,
           253,
@@ -3103,22 +3103,22 @@
       {
         "id": "dq3.route.medals.31",
         "text": "<b>Mini Medal #31</b> · Pot among the five",
-        "spot": "Small desert SW of Baharata"
+        "spot": "Desert clearing SW of Baharata"
       },
       {
         "id": "dq3.baharata-lakes.10",
         "text": "Pot · Strength Ring",
-        "spot": "Small desert SW of Baharata"
+        "spot": "Desert clearing SW of Baharata"
       },
       {
         "id": "dq3.baharata-lakes.11",
         "text": "First empty pot",
-        "spot": "Small desert SW of Baharata"
+        "spot": "Desert clearing SW of Baharata"
       },
       {
         "id": "dq3.baharata-lakes.12",
         "text": "Second empty pot",
-        "spot": "Small desert SW of Baharata"
+        "spot": "Desert clearing SW of Baharata"
       },
       "#Coast to Baharata",
       "Head east out of the sand toward town, then check the shoreline south of town before going in.",
@@ -3820,7 +3820,7 @@
       {
         "id": "dq3.route.friends.29",
         "text": "Recruit · <b>Jellie · Man O' War</b> · Check the clearing in daylight",
-        "spot": "26 · Beach below the mountains",
+        "spot": "26 · Clearing on the beach below the mountains",
         "time": "day",
         "secret": [
           26,
@@ -3831,7 +3831,7 @@
       {
         "id": "dq3.romaria-gulf.13",
         "text": "Barrel · Special Medicine",
-        "spot": "26 · Beach below the mountains"
+        "spot": "26 · Clearing on the beach below the mountains"
       },
       "#New sea encounters",
       {
@@ -4098,7 +4098,7 @@
       {
         "id": "dq3.abbey-fields.8",
         "text": "Staff of Sentencing",
-        "spot": "Secret spot directly south of the boomerangs",
+        "spot": "Clearing directly south of the boomerangs",
         "secret": [
           22,
           412,
@@ -4559,10 +4559,11 @@
         "text": "Register Edina for Zoom"
       },
       "!Leave the inner town until you have a disguise. The medal there belongs to the later Edina visit.",
+      "Sail a short way SW from Edina. Land on the small island and enter the clearing.",
       {
         "id": "dq3.edina-sea.2",
         "text": "Chest · Holy Lance",
-        "spot": "30 · Island SW of Edina",
+        "spot": "30 · Clearing on the island SW of Edina",
         "secret": [
           40,
           52,
@@ -4572,7 +4573,7 @@
       {
         "id": "dq3.edina-sea.3",
         "text": "Other chest · Steel Broadsword",
-        "spot": "30 · Island SW of Edina"
+        "spot": "30 · Clearing on the island SW of Edina"
       },
       "#West and northwest",
       "Check the island directly west of Edina, then go northwest toward the offshore rock formation.",
@@ -4785,7 +4786,7 @@
       {
         "id": "dq3.route.friends.32",
         "text": "Recruit · <b>Joe · Whackanape</b> · Search in daylight",
-        "spot": "33 · North bank across from the shrine",
+        "spot": "33 · Clearing on the north bank across from the shrine",
         "time": "day",
         "secret": [
           27,
@@ -6580,7 +6581,7 @@
       {
         "id": "dq3.route.medals.41",
         "text": "<b>Mini Medal #49</b> · Search the middle barrel",
-        "spot": "49 · Isolated beach west of Persistence",
+        "spot": "49 · Clearing on the isolated beach west of Persistence",
         "secret": [
           49,
           571,
@@ -7415,7 +7416,7 @@
       "Enter the trees on the west bank of the lake. Use Padfoot before approaching the monster.",
       {
         "id": "dq3.fifer-approach.9",
-        "text": "Search the point of land jutting into the lake · Iron Axe",
+        "text": "Oasis on the west bank · Search the point of land jutting into the lake · Iron Axe",
         "secret": [
           54,
           518,
@@ -9677,7 +9678,7 @@
       "Enter the boulder clearing just east of the north edge with Ra’s Mirror.",
       {
         "id": "dq3.route.friends.85",
-        "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · ★ Forest continent · Northern clearing · Everbird · Ra’s Mirror",
+        "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · ★ Forest continent · Boulder at the north edge · Everbird · Ra’s Mirror",
         "time": "day",
         "secret": [
           46,
@@ -10705,7 +10706,7 @@
       },
       {
         "id": "dq3.route.friends.96",
-        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, western inlet",
+        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, rock in the western inlet",
         "secret": [
           86,
           165,
@@ -10830,7 +10831,7 @@
       },
       {
         "id": "dq3.route.friends.98",
-        "text": "Recruit · <b>Green Giant · Green Dragon</b> · ★ Craggy Cave SE · Peninsula",
+        "text": "Recruit · <b>Green Giant · Green Dragon</b> · ★ Craggy Cave SE · Tree on the peninsula",
         "secret": [
           85,
           266,
@@ -11734,7 +11735,7 @@
       "Cross and enter the clearing on the way to the citadel.",
       {
         "id": "dq3.route.friends.110",
-        "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Secret spot on the road from the bridge to Zoma’s Citadel",
+        "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Clearing on the road from the bridge to Zoma’s Citadel",
         "secret": [
           101,
           303,
