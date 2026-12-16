@@ -5,3 +5,4 @@
 - Start each leg from the previous pickup, exit, or landing.
 - Keep each instruction short and place it immediately before the relevant pickup. Apply the same landmark rule to headings and secret spot labels.
 - Include distance cues when scale could be unclear. Flag long trips up front (e.g. “Sail all the way to the far NE corner of the world map”). Use “just offshore” or “a short walk” for nearby stops when helpful. Avoid guessing exact distances.
+- Use fixed landmarks for directions after landing. Only use the boat as a reference if the preceding instruction specifies which side to approach from and where to land.
