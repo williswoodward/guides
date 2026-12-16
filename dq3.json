@@ -7263,12 +7263,13 @@
       "Skip the NE stairs (top right) · Empty dead end.",
       "Take the <b>SE stairs (bottom right)</b>. On 2F, walk west, then north to the NW staircase up to 3F.",
       "#3F to 4F",
-      "Leave the isolated central platform for the drop from 5F. Climb to 4F. Go west past the first stairs, then turn south.",
+      "On 3F, take the nearby stairs up to 4F. You can’t reach the four chests in the middle from here.",
+      "On 4F, head west past the first staircase, then turn south.",
       {
         "id": "dq3.fifer-lower.10",
         "text": "Descend the south stairs to 3F · Chest · Hen’s Tooth"
       },
-      "Return to 4F. Go east past the dead-end stairs, then north to 5F.",
+      "Take the same stairs back up to 4F.",
       "#Tower encounters",
       {
         "id": "dq3.route.bestiary.70",
@@ -7291,8 +7292,10 @@
     "title": "Fifer’s Spire · Rope drop",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#Fifer’s Spire · 5F west to east",
-      "Start at the west rope. Retrace your steps after opening each chest.",
+      "#Fifer’s Spire · 4F to 5F",
+      "From the south stairs on 4F, head east. Pass the eastern staircase and turn north to the stairs up to 5F.",
+      "#5F · Ropes from west to east",
+      "The thin lines on the map are ropes you can walk across. Start with the westernmost rope and walk back along each rope after checking its chest.",
       {
         "id": "dq3.fifer-ropes.2",
         "text": "West rope · Swallowtail"
@@ -7306,8 +7309,8 @@
         "text": "Third rope · Cannibox battle"
       },
       "#Drop to 3F",
-      "Return to the middle of the ropes by the flag. Step off toward the centre of the tower.",
-      "!Aim for the isolated platform with four treasure chests. If you miss, climb back to 5F.",
+      "Find the flag in the middle of the ropes. To reach the four chests you saw on 3F, walk along the rope to the flag and deliberately step off toward the centre of the tower.",
+      "!You should land beside the four chests on 3F. If you miss, climb back to 5F and try again.",
       {
         "id": "dq3.route.friends.56",
         "text": "Recruit · <b>Yum-yum · Cannibox</b> · Approach the friendly Cannibox on the platform"
