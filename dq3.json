@@ -3406,17 +3406,19 @@
     "title": "Olivia’s river & Shrine of the Dwarf",
     "chapter": "Northern and western coasts",
     "lines": [
-      "#River mouth",
-      "!Zoom to Olivia’s Promontory. Leave the western current until you have the Lovers’ Locket.",
-      "Board near the promontory. Collect the southern beach pickup and work back southeast toward the river.",
-      {
-        "id": "dq3.olivia-sea.1",
-        "text": "Isolated beach south of the promontory · Dazzle-me-not, Seed of Magic"
-      },
+      "#SE from Olivia’s Promontory",
+      "Zoom to Olivia’s Promontory. Exit the inn, board your ship and sail SE. Look for two sparkles, one on the water and one on land.",
       {
         "id": "dq3.olivia-sea.2",
-        "text": "SE water · Copper Sword ×3, Chain Sickle ×2, 2,180 G"
+        "text": "Sparkle on the water · Copper Sword ×3, Chain Sickle ×2, 2,180 G"
       },
+      "Land on the small isolated beach beside the water sparkle.",
+      {
+        "id": "dq3.olivia-sea.1",
+        "text": "Sparkle on the sand · Dazzle-me-not, Seed of Magic"
+      },
+      "#NE to the open sea",
+      "Reboard and take the channel heading NE. Follow it out to sea.",
       {
         "id": "dq3.route.bestiary.52",
         "text": "Bestiary #052 · <b>Handsome Crab</b>"
@@ -3425,7 +3427,7 @@
         "id": "dq3.route.bestiary.56",
         "text": "Bestiary #056 · <b>Wyrtle</b>"
       },
-      "Follow the river northeast until it opens into the northern sea. Land at the snowy tip of the peninsula for the Dwarf’s shrine.",
+      "Land at the tip of the snowy peninsula and enter the shrine.",
       "#Shrine of the Dwarf",
       {
         "id": "dq3.dwarf.1",
