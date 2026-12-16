@@ -31,6 +31,9 @@
       "#Departure audit",
       "<b>0 medals · 0 recruits · 0 bestiary entries</b> so far.",
       "Next · Aliahan Castle"
+    ],
+    "places": [
+      1
     ]
   },
   {
@@ -95,6 +98,9 @@
       "#Departure audit",
       "<b>1 medal · 0 recruits · 0 bestiary entries</b> so far.",
       "Next · Aliahan"
+    ],
+    "places": [
+      1
     ]
   },
   {
@@ -192,6 +198,9 @@
       "#Departure audit",
       "<b>2 medals · 0 recruits · 0 bestiary entries</b> so far.",
       "Next · Aliahan Island"
+    ],
+    "places": [
+      1
     ]
   },
   {
@@ -281,7 +290,12 @@
       {
         "id": "dq3.island.8",
         "text": "Divine Dagger",
-        "spot": "Tree west of Reeve"
+        "spot": "Tree west of Reeve",
+        "secret": [
+          1,
+          440,
+          536
+        ]
       },
       "#Eastern circuit",
       "Loop east via the hill, then south past the lake. If you’re underlevelled, combine this leg with the trip to the Path of Promise.",
@@ -299,7 +313,12 @@
       {
         "id": "dq3.island.10",
         "text": "90 G",
-        "spot": "Tree south of the NE hill · East barrels"
+        "spot": "Tree south of the NE hill · East barrels",
+        "secret": [
+          3,
+          525,
+          575
+        ]
       },
       {
         "id": "dq3.island.11",
@@ -376,6 +395,11 @@
       "#Departure audit",
       "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far. New encounters · Slime, Stark Raven, Bunicorn, Batterfly, Antnibbler, Toady, Bubble Slime, Prestidigitator, Waspion, Healslime, Spiked Hare.",
       "Next · Reeve"
+    ],
+    "places": [
+      1,
+      2,
+      5
     ]
   },
   {
@@ -425,6 +449,9 @@
       "#Departure audit",
       "<b>2 medals · 0 recruits · 11 bestiary entries</b> so far.",
       "Next · Shrine of the Plains & Promontory Passage"
+    ],
+    "places": [
+      5
     ]
   },
   {
@@ -469,7 +496,12 @@
     ],
     "aliases": {
       "promontory": "dq3.promontory.1"
-    }
+    },
+    "places": [
+      3,
+      2,
+      4
+    ]
   },
   {
     "slug": "dreamers",
@@ -480,7 +512,12 @@
       "Take the central stairs up. The locked basement cache is easier to clear on your way back.",
       {
         "id": "dq3.dreamers.1",
-        "text": "1F south exit · Search the exterior for Shell Armour, then re-enter"
+        "text": "1F south exit · Search the exterior for Shell Armour, then re-enter",
+        "secret": [
+          2,
+          457,
+          610
+        ]
       },
       {
         "id": "dq3.dreamers.2",
@@ -546,6 +583,9 @@
       "#Departure audit",
       "<b>5 medals · 0 recruits · 11 bestiary entries</b> so far.",
       "Next · Red doors & Little Shrine"
+    ],
+    "places": [
+      4
     ]
   },
   {
@@ -606,7 +646,12 @@
     "aliases": {
       "reeve-red": "dq3.reeve-red.1",
       "little": "dq3.route.medals.6"
-    }
+    },
+    "places": [
+      1,
+      5,
+      6
+    ]
   },
   {
     "slug": "path",
@@ -706,7 +751,11 @@
     ],
     "aliases": {
       "promise": "dq3.promise.1"
-    }
+    },
+    "places": [
+      7,
+      8
+    ]
   },
   {
     "slug": "romaria",
@@ -791,6 +840,9 @@
       "#Departure audit",
       "<b>7 medals · 2 recruits · 13 bestiary entries</b> so far. Recruits here · Harry.",
       "Next · Romaria Castle"
+    ],
+    "places": [
+      9
     ]
   },
   {
@@ -853,6 +905,9 @@
       "#Departure audit",
       "<b>8 medals · 2 recruits · 13 bestiary entries</b> so far.",
       "Next · Romaria · Outpost and northern road"
+    ],
+    "places": [
+      9
     ]
   },
   {
@@ -899,7 +954,11 @@
     "aliases": {
       "outpost": "dq3.route.medals.9",
       "road": "dq3.road.1"
-    }
+    },
+    "places": [
+      11,
+      10
+    ]
   },
   {
     "slug": "northlands",
@@ -922,7 +981,12 @@
       {
         "id": "dq3.northlands.2",
         "text": "Full Moon Ring",
-        "spot": "Northern boulder"
+        "spot": "Northern boulder",
+        "secret": [
+          4,
+          146,
+          211
+        ]
       },
       {
         "id": "dq3.northlands.3",
@@ -943,7 +1007,12 @@
       {
         "id": "dq3.northlands.5",
         "text": "Dazzle-me-not",
-        "spot": "Canyon tree"
+        "spot": "Canyon tree",
+        "secret": [
+          6,
+          178,
+          144
+        ]
       },
       {
         "id": "dq3.route.friends.3",
@@ -964,7 +1033,12 @@
       {
         "id": "dq3.route.medals.10",
         "text": "<b>Mini Medal #10</b>",
-        "spot": "Tree beyond the eastern canyon mountains"
+        "spot": "Tree beyond the eastern canyon mountains",
+        "secret": [
+          5,
+          216,
+          153
+        ]
       },
       {
         "id": "dq3.northlands.9",
@@ -983,6 +1057,10 @@
       "#Departure audit",
       "<b>10 medals · 3 recruits · 17 bestiary entries</b> if fully cleared.",
       "Next · Khoryv"
+    ],
+    "places": [
+      10,
+      12
     ]
   },
   {
@@ -1049,6 +1127,9 @@
       "#Departure audit",
       "<b>12 medals · 4 recruits · 17 bestiary entries</b> if fully cleared. Khoryv shops and Healie.",
       "Next · Khoryv to Skyfell Tower"
+    ],
+    "places": [
+      12
     ]
   },
   {
@@ -1083,7 +1164,12 @@
       {
         "id": "dq3.northlands.14",
         "text": "Sage’s Elixir",
-        "spot": "Peninsula tree"
+        "spot": "Peninsula tree",
+        "secret": [
+          7,
+          105,
+          108
+        ]
       },
       {
         "id": "dq3.route.friends.4",
@@ -1110,7 +1196,12 @@
       {
         "id": "dq3.northlands.18",
         "text": "Slime Earrings",
-        "spot": "Tree SW of Skyfell Tower"
+        "spot": "Tree SW of Skyfell Tower",
+        "secret": [
+          8,
+          83,
+          193
+        ]
       },
       {
         "id": "dq3.northlands.19",
@@ -1143,6 +1234,10 @@
       "#Departure audit",
       "<b>12 medals · 5 recruits · 18 bestiary entries</b> if fully cleared.",
       "Next · Skyfell Tower"
+    ],
+    "places": [
+      12,
+      13
     ]
   },
   {
@@ -1244,6 +1339,9 @@
       "#Departure audit",
       "<b>13 medals · 6 recruits · 21 bestiary entries</b> so far. Recruits here · Bub. New encounters · Funghoul, Robbin’ Oodlum, Robbin’ ‘Ood.",
       "Next · Romaria · Crown return"
+    ],
+    "places": [
+      13
     ]
   },
   {
@@ -1278,6 +1376,9 @@
       "#Departure audit",
       "<b>13 medals · 6 recruits · 21 bestiary entries</b> so far.",
       "Next · Khoryv to Norvik · Snow coast"
+    ],
+    "places": [
+      9
     ]
   },
   {
@@ -1323,7 +1424,12 @@
       {
         "id": "dq3.northlands.25",
         "text": "Rabbit Tail",
-        "spot": "North coast · Western rock"
+        "spot": "North coast · Western rock",
+        "secret": [
+          9,
+          209,
+          69
+        ]
       },
       {
         "id": "dq3.route.friends.6",
@@ -1369,6 +1475,10 @@
       "#Departure audit",
       "<b>13 medals · 7 recruits · 27 bestiary entries</b> if fully cleared.",
       "Next · Norvik & the road to Faerie Village"
+    ],
+    "places": [
+      12,
+      14
     ]
   },
   {
@@ -1462,7 +1572,12 @@
       {
         "id": "dq3.northlands.36",
         "text": "Musk",
-        "spot": "Tree between Norvik and Faerie Village"
+        "spot": "Tree between Norvik and Faerie Village",
+        "secret": [
+          10,
+          133,
+          72
+        ]
       },
       {
         "id": "dq3.route.friends.5",
@@ -1484,6 +1599,10 @@
       "#Departure audit",
       "<b>14 medals · 8 recruits · 27 bestiary entries</b> if fully cleared. Norvik and the road west.",
       "Next · Faerie Village"
+    ],
+    "places": [
+      14,
+      15
     ]
   },
   {
@@ -1530,6 +1649,10 @@
       "#Departure audit",
       "<b>16 medals · 9 recruits · 27 bestiary entries</b> so far. Recruits here · Edgar.",
       "Next · Underground Lake & waking Norvik"
+    ],
+    "places": [
+      15,
+      16
     ]
   },
   {
@@ -1628,7 +1751,10 @@
     "aliases": {
       "wakey": "dq3.wakey.1",
       "awaken": "dq3.awaken.1"
-    }
+    },
+    "places": [
+      16
+    ]
   },
   {
     "slug": "asham-fields",
@@ -1662,7 +1788,12 @@
       {
         "id": "dq3.asham-fields.3",
         "text": "Dragon Scale",
-        "spot": "Hill NW of Asham"
+        "spot": "Hill NW of Asham",
+        "secret": [
+          11,
+          219,
+          264
+        ]
       },
       {
         "id": "dq3.route.medals.18",
@@ -1723,7 +1854,12 @@
         "id": "dq3.route.friends.11",
         "text": "Recruit · <b>Arthur · Restless Armour</b> · Night",
         "spot": "Southern peninsula",
-        "time": "night"
+        "time": "night",
+        "secret": [
+          12,
+          225,
+          375
+        ]
       },
       "Head to Asham. Save the eastern road for the Royal Missive.",
       {
@@ -1737,6 +1873,9 @@
       "#Departure audit",
       "<b>18 medals · 11 recruits · 32 bestiary entries</b> so far. Recruits here · Arthur. New encounters · Vampire Cat, Jackanape.",
       "Next · Asham"
+    ],
+    "places": [
+      17
     ]
   },
   {
@@ -1801,6 +1940,9 @@
       "#Departure audit",
       "<b>18 medals · 12 recruits · 32 bestiary entries</b> so far. Recruits here · Smiley.",
       "Next · Ibis desert & Desert Shrine"
+    ],
+    "places": [
+      17
     ]
   },
   {
@@ -1824,7 +1966,12 @@
       {
         "id": "dq3.desert.2",
         "text": "Prayer Ring",
-        "spot": "NE oasis"
+        "spot": "NE oasis",
+        "secret": [
+          13,
+          156,
+          344
+        ]
       },
       {
         "id": "dq3.desert.3",
@@ -1878,7 +2025,12 @@
       {
         "id": "dq3.desert.8",
         "text": "Oomph Powder",
-        "spot": "SW oasis"
+        "spot": "SW oasis",
+        "secret": [
+          14,
+          99,
+          383
+        ]
       },
       {
         "id": "dq3.route.friends.13",
@@ -1955,7 +2107,12 @@
     ],
     "aliases": {
       "desert-shrine": "dq3.desert-shrine.1"
-    }
+    },
+    "places": [
+      19,
+      20,
+      21
+    ]
   },
   {
     "slug": "ibis",
@@ -2047,6 +2204,9 @@
       "#Departure audit",
       "<b>21 medals · 14 recruits · 35 bestiary entries</b> so far. Recruits here · Mumsy.",
       "Next · Ibis Palace"
+    ],
+    "places": [
+      20
     ]
   },
   {
@@ -2111,6 +2271,9 @@
       "#Departure audit",
       "<b>22 medals · 15 recruits · 35 bestiary entries</b> so far. Recruits here · Anjellica.",
       "Next · The Pyramid"
+    ],
+    "places": [
+      20
     ]
   },
   {
@@ -2340,7 +2503,10 @@
       "Next · Zoom to Aliahan for the castle treasury."
     ],
     "slug": "pyramid",
-    "chapter": "Asham, Ibis & the Pyramid"
+    "chapter": "Asham, Ibis & the Pyramid",
+    "places": [
+      21
+    ]
   },
   {
     "title": "Magic Key · Aliahan, Romaria & Asham",
@@ -2410,7 +2576,12 @@
     "aliases": {
       "romaria-key": "dq3.romaria-key.1",
       "asham-key": "dq3.route.medals.26"
-    }
+    },
+    "places": [
+      1,
+      9,
+      17
+    ]
   },
   {
     "slug": "ibis-key",
@@ -2477,6 +2648,9 @@
       "#Departure audit",
       "<b>27 medals · 15 recruits · 42 bestiary entries</b> so far. Eight vault chests and Recovery Ring.",
       "Next · Romarian Outpost to Portoga"
+    ],
+    "places": [
+      20
     ]
   },
   {
@@ -2502,7 +2676,12 @@
       {
         "id": "dq3.route.friends.16",
         "text": "Recruit · <b>Hoodini · Prestidigitator</b> · Use Musk or a Monster Wrangler",
-        "spot": "Tree north of Portoga’s mountain"
+        "spot": "Tree north of Portoga’s mountain",
+        "secret": [
+          15,
+          56,
+          240
+        ]
       },
       {
         "id": "dq3.portoga-region.2",
@@ -2559,7 +2738,11 @@
     ],
     "aliases": {
       "portoga-region": "dq3.route.friends.16"
-    }
+    },
+    "places": [
+      11,
+      22
+    ]
   },
   {
     "slug": "portoga",
@@ -2631,6 +2814,9 @@
       "#Departure audit",
       "<b>29 medals · 16 recruits · 43 bestiary entries</b> so far. Sparring Suit and Care Ring.",
       "Next · Portoga Castle · Royal Missive"
+    ],
+    "places": [
+      22
     ]
   },
   {
@@ -2676,6 +2862,9 @@
       "#Departure audit",
       "<b>29 medals · 17 recruits · 43 bestiary entries</b> if fully cleared. Royal Missive and Marin.",
       "Next · Nordy’s Grotto · Royal Missive"
+    ],
+    "places": [
+      22
     ]
   },
   {
@@ -2734,7 +2923,11 @@
     ],
     "aliases": {
       "nordy-letter": "dq3.nordy-letter.1"
-    }
+    },
+    "places": [
+      17,
+      18
+    ]
   },
   {
     "slug": "baharata-west",
@@ -2756,7 +2949,12 @@
       {
         "id": "dq3.route.friends.18",
         "text": "Recruit · <b>Fluffy · Cumaulus</b> · West of the first sparkle",
-        "spot": "Clearing SW of Olivia’s Promontory"
+        "spot": "Clearing SW of Olivia’s Promontory",
+        "secret": [
+          16,
+          249,
+          246
+        ]
       },
       "#Northbound",
       "Keep to the western side until the coast. The building at the northern tip is a short inn stop, covered next.",
@@ -2804,7 +3002,11 @@
     ],
     "aliases": {
       "olivia": "dq3.olivia.1"
-    }
+    },
+    "places": [
+      18,
+      23
+    ]
   },
   {
     "slug": "baharata-lakes",
@@ -2840,7 +3042,12 @@
       {
         "id": "dq3.baharata-lakes.3",
         "text": "Magic Water",
-        "spot": "Clearing northeast of the first lake"
+        "spot": "Clearing northeast of the first lake",
+        "secret": [
+          17,
+          308,
+          308
+        ]
       },
       {
         "id": "dq3.baharata-lakes.4",
@@ -2886,7 +3093,12 @@
       {
         "id": "dq3.baharata-lakes.8",
         "text": "Pot · 513 G",
-        "spot": "Small desert SW of Baharata"
+        "spot": "Small desert SW of Baharata",
+        "secret": [
+          18,
+          253,
+          431
+        ]
       },
       {
         "id": "dq3.route.medals.31",
@@ -2939,6 +3151,10 @@
       "#Departure audit",
       "<b>31 medals · 18 recruits · 49 bestiary entries</b> so far. Six sparkles and two secret spots. New encounters · Antguzzler.",
       "Next · Baharata"
+    ],
+    "places": [
+      23,
+      24
     ]
   },
   {
@@ -3002,6 +3218,9 @@
       "#Departure audit",
       "<b>33 medals · 19 recruits · 49 bestiary entries</b> so far. Kidnapping lead and both town medals. Recruits here · Ribbert.",
       "Next · Eastern Baharata region"
+    ],
+    "places": [
+      24
     ]
   },
   {
@@ -3027,7 +3246,12 @@
         "id": "dq3.route.friends.20",
         "time": "day",
         "text": "Recruit · <b>Allan · Raven Lunatic</b> · Use Musk or a Monster Wrangler",
-        "spot": "Palm SE of Baharata"
+        "spot": "Palm SE of Baharata",
+        "secret": [
+          19,
+          371,
+          476
+        ]
       },
       {
         "id": "dq3.baharata-east.3",
@@ -3080,7 +3304,12 @@
         "id": "dq3.route.friends.21",
         "time": "night",
         "text": "Recruit · <b>Mush · Mushroom Mage</b> · Use Musk or a Monster Wrangler",
-        "spot": "Clearing NW of Kidnapper’s Cave"
+        "spot": "Clearing NW of Kidnapper’s Cave",
+        "secret": [
+          20,
+          332,
+          412
+        ]
       },
       {
         "id": "dq3.baharata-east.9",
@@ -3096,6 +3325,10 @@
       "#Departure audit",
       "<b>33 medals · 21 recruits · 50 bestiary entries</b> so far. Four sparkles and two recruits. Recruits here · Allan, Mush. New encounters · Lump Mage.",
       "Next · Kidnapper’s Cave & Baharata pepper shop"
+    ],
+    "places": [
+      24,
+      25
     ]
   },
   {
@@ -3218,7 +3451,11 @@
     ],
     "aliases": {
       "baharata-return": "dq3.baharata-return.1"
-    }
+    },
+    "places": [
+      25,
+      24
+    ]
   },
   {
     "slug": "abbey",
@@ -3305,7 +3542,10 @@
     ],
     "aliases": {
       "abbey-fields": "dq3.abbey-fields.1"
-    }
+    },
+    "places": [
+      26
+    ]
   },
   {
     "slug": "transcendence",
@@ -3405,6 +3645,9 @@
       "#Departure audit",
       "<b>37 medals · 24 recruits · 55 bestiary entries</b> so far. Hermes’ Hat, Battle Fork and Words of Wisdom. Recruits here · Alutac. New encounters · Beakon.",
       "Next · Portoga · Ship and lighthouse"
+    ],
+    "places": [
+      27
     ]
   },
   {
@@ -3445,7 +3688,11 @@
     ],
     "aliases": {
       "lighthouse": "dq3.lighthouse.1"
-    }
+    },
+    "places": [
+      22,
+      30
+    ]
   },
   {
     "slug": "romaria-gulf",
@@ -3457,7 +3704,12 @@
         "id": "dq3.route.friends.28",
         "text": "Recruit · <b>Schroominger · Mushroom Mage</b> · Check the clearing at dusk or after dark",
         "spot": "24 · Clearing SW of Portoga Lighthouse",
-        "time": "dusk or night"
+        "time": "dusk or night",
+        "secret": [
+          24,
+          71,
+          305
+        ]
       },
       {
         "id": "dq3.romaria-gulf.2",
@@ -3569,7 +3821,12 @@
         "id": "dq3.route.friends.29",
         "text": "Recruit · <b>Jellie · Man O' War</b> · Check the clearing in daylight",
         "spot": "26 · Beach below the mountains",
-        "time": "day"
+        "time": "day",
+        "secret": [
+          26,
+          200,
+          307
+        ]
       },
       {
         "id": "dq3.romaria-gulf.13",
@@ -3597,6 +3854,10 @@
       "#Departure audit",
       "<b>37 medals · 26 recruits · 59 bestiary entries</b> so far. Two recruits and the Full Moon Ring. Return to #25 with Ra’s Mirror. Recruits · Schroominger, Jellie. New encounters · Seaslime, Man o’ War, Merman, King Squid.",
       "Next · Tower river to Mur"
+    ],
+    "places": [
+      30,
+      9
     ]
   },
   {
@@ -3632,7 +3893,12 @@
       {
         "id": "dq3.mur-sea.3",
         "text": "Pot · Magic Water",
-        "spot": "46 · Inlet beach west of Mur"
+        "spot": "46 · Inlet beach west of Mur",
+        "secret": [
+          62,
+          405,
+          281
+        ]
       },
       {
         "id": "dq3.mur-sea.4",
@@ -3672,12 +3938,21 @@
       {
         "id": "dq3.mur-sea.7",
         "text": "Chest · <b>Beastly Bullwhip</b>",
-        "spot": "45 · Rocks due north of Mur"
+        "spot": "45 · Rocks due north of Mur",
+        "secret": [
+          61,
+          435,
+          200
+        ]
       },
       "Sail south to Mur on the snowy coast. Enter the village and rest until morning.",
       "#Departure audit",
       "<b>37 medals · 26 recruits · 59 bestiary entries</b> if fully cleared. Tower river, northern peninsula and Beastly Bullwhip.",
       "Next · Mur · Ortega’s Helm"
+    ],
+    "places": [
+      27,
+      29
     ]
   },
   {
@@ -3757,6 +4032,9 @@
       "#Departure audit",
       "<b>38 medals · 27 recruits · 59 bestiary entries</b> if fully cleared. Ortega’s Helm and Shella.",
       "Next · Mur snowfields & mountain pass"
+    ],
+    "places": [
+      29
     ]
   },
   {
@@ -3781,7 +4059,12 @@
       {
         "id": "dq3.route.friends.24",
         "text": "Recruit · <b>King Strong · Whackanape</b> · Use Padfoot or a Monster Wrangler · Day or night",
-        "spot": "Tree NW of Mur"
+        "spot": "Tree NW of Mur",
+        "secret": [
+          23,
+          432,
+          279
+        ]
       },
       {
         "id": "dq3.route.medals.35",
@@ -3815,7 +4098,12 @@
       {
         "id": "dq3.abbey-fields.8",
         "text": "Staff of Sentencing",
-        "spot": "Secret spot directly south of the boomerangs"
+        "spot": "Secret spot directly south of the boomerangs",
+        "secret": [
+          22,
+          412,
+          353
+        ]
       },
       "#New encounters east of the abbey",
       "Check these on the way to the inn. Use Log kill for anything you’ve already defeated.",
@@ -3854,6 +4142,9 @@
       "#Departure audit",
       "<b>39 medals · 28 recruits · 67 bestiary entries</b> if fully cleared. King Strong, the mountain pass and Staff of Sentencing.",
       "Next · Wayfarer’s Inn & Aliahan"
+    ],
+    "places": [
+      29
     ]
   },
   {
@@ -3889,7 +4180,12 @@
       {
         "id": "dq3.wayfarer-fields.4",
         "text": "Magic Water",
-        "spot": "Lakeside clearing far SE of Alltrades"
+        "spot": "Lakeside clearing far SE of Alltrades",
+        "secret": [
+          21,
+          403,
+          392
+        ]
       },
       {
         "id": "dq3.route.friends.23",
@@ -3936,7 +4232,11 @@
     "aliases": {
       "wayfarer-inn": "dq3.wayfarer-inn.1",
       "aliahan-helm": "dq3.aliahan-helm.1"
-    }
+    },
+    "places": [
+      28,
+      1
+    ]
   },
   {
     "slug": "olivia-sea",
@@ -3999,7 +4299,11 @@
     ],
     "aliases": {
       "dwarf": "dq3.dwarf.1"
-    }
+    },
+    "places": [
+      23,
+      37
+    ]
   },
   {
     "slug": "northern-ice",
@@ -4012,7 +4316,12 @@
         "id": "dq3.route.friends.30",
         "text": "Recruit · <b>Snapper · Handsome Crab</b> · Dusk or night",
         "spot": "27 · Iceberg just NE of the Shrine of the Dwarf",
-        "time": "dusk or night"
+        "time": "dusk or night",
+        "secret": [
+          44,
+          390,
+          116
+        ]
       },
       {
         "id": "dq3.northern-ice.2",
@@ -4106,7 +4415,12 @@
       {
         "id": "dq3.northern-ice.11",
         "text": "<b>Gusterang</b> · Find the small inlet cut into the ice. Search the ground immediately to its right.",
-        "spot": "28 · Iceberg north of the circular mountains"
+        "spot": "28 · Iceberg north of the circular mountains",
+        "secret": [
+          43,
+          329,
+          52
+        ]
       },
       {
         "id": "dq3.northern-ice.12",
@@ -4127,6 +4441,9 @@
       "#Departure audit",
       "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Gusterang, Ice Shield and Mercury’s Bandana. Recruits · Snapper. New encounters · Hades Condor.",
       "Next · Khoryv & Norvik · Coast"
+    ],
+    "places": [
+      37
     ]
   },
   {
@@ -4160,7 +4477,7 @@
       },
       {
         "id": "dq3.norvik-sea.3",
-        "text": "West of the earrings, just east of due north from Khoryv · 348 G, Wayfarer’s Clothes, Fur Hood",
+        "text": "SW of the earrings · 348 G, Wayfarer’s Clothes, Fur Hood",
         "sparkles": [
           [
             113,
@@ -4170,10 +4487,16 @@
         ]
       },
       "#Norvik to Faerie Village",
+      "From the Wayfarer’s Clothes sparkle, sail west past Norvik. Where the north coast splits into narrow fingers, look just offshore at the mouth of the central inlet for a lone boulder.",
       {
         "id": "dq3.norvik-sea.4",
         "text": "Pot · Chimaera Wing",
-        "spot": "29 · Offshore boulder between Norvik and Faerie Village"
+        "spot": "29 · Offshore boulder between Norvik and Faerie Village",
+        "secret": [
+          42,
+          116,
+          44
+        ]
       },
       {
         "id": "dq3.norvik-sea.5",
@@ -4191,7 +4514,7 @@
         "spot": "29 · Offshore boulder between Norvik and Faerie Village"
       },
       "#Coastal inlets",
-      "Check the sheltered water on the same stretch of coast before going around toward Edina.",
+      "Sail a short way SW into the inlet for the first sparkle. Back out, round the western tip by Faerie Village and follow the south coast east to the second.",
       {
         "id": "dq3.norvik-sea.8",
         "text": "Narrow inlet between the settlements · Seed of Defence, Strong Medicine ×3, Seed of Luck ×2",
@@ -4214,10 +4537,15 @@
           ]
         ]
       },
-      "Look for Edina on the island northwest of the coast. Enter its exterior to register the destination, then return to the ship.",
+      "Sail west to the small island with a castle just off the coast. Enter Edina to unlock Zoom.",
       "#Departure audit",
       "<b>40 medals · 30 recruits · 70 bestiary entries</b> so far. Four pots and both sheltered channels. ",
       "Next · Edina & the western coast"
+    ],
+    "places": [
+      14,
+      15,
+      35
     ]
   },
   {
@@ -4234,7 +4562,12 @@
       {
         "id": "dq3.edina-sea.2",
         "text": "Chest · Holy Lance",
-        "spot": "30 · Island SW of Edina"
+        "spot": "30 · Island SW of Edina",
+        "secret": [
+          40,
+          52,
+          132
+        ]
       },
       {
         "id": "dq3.edina-sea.3",
@@ -4278,7 +4611,12 @@
       {
         "id": "dq3.route.friends.31",
         "text": "Recruit · <b>Schwimmer · Seaslime</b> · Approach with Musk or a Monster Wrangler",
-        "spot": "31 · Rocks NW of Edina"
+        "spot": "31 · Rocks NW of Edina",
+        "secret": [
+          41,
+          26,
+          86
+        ]
       },
       "#Southbound along the west coast",
       "Take the sparkle north of the rocks before turning south. Use Skyfell Tower and the outpost as east–west landmarks.",
@@ -4318,6 +4656,9 @@
       "#Departure audit",
       "<b>40 medals · 31 recruits · 70 bestiary entries</b> so far. Edina registered, both weapon chests cleared. Recruits · Schwimmer. ",
       "Next · Ibis coast to Wayfarer’s Shrine"
+    ],
+    "places": [
+      35
     ]
   },
   {
@@ -4376,7 +4717,12 @@
       {
         "id": "dq3.ibis-sea.5",
         "text": "Chest · Staff of Strife",
-        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
+        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine",
+        "secret": [
+          29,
+          43,
+          458
+        ]
       },
       {
         "id": "dq3.ibis-sea.6",
@@ -4392,6 +4738,9 @@
       "#Departure audit",
       "<b>40 medals · 31 recruits · 70 bestiary entries</b> if fully cleared. Ibis coast and two-bridge island.",
       "Next · Wayfarer’s Shrine & island"
+    ],
+    "places": [
+      31
     ]
   },
   {
@@ -4437,7 +4786,12 @@
         "id": "dq3.route.friends.32",
         "text": "Recruit · <b>Joe · Whackanape</b> · Search in daylight",
         "spot": "33 · North bank across from the shrine",
-        "time": "day"
+        "time": "day",
+        "secret": [
+          27,
+          78,
+          414
+        ]
       },
       "#Bridge to southeast clearing",
       {
@@ -4454,7 +4808,12 @@
       {
         "id": "dq3.shrine-fields.5",
         "text": "Barrel · Shell Armour",
-        "spot": "34 · Clearing SE of the shrine"
+        "spot": "34 · Clearing SE of the shrine",
+        "secret": [
+          28,
+          106,
+          478
+        ]
       },
       {
         "id": "dq3.shrine-fields.6",
@@ -4481,7 +4840,10 @@
     ],
     "aliases": {
       "shrine-fields": "dq3.shrine-fields.1"
-    }
+    },
+    "places": [
+      31
+    ]
   },
   {
     "slug": "everbird-sea",
@@ -4505,7 +4867,12 @@
         "id": "dq3.route.friends.33",
         "text": "Recruit · <b>Frosty · Firn Fiend</b> · Aim for dusk or night",
         "spot": "35 · Iceberg off the western shore",
-        "time": "dusk or night"
+        "time": "dusk or night",
+        "secret": [
+          32,
+          80,
+          659
+        ]
       },
       {
         "id": "dq3.everbird-sea.3",
@@ -4537,7 +4904,12 @@
       {
         "id": "dq3.everbird-sea.7",
         "text": "Chest · <b>Fire Claws</b>",
-        "spot": "36 · Sea east of the ice island"
+        "spot": "36 · Sea east of the ice island",
+        "secret": [
+          33,
+          242,
+          700
+        ]
       },
       "#New southern sea encounters",
       {
@@ -4552,6 +4924,9 @@
       "#Departure audit",
       "<b>40 medals · 33 recruits · 75 bestiary entries</b> so far. Fire Claws, Yggdrasil Leaf and shrine registered. Recruits · Frosty. New encounters · Squidzilla, Mermaniac.",
       "Next · Lanson · Coastal circuit"
+    ],
+    "places": [
+      47
     ]
   },
   {
@@ -4574,7 +4949,12 @@
       {
         "id": "dq3.lanson-sea.2",
         "text": "Pot · Seed of Luck",
-        "spot": "37 · Rocks off the NW coast"
+        "spot": "37 · Rocks off the NW coast",
+        "secret": [
+          35,
+          260,
+          549
+        ]
       },
       {
         "id": "dq3.lanson-sea.3",
@@ -4612,7 +4992,12 @@
       {
         "id": "dq3.route.friends.34",
         "text": "Recruit · <b>Healiza · Healslime</b> · Try dusk if absent during the day",
-        "spot": "38 · Rocks close to the SE shore"
+        "spot": "38 · Rocks close to the SE shore",
+        "secret": [
+          36,
+          329,
+          651
+        ]
       },
       {
         "id": "dq3.lanson-sea.8",
@@ -4635,6 +5020,9 @@
       "#Departure audit",
       "<b>40 medals · 34 recruits · 75 bestiary entries</b> so far. Lanson registered and Recovery Ring secured. Recruits · Healiza. ",
       "Next · Lanson · Island and town"
+    ],
+    "places": [
+      33
     ]
   },
   {
@@ -4740,7 +5128,10 @@
     ],
     "aliases": {
       "lanson": "dq3.lanson.1"
-    }
+    },
+    "places": [
+      33
+    ]
   },
   {
     "slug": "edina",
@@ -4795,6 +5186,9 @@
       "#Departure audit",
       "<b>41 medals · 36 recruits · 75 bestiary entries</b> if fully cleared. Bedroom, west garden and both red rooms. Recruits · Forker.",
       "Next · Edina · Boulder puzzle"
+    ],
+    "places": [
+      35
     ]
   },
   {
@@ -4848,6 +5242,9 @@
       "#Departure audit",
       "<b>41 medals · 36 recruits · 75 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
       "Next · Edina · Daytime rooftop"
+    ],
+    "places": [
+      35
     ]
   },
   {
@@ -4895,6 +5292,9 @@
       "#Departure audit",
       "<b>42 medals · 37 recruits · 76 bestiary entries</b> if fully cleared. Seed of Agility and eastern courtyard. Recruits · Rainey. New encounters · Cureslime.",
       "Next · Shallows Shrine & Mur storeroom"
+    ],
+    "places": [
+      35
     ]
   },
   {
@@ -4936,7 +5336,11 @@
     ],
     "aliases": {
       "mur-key": "dq3.route.medals.49"
-    }
+    },
+    "places": [
+      29,
+      36
+    ]
   },
   {
     "slug": "aliahan-sea",
@@ -4974,7 +5378,12 @@
       {
         "id": "dq3.aliahan-sea.2",
         "text": "Pot · Care rivière",
-        "spot": "39 · Sea rocks just SW of Promontory Passage"
+        "spot": "39 · Sea rocks just SW of Promontory Passage",
+        "secret": [
+          37,
+          435,
+          662
+        ]
       },
       {
         "id": "dq3.aliahan-sea.3",
@@ -5022,7 +5431,12 @@
         "id": "dq3.route.friends.35",
         "text": "Recruit · <b>Sting · Man O' War</b> · Enter at dusk",
         "spot": "40 · Rocks north of Reeve",
-        "time": "dusk"
+        "time": "dusk",
+        "secret": [
+          38,
+          453,
+          492
+        ]
       },
       "#Western exit",
       {
@@ -5043,7 +5457,10 @@
     ],
     "aliases": {
       "aliahan-key": "dq3.aliahan-key.1"
-    }
+    },
+    "places": [
+      1
+    ]
   },
   {
     "slug": "theddon-fields",
@@ -5111,7 +5528,12 @@
         "id": "dq3.route.friends.39",
         "spot": "54 · Tree west of Theddon",
         "text": "Recruit · <b>Whodoo · Heedoo Voodoo</b> · Night · Use Musk before approaching unless a Monster Wrangler is present",
-        "time": "night"
+        "time": "night",
+        "secret": [
+          31,
+          98,
+          534
+        ]
       },
       {
         "id": "dq3.theddon-fields.2",
@@ -5151,7 +5573,12 @@
       {
         "id": "dq3.theddon-fields.5",
         "spot": "55 · Coastal clearing south of Theddon",
-        "text": "Barrel right of the boulder · Pot Lid"
+        "text": "Barrel right of the boulder · Pot Lid",
+        "secret": [
+          30,
+          130,
+          571
+        ]
       },
       {
         "id": "dq3.route.medals.42",
@@ -5162,6 +5589,10 @@
       "#Departure audit",
       "<b>45 medals · 41 recruits · 76 bestiary entries</b> if fully cleared. Night Light, two clearings and both recruits.",
       "Next · Theddon · Night and Green Orb"
+    ],
+    "places": [
+      31,
+      32
     ]
   },
   {
@@ -5224,7 +5655,10 @@
     ],
     "aliases": {
       "theddon-green": "dq3.theddon-green.1"
-    }
+    },
+    "places": [
+      32
+    ]
   },
   {
     "slug": "everbird-land",
@@ -5259,7 +5693,12 @@
       {
         "id": "dq3.everbird-land.ice1",
         "spot": "Ice rocks · West side of the island",
-        "text": "Anti-freeze Earrings"
+        "text": "Anti-freeze Earrings",
+        "secret": [
+          67,
+          133,
+          694
+        ]
       },
       {
         "id": "dq3.everbird-land.ice2",
@@ -5295,6 +5734,9 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. Shrine visited and island cleared.",
       "Next · Theddon coast & Asham rivers"
+    ],
+    "places": [
+      47
     ]
   },
   {
@@ -5333,7 +5775,12 @@
       {
         "id": "dq3.theddon-sea.4",
         "text": "Pot · Angel Bell",
-        "spot": "41 · Mountain beach east of Theddon"
+        "spot": "41 · Mountain beach east of Theddon",
+        "secret": [
+          34,
+          201,
+          536
+        ]
       },
       {
         "id": "dq3.theddon-sea.5",
@@ -5390,7 +5837,11 @@
     ],
     "aliases": {
       "asham-river": "dq3.asham-river.1"
-    }
+    },
+    "places": [
+      32,
+      53
+    ]
   },
   {
     "slug": "jipang-sea",
@@ -5441,7 +5892,12 @@
       {
         "id": "dq3.jipang-sea.5",
         "text": "Pot · Seed of Wisdom",
-        "spot": "42 · First island NE of Wayfarer’s Inn"
+        "spot": "42 · First island NE of Wayfarer’s Inn",
+        "secret": [
+          65,
+          456,
+          396
+        ]
       },
       {
         "id": "dq3.jipang-sea.6",
@@ -5479,6 +5935,10 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Jipang registered and five pots checked. ",
       "Next · Jipang to Grimland · Eastern sea"
+    ],
+    "places": [
+      28,
+      44
     ]
   },
   {
@@ -5502,7 +5962,12 @@
       {
         "id": "dq3.jipang-east.2",
         "text": "Pot · Hen’s Tooth",
-        "spot": "43 · Central sea rocks east of Jipang"
+        "spot": "43 · Central sea rocks east of Jipang",
+        "secret": [
+          64,
+          514,
+          389
+        ]
       },
       {
         "id": "dq3.jipang-east.3",
@@ -5519,7 +5984,12 @@
       {
         "id": "dq3.jipang-east.5",
         "text": "Pot · Look, No Pants!",
-        "spot": "44 · Rocks southeast of Mur"
+        "spot": "44 · Rocks southeast of Mur",
+        "secret": [
+          63,
+          534,
+          338
+        ]
       },
       {
         "id": "dq3.jipang-east.6",
@@ -5582,6 +6052,10 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Two rock clearings and the Rune Staff. ",
       "Next · Grimland · Northern island chain"
+    ],
+    "places": [
+      44,
+      29
     ]
   },
   {
@@ -5687,7 +6161,12 @@
       {
         "id": "dq3.grimland-sea.9",
         "text": "Pot · Black Bandana",
-        "spot": "47 · Rocks among the islands SW of Teleportal Shrine"
+        "spot": "47 · Rocks among the islands SW of Teleportal Shrine",
+        "secret": [
+          51,
+          572,
+          163
+        ]
       },
       {
         "id": "dq3.grimland-sea.10",
@@ -5730,7 +6209,12 @@
       {
         "id": "dq3.grimland-sea.15",
         "text": "Pot · Prayer Ring",
-        "spot": "48 · Sea rocks east of Teleportal Shrine"
+        "spot": "48 · Sea rocks east of Teleportal Shrine",
+        "secret": [
+          50,
+          687,
+          106
+        ]
       },
       {
         "id": "dq3.grimland-sea.16",
@@ -5741,6 +6225,10 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Grimland and Teleportal Shrine registered. Revisit the cat with Ra’s Mirror. ",
       "Next · Merchantburg · Founding"
+    ],
+    "places": [
+      41,
+      40
     ]
   },
   {
@@ -5794,6 +6282,9 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 83 bestiary entries</b> if fully cleared. Spare Merchant settled and party restored. New encounters · Belisha Beakon, Heedoo Voodoo, Battering Ram.",
       "Next · Merchantburg to Persistence"
+    ],
+    "places": [
+      38
     ]
   },
   {
@@ -5890,6 +6381,10 @@
       "#Departure audit",
       "<b>47 medals · 42 recruits · 83 bestiary entries</b> if fully cleared. Persistence registered.",
       "Next · Persistence"
+    ],
+    "places": [
+      38,
+      39
     ]
   },
   {
@@ -5958,6 +6453,9 @@
       "#Departure audit",
       "<b>48 medals · 42 recruits · 85 bestiary entries</b> if fully cleared. Lightning Staff. New encounters · Toxic Zombie, Lump Shaman.",
       "Next · Persistence · River maze"
+    ],
+    "places": [
+      39
     ]
   },
   {
@@ -5982,7 +6480,12 @@
         "id": "dq3.route.friends.36",
         "text": "Recruit · <b>Hel · Walking Corpse</b> · Look for the Walking Corpse after dark",
         "spot": "50 · Clearing beside the poison swamp",
-        "time": "night"
+        "time": "night",
+        "secret": [
+          48,
+          653,
+          209
+        ]
       },
       {
         "id": "dq3.persistence-inlets.3",
@@ -6077,7 +6580,12 @@
       {
         "id": "dq3.route.medals.41",
         "text": "<b>Mini Medal #49</b> · Search the middle barrel",
-        "spot": "49 · Isolated beach west of Persistence"
+        "spot": "49 · Isolated beach west of Persistence",
+        "secret": [
+          49,
+          571,
+          225
+        ]
       },
       "#Southern channels",
       "Return to the branching water. Use the mountains along the south edge as your guide. Take the western pickup first, then move southeast through the forest. Cross one river north for the next strip.",
@@ -6129,6 +6637,9 @@
       "#Departure audit",
       "<b>49 medals · 43 recruits · 85 bestiary entries</b> if fully cleared. Western beach, Zombiesbane and Hel.",
       "Next · Ultimate Key · Romaria to the outpost"
+    ],
+    "places": [
+      39
     ]
   },
   {
@@ -6175,7 +6686,11 @@
     ],
     "aliases": {
       "outpost-ultimate": "dq3.route.friends.48"
-    }
+    },
+    "places": [
+      9,
+      11
+    ]
   },
   {
     "slug": "teleportal",
@@ -6238,7 +6753,12 @@
     "aliases": {
       "olivia-key": "dq3.route.medals.52",
       "merchantburg-shop": "dq3.merchantburg-shop.1"
-    }
+    },
+    "places": [
+      40,
+      23,
+      38
+    ]
   },
   {
     "slug": "pirate-sea",
@@ -6250,7 +6770,12 @@
       {
         "id": "dq3.route.friends.37",
         "text": "Recruit · <b>Zippy · Wyrtle</b> · Check after dark if absent",
-        "spot": "51 · Central gulf rocks"
+        "spot": "51 · Central gulf rocks",
+        "secret": [
+          60,
+          675,
+          335
+        ]
       },
       {
         "id": "dq3.pirate-sea.2",
@@ -6291,7 +6816,12 @@
       {
         "id": "dq3.lozamii-sea.1",
         "text": "Pot · 725 G",
-        "spot": "52 · Rocks between the cape and Lozamii"
+        "spot": "52 · Rocks between the cape and Lozamii",
+        "secret": [
+          39,
+          671,
+          636
+        ]
       },
       {
         "id": "dq3.lozamii-sea.2",
@@ -6332,7 +6862,11 @@
     ],
     "aliases": {
       "lozamii-sea": "dq3.lozamii-sea.1"
-    }
+    },
+    "places": [
+      43,
+      34
+    ]
   },
   {
     "slug": "lozamii",
@@ -6402,6 +6936,9 @@
       "#Departure audit",
       "<b>53 medals · 47 recruits · 86 bestiary entries</b> if fully cleared. 10,000 G. Recruits · Pinchy, Turgon.",
       "Next · Pirates’ Den · Red Orb"
+    ],
+    "places": [
+      34
     ]
   },
   {
@@ -6476,6 +7013,9 @@
       "#Departure audit",
       "<b>55 medals · 48 recruits · 86 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
       "Next · Pirates’ Den · Southern forest"
+    ],
+    "places": [
+      43
     ]
   },
   {
@@ -6501,7 +7041,12 @@
       {
         "id": "dq3.east.axe",
         "spot": "Lone tree northwest of Pirates’ Den",
-        "text": "Chest · Battle-axe"
+        "text": "Chest · Battle-axe",
+        "secret": [
+          59,
+          623,
+          574
+        ]
       },
       {
         "id": "dq3.route.medals.57",
@@ -6526,7 +7071,12 @@
         "id": "dq3.route.friends.52",
         "text": "Recruit · <b>Baatholomewe · Rampage</b> · Day · Approach Baatholomewe in the clearing",
         "time": "day",
-        "spot": "Boulder at the north edge of the forest"
+        "spot": "Boulder at the north edge of the forest",
+        "secret": [
+          58,
+          624,
+          543
+        ]
       },
       {
         "id": "dq3.east.talisman",
@@ -6565,6 +7115,9 @@
       "#Departure audit",
       "<b>56 medals · 49 recruits · 90 bestiary entries</b> if fully cleared. Battle-axe, Holy Talisman and Baatholomewe. Check for all four encounters during the next sweep as well.",
       "Next · Eastern mountains & poison pools"
+    ],
+    "places": [
+      43
     ]
   },
   {
@@ -6588,7 +7141,12 @@
       "Walk northwest to the ring of rocks. Enter it, take the chest, then continue northwest outside.",
       {
         "id": "dq3.east-mountains.2",
-        "text": "Stone circle · Chest · 4,312 G"
+        "text": "Stone circle · Chest · 4,312 G",
+        "secret": [
+          57,
+          596,
+          488
+        ]
       },
       {
         "id": "dq3.east-mountains.3",
@@ -6663,6 +7221,9 @@
       "#Departure audit",
       "<b>56 medals · 49 recruits · 90 bestiary entries</b> if fully cleared. Mountain ring, stone circle and poison pools.",
       "Next · Western coast to Fifer’s Spire"
+    ],
+    "places": [
+      43
     ]
   },
   {
@@ -6736,7 +7297,12 @@
       {
         "id": "dq3.route.friends.38",
         "text": "Recruit · <b>Mercurio · Mermaniac</b> · Bring Musk or a Monster Wrangler · Try night",
-        "spot": "53 · Rock north of the snowy peninsula"
+        "spot": "53 · Rock north of the snowy peninsula",
+        "secret": [
+          53,
+          513,
+          176
+        ]
       },
       {
         "id": "dq3.fifer-sea.8",
@@ -6748,6 +7314,10 @@
       "#Departure audit",
       "<b>56 medals · 50 recruits · 90 bestiary entries</b> so far. Wizard’s Robe and Fifer’s Spire registered. Recruits · Mercurio. ",
       "Next · Fifer’s Spire · Desert, lake & land bridge"
+    ],
+    "places": [
+      43,
+      42
     ]
   },
   {
@@ -6770,7 +7340,12 @@
       },
       {
         "id": "dq3.fifer-approach.3",
-        "text": "Nearby clearing · Central pot · Chimaera Wing"
+        "text": "Nearby clearing · Central pot · Chimaera Wing",
+        "secret": [
+          55,
+          563,
+          273
+        ]
       },
       {
         "id": "dq3.fifer-approach.4",
@@ -6840,7 +7415,12 @@
       "Enter the trees on the west bank of the lake. Use Padfoot before approaching the monster.",
       {
         "id": "dq3.fifer-approach.9",
-        "text": "Search the point of land jutting into the lake · Iron Axe"
+        "text": "Search the point of land jutting into the lake · Iron Axe",
+        "secret": [
+          54,
+          518,
+          225
+        ]
       },
       {
         "id": "dq3.route.medals.61",
@@ -6855,7 +7435,12 @@
       {
         "id": "dq3.route.friends.55",
         "text": "Recruit · <b>Manny · Lump Shaman</b> · Night · Inside the clearing",
-        "time": "night"
+        "time": "night",
+        "secret": [
+          56,
+          615,
+          360
+        ]
       },
       {
         "id": "dq3.fifer-approach.15",
@@ -6868,7 +7453,10 @@
     ],
     "aliases": {
       "east-desert": "dq3.east-desert.1"
-    }
+    },
+    "places": [
+      42
+    ]
   },
   {
     "slug": "fifer-lower",
@@ -6911,6 +7499,9 @@
       "#Departure audit",
       "<b>57 medals · 52 recruits · 92 bestiary entries</b> if fully cleared. Four chests. Check for Hoodlum and Lethal Armour as you climb.",
       "Next · Fifer’s Spire · Rope drop"
+    ],
+    "places": [
+      42
     ]
   },
   {
@@ -6959,6 +7550,9 @@
       "#Departure audit",
       "<b>58 medals · 53 recruits · 92 bestiary entries</b> if fully cleared. Echo Flute and Yum-yum.",
       "Next · Lanson trial & Gaia’s Navel B1–B2"
+    ],
+    "places": [
+      42
     ]
   },
   {
@@ -6990,7 +7584,12 @@
       {
         "id": "dq3.route.friends.57",
         "text": "Recruit · <b>Croaker · Overtoad</b> · Day · Approach with Padfoot or a Monster Wrangler",
-        "time": "day"
+        "time": "day",
+        "secret": [
+          66,
+          277,
+          626
+        ]
       },
       {
         "id": "dq3.lanson-trial.9",
@@ -7052,7 +7651,11 @@
     ],
     "aliases": {
       "gaia-upper": "dq3.route.friends.58"
-    }
+    },
+    "places": [
+      33,
+      46
+    ]
   },
   {
     "slug": "gaia-blue",
@@ -7092,6 +7695,9 @@
       "#Departure audit",
       "<b>59 medals · 55 recruits · 94 bestiary entries</b> if fully cleared. Blue Orb and Spirit Bracer. Madvlad and Chiromancer registered.",
       "Next · Jipang · Village"
+    ],
+    "places": [
+      46
     ]
   },
   {
@@ -7165,6 +7771,9 @@
       "#Departure audit",
       "<b>60 medals · 57 recruits · 94 bestiary entries</b> if fully cleared. Yayoi found and eight village pickups plus the two shrine pots. Recruits · Luna, Amphoebe.",
       "Next · Jipang · Palace"
+    ],
+    "places": [
+      44
     ]
   },
   {
@@ -7209,6 +7818,9 @@
       "#Departure audit",
       "<b>61 medals · 57 recruits · 94 bestiary entries</b> if fully cleared. Pimiko audience and Dragon Scale. Orochi deferred.",
       "Next · Orochi’s Lair & Purple Orb"
+    ],
+    "places": [
+      44
     ]
   },
   {
@@ -7286,7 +7898,11 @@
     ],
     "aliases": {
       "orochi-purple": "dq3.orochi-purple.3"
-    }
+    },
+    "places": [
+      44,
+      45
+    ]
   },
   {
     "slug": "merchantburg-inn",
@@ -7338,7 +7954,12 @@
       {
         "id": "dq3.route.friends.60",
         "text": "Recruit · <b>Youdoo · Heedoo Voodoo</b> · Dusk · Approach Youdoo first",
-        "time": "dusk"
+        "time": "dusk",
+        "secret": [
+          68,
+          647,
+          417
+        ]
       },
       {
         "id": "dq3.route.medals.65",
@@ -7377,7 +7998,12 @@
     ],
     "aliases": {
       "manoza-approach": "dq3.manoza-approach.1"
-    }
+    },
+    "places": [
+      38,
+      48,
+      49
+    ]
   },
   {
     "slug": "manoza-town",
@@ -7464,6 +8090,9 @@
       "#Departure audit",
       "<b>64 medals · 59 recruits · 97 bestiary entries</b> if fully cleared. Cemetery, arena, shops and castle grounds cleared.",
       "Next · Manoza Castle · Rooftop"
+    ],
+    "places": [
+      49
     ]
   },
   {
@@ -7519,6 +8148,9 @@
       "#Departure audit",
       "<b>65 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Lucy and the bedroom loot. Remember the east tower route for the night visit.",
       "Next · Manoza · Prison and southern hills"
+    ],
+    "places": [
+      49
     ]
   },
   {
@@ -7550,7 +8182,12 @@
       "Leave town. Walk SW to the secret spot.",
       {
         "id": "dq3.manoza-jail.10",
-        "text": "SW clearing · 1,151 G"
+        "text": "SW clearing · 1,151 G",
+        "secret": [
+          69,
+          602,
+          452
+        ]
       },
       {
         "id": "dq3.manoza-jail.11",
@@ -7588,6 +8225,10 @@
       "#Departure audit",
       "<b>66 medals · 60 recruits · 97 bestiary entries</b> if fully cleared. Real king found. Southern hills and SW clearing.",
       "Next · Manoza Cave · Chest trails"
+    ],
+    "places": [
+      49,
+      50
     ]
   },
   {
@@ -7676,6 +8317,9 @@
       "#Departure audit",
       "<b>67 medals · 61 recruits · 99 bestiary entries</b> if fully cleared. 15 chests so far, including six Mimics. Rocky, Shadow and Mimic.",
       "Next · Ra’s Mirror & Boss Troll"
+    ],
+    "places": [
+      50
     ]
   },
   {
@@ -7766,7 +8410,11 @@
     ],
     "aliases": {
       "manoza-troll": "dq3.route.friends.73"
-    }
+    },
+    "places": [
+      50,
+      49
+    ]
   },
   {
     "slug": "mirror-tour",
@@ -7813,7 +8461,12 @@
       "Sail west from Romaria to the island. Zoom to Teleportal Shrine for the last pair.",
       {
         "id": "dq3.route.friends.69",
-        "text": "Recruit · <b>Merida · Mermaniac</b> · ★ Romaria west · Island woman · Ra’s Mirror"
+        "text": "Recruit · <b>Merida · Mermaniac</b> · ★ Romaria west · Island woman · Ra’s Mirror",
+        "secret": [
+          25,
+          133,
+          269
+        ]
       },
       {
         "id": "dq3.route.friends.70",
@@ -7827,6 +8480,10 @@
       "#Departure audit",
       "<b>67 medals · 72 recruits · 101 bestiary entries</b> if fully cleared.",
       "Next · Merchantburg · Yellow Orb"
+    ],
+    "places": [
+      15,
+      40
     ]
   },
   {
@@ -7875,6 +8532,9 @@
       "#Departure audit",
       "<b>67 medals · 72 recruits · 101 bestiary entries</b> if fully cleared.",
       "Next · Grimland · Mod Rod trade"
+    ],
+    "places": [
+      38
     ]
   },
   {
@@ -7929,7 +8589,12 @@
       "Leave town on foot. Head west to the secret spot, then south to the southwest sparkle. Finish by following the south side around to the east.",
       {
         "id": "dq3.grimland-town.6",
-        "text": "West of town · Secret spot · 5,614 G"
+        "text": "West of town · Secret spot · 5,614 G",
+        "secret": [
+          52,
+          525,
+          62
+        ]
       },
       {
         "id": "dq3.grimland-town.7",
@@ -7957,6 +8622,9 @@
       "#Departure audit",
       "<b>69 medals · 73 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod traded for the Boatman’s Bone.",
       "Next · Ghost Ship · Upper deck"
+    ],
+    "places": [
+      41
     ]
   },
   {
@@ -7992,6 +8660,10 @@
       "#Departure audit",
       "<b>69 medals · 74 recruits · 102 bestiary entries</b> if fully cleared.",
       "Next · Ghost Ship · Hold"
+    ],
+    "places": [
+      9,
+      51
     ]
   },
   {
@@ -8045,6 +8717,9 @@
       "#Departure audit",
       "<b>70 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
       "Next · Olivia’s passage & Shrine of Shackles"
+    ],
+    "places": [
+      51
     ]
   },
   {
@@ -8135,6 +8810,10 @@
       "#Departure audit",
       "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
       "Next · Mt. Necrogond · Garboyle"
+    ],
+    "places": [
+      23,
+      52
     ]
   },
   {
@@ -8193,6 +8872,9 @@
       "#Departure audit",
       "<b>71 medals · 76 recruits · 105 bestiary entries</b> if fully cleared.",
       "Next · Maw of the Necrogond · First ascent"
+    ],
+    "places": [
+      53
     ]
   },
   {
@@ -8260,6 +8942,9 @@
       "#Departure audit",
       "<b>71 medals · 78 recruits · 109 bestiary entries</b> if fully cleared.",
       "Next · Maw of the Necrogond · Pit and rivers"
+    ],
+    "places": [
+      54
     ]
   },
   {
@@ -8317,6 +9002,9 @@
       "#Departure audit",
       "<b>72 medals · 78 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Necrogond Shrine · Silver Orb"
+    ],
+    "places": [
+      54
     ]
   },
   {
@@ -8327,7 +9015,12 @@
       "#Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
-        "text": "Outside the shrine · Banishing Bell, Dragontail Whip"
+        "text": "Outside the shrine · Banishing Bell, Dragontail Whip",
+        "secret": [
+          70,
+          170,
+          496
+        ]
       },
       "Enter at night for Oozey.",
       {
@@ -8364,6 +9057,10 @@
       "#Departure audit",
       "<b>73 medals · 79 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Ramia · Western mountains"
+    ],
+    "places": [
+      55,
+      47
     ]
   },
   {
@@ -8419,7 +9116,12 @@
       },
       {
         "id": "dq3.route.friends.80",
-        "text": "Recruit · <b>Boris · Boreal Serpent</b> · Snowy peninsula NE of Khoryv"
+        "text": "Recruit · <b>Boris · Boreal Serpent</b> · Snowy peninsula NE of Khoryv",
+        "secret": [
+          74,
+          262,
+          79
+        ]
       },
       {
         "id": "dq3.flight-west.5",
@@ -8438,7 +9140,12 @@
       },
       {
         "id": "dq3.flight-west.7",
-        "text": "Inside the gap · Words of Wisdom, 254 G"
+        "text": "Inside the gap · Words of Wisdom, 254 G",
+        "secret": [
+          75,
+          197,
+          134
+        ]
       },
       "#Ibis to Necrogond",
       {
@@ -8456,7 +9163,12 @@
       {
         "id": "dq3.route.friends.81",
         "text": "Recruit · <b>Famine · Mimic</b> · Night · ★ Ibis east · Everbird",
-        "time": "night"
+        "time": "night",
+        "secret": [
+          73,
+          163,
+          401
+        ]
       },
       {
         "id": "dq3.flight-west.9",
@@ -8501,11 +9213,21 @@
       },
       {
         "id": "dq3.flight-west.14",
-        "text": "Nearby clearing · Stealth Suit, Thief's Turban"
+        "text": "Nearby clearing · Stealth Suit, Thief's Turban",
+        "secret": [
+          72,
+          165,
+          538
+        ]
       },
       "#Departure audit",
       "<b>73 medals · 81 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Ramia · Eastern peaks and ice islands"
+    ],
+    "places": [
+      35,
+      12,
+      20
     ]
   },
   {
@@ -8549,7 +9271,12 @@
       },
       {
         "id": "dq3.flight-east.4",
-        "text": "NW clearing · Leather Hat, Boxer Shorts, 347 G, Seed of Wisdom"
+        "text": "NW clearing · Leather Hat, Boxer Shorts, 347 G, Seed of Wisdom",
+        "secret": [
+          76,
+          286,
+          367
+        ]
       },
       {
         "id": "dq3.flight-east.5",
@@ -8568,7 +9295,12 @@
       },
       {
         "id": "dq3.flight-east.7",
-        "text": "Clearing E of Tower of Transcendence · 5,200 G, Staff of Resurrection, Elfin Elixir"
+        "text": "Clearing E of Tower of Transcendence · 5,200 G, Staff of Resurrection, Elfin Elixir",
+        "secret": [
+          77,
+          400,
+          323
+        ]
       },
       {
         "id": "dq3.flight-east.8",
@@ -8618,7 +9350,12 @@
       "Land on the west plateau of Aliahan island.",
       {
         "id": "dq3.route.friends.82",
-        "text": "Recruit · <b>Beaker · Elysium Bird</b> · ★ Aliahan island west · Everbird"
+        "text": "Recruit · <b>Beaker · Elysium Bird</b> · ★ Aliahan island west · Everbird",
+        "secret": [
+          71,
+          417,
+          584
+        ]
       },
       {
         "id": "dq3.flight-east.12",
@@ -8631,6 +9368,11 @@
       "#Departure audit",
       "<b>74 medals · 82 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Ramia · Manoza to Grimland"
+    ],
+    "places": [
+      24,
+      26,
+      47
     ]
   },
   {
@@ -8663,7 +9405,12 @@
       },
       {
         "id": "dq3.flight-manoza.3",
-        "text": "West clearing · Fading Jenny"
+        "text": "West clearing · Fading Jenny",
+        "secret": [
+          80,
+          566,
+          413
+        ]
       },
       {
         "id": "dq3.route.medals.75",
@@ -8695,7 +9442,12 @@
       "Land in the clearing north of Persistence.",
       {
         "id": "dq3.route.friends.83",
-        "text": "Recruit · <b>Galahad · Restless Armour</b> · ★ Persistence north · Everbird"
+        "text": "Recruit · <b>Galahad · Restless Armour</b> · ★ Persistence north · Everbird",
+        "secret": [
+          79,
+          600,
+          195
+        ]
       },
       {
         "id": "dq3.flight-manoza.6",
@@ -8729,7 +9481,12 @@
       },
       {
         "id": "dq3.flight-manoza.9",
-        "text": "East clearing · Search NE edge of the SW rock · Blizzard Blade"
+        "text": "East clearing · Search NE edge of the SW rock · Blizzard Blade",
+        "secret": [
+          78,
+          579,
+          64
+        ]
       },
       {
         "id": "dq3.flight-manoza.10",
@@ -8745,6 +9502,11 @@
       "#Departure audit",
       "<b>76 medals · 83 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Merchantburg · Final visit"
+    ],
+    "places": [
+      49,
+      39,
+      41
     ]
   },
   {
@@ -8780,6 +9542,9 @@
       "#Departure audit",
       "<b>76 medals · 84 recruits · 110 bestiary entries</b> if fully cleared.",
       "Next · Dragon Queen’s mountain ring"
+    ],
+    "places": [
+      38
     ]
   },
   {
@@ -8824,7 +9589,12 @@
       },
       {
         "id": "dq3.ring-mountains.4",
-        "text": "West clearing · Elfin Elixir, 3 G, Yggdrasil Leaf"
+        "text": "West clearing · Elfin Elixir, 3 G, Yggdrasil Leaf",
+        "secret": [
+          45,
+          257,
+          153
+        ]
       },
       {
         "id": "dq3.ring-mountains.5",
@@ -8859,6 +9629,9 @@
       "#Departure audit",
       "<b>76 medals · 84 recruits · 112 bestiary entries</b> if fully cleared.",
       "Next · Great Forest · Dwarf shrine"
+    ],
+    "places": [
+      58
     ]
   },
   {
@@ -8905,7 +9678,12 @@
       {
         "id": "dq3.route.friends.85",
         "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · ★ Forest continent · Northern clearing · Everbird · Ra’s Mirror",
-        "time": "day"
+        "time": "day",
+        "secret": [
+          46,
+          324,
+          240
+        ]
       },
       {
         "id": "dq3.great-forest.4",
@@ -8999,7 +9777,12 @@
       },
       {
         "id": "dq3.great-forest.14",
-        "text": "SW tree surrounded by rocks · Aerofoil Earrings"
+        "text": "SW tree surrounded by rocks · Aerofoil Earrings",
+        "secret": [
+          47,
+          283,
+          199
+        ]
       },
       {
         "id": "dq3.great-forest.15",
@@ -9012,6 +9795,9 @@
       "#Departure audit",
       "<b>77 medals · 85 recruits · 112 bestiary entries</b> if fully cleared.",
       "Next · Baramos’s Lair · Jail and east tower"
+    ],
+    "places": [
+      37
     ]
   },
   {
@@ -9057,6 +9843,9 @@
       "#Departure audit",
       "<b>78 medals · 86 recruits · 114 bestiary entries</b> if fully cleared.",
       "Next · Baramos’s Lair · Throne room"
+    ],
+    "places": [
+      56
     ]
   },
   {
@@ -9108,6 +9897,9 @@
       "#Departure audit",
       "<b>79 medals · 86 recruits · 115 bestiary entries</b> if fully cleared.",
       "Next · Dragon Queen · Sphere of Light"
+    ],
+    "places": [
+      56
     ]
   },
   {
@@ -9163,6 +9955,10 @@
       "#Departure audit",
       "<b>80 medals · 89 recruits · 115 bestiary entries</b> if fully cleared.",
       "Next · West Tantegel Harbour"
+    ],
+    "places": [
+      58,
+      57
     ]
   },
   {
@@ -9204,7 +10000,12 @@
       "Enter the clearing at the north edge of the forest.",
       {
         "id": "dq3.west-harbour.7",
-        "text": "Forest clearing · Wizard’s Robe"
+        "text": "Forest clearing · Wizard’s Robe",
+        "secret": [
+          82,
+          117,
+          152
+        ]
       },
       {
         "id": "dq3.route.medals.82",
@@ -9235,6 +10036,10 @@
       "#Departure audit",
       "<b>82 medals · 89 recruits · 120 bestiary entries</b> if fully cleared.",
       "Next · Galen’s House & northern desert"
+    ],
+    "places": [
+      60,
+      63
     ]
   },
   {
@@ -9310,6 +10115,10 @@
       "#Departure audit",
       "<b>83 medals · 90 recruits · 120 bestiary entries</b> if fully cleared.",
       "Next · Tantegel · Eastern foothills"
+    ],
+    "places": [
+      63,
+      62
     ]
   },
   {
@@ -9325,7 +10134,12 @@
       },
       {
         "id": "dq3.route.friends.90",
-        "text": "Recruit · <b>Gootrude · Slime</b> · ★ Tantegel NE · Boulder"
+        "text": "Recruit · <b>Gootrude · Slime</b> · ★ Tantegel NE · Boulder",
+        "secret": [
+          81,
+          347,
+          212
+        ]
       },
       {
         "id": "dq3.tantegel-east.2",
@@ -9351,6 +10165,9 @@
       "#Departure audit",
       "<b>83 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
       "Next · Tantegel · Town"
+    ],
+    "places": [
+      61
     ]
   },
   {
@@ -9432,6 +10249,9 @@
       "#Departure audit",
       "<b>84 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
       "Next · Tantegel Castle · Sunstone"
+    ],
+    "places": [
+      61
     ]
   },
   {
@@ -9501,6 +10321,9 @@
       "#Departure audit",
       "<b>85 medals · 92 recruits · 120 bestiary entries</b> if fully cleared.",
       "Next · Alefgard · Northern islands"
+    ],
+    "places": [
+      61
     ]
   },
   {
@@ -9524,7 +10347,12 @@
       },
       {
         "id": "dq3.route.friends.93",
-        "text": "Recruit · <b>Torgon · Wyrtoise</b> · Eastern islet · Secret spot"
+        "text": "Recruit · <b>Torgon · Wyrtoise</b> · Eastern islet · Secret spot",
+        "secret": [
+          83,
+          235,
+          106
+        ]
       },
       {
         "id": "dq3.sea-north.4",
@@ -9545,7 +10373,12 @@
       },
       {
         "id": "dq3.sea-north.8",
-        "text": "Inlet beach · Secret spot · Angel’s Robe, 53 G, Seed of Luck, Goddess Ring"
+        "text": "Inlet beach · Secret spot · Angel’s Robe, 53 G, Seed of Luck, Goddess Ring",
+        "secret": [
+          93,
+          443,
+          244
+        ]
       },
       {
         "id": "dq3.sea-north.9",
@@ -9557,7 +10390,12 @@
       },
       {
         "id": "dq3.sea-north.11",
-        "text": "NW island clearing · Lightning Staff"
+        "text": "NW island clearing · Lightning Staff",
+        "secret": [
+          92,
+          409,
+          142
+        ]
       },
       {
         "id": "dq3.sea-north.12",
@@ -9596,6 +10434,10 @@
       "#Departure audit",
       "<b>86 medals · 93 recruits · 124 bestiary entries</b> if fully cleared.",
       "Next · Quagmire Cave & Alefgard’s inner sea"
+    ],
+    "places": [
+      63,
+      70
     ]
   },
   {
@@ -9662,7 +10504,12 @@
       },
       {
         "id": "dq3.route.friends.94",
-        "text": "Recruit · <b>Cronus · Elysium Bird</b> · Alefgard · Island between eastern continents"
+        "text": "Recruit · <b>Cronus · Elysium Bird</b> · Alefgard · Island between eastern continents",
+        "secret": [
+          94,
+          601,
+          324
+        ]
       },
       {
         "id": "dq3.sea-inner.9",
@@ -9701,7 +10548,12 @@
       },
       {
         "id": "dq3.sea-inner.17",
-        "text": "East beach clearing · Bastard Sword, Sage’s Elixir, Seed of Magic"
+        "text": "East beach clearing · Bastard Sword, Sage’s Elixir, Seed of Magic",
+        "secret": [
+          96,
+          421,
+          382
+        ]
       },
       "#SE inlet",
       {
@@ -9710,7 +10562,12 @@
       },
       {
         "id": "dq3.route.friends.95",
-        "text": "Recruit · <b>Inky · Squidzilla</b> · ★ Alefgard · Inner sea SE rock"
+        "text": "Recruit · <b>Inky · Squidzilla</b> · ★ Alefgard · Inner sea SE rock",
+        "secret": [
+          95,
+          535,
+          496
+        ]
       },
       {
         "id": "dq3.route.medals.87",
@@ -9719,6 +10576,9 @@
       "#Departure audit",
       "<b>88 medals · 96 recruits · 124 bestiary entries</b> if fully cleared.",
       "Next · Sanctum coast & Staff of Rain"
+    ],
+    "places": [
+      71
     ]
   },
   {
@@ -9756,7 +10616,12 @@
       "Sail SW of Sanctum to the secret spot.",
       {
         "id": "dq3.route.medals.88",
-        "text": "<b>Mini Medal #89</b> · Sanctum island SW · Sea secret spot"
+        "text": "<b>Mini Medal #89</b> · Sanctum island SW · Sea secret spot",
+        "secret": [
+          89,
+          539,
+          671
+        ]
       },
       {
         "id": "dq3.sea-south.7",
@@ -9840,7 +10705,12 @@
       },
       {
         "id": "dq3.route.friends.96",
-        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, western inlet"
+        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, western inlet",
+        "secret": [
+          86,
+          165,
+          457
+        ]
       },
       {
         "id": "dq3.sea-south.22",
@@ -9853,7 +10723,11 @@
     ],
     "aliases": {
       "rain-staff": "dq3.route.medals.92"
-    }
+    },
+    "places": [
+      68,
+      67
+    ]
   },
   {
     "slug": "craggy",
@@ -9921,6 +10795,9 @@
       "#Departure audit",
       "<b>91 medals · 98 recruits · 125 bestiary entries</b> if fully cleared.",
       "Next · Damdara · Desert circuit"
+    ],
+    "places": [
+      64
     ]
   },
   {
@@ -9935,7 +10812,12 @@
       },
       {
         "id": "dq3.damdara-fields.2",
-        "text": "West clearing · Dragon Scale, Dragon Robe"
+        "text": "West clearing · Dragon Scale, Dragon Robe",
+        "secret": [
+          84,
+          149,
+          384
+        ]
       },
       {
         "id": "dq3.damdara-fields.3",
@@ -9948,7 +10830,12 @@
       },
       {
         "id": "dq3.route.friends.98",
-        "text": "Recruit · <b>Green Giant · Green Dragon</b> · ★ Craggy Cave SE · Peninsula"
+        "text": "Recruit · <b>Green Giant · Green Dragon</b> · ★ Craggy Cave SE · Peninsula",
+        "secret": [
+          85,
+          266,
+          431
+        ]
       },
       {
         "id": "dq3.damdara-fields.5",
@@ -9993,7 +10880,12 @@
       },
       {
         "id": "dq3.route.friends.99",
-        "text": "Recruit · <b>Polly · Chimaera</b> · Oasis SW of Damdara"
+        "text": "Recruit · <b>Polly · Chimaera</b> · Oasis SW of Damdara",
+        "secret": [
+          87,
+          140,
+          571
+        ]
       },
       {
         "id": "dq3.damdara-fields.15",
@@ -10018,6 +10910,10 @@
       "#Departure audit",
       "<b>91 medals · 100 recruits · 127 bestiary entries</b> if fully cleared.",
       "Next · Damdara · Orichalcum"
+    ],
+    "places": [
+      64,
+      65
     ]
   },
   {
@@ -10097,6 +10993,10 @@
       "#Departure audit",
       "<b>92 medals · 101 recruits · 127 bestiary entries</b> if fully cleared.",
       "Next · Road to Cantlin"
+    ],
+    "places": [
+      65,
+      17
     ]
   },
   {
@@ -10112,7 +11012,12 @@
       },
       {
         "id": "dq3.cantlin-fields.2",
-        "text": "Secret spot · Forest south of the lake between peaks · Fading Jenny, Iron Claws, Black Bandana"
+        "text": "Secret spot · Forest south of the lake between peaks · Fading Jenny, Iron Claws, Black Bandana",
+        "secret": [
+          88,
+          278,
+          600
+        ]
       },
       {
         "id": "dq3.cantlin-fields.3",
@@ -10129,6 +11034,9 @@
       "#Departure audit",
       "<b>92 medals · 101 recruits · 128 bestiary entries</b> if fully cleared.",
       "Next · Cantlin · Broken Blade"
+    ],
+    "places": [
+      66
     ]
   },
   {
@@ -10228,6 +11136,9 @@
       "#Departure audit",
       "<b>93 medals · 102 recruits · 128 bestiary entries</b> if fully cleared.",
       "Next · Cantlin to Rimuldar"
+    ],
+    "places": [
+      66
     ]
   },
   {
@@ -10239,7 +11150,12 @@
       "Walk north toward the desert and explore its western side first.",
       {
         "id": "dq3.rimuldar-fields.1",
-        "text": "Clearing across the water east of Damdara · Garter, 168 G"
+        "text": "Clearing across the water east of Damdara · Garter, 168 G",
+        "secret": [
+          100,
+          303,
+          531
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.2",
@@ -10255,7 +11171,12 @@
       },
       {
         "id": "dq3.rimuldar-fields.5",
-        "text": "SE desert clearing by the mountains · Great Helm"
+        "text": "SE desert clearing by the mountains · Great Helm",
+        "secret": [
+          99,
+          462,
+          518
+        ]
       },
       {
         "id": "dq3.route.medals.93",
@@ -10277,7 +11198,12 @@
       },
       {
         "id": "dq3.route.friends.102",
-        "text": "Recruit · <b>Goldirox · Gold Golem</b> · ★ Alefgard · Eastern continent, south plain"
+        "text": "Recruit · <b>Goldirox · Gold Golem</b> · ★ Alefgard · Eastern continent, south plain",
+        "secret": [
+          98,
+          595,
+          531
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.8",
@@ -10293,7 +11219,12 @@
       },
       {
         "id": "dq3.rimuldar-fields.11",
-        "text": "Tree NW of Rimuldar · Copper Sword, Leather Shield, Thinking Cap"
+        "text": "Tree NW of Rimuldar · Copper Sword, Leather Shield, Thinking Cap",
+        "secret": [
+          97,
+          535,
+          374
+        ]
       },
       {
         "id": "dq3.route.medals.94",
@@ -10310,6 +11241,10 @@
       "#Departure audit",
       "<b>95 medals · 103 recruits · 129 bestiary entries</b> if fully cleared.",
       "Next · Rimuldar · Outer bridges"
+    ],
+    "places": [
+      66,
+      72
     ]
   },
   {
@@ -10393,6 +11328,9 @@
       "#Departure audit",
       "<b>96 medals · 104 recruits · 129 bestiary entries</b> if fully cleared.",
       "Next · Kol · Northern continent"
+    ],
+    "places": [
+      72
     ]
   },
   {
@@ -10412,7 +11350,12 @@
       },
       {
         "id": "dq3.kol-fields.3",
-        "text": "NE clearing · Training Togs, Thorn Whip, Leather Shield, Dragon Claws"
+        "text": "NE clearing · Training Togs, Thorn Whip, Leather Shield, Dragon Claws",
+        "secret": [
+          90,
+          601,
+          116
+        ]
       },
       {
         "id": "dq3.kol-fields.4",
@@ -10425,7 +11368,12 @@
       },
       {
         "id": "dq3.kol-fields.6",
-        "text": "North desert clearing · Doh-hican, 3,677 G"
+        "text": "North desert clearing · Doh-hican, 3,677 G",
+        "secret": [
+          91,
+          590,
+          209
+        ]
       },
       {
         "id": "dq3.kol-fields.7",
@@ -10447,6 +11395,10 @@
       "#Departure audit",
       "<b>96 medals · 104 recruits · 129 bestiary entries</b> if fully cleared.",
       "Next · Kol · Faerie Flute"
+    ],
+    "places": [
+      71,
+      69
     ]
   },
   {
@@ -10508,6 +11460,9 @@
       "#Departure audit",
       "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared.",
       "Next · Auroral Helm & Sword of Kings"
+    ],
+    "places": [
+      69
     ]
   },
   {
@@ -10541,6 +11496,11 @@
       "#Departure audit",
       "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared.",
       "Next · Tower of Rubiss · Front stairs"
+    ],
+    "places": [
+      46,
+      37,
+      69
     ]
   },
   {
@@ -10609,6 +11569,9 @@
       "#Departure audit",
       "<b>97 medals · 106 recruits · 131 bestiary entries</b> if fully cleared.",
       "Next · Freeing Rubiss & the Rainbow Drop"
+    ],
+    "places": [
+      70
     ]
   },
   {
@@ -10679,7 +11642,11 @@
     ],
     "aliases": {
       "sanctum": "dq3.route.friends.108"
-    }
+    },
+    "places": [
+      70,
+      68
+    ]
   },
   {
     "slug": "talontear",
@@ -10747,6 +11714,9 @@
       "#Departure audit",
       "<b>100 medals · 109 recruits · 136 bestiary entries</b> if fully cleared.",
       "Next · Rainbow bridge & throne"
+    ],
+    "places": [
+      62
     ]
   },
   {
@@ -10764,7 +11734,12 @@
       "Cross and enter the clearing on the way to the citadel.",
       {
         "id": "dq3.route.friends.110",
-        "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Secret spot on the road from the bridge to Zoma’s Citadel"
+        "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Secret spot on the road from the bridge to Zoma’s Citadel",
+        "secret": [
+          101,
+          303,
+          362
+        ]
       },
       {
         "id": "dq3.zoma-gate.2",
@@ -10796,6 +11771,11 @@
       "#Departure audit",
       "<b>101 medals · 110 recruits · 136 bestiary entries</b> if fully cleared.",
       "Next · Zoma’s Citadel · Lower floors"
+    ],
+    "places": [
+      72,
+      73,
+      74
     ]
   },
   {
@@ -10889,6 +11869,9 @@
       "#Departure audit",
       "<b>102 medals · 112 recruits · 141 bestiary entries</b> if fully cleared.",
       "Next · Zoma · Final battles"
+    ],
+    "places": [
+      74
     ]
   },
   {
@@ -10937,6 +11920,10 @@
       "#Departure audit",
       "<b>102 medals · 112 recruits · 144 bestiary entries</b> if fully cleared.",
       "Next · Heavens · First three rooms"
+    ],
+    "places": [
+      74,
+      61
     ]
   },
   {
@@ -11008,6 +11995,9 @@
       "#Departure audit",
       "<b>102 medals · 114 recruits · 144 bestiary entries</b> if fully cleared.",
       "Next · Heavens · Pyramid to prison"
+    ],
+    "places": [
+      58
     ]
   },
   {
@@ -11130,6 +12120,11 @@
       "#Departure audit",
       "<b>106 medals · 116 recruits · 150 bestiary entries</b> if fully cleared.",
       "Next · Citadel Tower · Xenlon"
+    ],
+    "places": [
+      32,
+      66,
+      34
     ]
   },
   {
@@ -11243,6 +12238,10 @@
       "#Departure audit",
       "<b>108 medals · 117 recruits · 153 bestiary entries</b> if fully cleared.",
       "Next · Temple of Trials · Hub"
+    ],
+    "places": [
+      15,
+      72
     ]
   },
   {
@@ -11327,6 +12326,9 @@
       "#Departure audit",
       "<b>108 medals · 118 recruits · 161 bestiary entries</b> if fully cleared.",
       "Next · NW trial · Claws and boomerangs"
+    ],
+    "places": [
+      59
     ]
   },
   {
@@ -11411,6 +12413,9 @@
       "#Departure audit",
       "<b>109 medals · 119 recruits · 162 bestiary entries</b> if fully cleared.",
       "Next · NE trial · Axes and staves"
+    ],
+    "places": [
+      59
     ]
   },
   {
@@ -11503,6 +12508,9 @@
       "#Departure audit",
       "<b>110 medals · 120 recruits · 162 bestiary entries</b> if fully cleared.",
       "Next · Grand Dragon & final checklist"
+    ],
+    "places": [
+      59
     ]
   },
   {
@@ -11574,6 +12582,9 @@
     ],
     "aliases": {
       "final-audit": "dq3.final-audit.1"
-    }
+    },
+    "places": [
+      59
+    ]
   }
 ]

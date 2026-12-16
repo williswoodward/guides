@@ -73,6 +73,9 @@ body:has(#mapBox[open]){overflow:hidden}
 #mapNote{font-size:14px}
 @media(prefers-color-scheme:dark){#mapBox{background:#162523}}
 @media(pointer:coarse){button.mapPin,#mapBox button{min-height:44px}}
+.placeMaps{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0 9px}
+.placeMaps button.mapPin{border-radius:18px;font-size:12px}
+.spot legend .mapPin{margin-left:8px;vertical-align:middle}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -166,17 +169,33 @@ function count(){
  for(const d of main.querySelectorAll('details'))if(d.querySelector('input'))d.querySelector('summary span').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length||'';
 }
 const mapBox=q('#mapBox'),mapImage=q('#mapImage'),mapView=q('#mapView'),mapStatus=q('#mapStatus'),mapScale=q('#mapScale');
-let points=[],wide=false;
-function mappedRow(label,coords){
- const row=document.createElement('div'),pin=document.createElement('button');
- row.className='mapped';pin.className='mapPin';pin.type='button';
+const locationAtlas=[["Aliahan",490,620],["Promontory Passage",446,628],["Shrine of the Plains",450,559],["Dreamer’s Tower",460,610],["Reeve",452,536],["Little Shrine",526,612],["Path of Promise",537,582],["Shrine of Promise",134,263],["Romaria",154,245],["Romarian Road",140,236],["Romarian Outpost",108,204],["Khoryv",180,109],["Skyfell Tower",83,174],["Norvik",160,62],["Faerie Village",86,65],["Underground Lake",89,90],["Asham",268,291],["Nordy’s Grotto",237,312],["Desert Shrine",164,425],["Ibis",121,412],["Pyramid",108,339],["Portoga",77,272],["Olivia’s Promontory",250,217],["Baharata",326,449],["Kidnapper’s Cave",335,413],["Alltrades Abbey",352,372],["Tower of Transcendence",366,310],["Wayfarer’s Inn",429,394],["Mur",449,296],["Portoga Lighthouse",71,304],["Wayfarer’s Shrine",82,454],["Theddon",114,544],["Lanson",314,611],["Lozamii",590,690],["Edina",56,127],["Shallows Shrine",456,172],["Shrine of the Dwarf",353,147],["Merchantburg",675,221],["Persistence",607,211],["Teleportal Shrine",597,118],["Grimland",542,67],["Fifer’s Spire",576,290],["Pirates’ Den",632,591],["Jipang",436,424],["Orochi’s Lair",454,413],["Gaia’s Navel",291,609],["Shrine of the Everbird",152,694],["Wayfarer’s Chapel",678,436],["Manoza",608,434],["Manoza Cave",647,483],["Ghost Ship",177,301],["Shrine of Shackles",220,206],["Mt. Necrogond",217,405],["Maw of the Necrogond",144,510],["Necrogond Shrine",172,506],["Baramos’s Lair",148,477],["Pit of Giaga",172,475],["Castle of the Dragon Queen",295,124],["Temple of Trials",509,337],["West Tantegel Harbour",192,298],["Tantegel",293,297],["Talontear Tunnel",212,165],["Galen’s House",94,104],["Craggy Cave",212,383],["Damdara",188,538],["Cantlin",429,590],["Shrine of the Spirit",467,640],["Sanctum",587,604],["Kol",578,135],["Tower of Rubiss",471,97],["Quagmire Cave",579,294],["Rimuldar",573,445],["Rainbow Bridge",390,333],["Zoma’s Citadel",303,329]];
+const sparkleURL=q('#mapSource').href;
+let points=[],wide=false,mapType='sparkle',mapWidth=1261;
+function mapButton(coords,note,kind='sparkle',caption='Map'){
+ const pin=document.createElement('button');
+ pin.className='mapPin';pin.type='button';
  pin.setAttribute('aria-haspopup','dialog');
- pin.setAttribute('aria-label','Show map for '+label.textContent);
- pin.innerHTML='<svg width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 7c0 4-6 10-6 10S2 11 2 7a6 6 0 1 1 12 0Z"/><circle cx="8" cy="7" r="2"/></svg>Map';
- pin.onclick=()=>showMap(coords,label.textContent);
+ pin.setAttribute('aria-label','Show map for '+note);
+ pin.innerHTML='<svg width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 7c0 4-6 10-6 10S2 11 2 7a6 6 0 1 1 12 0Z"/><circle cx="8" cy="7" r="2"/></svg>';
+ pin.append(caption);
+ pin.onclick=()=>showMap(coords,note,kind);
+ return pin
+}
+function drawPlaces(numbers){
+ if(!numbers?.length)return;
+ const bar=document.createElement('div');bar.className='placeMaps';
+ for(const id of numbers){
+  const [name,x,y]=locationAtlas[id-1];
+  bar.append(mapButton([[id,x,y]],name,'place',name))
+ }
+ main.append(bar)
+}
+function mappedRow(label,l){
+ const row=document.createElement('div');row.className='mapped';
+ const pin=l.secret?mapButton([l.secret],label.textContent,'secret'):mapButton(l.sparkles,label.textContent);
  row.append(label,pin);return row
 }
-// Marker centres measured in a 1261-unit square. Clamp the crop at the map edges.
 function cropFor(coords,wide){
  const size=wide?660:312,height=size*5/6;
  const start=(axis,span)=>Math.max(0,Math.min(1261-span,coords.reduce((s,c)=>s+c[axis],0)/coords.length-span/2));
@@ -184,23 +203,29 @@ function cropFor(coords,wide){
 }
 function paintMap(){
  const {size,height,x,y}=cropFor(points,wide);
- mapImage.style.cssText='width:'+126100/size+'%;left:'+-100*x/size+'%;top:'+-100*y/height+'%';
+ mapImage.style.cssText='width:'+100*mapWidth/size+'%;left:'+-100*x/size+'%;top:'+-100*y/height+'%';
  mapView.querySelectorAll('i').forEach(node=>node.remove());
  for(const [,cx,cy] of points){
   const ring=document.createElement('i');
-  ring.style.cssText='left:'+100*(cx-x)/size+'%;top:'+100*(cy-y)/height+'%;width:'+4800/size+'%;height:'+3500/height+'%';
+  ring.style.cssText='left:'+100*(cx-x)/size+'%;top:'+100*(cy-y)/height+'%;width:'+(mapType==='place'?6200:4800)/size+'%;height:'+(mapType==='place'?6200:3500)/height+'%';
   mapView.append(ring)
  }
  mapScale.textContent=wide?'Zoom in':'Zoom out'
 }
-function showMap(coords,note){
- points=coords;wide=false;
- q('#mapTitle').textContent=(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
- q('#mapNote').textContent=note;
+function showMap(coords,note,kind){
+ mapType=kind;wide=false;
+ const n=coords[0][0],place=kind==='place',secret=kind==='secret',lower=place?n>59:n>80;
+ const url=place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):sparkleURL;
+ mapWidth=place?1261*(lower?2496/2000:2999/2500):1261;
+ points=kind==='sparkle'?coords:coords.map(([id,x,y])=>[id,x*1261/(lower?720:719),y*1261/(lower?720:719)]);
+ q('#mapTitle').textContent=place?note:secret?'Secret spot · Map #'+n:(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
+ q('#mapNote').textContent=place?(lower?'Alefgard':'Main world')+' · Map #'+(lower?n-59:n):note;
+ q('#mapSource').href=url;
+ mapImage.alt=q('#mapTitle').textContent+' · Circled on the regional map';
  paintMap();
- if(!mapImage.naturalWidth){
+ if(mapImage.src!==url||!mapImage.naturalWidth){
   mapView.hidden=mapScale.hidden=true;mapStatus.hidden=false;mapStatus.textContent='Loading map…';
-  mapImage.src=q('#mapSource').href
+  mapImage.src=url
  }
  mapBox.showModal()
 }
@@ -210,13 +235,14 @@ mapScale.onclick=()=>{wide=!wide;paintMap()};
 q('#mapClose').onclick=()=>mapBox.close();
 mapBox.onclick=e=>{if(e.target!==mapBox)return;const r=mapBox.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)mapBox.close()};
 function draw(){
- const i=menu.selectedIndex;main.replaceChildren();let group=main,branch,spot;
+ const i=menu.selectedIndex;main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot;
  for(const l of pages[i].lines){
  if(!l.spot){branch=null;spot=null}
  else if(l.spot!==spot){
   spot=l.spot;
   const tree=document.createElement('fieldset'),title=document.createElement('legend');
   title.textContent=spot;tree.className='spot';
+  if(l.secret)title.append(mapButton([l.secret],spot,'secret'));
   branch=document.createElement('div');branch.className='spot-items';
   tree.append(title,branch);group.append(tree);
  }
@@ -225,7 +251,7 @@ function draw(){
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit';if(bestiaryIds.has(l.id))el.classList.add('bestiary-entry')}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
- addTime(el,l.time);(branch||group).append(l.sparkles?mappedRow(el,l.sparkles):el)}
+ addTime(el,l.time);(branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
