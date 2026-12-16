@@ -4576,7 +4576,7 @@
         "spot": "30 · Clearing on the island SW of Edina"
       },
       "#West and northwest",
-      "Check the island directly west of Edina, then go northwest toward the offshore rock formation.",
+      "From the clearing, sail a short way west to the next island. Continue NW to the sparkle, then NE to the rocks.",
       {
         "id": "dq3.edina-sea.4",
         "text": "Western island · Silver Tiara, Silk Robe, Silver Rosary, Care Ring, Snooze Stick, The Saddest Story Ever Told",
@@ -4619,19 +4619,8 @@
           86
         ]
       },
-      "#Southbound along the west coast",
-      "Take the sparkle north of the rocks before turning south. Use Skyfell Tower and the outpost as east–west landmarks.",
-      {
-        "id": "dq3.edina-sea.7",
-        "text": "Far NW of Edina · Aerofoil Earrings, 732 G, Silver Platter",
-        "sparkles": [
-          [
-            111,
-            50,
-            49
-          ]
-        ]
-      },
+      "#Back toward Romarian Outpost",
+      "Sail SE to the water west of Skyfell Tower, then continue SE to the beach by the outpost.",
       {
         "id": "dq3.edina-sea.8",
         "text": "Due west of Skyfell Tower · 227 G, Iron Apron, 1,060 G",
@@ -4654,331 +4643,50 @@
           ]
         ]
       },
+      "Zoom to Aliahan. Sail west for Lanson to buy the disguise for Edina.",
       "#Departure audit",
       "<b>40 medals · 31 recruits · 70 bestiary entries</b> so far. Edina registered, both weapon chests cleared. Recruits · Schwimmer. ",
-      "Next · Ibis coast to Wayfarer’s Shrine"
+      "Next · Aliahan to Lanson · Fading Jennies"
     ],
     "places": [
       35
     ]
   },
   {
-    "slug": "ibis-sea",
-    "title": "Ibis coast to Wayfarer’s Shrine",
-    "chapter": "Northern and western coasts",
-    "lines": [
-      "#West of the desert",
-      "Sail south to the two sparkles west of the Pyramid. Take the eastern one first.",
-      {
-        "id": "dq3.ibis-sea.1",
-        "text": "Eastern sparkle · Plain Clothes ×2, Bronze Knife, Pointy Hat",
-        "sparkles": [
-          [
-            75,
-            41,
-            589
-          ]
-        ]
-      },
-      {
-        "id": "dq3.ibis-sea.2",
-        "text": "Western sparkle · Gold Chain, Iron Lance, Wayfarer’s Clothes ×2",
-        "sparkles": [
-          [
-            76,
-            13,
-            590
-          ]
-        ]
-      },
-      {
-        "id": "dq3.ibis-sea.3",
-        "text": "Due west of Ibis · Rabbit Ears, Garter, Rabbit Tail",
-        "sparkles": [
-          [
-            77,
-            58,
-            730
-          ]
-        ]
-      },
-      "#Two-bridge island",
-      "Sail south to the island with two bridges. Check the water SW of Wayfarer’s Shrine, then land there.",
-      {
-        "id": "dq3.ibis-sea.4",
-        "text": "SW of the shrine · 378 G, Aerofoil Earrings",
-        "sparkles": [
-          [
-            81,
-            98,
-            800
-          ]
-        ]
-      },
-      {
-        "id": "dq3.ibis-sea.5",
-        "text": "Chest · Staff of Strife",
-        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine",
-        "secret": [
-          29,
-          43,
-          458
-        ]
-      },
-      {
-        "id": "dq3.ibis-sea.6",
-        "text": "Barrel · Cloak of Evasion",
-        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
-      },
-      {
-        "id": "dq3.ibis-sea.7",
-        "text": "Other barrel · Sage’s Elixir",
-        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
-      },
-      "Visit the shrine now. Save the inlet south of here for the Ultimate Key trip.",
-      "#Departure audit",
-      "<b>40 medals · 31 recruits · 70 bestiary entries</b> if fully cleared. Ibis coast and two-bridge island.",
-      "Next · Wayfarer’s Shrine & island"
-    ],
-    "places": [
-      31
-    ]
-  },
-  {
-    "slug": "wayfarer-shrine",
-    "title": "Wayfarer’s Shrine & island",
-    "chapter": "Southern crossing to Lanson",
-    "lines": [
-      "#Shrine interior",
-      {
-        "id": "dq3.wayfarer-shrine.1",
-        "text": "Enter the shrine to register Zoom"
-      },
-      {
-        "id": "dq3.wayfarer-shrine.2",
-        "text": "Inside pot · Wayfarer’s Clothes"
-      },
-      "Leave in daylight for the northern recruit. Check both sides of the river before sailing away.",
-      "#Island · Across the river",
-      "Start from the shrine. Sweep the two NW sparkles outward, then use the bridge to reach the north bank and the NE pickup.",
-      {
-        "id": "dq3.shrine-fields.1",
-        "text": "NW of shrine · Coagulant ×2, Special Medicine",
-        "sparkles": [
-          [
-            79,
-            118,
-            738
-          ]
-        ]
-      },
-      {
-        "id": "dq3.shrine-fields.2",
-        "text": "Further NW · Antidotal Herb ×2, Moonwort Bulb ×4, Seed of Strength",
-        "sparkles": [
-          [
-            78,
-            76,
-            684
-          ]
-        ]
-      },
-      {
-        "id": "dq3.route.friends.32",
-        "text": "Recruit · <b>Joe · Whackanape</b> · Search in daylight",
-        "spot": "33 · Clearing on the north bank across from the shrine",
-        "time": "day",
-        "secret": [
-          27,
-          78,
-          414
-        ]
-      },
-      "#Bridge to southeast clearing",
-      {
-        "id": "dq3.shrine-fields.4",
-        "text": "NE beyond the bridge · Dazzle-me-not ×2, Seed of Stamina, Seed of Defence ×2",
-        "sparkles": [
-          [
-            80,
-            203,
-            781
-          ]
-        ]
-      },
-      {
-        "id": "dq3.shrine-fields.5",
-        "text": "Barrel · Shell Armour",
-        "spot": "34 · Clearing SE of the shrine",
-        "secret": [
-          28,
-          106,
-          478
-        ]
-      },
-      {
-        "id": "dq3.shrine-fields.6",
-        "text": "Bag · 889 G",
-        "spot": "34 · Clearing SE of the shrine"
-      },
-      "#New land encounters",
-      {
-        "id": "dq3.route.bestiary.82",
-        "text": "Bestiary #082 · <b>Rampage</b>"
-      },
-      {
-        "id": "dq3.route.bestiary.83",
-        "text": "Bestiary #083 · <b>Crone</b>"
-      },
-      {
-        "id": "dq3.route.bestiary.85",
-        "text": "Bestiary #085 · <b>Infernal Armour</b>"
-      },
-      "Return to the ship and aim for the southwestern ice island. The Shrine of the Everbird is in its centre.",
-      "#Departure audit",
-      "<b>40 medals · 32 recruits · 73 bestiary entries</b> so far. Shell Armour and the north-bank clearing. Recruits · Joe. New encounters · Rampage, Crone, Infernal Armour.",
-      "Next · Southwestern ice island"
-    ],
-    "aliases": {
-      "shrine-fields": "dq3.shrine-fields.1"
-    },
-    "places": [
-      31
-    ]
-  },
-  {
-    "slug": "everbird-sea",
-    "title": "Southwestern ice island",
-    "chapter": "Southern crossing to Lanson",
-    "lines": [
-      "#Western approach",
-      "!Squidzilla can hit hard this early. Heal between encounters. A Thief’s Assassin’s Stab can occasionally end the fight immediately.",
-      {
-        "id": "dq3.everbird-sea.1",
-        "text": "NW of the ice island · Full Plate Armour, Iron Mask",
-        "sparkles": [
-          [
-            87,
-            130,
-            1117
-          ]
-        ]
-      },
-      {
-        "id": "dq3.route.friends.33",
-        "text": "Recruit · <b>Frosty · Firn Fiend</b> · Aim for dusk or night",
-        "spot": "35 · Iceberg off the western shore",
-        "time": "dusk or night",
-        "secret": [
-          32,
-          80,
-          659
-        ]
-      },
-      {
-        "id": "dq3.everbird-sea.3",
-        "text": "Pot · Seed of Life",
-        "spot": "35 · Iceberg off the western shore"
-      },
-      {
-        "id": "dq3.everbird-sea.4",
-        "text": "Second pot · Yggdrasil Leaf",
-        "spot": "35 · Iceberg off the western shore"
-      },
-      "#Across the top of the island",
-      "Land to register the shrine. Return to the boat and circle along the north shore to the east.",
-      {
-        "id": "dq3.everbird-sea.5",
-        "text": "Register Shrine of the Everbird for Zoom"
-      },
-      {
-        "id": "dq3.everbird-sea.6",
-        "text": "North of the island, slightly east · 441 G, Elfin Elixir",
-        "sparkles": [
-          [
-            88,
-            311,
-            1086
-          ]
-        ]
-      },
-      {
-        "id": "dq3.everbird-sea.7",
-        "text": "Chest · <b>Fire Claws</b>",
-        "spot": "36 · Sea east of the ice island",
-        "secret": [
-          33,
-          242,
-          700
-        ]
-      },
-      "#New southern sea encounters",
-      {
-        "id": "dq3.route.bestiary.57",
-        "text": "Bestiary #057 · <b>Squidzilla</b>"
-      },
-      {
-        "id": "dq3.route.bestiary.53",
-        "text": "Bestiary #053 · <b>Mermaniac</b>"
-      },
-      "Continue east to Lanson’s continent, the large southern landmass shaped like Australia.",
-      "#Departure audit",
-      "<b>40 medals · 33 recruits · 75 bestiary entries</b> so far. Fire Claws, Yggdrasil Leaf and shrine registered. Recruits · Frosty. New encounters · Squidzilla, Mermaniac.",
-      "Next · Lanson · Coastal circuit"
-    ],
-    "places": [
-      47
-    ]
-  },
-  {
     "slug": "lanson-sea",
-    "title": "Lanson · Coastal circuit",
-    "chapter": "Southern crossing to Lanson",
+    "title": "Aliahan to Lanson · Fading Jennies",
+    "chapter": "Edina & the Ultimate Key",
     "lines": [
-      "#Northwestern approach",
+      "#West from Aliahan",
+      "Board at Aliahan. Round the southern tip of the Promontory Passage peninsula and check the water just SW.",
       {
-        "id": "dq3.lanson-sea.1",
-        "text": "NW of Lanson’s continent · 272 G, Sage’s Elixir",
+        "id": "dq3.aliahan-sea.1",
+        "text": "SW of Promontory Passage · Holy Water ×3, 249 G, Tortoise Shell",
         "sparkles": [
           [
-            90,
-            424,
-            964
+            97,
+            751,
+            1154
           ]
         ]
       },
       {
-        "id": "dq3.lanson-sea.2",
-        "text": "Pot · Seed of Luck",
-        "spot": "37 · Rocks off the NW coast",
+        "id": "dq3.aliahan-sea.2",
+        "text": "Pot · Care rivière",
+        "spot": "39 · Sea rocks just SW of Promontory Passage",
         "secret": [
-          35,
-          260,
-          549
+          37,
+          435,
+          662
         ]
       },
       {
-        "id": "dq3.lanson-sea.3",
-        "text": "Other pot · Asbestos Earrings",
-        "spot": "37 · Rocks off the NW coast"
+        "id": "dq3.aliahan-sea.3",
+        "text": "Ground by the rock · Chain Mail",
+        "spot": "39 · Sea rocks just SW of Promontory Passage"
       },
-      "#East coast",
-      "Enter Lanson on the way past. Finish the coast by ship, then Zoom back for the two land pickups and shops.",
-      {
-        "id": "dq3.lanson-sea.4",
-        "text": "Register Lanson for Zoom"
-      },
-      {
-        "id": "dq3.lanson-sea.5",
-        "text": "NE sea · Chain Sickle ×2, Copper Sword ×3, Bronze Shield",
-        "sparkles": [
-          [
-            91,
-            605,
-            963
-          ]
-        ]
-      },
+      "#Crossing to Lanson",
+      "Sail NW across the channel to the east side of the large island shaped like Australia.",
       {
         "id": "dq3.lanson-sea.6",
         "text": "Eastern water · Iron Claws, Training Togs",
@@ -4990,6 +4698,7 @@
           ]
         ]
       },
+      "Follow the shore SW to the rocks just off the SE tip.",
       {
         "id": "dq3.route.friends.34",
         "text": "Recruit · <b>Healiza · Healslime</b> · Try dusk if absent during the day",
@@ -5005,10 +4714,10 @@
         "text": "Chest · <b>Recovery Ring</b>",
         "spot": "38 · Rocks close to the SE shore"
       },
-      "#Southward detour",
+      "Sail a short way SW for the last sparkle, then land on the south coast.",
       {
         "id": "dq3.lanson-sea.9",
-        "text": "Sail far south from the middle of the southern coast · Silver Tiara, Magical Skirt",
+        "text": "South of the island · Silver Tiara, Magical Skirt",
         "sparkles": [
           [
             93,
@@ -5017,12 +4726,18 @@
           ]
         ]
       },
-      "Zoom back to Lanson. Walk to the two sparkles before shopping.",
+      "Head inland to Lanson.",
+      {
+        "id": "dq3.lanson-sea.4",
+        "text": "Register Lanson for Zoom"
+      },
       "#Departure audit",
-      "<b>40 medals · 34 recruits · 75 bestiary entries</b> so far. Lanson registered and Recovery Ring secured. Recruits · Healiza. ",
+      "<b>40 medals · 32 recruits · 70 bestiary entries</b> so far. Lanson registered and Recovery Ring secured. Recruits · Healiza. ",
       "Next · Lanson · Island and town"
     ],
     "places": [
+      1,
+      2,
       33
     ]
   },
@@ -5032,7 +4747,7 @@
     "chapter": "Southern crossing to Lanson",
     "lines": [
       "#Southern continent · Land pickups",
-      "Zoom to Lanson on the southern continent shaped like Australia. Both new sparkles are on land. The Iron Claws and Training Togs offshore were covered on the sailing route.",
+      "Leave Lanson on foot. Check the two land sparkles before shopping.",
       {
         "id": "dq3.lanson-fields.1",
         "text": "North to NE of town · Chimaera Wing, Tangleweb ×2, Magic Water",
@@ -5124,7 +4839,7 @@
       },
       "!Leave the sanctuary for the solo trial. Rest at the inn until night, then Zoom to Edina.",
       "#Departure audit",
-      "<b>41 medals · 35 recruits · 75 bestiary entries</b> if fully cleared. Fading Jennies and Magical Skirt. Sanctuary deferred. Recruits · Curie.",
+      "<b>41 medals · 33 recruits · 70 bestiary entries</b> if fully cleared. Fading Jennies and Magical Skirt. Sanctuary deferred. Recruits · Curie.",
       "Next · Edina · Castle and gardens"
     ],
     "aliases": {
@@ -5185,7 +4900,7 @@
       },
       "Save with the nun. Take the stairs down on the west side of 1F. Stay inside Edina for the next section.",
       "#Departure audit",
-      "<b>41 medals · 36 recruits · 75 bestiary entries</b> if fully cleared. Bedroom, west garden and both red rooms. Recruits · Forker.",
+      "<b>41 medals · 34 recruits · 70 bestiary entries</b> if fully cleared. Bedroom, west garden and both red rooms. Recruits · Forker.",
       "Next · Edina · Boulder puzzle"
     ],
     "places": [
@@ -5241,7 +4956,7 @@
       },
       "Return upstairs to 1F. For the roof recruit, leave and rest until morning at a town with an inn. Zoom back to Edina and use your second Fading Jenny at the guard.",
       "#Departure audit",
-      "<b>41 medals · 36 recruits · 75 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
+      "<b>41 medals · 34 recruits · 70 bestiary entries</b> if fully cleared. All three boulders and the Bottomless Pot.",
       "Next · Edina · Daytime rooftop"
     ],
     "places": [
@@ -5291,7 +5006,7 @@
       },
       "With the Bottomless Pot, Zoom to Mur for the Shallows Shrine.",
       "#Departure audit",
-      "<b>42 medals · 37 recruits · 76 bestiary entries</b> if fully cleared. Seed of Agility and eastern courtyard. Recruits · Rainey. New encounters · Cureslime.",
+      "<b>42 medals · 35 recruits · 71 bestiary entries</b> if fully cleared. Seed of Agility and eastern courtyard. Recruits · Rainey. New encounters · Cureslime.",
       "Next · Shallows Shrine & Mur storeroom"
     ],
     "places": [
@@ -5332,8 +5047,8 @@
       },
       "Zoom to Aliahan. If it’s dark, rest until morning for the castle prison.",
       "#Departure audit",
-      "<b>44 medals · 37 recruits · 76 bestiary entries</b> if fully cleared. Shop storeroom.",
-      "Next · Aliahan · Castle prison & coast"
+      "<b>44 medals · 35 recruits · 71 bestiary entries</b> if fully cleared. Shop storeroom.",
+      "Next · Aliahan prison & Reeve"
     ],
     "aliases": {
       "mur-key": "dq3.route.medals.49"
@@ -5345,7 +5060,7 @@
   },
   {
     "slug": "aliahan-sea",
-    "title": "Aliahan · Castle prison & coast",
+    "title": "Aliahan prison & Reeve",
     "chapter": "Aliahan & the Green Orb",
     "lines": [
       "#Aliahan Castle · East prison",
@@ -5362,72 +5077,8 @@
         "id": "dq3.route.friends.47",
         "text": "Recruit · <b>Torijammer · Slime</b> · Inside the right cell"
       },
-      "Leave the castle and board at Aliahan.",
-      "#Southern coast",
-      "Sail to the southern tip of the Promontory Passage peninsula. Check both the water and the secret spot.",
-      {
-        "id": "dq3.aliahan-sea.1",
-        "text": "SW of Promontory Passage · Holy Water ×3, 249 G, Tortoise Shell",
-        "sparkles": [
-          [
-            97,
-            751,
-            1154
-          ]
-        ]
-      },
-      {
-        "id": "dq3.aliahan-sea.2",
-        "text": "Pot · Care rivière",
-        "spot": "39 · Sea rocks just SW of Promontory Passage",
-        "secret": [
-          37,
-          435,
-          662
-        ]
-      },
-      {
-        "id": "dq3.aliahan-sea.3",
-        "text": "Ground by the rock · Chain Mail",
-        "spot": "39 · Sea rocks just SW of Promontory Passage"
-      },
-      "#Eastern shore",
-      "Follow Aliahan’s south coast east, then turn north until level with Little Shrine. Keep going to the isolated beach and the small offshore island.",
-      {
-        "id": "dq3.aliahan-sea.4",
-        "text": "Due east of Little Shrine · 116 G, Ten Ton Toupee (cursed), 228 G",
-        "sparkles": [
-          [
-            101,
-            1004,
-            1054
-          ]
-        ]
-      },
-      {
-        "id": "dq3.aliahan-sea.5",
-        "text": "Isolated NE beach · Antidotal Herb, Copper Sword, 350 G",
-        "sparkles": [
-          [
-            100,
-            950,
-            969
-          ]
-        ]
-      },
-      {
-        "id": "dq3.aliahan-sea.6",
-        "text": "Small island NE of Aliahan · Iron Claws, Cower Ring, Cat Suit",
-        "sparkles": [
-          [
-            99,
-            942,
-            854
-          ]
-        ]
-      },
       "#North of Reeve",
-      "Time the final stretch for dusk. The sea rocks are due north of Reeve, separate from the tree west of town.",
+      "Zoom to Reeve. Sail north at dusk to the offshore rocks.",
       {
         "id": "dq3.route.friends.35",
         "text": "Recruit · <b>Sting · Man O' War</b> · Enter at dusk",
@@ -5451,16 +5102,202 @@
           ]
         ]
       },
-      "Zoom to Wayfarer’s Shrine on the two-bridge island.",
+      "Zoom to Portoga for the trip south to Theddon.",
       "#Departure audit",
-      "<b>44 medals · 39 recruits · 76 bestiary entries</b> if fully cleared. Prison and Aliahan coast.",
-      "Next · Theddon · River and coast"
+      "<b>44 medals · 37 recruits · 71 bestiary entries</b> if fully cleared. Torijammer and Sting.",
+      "Next · Ibis coast to Wayfarer’s Shrine"
     ],
     "aliases": {
       "aliahan-key": "dq3.aliahan-key.1"
     },
     "places": [
-      1
+      1,
+      5
+    ]
+  },
+  {
+    "slug": "ibis-sea",
+    "title": "Ibis coast to Wayfarer’s Shrine",
+    "chapter": "Aliahan & the Green Orb",
+    "lines": [
+      "#West of the desert",
+      "From Portoga sail SW past the lighthouse. Look for two sparkles west of the Pyramid and take the eastern one first.",
+      {
+        "id": "dq3.ibis-sea.1",
+        "text": "Eastern sparkle · Plain Clothes ×2, Bronze Knife, Pointy Hat",
+        "sparkles": [
+          [
+            75,
+            41,
+            589
+          ]
+        ]
+      },
+      {
+        "id": "dq3.ibis-sea.2",
+        "text": "Western sparkle · Gold Chain, Iron Lance, Wayfarer’s Clothes ×2",
+        "sparkles": [
+          [
+            76,
+            13,
+            590
+          ]
+        ]
+      },
+      "Turn SE and follow the desert coast south until you’re level with Ibis.",
+      {
+        "id": "dq3.ibis-sea.3",
+        "text": "Due west of Ibis · Rabbit Ears, Garter, Rabbit Tail",
+        "sparkles": [
+          [
+            77,
+            58,
+            730
+          ]
+        ]
+      },
+      "#Two-bridge island",
+      "Sail south to the island with two bridges. Check the water SW of Wayfarer’s Shrine, then land there.",
+      {
+        "id": "dq3.ibis-sea.4",
+        "text": "SW of the shrine · 378 G, Aerofoil Earrings",
+        "sparkles": [
+          [
+            81,
+            98,
+            800
+          ]
+        ]
+      },
+      {
+        "id": "dq3.ibis-sea.5",
+        "text": "Chest · Staff of Strife",
+        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine",
+        "secret": [
+          29,
+          43,
+          458
+        ]
+      },
+      {
+        "id": "dq3.ibis-sea.6",
+        "text": "Barrel · Cloak of Evasion",
+        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
+      },
+      {
+        "id": "dq3.ibis-sea.7",
+        "text": "Other barrel · Sage’s Elixir",
+        "spot": "32 · Offshore spot SW of Wayfarer’s Shrine"
+      },
+      "Land on the two-bridge island and enter the shrine.",
+      "#Departure audit",
+      "<b>44 medals · 37 recruits · 71 bestiary entries</b> if fully cleared. Ibis coast and two-bridge island.",
+      "Next · Wayfarer’s Shrine & island"
+    ],
+    "places": [
+      31
+    ]
+  },
+  {
+    "slug": "wayfarer-shrine",
+    "title": "Wayfarer’s Shrine & island",
+    "chapter": "Aliahan & the Green Orb",
+    "lines": [
+      "#Shrine interior",
+      {
+        "id": "dq3.wayfarer-shrine.1",
+        "text": "Enter the shrine to register Zoom"
+      },
+      {
+        "id": "dq3.wayfarer-shrine.2",
+        "text": "Inside pot · Wayfarer’s Clothes"
+      },
+      "Leave in daylight for the northern recruit. Check both sides of the river before sailing away.",
+      "#Island · Across the river",
+      "Start from the shrine. Sweep the two NW sparkles outward, then use the bridge to reach the north bank and the NE pickup.",
+      {
+        "id": "dq3.shrine-fields.1",
+        "text": "NW of shrine · Coagulant ×2, Special Medicine",
+        "sparkles": [
+          [
+            79,
+            118,
+            738
+          ]
+        ]
+      },
+      {
+        "id": "dq3.shrine-fields.2",
+        "text": "Further NW · Antidotal Herb ×2, Moonwort Bulb ×4, Seed of Strength",
+        "sparkles": [
+          [
+            78,
+            76,
+            684
+          ]
+        ]
+      },
+      {
+        "id": "dq3.route.friends.32",
+        "text": "Recruit · <b>Joe · Whackanape</b> · Search in daylight",
+        "spot": "33 · Clearing on the north bank across from the shrine",
+        "time": "day",
+        "secret": [
+          27,
+          78,
+          414
+        ]
+      },
+      "#Bridge to southeast clearing",
+      {
+        "id": "dq3.shrine-fields.4",
+        "text": "NE beyond the bridge · Dazzle-me-not ×2, Seed of Stamina, Seed of Defence ×2",
+        "sparkles": [
+          [
+            80,
+            203,
+            781
+          ]
+        ]
+      },
+      {
+        "id": "dq3.shrine-fields.5",
+        "text": "Barrel · Shell Armour",
+        "spot": "34 · Clearing SE of the shrine",
+        "secret": [
+          28,
+          106,
+          478
+        ]
+      },
+      {
+        "id": "dq3.shrine-fields.6",
+        "text": "Bag · 889 G",
+        "spot": "34 · Clearing SE of the shrine"
+      },
+      "#New land encounters",
+      {
+        "id": "dq3.route.bestiary.82",
+        "text": "Bestiary #082 · <b>Rampage</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.83",
+        "text": "Bestiary #083 · <b>Crone</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.85",
+        "text": "Bestiary #085 · <b>Infernal Armour</b>"
+      },
+      "Return to the ship for the short crossing south to Theddon.",
+      "#Departure audit",
+      "<b>44 medals · 38 recruits · 74 bestiary entries</b> so far. Shell Armour and the north-bank clearing. Recruits · Joe. New encounters · Rampage, Crone, Infernal Armour.",
+      "Next · Theddon · River and coast"
+    ],
+    "aliases": {
+      "shrine-fields": "dq3.shrine-fields.1"
+    },
+    "places": [
+      31
     ]
   },
   {
@@ -5588,7 +5425,7 @@
       },
       "Zoom back to Theddon. Use the Night Light outside before entering.",
       "#Departure audit",
-      "<b>45 medals · 41 recruits · 76 bestiary entries</b> if fully cleared. Night Light, two clearings and both recruits.",
+      "<b>45 medals · 40 recruits · 74 bestiary entries</b> if fully cleared. Night Light, two clearings and both recruits.",
       "Next · Theddon · Night and Green Orb"
     ],
     "places": [
@@ -5649,16 +5486,97 @@
         "id": "dq3.theddon-green.2",
         "text": "Speak to the prisoner again after the battle · <b>Green Orb</b>"
       },
-      "Zoom to the Shrine of the Everbird, registered on the southern sea circuit.",
+      "With the Green Orb, board at Theddon and follow the coast south.",
       "#Departure audit",
-      "<b>46 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Hades and the Green Orb.",
-      "Next · Shrine of the Everbird · Green Orb"
+      "<b>46 medals · 41 recruits · 76 bestiary entries</b> if fully cleared. Hades and the Green Orb.",
+      "Next · Southwestern ice island"
     ],
     "aliases": {
       "theddon-green": "dq3.theddon-green.1"
     },
     "places": [
       32
+    ]
+  },
+  {
+    "slug": "everbird-sea",
+    "title": "Southwestern ice island",
+    "chapter": "Aliahan & the Green Orb",
+    "lines": [
+      "#South from Theddon",
+      "Check the isolated beach just south of town.",
+      {
+        "id": "dq3.theddon-sea.2",
+        "text": "Isolated south beach · Medicinal Herb ×2, Special Medicine",
+        "sparkles": [
+          [
+            85,
+            198,
+            1004
+          ]
+        ]
+      },
+      "Turn SW into open water toward the ice island at the bottom left of the world map.",
+      {
+        "id": "dq3.theddon-sea.1",
+        "text": "Far SW of Theddon · Knuckledusters, 515 G"
+      },
+      "!Squidzilla can hit hard this early. Heal between encounters. A Thief’s Assassin’s Stab can occasionally end the fight immediately.",
+      "Sail south toward the iceberg off the island’s west shore.",
+      {
+        "id": "dq3.everbird-sea.1",
+        "text": "NW of the ice island · Full Plate Armour, Iron Mask",
+        "sparkles": [
+          [
+            87,
+            130,
+            1117
+          ]
+        ]
+      },
+      {
+        "id": "dq3.route.friends.33",
+        "text": "Recruit · <b>Frosty · Firn Fiend</b> · Aim for dusk or night",
+        "spot": "35 · Iceberg off the western shore",
+        "time": "dusk or night",
+        "secret": [
+          32,
+          80,
+          659
+        ]
+      },
+      {
+        "id": "dq3.everbird-sea.3",
+        "text": "Pot · Seed of Life",
+        "spot": "35 · Iceberg off the western shore"
+      },
+      {
+        "id": "dq3.everbird-sea.4",
+        "text": "Second pot · Yggdrasil Leaf",
+        "spot": "35 · Iceberg off the western shore"
+      },
+      "#Green Orb shrine",
+      "Land on the ice and walk to the shrine near the centre.",
+      {
+        "id": "dq3.everbird-sea.5",
+        "text": "Register Shrine of the Everbird for Zoom"
+      },
+      "#New southern sea encounters",
+      {
+        "id": "dq3.route.bestiary.57",
+        "text": "Bestiary #057 · <b>Squidzilla</b>"
+      },
+      {
+        "id": "dq3.route.bestiary.53",
+        "text": "Bestiary #053 · <b>Mermaniac</b>"
+      },
+      "Enter the shrine with the Green Orb.",
+      "#Departure audit",
+      "<b>46 medals · 42 recruits · 78 bestiary entries</b> if fully cleared. Frosty and the shrine approach.",
+      "Next · Shrine of the Everbird · Green Orb"
+    ],
+    "places": [
+      47
     ]
   },
   {
@@ -5731,37 +5649,58 @@
         "id": "dq3.route.bestiary.92",
         "text": "Bestiary #092 · <b>Boreal Serpent</b>"
       },
-      "Board on the SW coast and sail toward Theddon.",
-      "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. Shrine visited and island cleared.",
-      "Next · Theddon coast & Asham rivers"
-    ],
-    "places": [
-      47
-    ]
-  },
-  {
-    "slug": "theddon-sea",
-    "title": "Theddon coast & Asham rivers",
-    "chapter": "Ocean · Theddon to Grimland",
-    "lines": [
-      "#Open ocean to the mountain beach",
-      "Sail east across the water SW of Theddon. Check the isolated beaches, skipping the inland clearing already visited.",
+      "Board and sail just north of the ice island for the sparkle off its eastern half.",
       {
-        "id": "dq3.theddon-sea.1",
-        "text": "Far SW of Theddon · Knuckledusters, 515 G"
-      },
-      {
-        "id": "dq3.theddon-sea.2",
-        "text": "Isolated south beach · Medicinal Herb ×2, Special Medicine",
+        "id": "dq3.everbird-sea.6",
+        "text": "North of the island, slightly east · 441 G, Elfin Elixir",
         "sparkles": [
           [
-            85,
-            198,
-            1004
+            88,
+            311,
+            1086
           ]
         ]
       },
+      "#East toward Lanson",
+      "Sail SE to the secret spot off the east end of the ice island.",
+      {
+        "id": "dq3.everbird-sea.7",
+        "text": "Chest · <b>Fire Claws</b>",
+        "spot": "36 · Sea east of the ice island",
+        "secret": [
+          33,
+          242,
+          700
+        ]
+      },
+      "Sail north along Lanson’s west coast to the NW corner.",
+      {
+        "id": "dq3.lanson-sea.1",
+        "text": "NW of Lanson’s continent · 272 G, Sage’s Elixir",
+        "sparkles": [
+          [
+            90,
+            424,
+            964
+          ]
+        ]
+      },
+      {
+        "id": "dq3.lanson-sea.2",
+        "text": "Pot · Seed of Luck",
+        "spot": "37 · Rocks off the NW coast",
+        "secret": [
+          35,
+          260,
+          549
+        ]
+      },
+      {
+        "id": "dq3.lanson-sea.3",
+        "text": "Other pot · Asbestos Earrings",
+        "spot": "37 · Rocks off the NW coast"
+      },
+      "Turn NW to the mountain beach east of Theddon.",
       {
         "id": "dq3.theddon-sea.3",
         "text": "East beach beside the mountain · Medicinal Herb ×2, Tangleweb, Seed of Defence",
@@ -5788,242 +5727,22 @@
         "text": "Hanging bag · Mercury’s Bandana",
         "spot": "41 · Mountain beach east of Theddon"
       },
-      "#Baharata coast",
-      {
-        "id": "dq3.theddon-sea.6",
-        "text": "Island south of Baharata · Moonwort Bulb ×2, Strong Medicine, Seed of Agility ×2",
-        "sparkles": [
-          [
-            203,
-            566,
-            870
-          ]
-        ]
-      },
-      "Before continuing east, take the long river northwest toward the desert.",
-      "#Necrogond & Asham · Desert landing",
-      "At the desert end of the river, disembark and approach the volcano. This is a map stop. The eruption requires a later story item.",
-      {
-        "id": "dq3.asham-river.1",
-        "text": "Register Mt. Necrogond for the return visit"
-      },
-      "#Asham branch",
-      "Return to the boat. Follow the water toward Asham, pulling in on the east bank for the beach cache before continuing upstream.",
-      {
-        "id": "dq3.asham-river.2",
-        "text": "Eastern beach · Oomph Powder, Medicinal Herb ×2, 532 G",
-        "sparkles": [
-          [
-            204,
-            425,
-            643
-          ]
-        ]
-      },
-      {
-        "id": "dq3.asham-river.3",
-        "text": "River near Asham · Turban, 1,258 G, Musk ×4",
-        "sparkles": [
-          [
-            205,
-            430,
-            602
-          ]
-        ]
-      },
-      "Use Zoom to Wayfarer’s Inn on the eastern peninsula. Choose the inn, not the two-bridge shrine.",
+      "Zoom to Mur for the crossing to the eastern continent.",
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Mt. Necrogond registered for later. ",
-      "Next · Wayfarer’s Inn & Jipang · Islands"
+      "<b>47 medals · 42 recruits · 80 bestiary entries</b> if fully cleared. Shrine visited and island cleared.",
+      "Next · Mur to Teleportal Shrine"
     ],
-    "aliases": {
-      "asham-river": "dq3.asham-river.1"
-    },
     "places": [
-      32,
-      53
+      47
     ]
   },
   {
-    "slug": "jipang-sea",
-    "title": "Wayfarer’s Inn & Jipang · Islands",
-    "chapter": "Ocean · Theddon to Grimland",
+    "slug": "grimland-sea",
+    "title": "Mur to Teleportal Shrine",
+    "chapter": "Eastern coast & Merchantburg",
     "lines": [
-      "#Islands below the inn",
-      "From Wayfarer’s Inn, board and head SW to the first island. Work east to Jipang.",
-      {
-        "id": "dq3.jipang-sea.1",
-        "text": "SW island · Medicinal Herb ×4, Dazzle-me-not",
-        "sparkles": [
-          [
-            202,
-            723,
-            741
-          ]
-        ]
-      },
-      {
-        "id": "dq3.jipang-sea.2",
-        "text": "South island · Seed of Magic, Unsealant ×2, Yggdrasil Leaf",
-        "sparkles": [
-          [
-            201,
-            747,
-            759
-          ]
-        ]
-      },
-      {
-        "id": "dq3.jipang-sea.3",
-        "text": "Register Jipang for Zoom · Leave the village quest for later"
-      },
-      "#Northeastern pair",
-      "On the first island NE of the inn, check the sparkle outside and the clearing separately. Inspect all five pots inside. The pot order is unverified.",
-      {
-        "id": "dq3.jipang-sea.4",
-        "text": "First NE island · Divine Dagger, Leather Kilt, Holy Water ×6",
-        "sparkles": [
-          [
-            200,
-            782,
-            699
-          ]
-        ]
-      },
-      {
-        "id": "dq3.jipang-sea.5",
-        "text": "Pot · Seed of Wisdom",
-        "spot": "42 · First island NE of Wayfarer’s Inn",
-        "secret": [
-          65,
-          456,
-          396
-        ]
-      },
-      {
-        "id": "dq3.jipang-sea.6",
-        "text": "Pot · Prayer Ring",
-        "spot": "42 · First island NE of Wayfarer’s Inn"
-      },
-      {
-        "id": "dq3.jipang-sea.7",
-        "text": "Pot · The Eureka Moment",
-        "spot": "42 · First island NE of Wayfarer’s Inn"
-      },
-      {
-        "id": "dq3.jipang-sea.8",
-        "text": "First empty pot",
-        "spot": "42 · First island NE of Wayfarer’s Inn"
-      },
-      {
-        "id": "dq3.jipang-sea.9",
-        "text": "Second empty pot",
-        "spot": "42 · First island NE of Wayfarer’s Inn"
-      },
-      "#Outer island",
-      {
-        "id": "dq3.jipang-sea.10",
-        "text": "Next island farther NE · Top Hat, Anti-Freeze Earrings, 3,014 G",
-        "sparkles": [
-          [
-            199,
-            801,
-            671
-          ]
-        ]
-      },
-      "Zoom to Jipang for a straight eastbound line into the central ocean.",
-      "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Jipang registered and five pots checked. ",
-      "Next · Jipang to Grimland · Eastern sea"
-    ],
-    "places": [
-      28,
-      44
-    ]
-  },
-  {
-    "slug": "jipang-east",
-    "title": "Jipang to Grimland · Eastern sea",
-    "chapter": "Ocean · Theddon to Grimland",
-    "lines": [
-      "#Due east of Jipang",
-      "Keep the same latitude as Jipang. The sparkle and the rock clearing are separate pickups.",
-      {
-        "id": "dq3.jipang-east.1",
-        "text": "Mid-ocean sparkle · Rune Staff, Scholar’s Cap, Magical Robes",
-        "sparkles": [
-          [
-            198,
-            883,
-            698
-          ]
-        ]
-      },
-      {
-        "id": "dq3.jipang-east.2",
-        "text": "Pot · Hen’s Tooth",
-        "spot": "43 · Central sea rocks east of Jipang",
-        "secret": [
-          64,
-          514,
-          389
-        ]
-      },
-      {
-        "id": "dq3.jipang-east.3",
-        "text": "Pot · Moonwort Bulb",
-        "spot": "43 · Central sea rocks east of Jipang"
-      },
-      {
-        "id": "dq3.jipang-east.4",
-        "text": "Pot · Gold Chain",
-        "spot": "43 · Central sea rocks east of Jipang"
-      },
-      "#Northeast of the first rocks",
-      "Turn northeast for a second cluster. Search the barrel as well as the pots.",
-      {
-        "id": "dq3.jipang-east.5",
-        "text": "Pot · Look, No Pants!",
-        "spot": "44 · Rocks southeast of Mur",
-        "secret": [
-          63,
-          534,
-          338
-        ]
-      },
-      {
-        "id": "dq3.jipang-east.6",
-        "text": "Barrel · Slapstick",
-        "spot": "44 · Rocks southeast of Mur"
-      },
-      {
-        "id": "dq3.jipang-east.7",
-        "text": "Pot · Ten Ton Toupee (cursed)",
-        "spot": "44 · Rocks southeast of Mur"
-      },
-      {
-        "id": "dq3.jipang-east.8",
-        "text": "Pot · Garish Garb",
-        "spot": "44 · Rocks southeast of Mur"
-      },
-      {
-        "id": "dq3.jipang-east.9",
-        "text": "Pot · Boxer Shorts",
-        "spot": "44 · Rocks southeast of Mur"
-      },
-      "#Toward Mur",
-      {
-        "id": "dq3.jipang-east.10",
-        "text": "SE of Mur · 654 G, 1,289 G, Smart Suit",
-        "sparkles": [
-          [
-            196,
-            876,
-            561
-          ]
-        ]
-      },
+      "#Mur to the snowy point",
+      "Board at Mur and check the inlet immediately south of town.",
       {
         "id": "dq3.jipang-east.11",
         "text": "Inlet immediately south of Mur · 245 G, 798 G, Leather Cape",
@@ -6035,73 +5754,46 @@
           ]
         ]
       },
-      "Follow the east coast of Mur north past the rocks you cleared on the tower river trip.",
-      "#Approach to Grimland",
-      "Use the large central forest and the edge of the snow to locate the last sparkle before the crossing. Leave the nearby shallows until you have the Bottomless Pot.",
+      "Turn east out of the inlet to the sparkle SE of Mur.",
       {
-        "id": "dq3.mur-sea.8",
-        "text": "NE of the forest, east of the snow · Staff of Antimagic, Cloak of Evasion",
+        "id": "dq3.jipang-east.10",
+        "text": "SE of Mur · 654 G, 1,289 G, Smart Suit",
         "sparkles": [
           [
-            122,
-            711,
-            267
+            196,
+            876,
+            561
           ]
         ]
       },
-      "Find the large ice island in the northeast of the world map. Approach from the SW, keeping north of the central reef.",
-      "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Two rock clearings and the Rune Staff. ",
-      "Next · Grimland · Northern island chain"
-    ],
-    "places": [
-      44,
-      29
-    ]
-  },
-  {
-    "slug": "grimland-sea",
-    "title": "Grimland · Northern island chain",
-    "chapter": "Eastern coast & Merchantburg",
-    "lines": [
-      "#The ice island",
+      "Sail north across open water to the snowy point on the west coast of the eastern continent. Check the water just north of the snow.",
       {
-        "id": "dq3.grimland-sea.1",
-        "text": "SW of island, north of reef · Ring of Clarity, Torc of Truth ×2, Hen’s Tooth",
+        "id": "dq3.fifer-sea.6",
+        "text": "North of snow peninsula · Fur Vest, Sledgehammer",
         "sparkles": [
           [
-            121,
-            826,
-            196
+            169,
+            859,
+            354
           ]
         ]
       },
       {
-        "id": "dq3.grimland-sea.2",
-        "text": "NW isolated beach · Silver Cuirass, Battle Fork",
-        "sparkles": [
-          [
-            166,
-            897,
-            88
-          ]
+        "id": "dq3.route.friends.38",
+        "text": "Recruit · <b>Mercurio · Mermaniac</b> · Bring Musk or a Monster Wrangler · Try night",
+        "spot": "53 · Rock north of the snowy peninsula",
+        "secret": [
+          53,
+          513,
+          176
         ]
       },
       {
-        "id": "dq3.grimland-sea.3",
-        "text": "Register Grimland for Zoom · Return with the Mod Rod for the town sweep"
+        "id": "dq3.fifer-sea.8",
+        "text": "Chest · Wizard’s Robe",
+        "spot": "53 · Rock north of the snowy peninsula"
       },
-      {
-        "id": "dq3.grimland-sea.4",
-        "text": "East of island · Magic Water ×2, Holy Water ×2, Oomph Powder",
-        "sparkles": [
-          [
-            165,
-            1144,
-            74
-          ]
-        ]
-      },
+      "Turn north to the little islands above the snowy point.",
       "#Small islands · West to east",
       "Line up the chain north of the eastern continent. Count islands from the west, including the second island even though this route has no pickup there.",
       {
@@ -6207,28 +5899,13 @@
         "id": "dq3.grimland-sea.14",
         "text": "Register Teleportal Shrine for Zoom"
       },
-      {
-        "id": "dq3.grimland-sea.15",
-        "text": "Pot · Prayer Ring",
-        "spot": "48 · Sea rocks east of Teleportal Shrine",
-        "secret": [
-          50,
-          687,
-          106
-        ]
-      },
-      {
-        "id": "dq3.grimland-sea.16",
-        "text": "Pot · Moonwort Bulb",
-        "spot": "48 · Sea rocks east of Teleportal Shrine"
-      },
-      "!Return with Ra’s Mirror for the cat and the priest. The portal tour starts from Romaria after the coast.",
+      "!Save the rocks east of the shrine for the return with Ra’s Mirror.",
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 80 bestiary entries</b> so far. Grimland and Teleportal Shrine registered. Revisit the cat with Ra’s Mirror. ",
+      "<b>47 medals · 43 recruits · 80 bestiary entries</b> if fully cleared. Mercurio and Teleportal Shrine.",
       "Next · Merchantburg · Founding"
     ],
     "places": [
-      41,
+      29,
       40
     ]
   },
@@ -6281,7 +5958,7 @@
       },
       "!The Yellow Orb comes much later. Respond to growth notices between other quests. Don’t wait here for every stage.",
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 83 bestiary entries</b> if fully cleared. Spare Merchant settled and party restored. New encounters · Belisha Beakon, Heedoo Voodoo, Battering Ram.",
+      "<b>47 medals · 43 recruits · 83 bestiary entries</b> if fully cleared. Spare Merchant settled and party restored. New encounters · Belisha Beakon, Heedoo Voodoo, Battering Ram.",
       "Next · Merchantburg to Persistence"
     ],
     "places": [
@@ -6380,7 +6057,7 @@
         "text": "Register Persistence for Zoom"
       },
       "#Departure audit",
-      "<b>47 medals · 42 recruits · 83 bestiary entries</b> if fully cleared. Persistence registered.",
+      "<b>47 medals · 43 recruits · 83 bestiary entries</b> if fully cleared. Persistence registered.",
       "Next · Persistence"
     ],
     "places": [
@@ -6452,7 +6129,7 @@
         "text": "Bestiary #065 · <b>Lump Shaman</b>"
       },
       "#Departure audit",
-      "<b>48 medals · 42 recruits · 85 bestiary entries</b> if fully cleared. Lightning Staff. New encounters · Toxic Zombie, Lump Shaman.",
+      "<b>48 medals · 43 recruits · 85 bestiary entries</b> if fully cleared. Lightning Staff. New encounters · Toxic Zombie, Lump Shaman.",
       "Next · Persistence · River maze"
     ],
     "places": [
@@ -6636,7 +6313,7 @@
       },
       "Zoom to Romaria by day. After the key tour, resume sailing from your Merchant’s town.",
       "#Departure audit",
-      "<b>49 medals · 43 recruits · 85 bestiary entries</b> if fully cleared. Western beach, Zombiesbane and Hel.",
+      "<b>49 medals · 44 recruits · 85 bestiary entries</b> if fully cleared. Western beach, Zombiesbane and Hel.",
       "Next · Ultimate Key · Romaria to the outpost"
     ],
     "places": [
@@ -6682,7 +6359,7 @@
         "text": "Story route · Step onto the portal to Teleportal Shrine"
       },
       "#Departure audit",
-      "<b>50 medals · 44 recruits · 85 bestiary entries</b> if fully cleared. Portal room and Coagulant. Recruits · Steelie.",
+      "<b>50 medals · 45 recruits · 85 bestiary entries</b> if fully cleared. Portal room and Coagulant. Recruits · Steelie.",
       "Next · Teleportal Shrine, Olivia & Merchantburg"
     ],
     "aliases": {
@@ -6748,7 +6425,7 @@
       "!If the settlement hasn’t advanced, continue the story and return at the next growth reminder. The theatre, uprising and Yellow Orb come later.",
       "Board on the coast beside your Merchant’s town. Sail south into the gulf.",
       "#Departure audit",
-      "<b>52 medals · 44 recruits · 86 bestiary entries</b> if fully cleared. First shop. Yellow Orb deferred.",
+      "<b>52 medals · 45 recruits · 86 bestiary entries</b> if fully cleared. First shop. Yellow Orb deferred.",
       "Next · Pirates’ Den coast to Lozamii"
     ],
     "aliases": {
@@ -6858,7 +6535,7 @@
       },
       "Rest until dusk at an inn and Zoom to Lozamii. Go straight to Pinchy.",
       "#Departure audit",
-      "<b>52 medals · 45 recruits · 86 bestiary entries</b> so far. Lozamii registered and the far corner checked. ",
+      "<b>52 medals · 46 recruits · 86 bestiary entries</b> so far. Lozamii registered and the far corner checked. ",
       "Next · Lozamii"
     ],
     "aliases": {
@@ -6935,7 +6612,7 @@
       "!Friendly names vary with recruitment order. Use the species and location to identify each recruit.",
       "Rest until morning and Zoom to Pirates’ Den.",
       "#Departure audit",
-      "<b>53 medals · 47 recruits · 86 bestiary entries</b> if fully cleared. 10,000 G. Recruits · Pinchy, Turgon.",
+      "<b>53 medals · 48 recruits · 86 bestiary entries</b> if fully cleared. 10,000 G. Recruits · Pinchy, Turgon.",
       "Next · Pirates’ Den · Red Orb"
     ],
     "places": [
@@ -7012,7 +6689,7 @@
       },
       "Return outside and leave the den on foot. The next sweep starts just south of the hideout.",
       "#Departure audit",
-      "<b>55 medals · 48 recruits · 86 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
+      "<b>55 medals · 49 recruits · 86 bestiary entries</b> if fully cleared. Red Orb and both basement chests. Recruit · Prongley.",
       "Next · Pirates’ Den · Southern forest"
     ],
     "places": [
@@ -7079,6 +6756,7 @@
           543
         ]
       },
+      "!Baatholomewe brings the route to 50 rescues. Check your Monster Wrangler for Wild Side after the next level up.",
       {
         "id": "dq3.east.talisman",
         "spot": "Boulder at the north edge of the forest",
@@ -7114,7 +6792,7 @@
         "text": "Bestiary #072 · <b>Voodoogooder</b>"
       },
       "#Departure audit",
-      "<b>56 medals · 49 recruits · 90 bestiary entries</b> if fully cleared. Battle-axe, Holy Talisman and Baatholomewe. Check for all four encounters during the next sweep as well.",
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Battle-axe, Holy Talisman and Baatholomewe. Check for all four encounters during the next sweep as well.",
       "Next · Eastern mountains & poison pools"
     ],
     "places": [
@@ -7220,8 +6898,8 @@
       },
       "Zoom to Pirates’ Den and board on the west side for the coastal route.",
       "#Departure audit",
-      "<b>56 medals · 49 recruits · 90 bestiary entries</b> if fully cleared. Mountain ring, stone circle and poison pools.",
-      "Next · Western coast to Fifer’s Spire"
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Mountain ring, stone circle and poison pools.",
+      "Next · Pirates’ Den to the central sea"
     ],
     "places": [
       43
@@ -7229,7 +6907,7 @@
   },
   {
     "slug": "fifer-sea",
-    "title": "Western coast to Fifer’s Spire",
+    "title": "Pirates’ Den to the central sea",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
       "#Isolated beach",
@@ -7256,7 +6934,76 @@
           ]
         ]
       },
-      "#Equator and snow peninsula",
+      "Sail west across the narrow channel toward Aliahan.",
+      {
+        "id": "dq3.aliahan-sea.4",
+        "text": "Due east of Little Shrine · 116 G, Ten Ton Toupee (cursed), 228 G",
+        "sparkles": [
+          [
+            101,
+            1004,
+            1054
+          ]
+        ]
+      },
+      "Follow the east coast north to the isolated beach, then continue north to the small island.",
+      {
+        "id": "dq3.aliahan-sea.5",
+        "text": "Isolated NE beach · Antidotal Herb, Copper Sword, 350 G",
+        "sparkles": [
+          [
+            100,
+            950,
+            969
+          ]
+        ]
+      },
+      {
+        "id": "dq3.aliahan-sea.6",
+        "text": "Small island NE of Aliahan · Iron Claws, Cower Ring, Cat Suit",
+        "sparkles": [
+          [
+            99,
+            942,
+            854
+          ]
+        ]
+      },
+      "#Between the continents",
+      "Sail NW to the open water east of the small islands below Wayfarer’s Inn.",
+      {
+        "id": "dq3.jipang-east.1",
+        "text": "Mid-ocean sparkle · Rune Staff, Scholar’s Cap, Magical Robes",
+        "sparkles": [
+          [
+            198,
+            883,
+            698
+          ]
+        ]
+      },
+      "Continue NE to the nearby rocks.",
+      {
+        "id": "dq3.jipang-east.2",
+        "text": "Pot · Hen’s Tooth",
+        "spot": "43 · Central sea rocks east of Jipang",
+        "secret": [
+          64,
+          514,
+          389
+        ]
+      },
+      {
+        "id": "dq3.jipang-east.3",
+        "text": "Pot · Moonwort Bulb",
+        "spot": "43 · Central sea rocks east of Jipang"
+      },
+      {
+        "id": "dq3.jipang-east.4",
+        "text": "Pot · Gold Chain",
+        "spot": "43 · Central sea rocks east of Jipang"
+      },
+      "Turn east toward the opposite coast for the sparkle just north of the equator.",
       {
         "id": "dq3.fifer-sea.3",
         "text": "Sea NW of the SE continent near the equator · Poison Needle, Chain Mail, Chain Whip",
@@ -7268,10 +7015,54 @@
           ]
         ]
       },
+      "#Departure audit",
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Both beaches and the Rune Staff.",
+      "Next · Central sea to Fifer’s Spire"
+    ],
+    "places": [
+      43,
+      1
+    ]
+  },
+  {
+    "slug": "jipang-east",
+    "title": "Central sea to Fifer’s Spire",
+    "chapter": "Fifer’s Spire & Blue Orb",
+    "lines": [
+      "#Northwest to the rocks",
+      "Sail NW from the coastal sparkle to the rock cluster SE of Mur.",
       {
-        "id": "dq3.fifer-sea.4",
-        "text": "Register Fifer’s Spire just north of the equator"
+        "id": "dq3.jipang-east.5",
+        "text": "Pot · Look, No Pants!",
+        "spot": "44 · Rocks southeast of Mur",
+        "secret": [
+          63,
+          534,
+          338
+        ]
       },
+      {
+        "id": "dq3.jipang-east.6",
+        "text": "Barrel · Slapstick",
+        "spot": "44 · Rocks southeast of Mur"
+      },
+      {
+        "id": "dq3.jipang-east.7",
+        "text": "Pot · Ten Ton Toupee (cursed)",
+        "spot": "44 · Rocks southeast of Mur"
+      },
+      {
+        "id": "dq3.jipang-east.8",
+        "text": "Pot · Garish Garb",
+        "spot": "44 · Rocks southeast of Mur"
+      },
+      {
+        "id": "dq3.jipang-east.9",
+        "text": "Pot · Boxer Shorts",
+        "spot": "44 · Rocks southeast of Mur"
+      },
+      "#Fifer’s Spire",
+      "Sail north to the sparkle just west of the tower, then turn east and land.",
       {
         "id": "dq3.fifer-sea.5",
         "text": "Water west of the spire · Silver Rosary, Holy Lance, Copper Sword ×2",
@@ -7283,41 +7074,17 @@
           ]
         ]
       },
-      "Continue toward the western snowy peninsula of the northeastern continent. Check the sparkle north of the snow and the offshore rocks separately.",
       {
-        "id": "dq3.fifer-sea.6",
-        "text": "North of snow peninsula · Fur Vest, Sledgehammer",
-        "sparkles": [
-          [
-            169,
-            859,
-            354
-          ]
-        ]
+        "id": "dq3.fifer-sea.4",
+        "text": "Register Fifer’s Spire just north of the equator"
       },
-      {
-        "id": "dq3.route.friends.38",
-        "text": "Recruit · <b>Mercurio · Mermaniac</b> · Bring Musk or a Monster Wrangler · Try night",
-        "spot": "53 · Rock north of the snowy peninsula",
-        "secret": [
-          53,
-          513,
-          176
-        ]
-      },
-      {
-        "id": "dq3.fifer-sea.8",
-        "text": "Chest · Wizard’s Robe",
-        "spot": "53 · Rock north of the snowy peninsula"
-      },
-      "!Mercurio brings the route to 50 rescues. Check your Monster Wrangler for Wild Side after the next level up.",
       "Zoom to Fifer’s Spire. Walk NW to the first clearing, then approach the desert from the hills.",
       "#Departure audit",
-      "<b>56 medals · 50 recruits · 90 bestiary entries</b> so far. Wizard’s Robe and Fifer’s Spire registered. Recruits · Mercurio. ",
+      "<b>56 medals · 50 recruits · 90 bestiary entries</b> if fully cleared. Fifer’s Spire registered.",
       "Next · Fifer’s Spire · Desert, lake & land bridge"
     ],
     "places": [
-      43,
+      29,
       42
     ]
   },
@@ -7692,13 +7459,113 @@
       },
       "Leave the blue wall crystal for later. Return to Lanson and reunite with your party.",
       "!If Croaker is still unchecked, revisit the clearing west of the cave by day with your Monster Wrangler leading.",
-      "Rest until dusk, then Zoom to Jipang. Bring a Fading Jenny if travelling without a Monster Wrangler.",
+      "Zoom to Wayfarer’s Inn for the short trip to Jipang. Bring a Fading Jenny if travelling without a Monster Wrangler.",
       "#Departure audit",
       "<b>59 medals · 55 recruits · 94 bestiary entries</b> if fully cleared. Blue Orb and Spirit Bracer. Madvlad and Chiromancer registered.",
-      "Next · Jipang · Village"
+      "Next · Wayfarer’s Inn to Jipang"
     ],
     "places": [
       46
+    ]
+  },
+  {
+    "slug": "jipang-sea",
+    "title": "Wayfarer’s Inn to Jipang",
+    "chapter": "Jipang & the Purple Orb",
+    "lines": [
+      "#Islands below the inn",
+      "From Wayfarer’s Inn, board and head SW to the first island. Work east to Jipang.",
+      {
+        "id": "dq3.jipang-sea.1",
+        "text": "SW island · Medicinal Herb ×4, Dazzle-me-not",
+        "sparkles": [
+          [
+            202,
+            723,
+            741
+          ]
+        ]
+      },
+      {
+        "id": "dq3.jipang-sea.2",
+        "text": "South island · Seed of Magic, Unsealant ×2, Yggdrasil Leaf",
+        "sparkles": [
+          [
+            201,
+            747,
+            759
+          ]
+        ]
+      },
+      "Land at the village just NE of the second pickup.",
+      {
+        "id": "dq3.jipang-sea.3",
+        "text": "Enter Jipang to register Zoom"
+      },
+      "#Northeastern pair",
+      "Board again and sail north to the first island NE of Wayfarer’s Inn.",
+      "On the first island NE of the inn, check the sparkle outside and the clearing separately. Inspect all five pots inside. The pot order is unverified.",
+      {
+        "id": "dq3.jipang-sea.4",
+        "text": "First NE island · Divine Dagger, Leather Kilt, Holy Water ×6",
+        "sparkles": [
+          [
+            200,
+            782,
+            699
+          ]
+        ]
+      },
+      {
+        "id": "dq3.jipang-sea.5",
+        "text": "Pot · Seed of Wisdom",
+        "spot": "42 · First island NE of Wayfarer’s Inn",
+        "secret": [
+          65,
+          456,
+          396
+        ]
+      },
+      {
+        "id": "dq3.jipang-sea.6",
+        "text": "Pot · Prayer Ring",
+        "spot": "42 · First island NE of Wayfarer’s Inn"
+      },
+      {
+        "id": "dq3.jipang-sea.7",
+        "text": "Pot · The Eureka Moment",
+        "spot": "42 · First island NE of Wayfarer’s Inn"
+      },
+      {
+        "id": "dq3.jipang-sea.8",
+        "text": "First empty pot",
+        "spot": "42 · First island NE of Wayfarer’s Inn"
+      },
+      {
+        "id": "dq3.jipang-sea.9",
+        "text": "Second empty pot",
+        "spot": "42 · First island NE of Wayfarer’s Inn"
+      },
+      "#Outer island",
+      {
+        "id": "dq3.jipang-sea.10",
+        "text": "Next island farther NE · Top Hat, Anti-Freeze Earrings, 3,014 G",
+        "sparkles": [
+          [
+            199,
+            801,
+            671
+          ]
+        ]
+      },
+      "Rest until dusk at an inn, then Zoom back to Jipang.",
+      "#Departure audit",
+      "<b>59 medals · 55 recruits · 94 bestiary entries</b> so far. Jipang registered and five pots checked. ",
+      "Next · Jipang · Village"
+    ],
+    "places": [
+      28,
+      44
     ]
   },
   {
@@ -8473,6 +8340,22 @@
         "id": "dq3.route.friends.70",
         "text": "Recruit · <b>Silly · Silhouette</b> · Teleportal Shrine · Priest · Ra’s Mirror"
       },
+      "Sail east from Teleportal Shrine to the offshore rocks. Check both pots while you’re here.",
+      {
+        "id": "dq3.grimland-sea.15",
+        "text": "Pot · Prayer Ring",
+        "spot": "48 · Sea rocks east of Teleportal Shrine",
+        "secret": [
+          50,
+          687,
+          106
+        ]
+      },
+      {
+        "id": "dq3.grimland-sea.16",
+        "text": "Pot · Moonwort Bulb",
+        "spot": "48 · Sea rocks east of Teleportal Shrine"
+      },
       {
         "id": "dq3.route.friends.71",
         "text": "Recruit · <b>Damon · Imp</b> · ★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror"
@@ -8543,8 +8426,49 @@
     "title": "Grimland · Mod Rod trade",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
+      "#Crossing to Grimland",
+      "Zoom to Mur. Sail north along the east coast of the forest to the snow NW of Shallows Shrine.",
+      {
+        "id": "dq3.mur-sea.8",
+        "text": "NE of the forest, east of the snow · Staff of Antimagic, Cloak of Evasion",
+        "sparkles": [
+          [
+            122,
+            711,
+            267
+          ]
+        ]
+      },
+      "Head NE toward the large ice island in the far NE of the world map. Stop just above the reef.",
+      {
+        "id": "dq3.grimland-sea.1",
+        "text": "SW of island, north of reef · Ring of Clarity, Torc of Truth ×2, Hen’s Tooth",
+        "sparkles": [
+          [
+            121,
+            826,
+            196
+          ]
+        ]
+      },
+      "Round the west coast to the NW beach.",
+      {
+        "id": "dq3.grimland-sea.2",
+        "text": "NW isolated beach · Silver Cuirass, Battle Fork",
+        "sparkles": [
+          [
+            166,
+            897,
+            88
+          ]
+        ]
+      },
+      {
+        "id": "dq3.grimland-sea.3",
+        "text": "Enter Grimland and register Zoom"
+      },
       "#West side of town",
-      "Zoom to Grimland with the Mod Rod. Start at the SW brazier.",
+      "Start at the SW brazier.",
       {
         "id": "dq3.route.medals.59",
         "text": "<b>Mini Medal #68</b> · Chest beside the southwest brazier"
@@ -8619,7 +8543,32 @@
           ]
         ]
       },
-      "Restock before boarding the Ghost Ship.",
+      "#Across the map edge",
+      "Board on the east coast and sail east past the island.",
+      {
+        "id": "dq3.grimland-sea.4",
+        "text": "East of island · Magic Water ×2, Holy Water ×2, Oomph Powder",
+        "sparkles": [
+          [
+            165,
+            1144,
+            74
+          ]
+        ]
+      },
+      "Keep sailing east across the map edge. You’ll reappear in the far NW, north of Edina.",
+      {
+        "id": "dq3.edina-sea.7",
+        "text": "North of Schwimmer’s rocks, far NW of Edina · Aerofoil Earrings, 732 G, Silver Platter",
+        "sparkles": [
+          [
+            111,
+            50,
+            49
+          ]
+        ]
+      },
+      "Zoom to Romaria and restock before boarding the Ghost Ship.",
       "#Departure audit",
       "<b>69 medals · 73 recruits · 101 bestiary entries</b> if fully cleared. Mod Rod traded for the Boatman’s Bone.",
       "Next · Ghost Ship · Upper deck"
@@ -8763,7 +8712,7 @@
         "text": "Search the SE cell for the <b>Mountaincleaver</b>"
       },
       "#River detour",
-      "Sail north from the shrine. After the fourth pickup, Zoom straight to Mt. Necrogond.",
+      "Sail north from the shrine and follow the river to the fourth sparkle.",
       {
         "id": "dq3.shackles.2",
         "text": "First bend · Holy Talisman, Fading Jenny ×2",
@@ -8810,11 +8759,85 @@
       },
       "#Departure audit",
       "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared.",
-      "Next · Mt. Necrogond · Garboyle"
+      "Next · Lanson to Mt. Necrogond"
     ],
     "places": [
       23,
       52
+    ]
+  },
+  {
+    "slug": "theddon-sea",
+    "title": "Lanson to Mt. Necrogond",
+    "chapter": "Ghost Ship & Necrogond",
+    "lines": [
+      "#North from Lanson",
+      "Zoom to Lanson. Sail NE around the island to the sparkle off its NE corner.",
+      {
+        "id": "dq3.lanson-sea.5",
+        "text": "NE sea · Chain Sickle ×2, Copper Sword ×3, Bronze Shield",
+        "sparkles": [
+          [
+            91,
+            605,
+            963
+          ]
+        ]
+      },
+      "Sail NW to the island south of Baharata.",
+      {
+        "id": "dq3.theddon-sea.6",
+        "text": "Island south of Baharata · Moonwort Bulb ×2, Strong Medicine, Seed of Agility ×2",
+        "sparkles": [
+          [
+            203,
+            566,
+            870
+          ]
+        ]
+      },
+      "Follow the river NW toward the desert.",
+      "#Necrogond & Asham · Desert landing",
+      "Land on the desert bank and approach the volcano.",
+      {
+        "id": "dq3.asham-river.1",
+        "text": "Register Mt. Necrogond for the return visit"
+      },
+      "#Asham branch",
+      "Return to the boat. Follow the water toward Asham, pulling in on the east bank for the beach cache before continuing upstream.",
+      {
+        "id": "dq3.asham-river.2",
+        "text": "Eastern beach · Oomph Powder, Medicinal Herb ×2, 532 G",
+        "sparkles": [
+          [
+            204,
+            425,
+            643
+          ]
+        ]
+      },
+      {
+        "id": "dq3.asham-river.3",
+        "text": "River near Asham · Turban, 1,258 G, Musk ×4",
+        "sparkles": [
+          [
+            205,
+            430,
+            602
+          ]
+        ]
+      },
+      "Zoom back to Mt. Necrogond with the Mountaincleaver.",
+      "#Departure audit",
+      "<b>71 medals · 75 recruits · 102 bestiary entries</b> if fully cleared. Mt. Necrogond registered and river cleared.",
+      "Next · Mt. Necrogond · Garboyle"
+    ],
+    "aliases": {
+      "asham-river": "dq3.asham-river.1"
+    },
+    "places": [
+      33,
+      53
     ]
   },
   {

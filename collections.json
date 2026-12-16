@@ -2186,24 +2186,6 @@
       ]
     },
     {
-      "id": "dq3.friend.32",
-      "name": "Joe · Whackanape",
-      "place": "★ Wayfarer Shrine north · Ship · Day",
-      "from": [
-        "dq3.route.friends.32"
-      ],
-      "time": "day"
-    },
-    {
-      "id": "dq3.friend.33",
-      "name": "Frosty · Firn Fiend",
-      "place": "★ SW ice island · Western iceberg · Ship · Dusk or night",
-      "from": [
-        "dq3.route.friends.33"
-      ],
-      "time": "dusk or night"
-    },
-    {
       "id": "dq3.friend.34",
       "name": "Healiza · Healslime",
       "place": "★ Rocks SE of Lanson’s continent · Ship · Try dusk",
@@ -2256,6 +2238,15 @@
       "time": "dusk"
     },
     {
+      "id": "dq3.friend.32",
+      "name": "Joe · Whackanape",
+      "place": "★ Wayfarer Shrine north · Ship · Day",
+      "from": [
+        "dq3.route.friends.32"
+      ],
+      "time": "day"
+    },
+    {
       "id": "dq3.friend.41",
       "name": "Sir Laugh-a-Lot · Bag O' Laughs",
       "place": "Theddon · Inn · Day · Padfoot",
@@ -2281,6 +2272,23 @@
         "dq3.route.friends.40"
       ],
       "time": "night"
+    },
+    {
+      "id": "dq3.friend.33",
+      "name": "Frosty · Firn Fiend",
+      "place": "★ SW ice island · Western iceberg · Ship · Dusk or night",
+      "from": [
+        "dq3.route.friends.33"
+      ],
+      "time": "dusk or night"
+    },
+    {
+      "id": "dq3.friend.38",
+      "name": "Mercurio · Mermaniac",
+      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Ship · Musk · Try night",
+      "from": [
+        "dq3.route.friends.38"
+      ]
     },
     {
       "id": "dq3.friend.36",
@@ -2342,14 +2350,6 @@
         "dq3.route.friends.52"
       ],
       "time": "day"
-    },
-    {
-      "id": "dq3.friend.38",
-      "name": "Mercurio · Mermaniac",
-      "place": "★ NE continent · Offshore rocks north of snowy peninsula · Ship · Musk · Try night",
-      "from": [
-        "dq3.route.friends.38"
-      ]
     },
     {
       "id": "dq3.friend.54",
