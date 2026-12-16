@@ -3441,7 +3441,7 @@
         "id": "dq3.dwarf.3",
         "text": "Search behind the throne by the window · Battle Axe"
       },
-      "!Keep Ortega’s Helm. The repair involving Zenithium comes later. Return to the ship and aim northeast for the iceberg beside a small island.",
+      "!Keep Ortega’s Helm. The repair involving Zenithium comes later. Board at the shrine and sail NE to the tiny white islet just offshore.",
       "#Departure audit",
       "<b>40 medals · 29 recruits · 69 bestiary entries</b> so far. Battle Axe and the Ortega memory. ",
       "Next · Northern sea · Icebergs"
@@ -3456,27 +3456,27 @@
     "chapter": "Northern and western coasts",
     "lines": [
       "#East of the mountain ring",
-      "Stay aboard along the snow coast. The inland enemies can be dangerous. Look east of the circular mountains and northeast of the shrine for the first iceberg.",
+      "Sail NE from the Shrine of the Dwarf. Check the water beside the tiny white islet just off the snowy point for an iceberg. Enter at night for Snapper.",
       {
         "id": "dq3.route.friends.30",
         "text": "Recruit · <b>Snapper · Handsome Crab</b> · Dusk or night",
-        "spot": "27 · Iceberg near the small island",
+        "spot": "27 · Iceberg just NE of the Shrine of the Dwarf",
         "time": "dusk or night"
       },
       {
         "id": "dq3.northern-ice.2",
         "text": "Chest · Banishing Bell",
-        "spot": "27 · Iceberg near the small island"
+        "spot": "27 · Iceberg just NE of the Shrine of the Dwarf"
       },
       {
         "id": "dq3.northern-ice.3",
         "text": "Pot · 358 G",
-        "spot": "27 · Iceberg near the small island"
+        "spot": "27 · Iceberg just NE of the Shrine of the Dwarf"
       },
       {
         "id": "dq3.northern-ice.4",
         "text": "Other pot · Magic Water",
-        "spot": "27 · Iceberg near the small island"
+        "spot": "27 · Iceberg just NE of the Shrine of the Dwarf"
       },
       "#Snow inlet",
       "Follow the inlet into the snowy coast for two sparkles. Retrace the channel to open water before turning north.",
@@ -3489,10 +3489,10 @@
         "text": "Second cache · Strong Medicine ×2, Moonwort Bulb ×3, Seed of Stamina ×2"
       },
       "#Far north · Map seam",
-      "Use the large northeastern ice island as a reference. Stay west of it and sweep the northern edge back toward the longitude of the Dwarf’s shrine.",
+      "Look in the top-right corner of the world map for the long white island above the chain of small islands. Sail toward its western tip and stay on the water.",
       {
         "id": "dq3.northern-ice.7",
-        "text": "Directly west of the NE ice island · Chimaera Wing ×3, Holy Water ×2, Magic Water ×4"
+        "text": "Water just west of the long white island · Chimaera Wing ×3, Holy Water ×2, Magic Water ×4"
       },
       {
         "id": "dq3.northern-ice.8",
