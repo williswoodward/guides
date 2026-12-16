@@ -348,6 +348,7 @@
         ]
       },
       "#First encounters",
+      "!<b>Damage colours</b> · Red means you hit a weakness, blue means resistance, white means normal damage and yellow means a critical hit.",
       {
         "id": "dq3.route.bestiary.1",
         "text": "Bestiary #001 · <b>Slime</b>"
@@ -1323,6 +1324,7 @@
         "id": "dq3.skyfell.18",
         "text": "Right chest · Ruby Wristband"
       },
+      "!<b>Skyfell</b> · Use Crack (×1.4) or Bang (×1.2) on the henchmen. Save Frizz (×1.3) for Robbin’ ’Ood. The henchmen resist fire.",
       "!Heal first. Jump from the right (east) ledge on 6F to land at the 4F confrontation. Thin the gang with group attacks before focusing the leader.",
       {
         "id": "dq3.route.bestiary.146",
@@ -2363,8 +2365,9 @@
         "id": "dq3.pyramid.18",
         "text": "Story · Cross west to the southwest chamber, press the <b>left</b> button of the pair"
       },
+      "!<b>Lightning</b> · If the Hero knows Zap, pick off the Kylla healers (×1.3) before targeting the Ripper (×1.5). Woosh does half damage to the Ripper.",
       "!Return to the middle and face north. Heal and restore MP before crossing the yellow line. Equip Torcs of Truth against sleep if available.",
-      "Lightning hits the group. Focus one healer at a time. Kabuff helps against physical hits, but keep HP high for Swoosh. Fizzle can limit spells. Use Dazzle-me-not if blinded.",
+      "Focus on one Kylla at a time. Kabuff helps against physical hits, but keep HP high for Swoosh. Fizzle can limit spells. Use Dazzle-me-not if blinded.",
       {
         "id": "dq3.pyramid.19",
         "text": "Story · Defeat both <b>Kylla</b> before they can keep healing the boss"
@@ -3405,6 +3408,7 @@
         "text": "Elfin Elixir"
       },
       "#B2 · Cells and rescue",
+      "!<b>’Oodlums</b> · Hit the group with Bang or Crackle (both ×1.2) if available. They resist fire and wind.",
       {
         "id": "dq3.kidnappers.16",
         "text": "Story · Refuse to join the gang and win the first fight against the <b>’Oodlums</b>"
@@ -3430,6 +3434,7 @@
         "id": "dq3.kidnappers.21",
         "text": "East cell, behind bed in NE corner · Rabbit Tail"
       },
+      "!<b>Rematch</b> · Use Bang or Crackle on the henchmen again. Once the leader is alone, Frizz and Woosh get a small bonus (×1.1).",
       "!Restore HP before heading back north. Eliminate the henchmen first to stop repeated Kasap casts. Kabuff can offset lost defence. Keep the healer ready for a heavy single-target hit.",
       {
         "id": "dq3.kidnappers.22",
@@ -5397,6 +5402,7 @@
       "#Theddon · Northern jail",
       "Go north to the jail with the Ultimate Key.",
       "!Heal and save before talking to the prisoner. Give each party member a Dieamend for Whack. Keep someone ready to wake your healer.",
+      "!<b>Lightning</b> · Have the Hero cast Zapple or Zap on Phantasms (×1.7), then Dying Fires (×1.8). Both resist ordinary physical hits. Ice helps against Phantasms but loses damage against Dying Fires.",
       {
         "id": "dq3.theddon-green.1",
         "text": "Open the jail with the Ultimate Key and speak to the prisoner at night"
@@ -7430,7 +7436,8 @@
       "Skip the south branch at the first fork. Follow the other passage toward the orb. Stop before approaching it.",
       "!Restore HP and MP. Equip spell protection against fire and wind. Magic Shield, Asbestos Earrings and Aerofoil Earrings are useful here.",
       "#Solo boss fight",
-      "Attack Madvlad first with Lightning Slash or Zap. Take out replacements quickly to protect your MP. Heal early while fighting alone.",
+      "!<b>Lightning</b> · Madvlad and Chiromancer both take ×1.5 from Zap spells. Use Zapple or Lightning Slash.",
+      "Take out Madvlad first and kill replacements quickly to protect your MP. Heal early while fighting alone.",
       {
         "id": "dq3.route.bestiary.151",
         "text": "Bestiary #151 · <b>Madvlad</b>"
@@ -7730,6 +7737,7 @@
       "Return to the junction. Go east and stop before Orochi.",
       "!Defeat a wild Magmalice for the Bestiary. Recruiting Alice counts separately.",
       "#First Orochi fight · Lair",
+      "!<b>Orochi</b> · Use your strongest Crack spell (×1.6). The Hero can use Zapple (×1.2). Frizz, Sizz and fire breath do no damage.",
       "!Equip fire protection and Full Moon Rings. Give Moonwort Bulbs to multiple characters so someone can cure paralysis if your healer is hit.",
       "Use Insulatle if available. Keep the party healed against fire breath. Dazzle helps against physical attacks.",
       {
@@ -7741,6 +7749,7 @@
         "text": "Bestiary #153 · <b>Orochi</b>"
       },
       "#Jipang Palace · Orochi rematch",
+      "!<b>Rematch</b> · Keep using ice (×1.6) or lightning (×1.2). Orochi is still immune to fire.",
       "Follow Orochi through the portal. Heal and save before speaking to the wounded ruler in Jipang.",
       {
         "id": "dq3.orochi-purple.7",
@@ -8252,6 +8261,7 @@
       "!Keep the Mod Rod for the Faerie Village shop before trading it in Grimland.",
       "Use the castle’s east side door. Climb the NE tower twice, drop off its SW corner and cross the roof to the bedroom.",
       "!Equip Rings of Clarity against confusion. Heal and save before approaching the bed.",
+      "!<b>Boss Troll</b> · Use Frizz spells (×1.3) or Crack spells (×1.2). Skip Bang (×0.3) and Woosh (×0.7).",
       {
         "id": "dq3.manoza-troll.6",
         "text": "Use Ra’s Mirror on the sleeping king"
@@ -8840,6 +8850,7 @@
     "lines": [
       "#Mt. Necrogond · Summit",
       "Zoom back to Mt. Necrogond with the Mountaincleaver. Equip fire resistance and climb directly to the crater.",
+      "!<b>Garboyle</b> · Use ice breath (×1.5), Crack spells (×1.4) or Woosh spells (×1.3). The Hero can use Zapple (×1.2). Avoid fire.",
       "!Heal before approaching the rim. Use Insulatle against breath, Magic Barrier against spells and keep a healer free each round.",
       {
         "id": "dq3.route.bestiary.155",
@@ -9907,6 +9918,7 @@
       },
       "#Baramos",
       "Go outside and follow the path east. Use the exit portal to rest if needed before the fight.",
+      "!<b>Baramos</b> · Use Crack spells (×1.4) or Woosh spells (×1.2). Try Gust Slash on the Hero. Frizz, Sizz and Bang deal only 30% damage.",
       "!Keep Insulatle up. Try Snooze to buy time, then concentrate damage to overcome regeneration. Reapply protection after a dispel.",
       {
         "id": "dq3.route.bestiary.156",
@@ -11623,6 +11635,7 @@
         "id": "dq3.rubiss-rear.4",
         "text": "East of centre · Elfin Elixir"
       },
+      "!<b>Lightning</b> · Kazap hits the Ashdemons and Soul of Baramos for ×1.3. If using Zapple, target the Ashdemons first. Save ice for the Soul once they’re gone.",
       "Heal before approaching the statue. Focus on the two Ashdemons before turning to the Soul of Baramos.",
       {
         "id": "dq3.route.bestiary.157",
@@ -11897,16 +11910,19 @@
       "#Zoma’s Citadel · Before the altar",
       "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories. Save before the boss sequence.",
       "#Three guardians",
+      "!<b>King Hydra</b> · No elemental weakness. Use dragon-slaying attacks or gear. Frizz, Sizz and fire breath do nothing.",
       "Use breath protection against King Hydra. Keep damage high between heals.",
       {
         "id": "dq3.route.bestiary.158",
         "text": "Bestiary #158 · <b>King Hydra</b>"
       },
+      "!<b>Soul of Baramos</b> · Use lightning (×1.3) or ice (×1.2). Bang deals just 10% damage.",
       "The Soul of Baramos returns. Protect against sudden death. Its Bestiary entry was on the Rubiss page.",
       {
         "id": "dq3.zoma.1",
         "text": "Defeat the Soul of Baramos rematch"
       },
+      "!<b>Bones of Baramos</b> · Use lightning (×1.7) or fire breath (×1.5). Save enough MP for Zoma.",
       "Use Kabuff and reduce physical damage against the Bones of Baramos.",
       {
         "id": "dq3.route.bestiary.160",
@@ -11917,6 +11933,7 @@
         "id": "dq3.zoma.2",
         "text": "Turn one · Use the <b>Sphere of Light</b> on Zoma"
       },
+      "!<b>After the Sphere</b> · Hit Zoma with lightning (×1.5) or Frizz spells (×1.3). Ice does no damage.",
       "!Keep a fast healer ready with the Sage’s Stone. Replace Insulatle after a dispel when needed. Use the other turns for sustained damage.",
       {
         "id": "dq3.route.bestiary.161",
@@ -12182,6 +12199,7 @@
       "#First wish · 35 turns",
       "!If you already chose another reward, unlock the temple on the next win. The limits tighten to 25 turns for wish two and 15 thereafter.",
       "!Save below the summit. Equip a Duplic Hat on a caster. Use Wild Side with Monster Pile-On on trained attackers. Give a fast ally the Sage’s Stone so the attackers can keep going.",
+      "!<b>Xenlon</b> · No elemental weakness. Use dragon-slaying gear or stick with Monster Pile-On. Lightning deals normal damage. Fire breath deals only 30%.",
       "Use Insulatle against breath. After a dispel refresh the buffs that save the most turns. Count rounds from the first command.",
       {
         "id": "dq3.route.bestiary.162",
@@ -12419,6 +12437,7 @@
       },
       "#Final warp",
       "Go through the SE portal and follow the tile path to the last warp. Heal before entering.",
+      "!<b>Pandora’s Boxes</b> · Use Kazap (×1.3) to damage the whole wave. Ice spells and ice breath deal only 30% damage.",
       "!Two Pandora’s Boxes are followed by four. Use Blasto to remove boxes before they heal. Defeat one normally first if you still need the Bestiary entry.",
       {
         "id": "dq3.trial-nw.13",
@@ -12514,6 +12533,7 @@
         "id": "dq3.trial-ne.15",
         "text": "Finish pushing the rocks onto the floor pads. Complete the east room as well"
       },
+      "!<b>Pandora’s Boxes</b> · If any survive Blasto, hit them with lightning (×1.3). Avoid ice.",
       "Restore MP before the last fight. Use Blasto again on the two waves.",
       {
         "id": "dq3.trial-ne.16",
@@ -12540,6 +12560,7 @@
       },
       "#20-turn target",
       "!Save before the fight. Fully restore MP. Assign one fast healer and let the other three attack whenever safe. Equip Duplic Hats on eligible casters.",
+      "!<b>Grand Dragon</b> · No elemental weakness. Favour Monster Pile-On or dragon-slaying attacks. Lightning and both breath types deal only 70% damage.",
       "Use Wild Side on trained attackers, then Monster Pile-On with the full rescue count. Reapply Wild Side when it expires. Use the Sage’s Stone for routine recovery and reserve group healing spells for heavy damage.",
       "If the fight runs long, replace a low-damage action with an attack or a stronger spell. Retry from the save with a shorter opener.",
       {
@@ -12551,6 +12572,7 @@
         "text": "Defeat Grand Dragon within 20 turns and receive the Grand Medal"
       },
       "#Xenlon return visits",
+      "!<b>Xenlon</b> · Switch back to dragon-slaying gear or Monster Pile-On. Lightning deals normal damage here.",
       "Rest at Cloudsgate and climb again. The second wish allows 25 turns. Later wishes allow 15. Check rewards in any order.",
       {
         "id": "dq3.final-audit.1",
