@@ -209,6 +209,7 @@
     "chapter": "Aliahan & the Path of Promise",
     "lines": [
       "#Aliahan Island · Western sparkles",
+      "!<b>Gear</b> · Hover or tap a coloured name for advice. ↑ Upgrade at this stage · ✦ Combat use · ◆ Utility. Compare upgrades with your current equipment.",
       "Start outside Aliahan. Cross the western bridge and work along the sand before turning north toward Reeve.",
       {
         "id": "dq3.island.1",
@@ -2366,7 +2367,7 @@
         "text": "Story · Cross west to the southwest chamber, press the <b>left</b> button of the pair"
       },
       "!<b>Lightning</b> · If the Hero knows Zap, pick off the Kylla healers (×1.3) before targeting the Ripper (×1.5). Woosh does half damage to the Ripper.",
-      "!Return to the middle and face north. Heal and restore MP before crossing the yellow line. Equip Torcs of Truth against sleep if available.",
+      "!Return to the middle and face north. Heal and restore MP before crossing the yellow line. Equip Rousing Rings against sleep if available.",
       "Focus on one Kylla at a time. Kabuff helps against physical hits, but keep HP high for Swoosh. Fizzle can limit spells. Use Dazzle-me-not if blinded.",
       {
         "id": "dq3.pyramid.19",
