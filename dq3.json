@@ -474,7 +474,7 @@
       },
       "#Promontory Passage · Coast",
       "From the sign west of Aliahan’s bridge, follow the coastline south to the tip of the promontory.",
-      "Follow the underground route toward the tower. Use the map landmarks for these side branches, reversing the order if entering from the tower.",
+      "Enter the passage at the tip. Open the map and check the branches below as you head toward Dreamer’s Tower.",
       {
         "id": "dq3.promontory.1",
         "text": "North centre · Seed of Defence"
@@ -534,14 +534,14 @@
       "#2F · Boomerang detour",
       {
         "id": "dq3.dreamers.4",
-        "text": "NE stairs to isolated chest · Boomerang"
+        "text": "Take the NE stairs up, then open the chest · Boomerang"
       },
       "!Return down the same stairs. Equip the Boomerang for clearing groups and head west.",
       {
         "id": "dq3.dreamers.5",
         "text": "NW chest · Leather Shield"
       },
-      "Back at the 2F arrival point, go south and turn left at the bottom.",
+      "Walk back to the stairs where you first entered 2F. Go south, then turn left at the bottom of the map.",
       {
         "id": "dq3.route.medals.4",
         "text": "<b>Mini Medal #4</b> · South-central chest"
@@ -679,7 +679,7 @@
         "text": "Right branch from the tail · Rousing Ring"
       },
       "#B3 · Pit detour",
-      "Drop through a pit for the isolated lower chamber. The main route requires returning upstairs.",
+      "On B2, step into a pit to reach B3. Check both pots and the chest below.",
       {
         "id": "dq3.path.5",
         "text": "West pot · 32 G"
@@ -693,10 +693,10 @@
         "text": "South chest · Chain Sickle"
       },
       "#B2 · Beyond the pits",
-      "Climb back to B2. Follow the intact ledges around the pits and clear the northeast spur before the southwest pair.",
+      "Climb the stairs back to B2. Walk along the solid edges around the pits. Take the NE branch first, then head SW.",
       {
         "id": "dq3.path.8",
-        "text": "NE dead-end barrel · Cower Ring (cursed)"
+        "text": "Barrel at the end of the NE branch · Cower Ring (cursed)"
       },
       {
         "id": "dq3.path.9",
@@ -707,7 +707,7 @@
         "text": "Search the ground directly south on the lower branch · Seed of Life"
       },
       "#B3 · Three doors",
-      "Descend by stairs this time. Clear the right and middle doors before taking the left one.",
+      "On B2, take the stairs down. On B3, check the right and middle doors first, then go through the left door.",
       {
         "id": "dq3.path.11",
         "text": "Right room · Tortoise Shell"
@@ -929,7 +929,7 @@
         "text": "Bestiary #016 · <b>Putrefido</b>"
       },
       "#Romarian Outpost",
-      "Go west from Romaria toward the Portoga crossing.",
+      "Walk west from Romaria to the outpost.",
       {
         "id": "dq3.route.medals.9",
         "text": "<b>Mini Medal #9</b> · Pot at the entrance"
@@ -968,7 +968,7 @@
     "chapter": "Romaria & the Underground Lake",
     "lines": [
       "#Romarian canyon · Sparkles & clearings",
-      "From Romarian Road, go north into the canyon. Save the eastern bridge until Norvik is awake. ★ marks a secret spot.",
+      "Walk north into the canyon from Romarian Road. Stay on the west side of the bridge. ★ marks a secret spot.",
       {
         "id": "dq3.northlands.1",
         "text": "North of road · Antidotal Herb ×2, Moonwort Bulb ×3",
@@ -1183,21 +1183,34 @@
         "id": "dq3.route.bestiary.18",
         "text": "Bestiary #018 · <b>Crabid</b> · West of Khoryv"
       },
-      "Circle from far south of Skyfell Tower back toward the tower.",
+      "Return from the peninsula and cross the bridge. Follow the west side of the region south to the sparkle beside a small forest.",
       {
-        "id": "dq3.northlands.17",
-        "text": "Far south · Chimaera Wing ×2, Seed of Magic, Seed of Strength ×2",
+        "id": "dq3.northlands.21",
+        "text": "Beside the forest · Antidotal Herb ×4, Medicinal Herb ×3",
         "sparkles": [
           [
-            18,
-            112,
-            386
+            16,
+            163,
+            277
           ]
         ]
       },
+      "Walk SSW to the tower. Enter once to register Zoom, then step outside.",
+      {
+        "id": "dq3.northlands.20",
+        "text": "Continue SSW past the tower · Tangleweb, Dazzle-me-not ×3, Moonwort Bulb",
+        "sparkles": [
+          [
+            17,
+            139,
+            321
+          ]
+        ]
+      },
+      "Look for a lone tree just south of the tower. Enter it.",
       {
         "id": "dq3.northlands.18",
-        "text": "Slime Earrings",
+        "text": "Pot · Slime Earrings",
         "spot": "Tree SW of Skyfell Tower",
         "secret": [
           8,
@@ -1207,28 +1220,17 @@
       },
       {
         "id": "dq3.northlands.19",
-        "text": "Torc of Truth",
+        "text": "Pouch on the tree · Torc of Truth",
         "spot": "Tree SW of Skyfell Tower"
       },
       {
-        "id": "dq3.northlands.20",
-        "text": "SW of tower · Tangleweb, Dazzle-me-not ×3, Moonwort Bulb",
+        "id": "dq3.northlands.17",
+        "text": "Walk SW from the tree to the far corner · Chimaera Wing ×2, Seed of Magic, Seed of Strength ×2",
         "sparkles": [
           [
-            17,
-            139,
-            321
-          ]
-        ]
-      },
-      {
-        "id": "dq3.northlands.21",
-        "text": "North of tower · Antidotal Herb ×4, Medicinal Herb ×3",
-        "sparkles": [
-          [
-            16,
-            163,
-            277
+            18,
+            112,
+            386
           ]
         ]
       },
@@ -1246,7 +1248,7 @@
     "title": "Skyfell Tower",
     "chapter": "Romaria & the Underground Lake",
     "lines": [
-      "Enter the tower from the south.",
+      "Zoom back to Skyfell Tower and enter from the south.",
       "The crown quest is optional. Clear it now for a medal, a recruit and two boss entries.",
       "#Skyfell Tower · 1F & 2F",
       {
@@ -1314,9 +1316,9 @@
       "#5F & 6F · Pursuit",
       {
         "id": "dq3.skyfell.16",
-        "text": "Follow the fleeing gang upstairs and trigger the trapdoor"
+        "text": "Follow the gang up to 6F and approach the leader"
       },
-      "Climb back to 6F after the fall. Empty both chests before following the gang off the tower.",
+      "After the floor opens under you, climb back to 6F and open both chests.",
       {
         "id": "dq3.skyfell.17",
         "text": "Left chest · Skull Ring"
@@ -1355,7 +1357,7 @@
       "#Romaria Castle · Return the crown",
       {
         "id": "dq3.crown.1",
-        "text": "Return the crown to the king"
+        "text": "Zoom to Romaria and return the crown to the king in the castle"
       },
       "Choose Yes when offered the throne for the Steam achievement.",
       {
@@ -1666,13 +1668,13 @@
       "Head south from Faerie Village to the Underground Lake. Save the restricted shop for a later disguise.",
       {
         "id": "dq3.lake.1",
-        "text": "First fork, left dead end · 239 G"
+        "text": "At the first fork, follow the left passage to the chest · 239 G"
       },
       {
         "id": "dq3.route.medals.17",
         "text": "<b>Mini Medal #17</b> · North branch at second fork, NE chest"
       },
-      "Take the middle southern descent first. This B2 pocket is a detour.",
+      "At the south side of B1, take the middle stairs down.",
       "#B2 · East pocket",
       {
         "id": "dq3.lake.3",
@@ -1682,7 +1684,7 @@
         "id": "dq3.route.friends.10",
         "text": "Recruit · <b>Antony · Antgobbler</b> · Near the cloak chest"
       },
-      "Retrace to B1. Take the leftmost descent for the main B2 section.",
+      "Climb back to B1. This time take the westernmost stairs down.",
       "#B2 · West and healing spring",
       "!The north spiral at the first junction leads to free healing. At the northern fork clear both arms, then take the SW exit.",
       {
@@ -1711,11 +1713,11 @@
       },
       {
         "id": "dq3.lake.10",
-        "text": "SW dead end · 621 G"
+        "text": "Follow the SW passage to the chest · 621 G"
       },
       {
         "id": "dq3.lake.11",
-        "text": "Chest east of that dead end · Chimaera Wing"
+        "text": "Chest east of the 621 G chest · Chimaera Wing"
       },
       "#B4 · Southern descent",
       {
@@ -2217,7 +2219,7 @@
     "lines": [
       "#Ibis Palace · Side entrances",
       "Continue into the palace while it’s dark for the throne and western 2F recruit.",
-      "Before the main doors, explore the isolated right side near the southern entrance. Then wrap around to the northwest beyond the columns.",
+      "Before entering the main doors, check the right side of the southern entrance. Follow the columns around to the NW.",
       {
         "id": "dq3.ibis-palace.1",
         "text": "Right side near entrance · Turban"
@@ -2285,15 +2287,15 @@
       "Starting count · 22 medals after Ibis Palace. Story steps are marked. Other rows cover full completion, including the optional claws run.",
       "!When a <b>Mummy</b> appears, switch to manual tactics. Leave one alive and defend until it calls a <b>Walking Corpse</b>. Kill the summon before the Mummy. Mummy Boys are a different enemy.",
       "#Pyramid · 1F main entrance",
-      "Use the front door. Skirt the grey scales of justice at both crossroads. Save the drop for your second trip. Spells work above ground.",
+      "Enter through the front door. Walk around the grey scales on the floor at both crossroads to stay on 1F.",
       "At the first scales, sweep west, then cross back around the edge to the east.",
       {
         "id": "dq3.pyramid.1",
-        "text": "West dead end · empty chest counts for Nose for Treasure"
+        "text": "Chest at the end of the west passage · Empty, counts for Nose for Treasure"
       },
       {
         "id": "dq3.pyramid.2",
-        "text": "East dead end · Magic Water"
+        "text": "Chest at the end of the east passage · Magic Water"
       },
       {
         "id": "dq3.pyramid.3",
@@ -2309,7 +2311,7 @@
         "id": "dq3.pyramid.6",
         "text": "Top chest · Unsealant"
       },
-      "Return to the second scales and take the north dead end.",
+      "Return to the second set of scales. Follow the north passage to the end.",
       {
         "id": "dq3.pyramid.7",
         "text": "Pot · Coagulant"
@@ -2328,9 +2330,9 @@
       "At the west end take the south branch first.",
       {
         "id": "dq3.pyramid.10",
-        "text": "Southwest dead end · <b>Seed of Wisdom</b>"
+        "text": "Chest at the end of the SW branch · <b>Seed of Wisdom</b>"
       },
-      "Reverse direction and follow the opposite branch north. The northwest stairs go <b>down</b> to isolated treasure. Take them now.",
+      "Turn back to the junction and go north. Take the NW stairs <b>down</b> to 1F.",
       "#1F · Sealed-off wing",
       {
         "id": "dq3.pyramid.11",
@@ -2354,7 +2356,7 @@
       "Go back up the same stairs. Return south to the west junction, then east to the first crossroads. Turn south. At the next split check west before going east.",
       {
         "id": "dq3.pyramid.16",
-        "text": "Pot west of the 3F stairs · <b>Seed of Luck</b>"
+        "text": "Pot on the west branch · <b>Seed of Luck</b>"
       },
       "#3F · Stone door",
       "Take the south stairs up. Stay on the south side for both switches. The two inner buttons are traps.",
@@ -2794,7 +2796,7 @@
         "text": "Second pot · Seed of Defence"
       },
       "#Southwest tower",
-      "Use the ladder at the westernmost beacon in town. This is separate from the offshore Portoga Lighthouse you’ll visit by ship.",
+      "Walk to the westernmost beacon in town and climb its ladder.",
       {
         "id": "dq3.portoga.10",
         "text": "Behind the brazier at the top · Care Ring"
@@ -2827,7 +2829,7 @@
     "chapter": "Portoga & the black pepper",
     "lines": [
       "#Portoga Castle · Audience & treasury",
-      "Visit the castle for the Royal Missive before heading east of Asham.",
+      "From the western pier, head to Portoga Castle. Check outside the entrance before going in.",
       {
         "id": "dq3.portoga-castle.1",
         "text": "Outside, pot left of castle entrance · Unsealant"
@@ -2960,7 +2962,7 @@
         ]
       },
       "#Northbound",
-      "Keep to the western side until the coast. The building at the northern tip is a short inn stop, covered next.",
+      "Follow the west side north to the coast. Enter the inn at the tip.",
       {
         "id": "dq3.baharata-west.3",
         "text": "North of the clearing · Medicinal Herb ×3, Yggdrasil Leaf, Strong Medicine ×2",
@@ -3273,10 +3275,10 @@
           ]
         ]
       },
-      "Turn back north along the eastern cliff, keeping the edge on your right. Follow it out to the easternmost dead end.",
+      "Follow the cliff north with the drop on your right. Keep to the edge as it curves east.",
       {
         "id": "dq3.baharata-east.5",
-        "text": "Eastern dead end · 772 G, Divine Dagger ×2, Magical Skirt",
+        "text": "Eastern tip · 772 G, Divine Dagger ×2, Magical Skirt",
         "sparkles": [
           [
             55,
@@ -3339,7 +3341,7 @@
     "lines": [
       "#Kidnapper’s Cave · B1 north row",
       "Return to the cave mouth. No need to cross the bridge again.",
-      "Use the entrance stairs as your landmark in this grid of similar rooms. Sweep the north edge from right to left, then work south down the west edge. The southeast staircase advances the story.",
+      "On B1, use the entrance stairs to line up with the top row of rooms. Check that row from right to left, then follow the west wall south.",
       "!The B1 directions identify rooms relative to the map. The exact turns through the connecting doorways are unverified. Keep the floor map open when matching the grid.",
       "!Use Peep before opening the paired chests in the two northern corners. One in each pair is a trap. Neither fight adds a new bestiary entry.",
       {
@@ -3364,14 +3366,14 @@
         "id": "dq3.route.friends.22",
         "text": "Recruit · <b>Lecter · Cannibox</b> · Third room counting the entry room · Use Padfoot or a Monster Wrangler"
       },
-      "On the west edge count dead ends up from the bottom. The room with the NPC lies directly east of the barrel detour.",
+      "On the B1 map, find the bottom row. Count up to the second passage that ends against the west wall.",
       {
         "id": "dq3.kidnappers.6",
-        "text": "West edge, second dead end from bottom · Seed of Wisdom in barrel"
+        "text": "Barrel at the west wall · Seed of Wisdom"
       },
       {
         "id": "dq3.kidnappers.7",
-        "text": "NPC room · 337 G in barrel"
+        "text": "Enter the room directly east of the barrel · 337 G in the barrel by the NPC"
       },
       {
         "id": "dq3.kidnappers.8",
@@ -3391,7 +3393,7 @@
         "text": "Bestiary #047 · <b>Hoodie</b>"
       },
       "#B2 · Vault before the gang",
-      "Take the NW detour from the landing first. Clear the four chests, then return toward the central hideout.",
+      "Go down the SE stairs to B2. Turn NW from the landing and check all four chests.",
       {
         "id": "dq3.kidnappers.12",
         "text": "Full Plate Armour"
@@ -3556,7 +3558,7 @@
     "chapter": "Alltrades Abbey & the ship",
     "lines": [
       "#North from Alltrades",
-      "Walk north from Alltrades Abbey toward the tower. Skip the eastern pass for now. You’ll reach Mur by ship.",
+      "Leave Alltrades Abbey and walk north. Stay on the north path at the eastern pass.",
       {
         "id": "dq3.abbey-fields.5",
         "text": "North of abbey toward the tower · Medicinal Herb ×4, Antidotal Herb ×5, Black Pyjamas",
@@ -3568,7 +3570,7 @@
           ]
         ]
       },
-      "Enter the tower and climb to the <b>Words of Wisdom</b>. You’ll return to Portoga after the climb.",
+      "Enter the tower.",
       "#Tower of Transcendence · 1F portal",
       "!Bring Musk if you have no Monster Wrangler. Walk rather than dash on the ropes. The first rope is crossed east, the second west.",
       "Head north from the entrance toward the central teleportal. Loot both sides before using any stairs. This dungeon is optional for the ship.",
@@ -3589,8 +3591,8 @@
         "text": "Bestiary #063 · <b>Beakon</b>"
       },
       "!Metal Slimes also appear here. This is a convenient place to catch up after a vocation change.",
-      "#West stairs · Recruit and treasure only",
-      "Use the west staircase toward the southwest of 1F first. The far NW stairs are the main climb.",
+      "#1F · Southwest stairs",
+      "Take the southwestern staircase on 1F. Leave the stairs in the far NW corner for now.",
       {
         "id": "dq3.route.friends.27",
         "text": "Recruit · <b>Alutac · Catula</b> · 2F by the stairs · Use Musk or a Monster Wrangler"
@@ -3601,46 +3603,46 @@
       },
       "Descend both flights to 1F and take the far NW staircase.",
       "#2F · First tightrope",
-      "Cross east in a straight line. Falling here is a setback. The intentional drop comes much later.",
+      "Walk straight east across the rope to the opposite side.",
       {
         "id": "dq3.transcendence.7",
         "text": "Pot beyond the east end · Strong Medicine"
       },
-      "Descend the nearby stairs and take the blue portal. Three stairways form the hub for the next detours.",
+      "Descend the stairs beside the pot and step onto the blue portal.",
       "#Three stairways",
       {
         "id": "dq3.route.medals.40",
-        "text": "<b>Mini Medal #37</b> · South branch · Climb to the isolated 3F chest"
+        "text": "<b>Mini Medal #37</b> · Take the southernmost of the three staircases. Open the chest on 3F."
       },
       "Return to the same three stairs. Climb the north branch twice, then retrace both flights after the chest.",
       {
         "id": "dq3.transcendence.9",
         "text": "North branch · Silver Tiara"
       },
-      "Back at the hub, take the middle stairs, then the southern stairs on the next floor. This is the route onward.",
+      "At the three staircases, take the middle one. On the next floor, climb the south stairs.",
       {
         "id": "dq3.transcendence.10",
         "text": "3F southeast chest · 448 G"
       },
-      "#High rope · Clear both ends before dropping",
+      "#High rope · West end",
       "Climb the next two flights to the high rope. Cross west completely. Use the descending stairs at the far end first.",
       {
         "id": "dq3.transcendence.11",
         "text": "4F western detour · Battle Fork"
       },
-      "Return up to the rope’s west end. Take the upward flight to the highest chest.",
+      "Return to the west end of the rope. This time take the stairs going up.",
       {
         "id": "dq3.transcendence.12",
         "text": "Top chest · Hermes’ Hat"
       },
-      "#Hidden centre · Two deliberate drops",
+      "#High rope · Red banner",
       "!The Words of Wisdom book lets an eligible companion become a Sage at the abbey. It is consumed on use. A level 20 Gadabout can become a Sage without spending it.",
-      "!Return to the high rope. Step off immediately left of the red banner. You should land on a central platform beside a pot. Take the seed before the next drop.",
+      "!Walk back onto the high rope. Step off just left of the red banner to land beside a pot.",
       {
         "id": "dq3.transcendence.13",
         "text": "4F central pot · Seed of Stamina"
       },
-      "Drop from the right edge of the platform. Descend the nearby stairs and check the isolated chest to the right on 2F.",
+      "Step off the right edge of the platform. Go down the nearby stairs and open the chest on your right.",
       {
         "id": "dq3.transcendence.14",
         "text": "Central 2F chest · <b>Words of Wisdom</b>"
@@ -3669,9 +3671,8 @@
         "id": "dq3.portoga-ship.2",
         "text": "Story · Board at the dock south of the castle and sail out of town"
       },
-      "Sail south from Portoga to the lighthouse. The beacon in town was a separate stop.",
       "#Portoga Lighthouse",
-      "Board the ship at Portoga Castle and sail south to the separate lighthouse. This is a new location even if you climbed the beacon in town. Search each floor on the way up.",
+      "Sail south to the lighthouse. Land and search each floor on the way up.",
       {
         "id": "dq3.lighthouse.1",
         "text": "2F barrel · Tough Guy Tattoo"
@@ -3880,7 +3881,7 @@
           ]
         ]
       },
-      "Follow the river east. Watch the left bank for the landing west of Mur.",
+      "Follow the river east to the inlet. Check the water, then land on the north bank.",
       {
         "id": "dq3.mur-sea.2",
         "text": "Inlet sparkle · Wayfarer’s Clothes, 122 G, Silver Tiara",
@@ -4108,7 +4109,7 @@
         ]
       },
       "#New encounters east of the abbey",
-      "Check these on the way to the inn. Use Log kill for anything you’ve already defeated.",
+      "Check these encounters as you cross the pass. Use Log Kill for anything you’ve already defeated.",
       {
         "id": "dq3.route.bestiary.61",
         "text": "Bestiary #061 · <b>Ursa Minor</b>"
@@ -4169,7 +4170,7 @@
       },
       {
         "id": "dq3.wayfarer-fields.3",
-        "text": "Eastern dead end · Strong Medicine ×3, Special Medicine ×2, Seed of Strength ×2",
+        "text": "At the eastern tip · Strong Medicine ×3, Special Medicine ×2, Seed of Strength ×2",
         "sparkles": [
           [
             61,
@@ -4399,7 +4400,7 @@
           ]
         ]
       },
-      "Now sail NW to line up above the Shrine of the Dwarf. Cross the top edge and look for the sparkle near the bottom edge. Sail back south across the seam afterward.",
+      "Sail NW to the top of the world map, directly above the Shrine of the Dwarf. Keep sailing north across the edge. When you appear at the bottom of the map, look just right of centre.",
       {
         "id": "dq3.northern-ice.10",
         "text": "Near the bottom edge, just east of the map’s midpoint · 2,137 G, Staff of Antimagic",
@@ -4412,7 +4413,7 @@
         ]
       },
       "#Back toward the northern mountains",
-      "Enter the iceberg north of the mountain ring. All three items are hidden on the ground. <a href=\"https://www.youtube.com/watch?v=pIJQdDV_hpI&t=1353s\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the three pickups at 22:33 ↗</a>",
+      "Sail south across the bottom edge to return to the top of the map. Enter the iceberg just north of the ring of mountains. All three items are on the ground. <a href=\"https://www.youtube.com/watch?v=pIJQdDV_hpI&t=1353s\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the three pickups at 22:33 ↗</a>",
       {
         "id": "dq3.northern-ice.11",
         "text": "<b>Gusterang</b> · Find the small inlet cut into the ice. Search the ground immediately to its right.",
@@ -4826,7 +4827,7 @@
       "From the barrel look north at the locked complex. Enter the narrow gap between the central building and its right wing. The medal is outdoors.",
       {
         "id": "dq3.route.medals.44",
-        "text": "<b>Mini Medal #41</b> · Search the dead end of the eastern alley"
+        "text": "<b>Mini Medal #41</b> · Follow the eastern alley to the wall and search the ground"
       },
       "Go east from the alley and around the fence into the NE corner. If it’s still day, take the chest, rest until dusk and come back to the trees.",
       {
@@ -5039,7 +5040,6 @@
         "id": "dq3.shallows.4",
         "text": "Unlock the door and speak to the skeleton for the scene"
       },
-      "Zoom back to Mur with the Ultimate Key. The shop storeroom is now open.",
       "#Mur · Ground-floor shops",
       "Zoom to Mur and return to the shop building where you received Ortega’s Helm. Stay on the shop floor. The upstairs pots were the earlier visit.",
       {
@@ -5156,7 +5156,7 @@
         ]
       },
       "#Wayfarer’s Shrine · Two-bridge island",
-      "Sail south to the island with two bridges. Check the water SW of Wayfarer’s Shrine, then land there.",
+      "Sail south to the island with two bridges. Look for a shrine on the island. Check the water SW of it before landing.",
       {
         "id": "dq3.ibis-sea.4",
         "text": "SW of the shrine · 378 G, Aerofoil Earrings",
@@ -5440,7 +5440,7 @@
     "chapter": "Aliahan & the Green Orb",
     "lines": [
       "#West of Theddon · After dark",
-      "Leave Theddon after the jail fight. If it’s daylight, use the Night Light. Cross the river west of town and enter the lone tree.",
+      "Leave Theddon. If it’s daylight, use the Night Light. Cross the river west of town and enter the lone tree.",
       {
         "id": "dq3.route.friends.39",
         "spot": "54 · Tree west of Theddon",
@@ -5878,7 +5878,7 @@
         "spot": "47 · Rocks among the islands SW of Teleportal Shrine"
       },
       "#Teleportal Shrine island",
-      "Land east of the small islands. Clear the two west sparkles and register Teleportal Shrine before continuing south.",
+      "Land on the island east of the chain. Check the two sparkles on the west side, then enter the shrine.",
       {
         "id": "dq3.grimland-sea.12",
         "text": "Western cache · Moonwort Bulb ×4, Seed of Defence",
@@ -6001,7 +6001,7 @@
         ]
       },
       "#Entrance to the river maze",
-      "Turn into the broad inlet leading toward Persistence. Use the first fork and the island with a bridge as landmarks. Sweep the eastern bank now so you can leave by Zoom later.",
+      "Follow the coast south by ship. Turn NW into the wide river mouth and follow the east bank to the first fork.",
       {
         "id": "dq3.merchant-coast.4",
         "text": "Mouth of inlet · Gold Chain, 224 G, Rousing Ring",
@@ -6057,7 +6057,7 @@
           ]
         ]
       },
-      "Enter Persistence inside the C-shaped mountains. Clear the houses now and rest until night at the inn before sailing again.",
+      "Look inside the C-shaped mountain range for the village. Land and enter Persistence.",
       {
         "id": "dq3.merchant-coast.9",
         "text": "Register Persistence for Zoom"
@@ -6125,7 +6125,7 @@
         "text": "<b>Mini Medal #48</b> · Pot inside the northern house"
       },
       "#Outside town",
-      "Check the grassland for both entries. Rest until night and board near Persistence.",
+      "Leave town and check the grassland for both encounters.",
       {
         "id": "dq3.route.bestiary.67",
         "text": "Bestiary #067 · <b>Toxic Zombie</b>"
@@ -6148,6 +6148,7 @@
     "chapter": "Eastern coast & Merchantburg",
     "lines": [
       "#Persistence · NE marsh at night",
+      "Rest until night at the inn in Persistence, then board the ship outside town.",
       "Take the NE channels to the purple marsh. Land and enter the clearing while it’s dark.",
       {
         "id": "dq3.persistence-inlets.1",
@@ -6249,7 +6250,7 @@
         ]
       },
       "#Western beach · Medal detour",
-      "Zoom to Persistence to bring the ship back nearby. From the river mouth south of town, count the channels heading west. Take the fourth westward branch to the isolated beach and enter the rock clearing. Look for the Iron Lance sparkle. The separate clearing beside it contains the medal.",
+      "Zoom to Persistence and board the ship. From the river mouth south of town, count the channels heading west. Take the fourth westward branch to the beach. Land and collect the sparkle before entering the clearing beside it.",
       {
         "id": "dq3.persistence-inlets.10",
         "text": "Beach sparkle · Iron Lance, Leather Cape",
@@ -6348,8 +6349,8 @@
         "text": "<b>Mini Medal #50</b> · Search the floor by the tub in the NE corner"
       },
       "!The Dragontail Whip unlocks at 50 medals. Check the well next time you visit Aliahan.",
-      "Start the next stretch at the Romarian Outpost. The two connected portals save separate trips to the shrine and promontory.",
       "#Romarian Outpost · Southern gate",
+      "Zoom to Romarian Outpost and look for the southern gate.",
       "Descend and take the middle path south. Unlock the grey gate. Walk around the glowing portal before stepping onto it.",
       {
         "id": "dq3.route.friends.48",
@@ -6419,8 +6420,9 @@
         "id": "dq3.olivia-key.4",
         "text": "Ground just right of the left lamp post · <b>Holy Talisman</b>"
       },
-      "!The western water passage still requires the Lovers’ Locket. Zoom back to your Merchant’s town.",
+      "!Leave the western current alone until you have the Lovers’ Locket.",
       "#Merchantburg · First shop",
+      "Zoom to the town named after your Merchant.",
       "Use the town’s new name in the Zoom list. If the shop appeared on an earlier visit, you can count it now.",
       "!If the settlement hasn’t advanced, continue the story and return at the next growth reminder. The theatre, uprising and Yellow Orb come later.",
       {
@@ -6448,7 +6450,7 @@
     "lines": [
       "#Merchantburg · Sail south",
       "Board on the coast beside your Merchant’s town. Sail south into the gulf.",
-      "Look for the lone rocks north of Wayfarer’s Chapel. Match recruits by species if the names differ.",
+      "Look for a cluster of rocks in the middle of the gulf between the two eastern continents. Enter the rocks. Match recruits by species if the names differ.",
       {
         "id": "dq3.route.friends.37",
         "text": "Recruit · <b>Zippy · Wyrtle</b> · Check after dark if absent",
@@ -6465,7 +6467,7 @@
         "spot": "51 · Central gulf rocks"
       },
       "#East coast to Pirates’ Den",
-      "Pick up the northern cache before tracing the east coastline south toward the pirate settlement.",
+      "Sail a short way south to the sparkle off the north shore. Then follow the east coast all the way down to the southern end of the continent.",
       {
         "id": "dq3.pirate-sea.3",
         "text": "Water north of continent · Silk Robe, Magic Armour, Hermes’ Hat",
@@ -6479,7 +6481,7 @@
       },
       {
         "id": "dq3.pirate-sea.4",
-        "text": "Sea NE of Pirates’ Den · Top Hat, Smart Suit, 132 G",
+        "text": "Offshore near the southern end of the east coast · Top Hat, Smart Suit, 132 G",
         "sparkles": [
           [
             191,
@@ -6492,13 +6494,13 @@
         "id": "dq3.pirate-sea.5",
         "text": "Register Pirates’ Den at the southern end of the continent"
       },
-      "Register the den now. After the offshore pickups and Lozamii, return in daylight for the Red Orb.",
-      "#Lozamii · SE cape",
-      "From the cape aim southeast into open water. Look for the rocks northeast of Lozamii, then the sparkle on the approach to the tiny island.",
+      "Leave the den and board your ship at the SE cape.",
+      "#SE cape · Offshore rocks",
+      "Sail SE to the rocks in open water. Enter them and check both pots.",
       {
         "id": "dq3.lozamii-sea.1",
         "text": "Pot · 725 G",
-        "spot": "52 · Rocks between the cape and Lozamii",
+        "spot": "52 · Rocks SE of the cape",
         "secret": [
           39,
           671,
@@ -6508,12 +6510,12 @@
       {
         "id": "dq3.lozamii-sea.2",
         "text": "Pot · Hermes’ Hat",
-        "spot": "52 · Rocks between the cape and Lozamii"
+        "spot": "52 · Rocks SE of the cape"
       },
-      "#Lozamii · Island & outer sea",
+      "#Lozamii · Tiny island",
       {
         "id": "dq3.lozamii-sea.3",
-        "text": "Approach to Lozamii · Bronze Knife ×3, Turban ×2",
+        "text": "Sail west and slightly south from the rocks toward the tiny island · Bronze Knife ×3, Turban ×2",
         "sparkles": [
           [
             102,
@@ -6865,7 +6867,7 @@
           ]
         ]
       },
-      "!Stop at #177 for now. You’ll walk through the desert from Fifer’s Spire and finish at this land bridge when you recruit Manny.",
+      "!Stop at #177. The guide covers the sand farther north on the walk from Fifer’s Spire.",
       "#Two stops below the poison pools",
       "Locate the purple patches on the region map. Use their southern edge as your reference and sweep from west to east without crossing the poison.",
       {
@@ -7208,7 +7210,7 @@
           ]
         ]
       },
-      "!Leave #244 on the raised sand east of here for Ramia. Continue SW to Manny. If you missed #177 on the Pirates’ Den route, grab it on the way across the land bridge.",
+      "!Leave #244 on the raised sand to the east until you can fly. If you missed #177 on the Pirates’ Den route, it’s on the land bridge to the SW.",
       "#South across the land bridge · Night",
       "From the sand, walk SW across the narrow strip of land connecting the two continents. Stay on foot. Where the mountains meet the west coast, use the Night Light if needed and enter the clearing.",
       {
@@ -7260,16 +7262,15 @@
         "id": "dq3.fifer-lower.6",
         "text": "NW stairs (top left) · 2F east chest · Edged Boomerang"
       },
-      "Skip the NE stairs (top right) · Empty dead end.",
+      "Back on 1F, face the two staircases on the right. Skip the upper one (NE).",
       "Take the <b>SE stairs (bottom right)</b>. On 2F, walk west, then north to the NW staircase up to 3F.",
       "#3F to 4F",
       "On 3F, take the nearby stairs up to 4F. You can’t reach the four chests in the middle from here.",
-      "On 4F, head west past the first staircase, then turn south.",
+      "On 4F, follow the passage west. Pass the first staircase without taking it, then turn south.",
       {
         "id": "dq3.fifer-lower.10",
         "text": "Descend the south stairs to 3F · Chest · Hen’s Tooth"
       },
-      "Take the same stairs back up to 4F.",
       "#Tower encounters",
       {
         "id": "dq3.route.bestiary.70",
@@ -7292,9 +7293,8 @@
     "title": "Fifer’s Spire · Rope drop",
     "chapter": "Fifer’s Spire & Blue Orb",
     "lines": [
-      "#Fifer’s Spire · 4F to 5F",
-      "From the south stairs on 4F, head east. Pass the eastern staircase and turn north to the stairs up to 5F.",
-      "#5F · Ropes from west to east",
+      "#Fifer’s Spire · 4F to the 5F ropes",
+      "From the Hen’s Tooth chest, take the same stairs back up to 4F. Head east. Pass the staircase on the east side without taking it, then turn north. Climb the northern stairs to 5F.",
       "The thin lines on the map are ropes you can walk across. Start with the westernmost rope and walk back along each rope after checking its chest.",
       {
         "id": "dq3.fifer-ropes.2",
@@ -7353,7 +7353,7 @@
         "text": "East chest beyond the priest · Prayer Ring"
       },
       "#Outside the cave",
-      "Walk toward Gaia’s Navel. Check NE of the entrance, then continue west past the cave.",
+      "Walk west from the sanctuary toward the cave. Check the ground NE of its entrance, then walk west past it.",
       {
         "id": "dq3.lanson-trial.6",
         "text": "NE of the cave · Iron Lance, Chain Mail",
@@ -7448,7 +7448,7 @@
     "lines": [
       "#Gaia’s Navel · B3 orb chamber",
       "Return to B2. Walk east and descend the NE stairs.",
-      "Skip the south branch at the first fork. Follow the other passage toward the orb. Stop before approaching it.",
+      "At the first fork on B3, go north past the stone faces. Stop when you see the orb.",
       "!Restore HP and MP. Equip spell protection against fire and wind. Magic Shield, Asbestos Earrings and Aerofoil Earrings are useful here.",
       "#Solo boss fight",
       "!<b>Lightning</b> · Madvlad and Chiromancer both take ×1.5 from Zap spells. Use Zapple or Lightning Slash.",
@@ -7489,7 +7489,7 @@
     "chapter": "Jipang & the Purple Orb",
     "lines": [
       "#Lanson to Wayfarer’s Inn",
-      "Leave the blue wall crystal for later. Return to Lanson and reunite with your party.",
+      "Return to Lanson and reunite with your party.",
       "!If Croaker is still unchecked, revisit the clearing west of the cave by day with your Monster Wrangler leading.",
       "#Islands below the inn",
       "Zoom to Wayfarer’s Inn. Bring a Fading Jenny if travelling without a Monster Wrangler. Board and sail SW to the first island, then work east to Jipang.",
@@ -7724,19 +7724,19 @@
         "text": "Return to the main path. At the four-way junction, go east for Magic Water"
       },
       "#South passage",
-      "Return to the junction and go south. Take the shorter right branch.",
+      "Back at the four-way junction, head south into the open area. Take the passage on the right.",
       {
         "id": "dq3.orochi-lair.6",
-        "text": "Dead-end chest · Light Shield"
+        "text": "Chest at the end of the right passage · Light Shield"
       },
-      "Backtrack and follow the longer branch south. Turn east at the fork near the stairs.",
+      "Return to the open area. Take the left passage, then turn east at the fork.",
       {
         "id": "dq3.route.friends.59",
         "text": "Recruit · <b>Alice · Magmalice</b> · End of the east branch"
       },
       {
         "id": "dq3.orochi-lair.9",
-        "text": "Return to the stairs. Cross the bridge opposite them · Mask of Implacability"
+        "text": "Return to the fork and go north to the stairs. Cross the bridge to the east · Mask of Implacability"
       },
       "!The mask is cursed. Leave it unequipped.",
       {
@@ -7744,17 +7744,17 @@
         "text": "Bestiary #081 · <b>Magmalice</b>"
       },
       "#B2 · West chest",
-      "Descend the stairs. Walk north to the three-way junction.",
+      "Cross back over the bridge and go down the stairs. Walk north to the three-way junction.",
       {
         "id": "dq3.route.medals.64",
         "text": "<b>Mini Medal #62</b> · West branch · Chest"
       },
-      "Return to the junction. Go east and stop before Orochi.",
       "!Defeat a wild Magmalice for the Bestiary. Recruiting Alice counts separately.",
       "#First Orochi fight · Lair",
       "!<b>Orochi</b> · Use your strongest Crack spell (×1.6). The Hero can use Zapple (×1.2). Frizz, Sizz and fire breath do no damage.",
       "!Equip fire protection and Full Moon Rings. Give Moonwort Bulbs to multiple characters so someone can cure paralysis if your healer is hit.",
       "Use Insulatle if available. Keep the party healed against fire breath. Dazzle helps against physical attacks.",
+      "Return to the junction. Heal and save, then take the east passage to start the fight.",
       {
         "id": "dq3.orochi-purple.3",
         "text": "Defeat Orochi in the lair · Orochi’s Sword"
@@ -7828,7 +7828,7 @@
       },
       {
         "id": "dq3.manoza-approach.4",
-        "text": "NW dead end by the water · Medicinal Herb, Seed of Strength, Seed of Luck ×2",
+        "text": "At the water’s edge to the NW · Medicinal Herb, Seed of Strength, Seed of Luck ×2",
         "sparkles": [
           [
             210,
@@ -7858,7 +7858,7 @@
       },
       "!If it’s already night, rest until dusk and return through the chapel. The Night Light skips dusk.",
       "#Mountain path to Manoza",
-      "Follow the mountain counterclockwise toward Manoza. Watch for Ursa Major on this walk or on the later cave trip.",
+      "Walk counterclockwise around the mountain until you see the town. Watch for Ursa Major along the way.",
       "Before entering Manoza, collect the sparkle just east of town.",
       {
         "id": "dq3.manoza-jail.17",
@@ -7987,7 +7987,7 @@
     "chapter": "Manoza & Ra’s Mirror",
     "lines": [
       "#Manoza Castle · Kitchen to north garden",
-      "Walk east across the courtyard and unlock the side entrance. Enter by day. Save the throne room until after the roof.",
+      "Walk east across the courtyard and unlock the side entrance by day. Start in the kitchen.",
       {
         "id": "dq3.route.medals.67",
         "text": "<b>Mini Medal #65</b> · Kitchen on your left · NW barrel"
@@ -8136,7 +8136,7 @@
         "text": "Bestiary #089 · <b>Shadow</b>"
       },
       "#B2 · First nine chests",
-      "Descend to B2. Leave the hole south of the stairs for the return trip. Follow the chest trail from the entrance.",
+      "Descend to B2. Walk around the hole directly south of the stairs. Count the chests from the landing.",
       "!Give each character a Dieamend if available. Mimics can cause instant death. Use Peep to check a chest if you lose count.",
       {
         "id": "dq3.manoza-cave.7",
@@ -8178,7 +8178,7 @@
         "id": "dq3.manoza-cave.16",
         "text": "9 · Mimic"
       },
-      "#Four dead ends",
+      "#B2 · Four corner chests",
       "Check each corner, returning to the junction after each chest.",
       {
         "id": "dq3.manoza-cave.19",
@@ -8249,7 +8249,7 @@
         "text": "NE chest · Yggdrasil Leaf"
       },
       "#B3 · Outer passage",
-      "Take the stairs down before using the hole. Walk west.",
+      "Take the stairs at the south end of B2. On B3, turn west at the fork and follow the passage north.",
       {
         "id": "dq3.manoza-mirror.13",
         "text": "West chest · Cat Suit"
@@ -8274,7 +8274,7 @@
       },
       "#Manoza Castle · King’s bedroom",
       "!Keep the Mod Rod for the Faerie Village shop before trading it in Grimland.",
-      "Use the castle’s east side door. Climb the NE tower twice, drop off its SW corner and cross the roof to the bedroom.",
+      "Enter the castle through its east door. Climb two flights in the NE tower. Step off the SW corner onto the roof and walk west to the bedroom door.",
       "!Equip Rings of Clarity against confusion. Heal and save before approaching the bed.",
       "!<b>Boss Troll</b> · Use Frizz spells (×1.3) or Crack spells (×1.2). Skip Bang (×0.3) and Woosh (×0.7).",
       {
@@ -8326,11 +8326,12 @@
       },
       "!Imhopep was on the Boss Troll page. If you missed him, visit the NW corner of Manoza cemetery at night.",
       "#Towers and towns",
-      "Zoom to Norvik, then work south from Aliahan through the early dungeons.",
+      "Zoom to Norvik.",
       {
         "id": "dq3.route.friends.65",
         "text": "Recruit · <b>Blasty · Rockbomb</b> · Norvik · Man west of inn · Ra’s Mirror"
       },
+      "Zoom to Aliahan. Visit Dreamer’s Tower, then the Path of Promise. Zoom to the Pyramid for the last stop.",
       {
         "id": "dq3.route.friends.66",
         "text": "Recruit · <b>Hagatha · Crone Ranger</b> · Dreamer’s Tower · Near inn · Ra’s Mirror"
@@ -8344,7 +8345,7 @@
         "text": "Recruit · <b>Shellvey · Imp</b> · Pyramid · 3F NW girl · Ra’s Mirror"
       },
       "#Sea detours",
-      "Sail west from Romaria to the island. Zoom to Teleportal Shrine for the last pair.",
+      "Zoom to Romaria and sail west to the island. Enter the clearing.",
       {
         "id": "dq3.route.friends.69",
         "text": "Recruit · <b>Merida · Mermaniac</b> · ★ Romaria west · Island woman · Ra’s Mirror",
@@ -8354,6 +8355,7 @@
           269
         ]
       },
+      "Zoom to Teleportal Shrine and speak to the priest with Ra’s Mirror.",
       {
         "id": "dq3.route.friends.70",
         "text": "Recruit · <b>Silly · Silhouette</b> · Teleportal Shrine · Priest · Ra’s Mirror"
@@ -8513,7 +8515,7 @@
         "id": "dq3.grimland-town.3",
         "text": "Other drawer · Top Hat"
       },
-      "!Finish your Faerie Village shopping first. If you need another Mod Rod later, win Rank 9 at Cantlin.",
+      "!Finish your Faerie Village shopping before trading the rod. You can win another at a Monster Arena later.",
       {
         "id": "dq3.ghost-deck.1",
         "text": "Grimland · NE house · Trade the Mod Rod for the Boatman’s Bone"
@@ -8820,7 +8822,7 @@
       "Land on the desert bank and approach the volcano.",
       {
         "id": "dq3.asham-river.1",
-        "text": "Register Mt. Necrogond for the return visit"
+        "text": "Approach Mt. Necrogond to register Zoom"
       },
       "#Asham branch",
       "Return to the boat. Follow the water toward Asham, pulling in on the east bank for the beach cache before continuing upstream.",
@@ -8926,22 +8928,22 @@
     "lines": [
       "#Maw of the Necrogond · L1",
       "Restock MP recovery items before entering the Maw.",
-      "Clear the branches before climbing. Return to the main junction after each dead end.",
+      "On B1, cross the bridge west and climb to L1. Go north to the top of the map, then east into the NE corner.",
       {
         "id": "dq3.maw-halls.1",
-        "text": "NE branch · Full Moon Ring"
-      },
-      {
-        "id": "dq3.maw-halls.2",
-        "text": "Centre branch · Thunderbolt Blade"
+        "text": "NE chest · Full Moon Ring"
       },
       {
         "id": "dq3.maw-halls.3",
-        "text": "NW branch · Sage's Elixir"
+        "text": "Head west along the north side · Sage’s Elixir"
+      },
+      {
+        "id": "dq3.maw-halls.2",
+        "text": "Backtrack east to the fork. Take the lower path east, then south and west to the central chest · Thunderbolt Blade"
       },
       {
         "id": "dq3.maw-halls.4",
-        "text": "West branch · Spiked Armour"
+        "text": "Continue west past the south exit to the chest · Spiked Armour"
       },
       {
         "id": "dq3.route.bestiary.100",
@@ -8951,18 +8953,20 @@
         "id": "dq3.route.bestiary.99",
         "text": "Bestiary #099 · <b>Armful</b>"
       },
-      "#L2",
-      {
-        "id": "dq3.maw-halls.5",
-        "text": "West pit chamber · South end · Angel Bell"
-      },
+      "#L2 · East passage and pits",
+      "Backtrack to the south exit you just passed. On L2, take the NE exit first.",
       {
         "id": "dq3.maw-halls.6",
-        "text": "East chamber · West chest · Mimic"
+        "text": "First chest in the east passage · Mimic"
       },
       {
         "id": "dq3.route.friends.77",
-        "text": "Recruit · <b>Trevor · Troll</b> · Maw of the Necrogond · L2 east room"
+        "text": "Recruit · <b>Trevor · Troll</b> · Follow the passage east from the chest"
+      },
+      "Take the east exit. When you reappear at the start of the passage, go west to the first L2 room. Head south at the fork and walk around the holes.",
+      {
+        "id": "dq3.maw-halls.5",
+        "text": "In the room with holes in the floor, check the north side · Angel Bell"
       },
       {
         "id": "dq3.route.bestiary.101",
@@ -8973,13 +8977,14 @@
         "text": "Bestiary #098 · <b>Goodybag</b>"
       },
       "#L3",
+      "Climb the ladder east of the Angel Bell. On L3, follow the north passage first.",
       {
         "id": "dq3.maw-halls.7",
         "text": "North branch · 3,024 G coins"
       },
       {
         "id": "dq3.route.friends.78",
-        "text": "Recruit · <b>Death · Mimic</b> · Maw of the Necrogond · L3 southern dead end"
+        "text": "Recruit · <b>Death · Mimic</b> · Return to the ladder and follow the south passage to the end"
       },
       "#Departure audit",
       "<b>71 medals · 78 recruits · 109 bestiary entries</b> if fully cleared.",
@@ -8994,11 +8999,11 @@
     "title": "Maw of the Necrogond · Pit and rivers",
     "chapter": "Ghost Ship & Necrogond",
     "lines": [
-      "#Maw of the Necrogond · L2 pit room",
-      "Go to the centre dead end and drop into the pit.",
+      "#Maw of the Necrogond · L3 east ledge",
+      "From the south passage, return to the ladder on L3. Walk east to the cliff and step off the edge. You’ll land in a room on L2.",
       {
         "id": "dq3.maw-rivers.1",
-        "text": "NW rock · Assassin's Dagger"
+        "text": "NW chest · Assassin’s Dagger"
       },
       {
         "id": "dq3.route.medals.72",
@@ -9006,13 +9011,14 @@
       },
       {
         "id": "dq3.maw-rivers.2",
-        "text": "South centre · Black Bandana"
+        "text": "SE chest · Black Bandana"
       },
       {
         "id": "dq3.maw-rivers.3",
-        "text": "South ladder to L3 · Chest · Mythril Helm"
+        "text": "Climb the south ladder to L3 and walk right to the chest · Mythril Helm"
       },
       "#L4 · River maze",
+      "Step off the ledge just north of the chest. Back on L2, take the north ladder. Walk east past the healing spot to L4.",
       "Clear the west bank first. Return to the central river and work east.",
       {
         "id": "dq3.maw-rivers.4",
@@ -9032,7 +9038,7 @@
       },
       {
         "id": "dq3.maw-rivers.8",
-        "text": "NE dead end · Yggdrasil Leaf"
+        "text": "Follow the NE passage to the end · Yggdrasil Leaf"
       },
       {
         "id": "dq3.maw-rivers.9",
@@ -9092,7 +9098,7 @@
         "text": "Seed of Magic"
       },
       "#Shrine of the Everbird",
-      "Zoom to the ice island. Climb the ladder and fill the remaining pedestals.",
+      "Zoom to the Shrine of the Everbird. Climb the ladder and place the orbs in the empty pedestals.",
       {
         "id": "dq3.silver-orb.6",
         "text": "Confirm all six orbs are placed and awaken Ramia"
@@ -9859,7 +9865,7 @@
         "id": "dq3.baramos-east.1",
         "text": "NW corner · Prayer Ring"
       },
-      "Return outdoors. Follow the water to the far NE dead end.",
+      "Return outdoors. Follow the water NE until you reach the rocks at the end of the bank.",
       {
         "id": "dq3.route.friends.86",
         "text": "Recruit · <b>Armstrong · Armful</b> · Night · NE waterfront · Bring a Monster Wrangler",
@@ -9871,7 +9877,7 @@
       },
       "!Boreal Serpent #092 can appear in Baramos’s Lair. If you skipped it on the ice island, use Log Kill when you defeat one.",
       "#East Tower",
-      "Climb the eastern entrance to the roof. Cross to the next stairs and descend into Central Tower.",
+      "Enter the east tower and climb to the roof. Cross the roof and take the stairs down into Central Tower.",
       {
         "id": "dq3.baramos-east.3",
         "text": "Centre chest · Mimic"
@@ -9921,7 +9927,7 @@
         "id": "dq3.baramos-throne.5",
         "text": "Go south into Central Tower · Dragon Mail"
       },
-      "Backtrack to B1. Go east and climb. Cross the roof to the other half of South-East Tower.",
+      "Retrace your steps to B1. Go east and climb the stairs. Cross the roof and enter South-East Tower.",
       {
         "id": "dq3.baramos-throne.6",
         "text": "NE corner · Zombiesbane"
@@ -9962,7 +9968,7 @@
         "text": "Portoga · Speak to the couple on the SE pier for Siren’s Sword"
       },
       "#Dragon Queen’s castle · Mountain ring",
-      "Fly inside the cleared ring. Start by day on the east side of the entrance.",
+      "Fly back to the mountain ring on the NW continent. Land by the castle in the centre during the day. Check the east side of the entrance.",
       {
         "id": "dq3.route.friends.88",
         "text": "Recruit · <b>Spellie · Prestidigitator</b> · Castle of the Dragon Queen · East · Day",
@@ -10122,12 +10128,13 @@
         "id": "dq3.galen.5",
         "text": "Basement chest · Spiked Steel Whip"
       },
-      "#Talontear shortcut for later",
-      "Walk east to the desert. Register the tunnel entrance, then step back out.",
+      "#Desert · Talontear Tunnel",
+      "Walk east through the woods toward the sand. Check the trees before stepping into the desert.",
       {
         "id": "dq3.galen.6",
         "text": "NE woods just before desert · Cloak of Evasion, Feather Cap, Staff of Antimagic"
       },
+      "Continue east into the desert. Enter Talontear Tunnel to register Zoom, then come back out.",
       {
         "id": "dq3.galen.7",
         "text": "NE of tunnel at sand edge · Medicinal Herb ×2, Seed of Luck ×2"
@@ -10204,7 +10211,7 @@
       },
       {
         "id": "dq3.tantegel-east.6",
-        "text": "Far NE dead end · Seed of Stamina, Unsealant ×3"
+        "text": "Follow the foothills to their NE tip · Seed of Stamina, Unsealant ×3"
       },
       "#Departure audit",
       "<b>83 medals · 91 recruits · 120 bestiary entries</b> if fully cleared.",
@@ -10526,11 +10533,11 @@
       },
       {
         "id": "dq3.route.medals.97",
-        "text": "<b>Mini Medal #87</b> · Quagmire Cave · Southern dead end"
+        "text": "<b>Mini Medal #87</b> · Follow the south passage of Quagmire Cave to the end"
       },
       {
         "id": "dq3.legendary-gear.2",
-        "text": "SE dead end · Black Bandana"
+        "text": "End of the SE passage · Black Bandana"
       },
       {
         "id": "dq3.route.friends.105",
@@ -10615,7 +10622,7 @@
       },
       {
         "id": "dq3.route.medals.87",
-        "text": "<b>Mini Medal #88</b> · Alefgard inner sea · SE dead-end secret spot"
+        "text": "<b>Mini Medal #88</b> · Search inside the same rocks as Inky"
       },
       "#Departure audit",
       "<b>88 medals · 96 recruits · 124 bestiary entries</b> if fully cleared.",
@@ -10778,20 +10785,17 @@
     "chapter": "Alefgard · Southern towns",
     "lines": [
       "#Craggy Cave · B1",
-      "Zoom to Tantegel or sail north to the harbour and walk to town. Head SW from Tantegel to the cave. Save the NE staircase for last.",
-      {
-        "id": "dq3.craggy.1",
-        "text": "Pot NW of centre · Magic Water"
-      },
+      "Zoom to Tantegel or sail north to the harbour and walk to town. Head SW from Tantegel to the cave. Inside, go east and turn south at the fork.",
       {
         "id": "dq3.craggy.2",
-        "text": "SW branch · Banishing Bell"
+        "text": "Small room to the south · Banishing Bell"
       },
       {
         "id": "dq3.craggy.3",
-        "text": "SE room · Prayer Ring"
+        "text": "Walk east to the room just before the SE stairs · Prayer Ring"
       },
-      "#B2 · SE staircase",
+      "#Craggy Cave · SE stairs to B2",
+      "Go south down the SE stairs. Check both barrels on the left.",
       {
         "id": "dq3.craggy.4",
         "text": "First barrel · Cower Ring"
@@ -10802,26 +10806,35 @@
       },
       {
         "id": "dq3.craggy.6",
-        "text": "Search right of stairs · Goddess Ring"
+        "text": "Search behind the stairs on the right · Goddess Ring"
       },
-      "Return to B1 and go NE.",
+      "#Craggy Cave · NW stairs",
+      "Climb back to B1. Return to the fork near the entrance and take the north path into the candlelit room.",
       {
-        "id": "dq3.craggy.7",
-        "text": "NE room · Spirit Bracer"
+        "id": "dq3.craggy.1",
+        "text": "Check the pot on the right side of the room with candles · Magic Water"
       },
-      "#B2 · NE staircase",
-      {
-        "id": "dq3.route.medals.89",
-        "text": "<b>Mini Medal #91</b> · Craggy Cave · B2 SE chest"
-      },
+      "Continue north, take the NW stairs down and use Musk if you lack a Monster Wrangler.",
       {
         "id": "dq3.route.friends.97",
-        "text": "Recruit · <b>Armadeus · Armful</b> · Craggy Cave · B2 NW room"
+        "text": "Recruit · <b>Armadeus · Armful</b> · B2 room below the NW stairs"
+      },
+      "Return up the same stairs to B1.",
+      {
+        "id": "dq3.craggy.7",
+        "text": "Walk east to the large room. Take the east passage to the chest · Spirit Bracer"
+      },
+      "#Craggy Cave · NE stairs to B2",
+      "Return to the large room. Go south and take the stairs down to B2.",
+      {
+        "id": "dq3.route.medals.89",
+        "text": "<b>Mini Medal #91</b> · From the B2 landing go east. At the fork, keep going east to the chest."
       },
       {
         "id": "dq3.craggy.8",
-        "text": "NW room · Demon Spear"
+        "text": "Return to the fork and go north to the wall, then west into the small room · Demon Spear"
       },
+      "Return to the fork and take the south passage. Stay south at the next west turn, then follow the passage around to the far west room.",
       {
         "id": "dq3.craggy.9",
         "text": "West room · First chest · Sword of Ruin (cursed)"
@@ -11209,7 +11222,7 @@
       },
       {
         "id": "dq3.rimuldar-fields.4",
-        "text": "Northern desert dead end · Mirror Shield"
+        "text": "Follow the sand to its northern tip · Mirror Shield"
       },
       {
         "id": "dq3.rimuldar-fields.5",
@@ -11520,7 +11533,7 @@
       "Return to Lanson with the Hero leading. Accept the solo trial and descend to B3 via the NE stairs on B2.",
       {
         "id": "dq3.legendary-gear.5",
-        "text": "Take the south fork skipped on the Blue Orb trip · Use the Wrecking Ball at the blue wall for Zenithium"
+        "text": "At the first fork on B3, go south. Use the Wrecking Ball at the blue wall · Zenithium"
       },
       {
         "id": "dq3.legendary-gear.6",
@@ -11566,7 +11579,8 @@
         "id": "dq3.rubiss-front.2",
         "text": "Right chest · Gold"
       },
-      "#2F · Treasury",
+      "#Tower of Rubiss · SW stairs to 2F",
+      "From the chests, return to the junction and turn west. Follow the south passage to the SW stairs. Climb to 2F, then go north and east to the room with coloured arrows.",
       "!On arrow tiles, Up moves toward the orange arrow. Down moves away from it. Tap once per tile and recheck the next arrow.",
       {
         "id": "dq3.rubiss-front.3",
@@ -11622,8 +11636,8 @@
     "title": "Freeing Rubiss & the Rainbow Drop",
     "chapter": "Rubiss & the Rainbow Drop",
     "lines": [
-      "#Tower of Rubiss · Armour detour",
-      "On 3F take the SE stairs first. This route ends on 4F.",
+      "#Tower of Rubiss · NE stairs to 3F",
+      "From the 2F treasury, head east to the NE staircase and climb to 3F. Follow the passage south and take the SE stairs up to 4F.",
       {
         "id": "dq3.rubiss-rear.1",
         "text": "Cross the arrow tiles to the central chest · Auroral Armour"
@@ -11636,7 +11650,7 @@
         "id": "dq3.rubiss-rear.2",
         "text": "West room · Angel’s Robe"
       },
-      "Return to 3F.",
+      "Retrace your steps across the arrow tiles and go down the same stairs to 3F.",
       {
         "id": "dq3.route.medals.98",
         "text": "<b>Mini Medal #98</b> · Search just north of the rubble in the central room"
@@ -11646,7 +11660,7 @@
         "text": "NW room · Holy Talisman"
       },
       "#Rear stairs",
-      "Step through the north window on 3F. From the rear landing, take the new stairs up to 5F.",
+      "Step through the north window on 3F. Climb the stairs on the outside landing to 5F.",
       {
         "id": "dq3.rubiss-rear.4",
         "text": "East of centre · Elfin Elixir"
@@ -11711,16 +11725,18 @@
         "id": "dq3.talontear.2",
         "text": "SW corner · Ice Shield"
       },
-      "#B2",
+      "#Talontear Tunnel · East stairs to B2",
+      "Cross to the east side of B1 and take the stairs down. Follow the passage to the SW room.",
       {
         "id": "dq3.talontear.3",
         "text": "SW corner · 2,205 G"
       },
       {
         "id": "dq3.talontear.4",
-        "text": "East dead end · Thief’s Turban"
+        "text": "From the SW room, go north. Take the south branch off the second horizontal passage from the top of the map · Thief’s Turban"
       },
-      "#B3",
+      "#Talontear Tunnel · NW stairs to B3",
+      "Return to the passage and follow it to the NW corner. Go down the stairs to B3.",
       {
         "id": "dq3.talontear.5",
         "text": "South chest · Recovery Ring"
@@ -11790,12 +11806,12 @@
         "text": "Same clearing · Seed of Defence, Seed of Life, Seed of Strength"
       },
       "#Zoma’s Citadel · 1F side trip",
-      "Take a staircase down to B1. Avoid the repeating centre stairs.",
+      "The four spiral staircases on 1F all reach B1. Take the nearest one down. Walk around the pair of stairs in the middle of B1 and head to the north wall.",
       {
         "id": "dq3.zoma-gate.3",
         "text": "North centre · Hapless Helm (cursed)"
       },
-      "Return to 1F. Use Safe Passage in the SE room.",
+      "Go back up the stairs you used to enter B1. On 1F, head to the SE room and cast Safe Passage before stepping on the damage tiles.",
       {
         "id": "dq3.zoma-gate.4",
         "text": "SE damage tiles · Seed of Magic"
@@ -11810,7 +11826,7 @@
       },
       {
         "id": "dq3.zoma-gate.6",
-        "text": "Search behind the throne and take the hidden stairs"
+        "text": "Search behind the throne. Press the button, then descend the stairs that appear."
       },
       "#Departure audit",
       "<b>101 medals · 110 recruits · 136 bestiary entries</b> if fully cleared.",
@@ -11827,7 +11843,19 @@
     "title": "Zoma’s Citadel · Lower floors",
     "chapter": "Zoma’s Citadel",
     "lines": [
-      "#Zoma’s Citadel · B2 pit room",
+      "#Zoma’s Citadel · B2 landing",
+      "From the B2 landing, take the stairs down to B3 before heading north onto the arrow tiles. Walk west to the wall and turn north.",
+      {
+        "id": "dq3.zoma-depths.3",
+        "text": "Chest on the left · Bastard Sword"
+      },
+      "Use Fade or a Fading Jenny before approaching the slime if you lack a Monster Wrangler.",
+      {
+        "id": "dq3.route.friends.111",
+        "text": "Recruit · <b>Quicksilver · Liquid Metal Slime</b> · B3 · NW corner of the room"
+      },
+      "#B2 · Arrow tiles",
+      "Return up the same stairs to B2. Go north to the arrow tiles. Tap Up to move toward the orange arrow or Down to go the opposite way. Take the west and east paths first.",
       {
         "id": "dq3.zoma-depths.1",
         "text": "NW room · Scourge Whip"
@@ -11836,24 +11864,15 @@
         "id": "dq3.zoma-depths.2",
         "text": "NE room · 4,989 G"
       },
-      "Drop from B2 to the isolated B3 pit room before crossing the arrow tiles.",
-      {
-        "id": "dq3.zoma-depths.3",
-        "text": "West side · Bastard Sword"
-      },
-      {
-        "id": "dq3.route.friends.111",
-        "text": "Recruit · <b>Quicksilver · Liquid Metal Slime</b> · NW corner of the pit room"
-      },
-      "Climb back to B2. Tap Up to follow the orange arrow, Down to reverse it. Cross to the stairs for the main B3 route.",
       "#B3 · Main passage",
+      "Return to the middle path. Walk north and take the stairs down to B3.",
       {
         "id": "dq3.zoma-depths.4",
         "text": "NE room · Partly obscured chest · Dragon Dojo Duds"
       },
       {
         "id": "dq3.route.friends.112",
-        "text": "Recruit · <b>Sky · Soaring Scourger</b> · Zoma’s Citadel · B3 main route, SW dead end"
+        "text": "Recruit · <b>Sky · Soaring Scourger</b> · B3 · Follow the SW passage to the end"
       },
       {
         "id": "dq3.zoma-depths.5",
@@ -12056,9 +12075,9 @@
       "#Room 4 · Pyramid",
       {
         "id": "dq3.route.medals.103",
-        "text": "<b>Mini Medal #103</b> · SW dead end · South-facing chest"
+        "text": "<b>Mini Medal #103</b> · Follow the SW passage to the chest facing south"
       },
-      "Take the upper-right exit for the church detour.",
+      "Leave through the upper-right exit to visit the church.",
       {
         "id": "dq3.heavens-jail.1",
         "text": "Room 5 · Behind the priest · Dieamend"
@@ -12451,8 +12470,8 @@
         "id": "dq3.route.friends.119",
         "text": "Recruit · <b>Barry Moss · Baramonster</b> · West of the landing after the rightmost portal"
       },
-      "#Final warp",
-      "Go through the SE portal and follow the tile path to the last warp. Heal before entering.",
+      "#SE portal",
+      "Take the SE portal. Follow the tiles until you see another warp. Heal before stepping onto it.",
       "!<b>Pandora’s Boxes</b> · Use Kazap (×1.3) to damage the whole wave. Ice spells and ice breath deal only 30% damage.",
       "!Two Pandora’s Boxes are followed by four. Use Blasto to remove boxes before they heal. Defeat one normally first if you still need the Bestiary entry.",
       {
