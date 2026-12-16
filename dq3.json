@@ -7110,16 +7110,18 @@
       },
       {
         "id": "dq3.fifer-approach.3",
-        "text": "Nearby clearing · Central pot · Chimaera Wing",
+        "text": "Central pot · Chimaera Wing",
         "secret": [
           55,
           563,
           273
-        ]
+        ],
+        "spot": "Clearing NW of Fifer’s Spire"
       },
       {
         "id": "dq3.fifer-approach.4",
-        "text": "Search under the tree NW of the pot · 2,834 G"
+        "text": "Search under the tree NW of the pot · 2,834 G",
+        "spot": "Clearing NW of Fifer’s Spire"
       },
       "#Low hills and sand",
       "Head for the low hills NW of the desert.",
