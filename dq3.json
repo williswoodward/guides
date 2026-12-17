@@ -11440,17 +11440,19 @@
           ]
         ]
       },
+      "Board at the middle prong. Sail east out of the inlet, then north around the pointed end of the mountains on your right. Follow the coast NE to the narrow gap between the two mountain tips.",
       {
         "id": "dq3.sea-inner.15",
-        "text": "SE of central island · Iron Claws, Dragon Dojo Duds",
+        "text": "Water just north of the mountain tip · Iron Claws, Dragon Dojo Duds",
         "sparkles": [
           [
             322,
-            807,
-            907
+            751,
+            739
           ]
         ]
       },
+      "Sail north a short way and land on the beach to your right.",
       {
         "id": "dq3.sea-inner.16",
         "text": "East beach · Medicinal Herb ×2, Seed of Luck ×2",
