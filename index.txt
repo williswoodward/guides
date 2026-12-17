@@ -85,6 +85,9 @@ body:has(#mapBox[open]){overflow:hidden}
 #gearNote{position:fixed;z-index:30;width:min(310px,calc(100vw - 24px));padding:11px 14px;background:#fffef9;color:#203b36;border:1px solid #889d9580;border-left:4px solid var(--ink);border-radius:9px;box-shadow:0 6px 24px #001c2233;font:14px/1.45 system-ui;pointer-events:none}
 #gearNote strong{display:block;color:var(--ink);margin-bottom:4px}
 @media(prefers-color-scheme:dark){.gear-up{--ink:#80e1b3}.gear-use{--ink:#9bcaff}.gear-kit{--ink:#e2b4fd}#gearNote{background:#182c29;color:#f0f6f1}}
+.arena-team{border:0;margin:4px 0 6px;padding:0 10px;background:#eaf2eb;border-radius:8px;font-size:.93rem}
+.arena-team summary{color:#17594d;padding:8px 0}
+.arena-team p{margin:0;padding:0 0 9px}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -467,12 +470,23 @@ function draw(){
  }
  if(typeof l==='string'&&l.startsWith('#')){
  group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
+ const team=pages[i].arena;
+ if(team && team.before===l.id){
+  const panel=document.createElement('details');
+  panel.className='arena-team';
+  const title=document.createElement('summary'),lineup=document.createElement('b'),tip=document.createElement('p');
+  title.textContent='Arena team · Ranks '+team.ranks;
+  lineup.textContent=team.lineup;
+  tip.textContent=team.tip;
+  panel.append(title,lineup,tip);
+  group.append(panel);
+ }
  const el=document.createElement(l.id?'label':'p');
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit';if(bestiaryIds.has(l.id))el.classList.add('bestiary-entry')}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
  if(l.id&&!bestiaryIds.has(l.id)&&!el.classList.contains("recruit"))markGear(el.querySelector("span"),l.id,gearNotes);
  addTime(el,l.time);(branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
- for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('span').remove();
+ for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('summary span')?.remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
 function navigate(){location.hash=menu.value}
