@@ -7112,22 +7112,21 @@
         "text": "Return to the fork and go north to the stairs. Cross the bridge to the east · Mask of Implacability"
       },
       "!The mask is cursed. Leave it unequipped.",
-      {
-        "id": "dq3.route.bestiary.81",
-        "text": "Bestiary #081 · <b>Magmalice</b>"
-      },
-      "#B2 · West chest",
+      "#Orochi’s Lair · B2 west chest",
       "Cross back over the bridge and go down the stairs. Walk north to the three-way junction.",
       {
         "id": "dq3.route.medals.64",
         "text": "<b>Mini Medal #62</b> · West branch · Chest"
       },
-      "!Defeat a wild Magmalice for the Bestiary. Recruiting Alice counts separately.",
-      "#First Orochi fight · Lair",
-      "!<b>Orochi</b> · Use your strongest Crack spell (×1.6). The Hero can use Zapple (×1.2). Frizz, Sizz and fire breath do no damage.",
+      {
+        "id": "dq3.route.bestiary.81",
+        "text": "Bestiary #081 · <b>Magmalice</b> · Defeat one in a wild battle. Recruiting Alice counts separately."
+      },
+      "#Orochi’s Lair · B2 east passage",
+      "From the medal chest, walk east back to the three-way junction. Stop there to heal and save. Continue straight east when ready. The passage leads to a scene and the first Orochi fight.",
       "!Equip fire protection and Full Moon Rings. Give Moonwort Bulbs to multiple characters so someone can cure paralysis if your healer is hit.",
+      "!<b>Orochi</b> · Use your strongest Crack spell (×1.6). The Hero can use Zapple (×1.2). Frizz, Sizz and fire breath do no damage.",
       "Use Insulatle if available. Keep the party healed against fire breath. Dazzle helps against physical attacks.",
-      "Return to the junction. Heal and save, then take the east passage to start the fight.",
       {
         "id": "dq3.orochi-purple.3",
         "text": "Defeat Orochi in the lair · Orochi’s Sword"
@@ -7137,8 +7136,8 @@
         "text": "Bestiary #153 · <b>Orochi</b>"
       },
       "#Jipang Palace · Orochi rematch",
-      "!<b>Rematch</b> · Keep using ice (×1.6) or lightning (×1.2). Orochi is still immune to fire.",
       "Follow Orochi through the portal. Heal and save before speaking to the wounded ruler in Jipang.",
+      "!<b>Rematch</b> · Keep using ice (×1.6) or lightning (×1.2). Orochi is still immune to fire.",
       {
         "id": "dq3.orochi-purple.7",
         "text": "Refuse to keep the secret and defeat Orochi again"
