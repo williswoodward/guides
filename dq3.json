@@ -129,6 +129,16 @@
         "id": "dq3.town.10",
         "text": "Outside stairs, right of the table below · Training Togs"
       },
+      {
+        "shop": "Armour shop",
+        "offers": [
+          [
+            "Leather Armour",
+            180,
+            "+12 Defence. Check who still wears Plain Clothes after distributing the Training Togs. Save your gold for armour since a free Copper Sword is just west of town."
+          ]
+        ]
+      },
       "#Inn & eastern streets",
       {
         "id": "dq3.town.11",
@@ -393,6 +403,16 @@
       {
         "id": "dq3.reeve.4",
         "text": "Weapon shop barrel · Oaken Club"
+      },
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Chain Sickle",
+            360,
+            "+16 Attack against one target, up from 10 on the Copper Sword. Buy one if your second attacker still carries a club."
+          ]
+        ]
       },
       {
         "id": "dq3.reeve.5",
@@ -717,6 +737,16 @@
         "text": "Weapon shop, south pot · 43 G"
       },
       {
+        "shop": "Weapon shop",
+        "offers": [
+          [
+            "Iron Lance",
+            750,
+            "+24 Attack, up from 16 on the Chain Sickle. Swap off the Boomerang for single targets. Skip a second lance since you’ll find one on the way to Norvik."
+          ]
+        ]
+      },
+      {
         "id": "dq3.romaria.2",
         "text": "Item shop, west exterior barrel · Medicinal Herb"
       },
@@ -998,6 +1028,21 @@
       {
         "id": "dq3.khoryv.4",
         "text": "Item shop drawer · Boxer Shorts"
+      },
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Iron Claws",
+            970,
+            "+27 Attack for a Monster Wrangler or Martial Artist. A good single-target option for Skyfell Tower."
+          ],
+          [
+            "Chain Whip",
+            1300,
+            "+27 Attack against one group. Buy for a second group attacker if the first already has your Boomerang."
+          ]
+        ]
       },
       "#Bar & cemetery",
       {
@@ -1612,6 +1657,21 @@
         "id": "dq3.awaken.1",
         "text": "Use <b>Wakey Dust</b> in town to lift the sleeping curse"
       },
+      {
+        "shop": "Item shop",
+        "offers": [
+          [
+            "Cloak of Evasion",
+            1200,
+            "+28 Defence and a 1 in 8 dodge chance. Useful for a second fragile character if the arena cloak is already in use."
+          ],
+          [
+            "Steel Broadsword",
+            2000,
+            "+32 Attack. Equip the free B4 sword first. Buy another only if a second swordsman is still using an Iron Lance or weaker weapon."
+          ]
+        ]
+      },
       "#Departure audit",
       "<b>17 medals · 10 recruits · 30 bestiary entries</b> if fully cleared. Dreamstone returned and Norvik awake.",
       "Next · Asham · Road & town"
@@ -1751,6 +1811,16 @@
         "id": "dq3.asham.2",
         "text": "West weapon shop, outside barrel · Musk"
       },
+      {
+        "shop": "Armour shop · Regular prices",
+        "offers": [
+          [
+            "Bronze Shield",
+            680,
+            "+15 Defence. Pass your arena prize down first. Buy for anyone still using a Pot Lid or Leather Shield."
+          ]
+        ]
+      },
       "!Optional achievement · Save first. At the NW merchant refuse the inflated price three times before buying.",
       {
         "id": "dq3.asham.3",
@@ -1784,6 +1854,16 @@
       },
       "#Night · Centre",
       "!Leave the dance hall back room and locked NW building for the Magic Key tour.",
+      {
+        "shop": "Night weapon shop",
+        "offers": [
+          [
+            "Chain Whip",
+            1300,
+            "+27 Attack against a group, up from 19 on the Thorn Whip outside town. Skip if you bought one in Khoryv."
+          ]
+        ]
+      },
       "Put a male character first and speak to the woman outside the central building. Accept the invitations and check the cabinet before leaving.",
       {
         "id": "dq3.asham.10",
@@ -2005,6 +2085,21 @@
       {
         "id": "dq3.route.medals.22",
         "text": "<b>Mini Medal #21</b> · Inside weapon shop, SE pot"
+      },
+      {
+        "shop": "Weapon shop",
+        "offers": [
+          [
+            "Iron Helmet",
+            1100,
+            "+22 Defence. Compare with a Fur Hood on the Hero or Priest before the Pyramid."
+          ],
+          [
+            "Iron Axe",
+            2900,
+            "+37 Attack. Only 5 more than the Underground Lake sword. Save the gold if that sword is already on your main attacker."
+          ]
+        ]
       },
       {
         "id": "dq3.ibis.11",
@@ -2580,6 +2675,21 @@
         "id": "dq3.portoga.3",
         "text": "Locked northern house, first room on the left · Seed of Strength in wall bag"
       },
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Full Plate Armour",
+            3500,
+            "+39 Defence for the Hero or Warrior. Buy for a frontliner still in Chain Mail. A free suit comes in the Baharata area."
+          ],
+          [
+            "Spiked Steel Whip",
+            4200,
+            "+40 Attack against a group. A jump from the Chain Whip’s 27. Compare with your Rank 3 arena whip first."
+          ]
+        ]
+      },
       "Inside the shop building, use the red door leading outside to reach the enclosed yard. Return inside to reach the guest rooms.",
       {
         "id": "dq3.route.medals.29",
@@ -2926,6 +3036,21 @@
         "text": "Bestiary #044 · <b>Antguzzler</b> · Southern part of the region"
       },
       "#Baharata · Pepper shop & SW house",
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Fur Vest",
+            3900,
+            "Body type A only. +43 Defence with some fire and ice breath protection. Check your Thief or Monster Wrangler."
+          ],
+          [
+            "Staff of Sentencing",
+            3900,
+            "Use as an item for free Woosh against a group. A way for your healer to attack without spending MP. A free copy comes after you get the ship."
+          ]
+        ]
+      },
       "Look for the pepper shop south of the equipment shop. Follow the conversation about the kidnapped girl before leaving town.",
       {
         "id": "dq3.baharata.1",
@@ -3260,6 +3385,16 @@
       {
         "id": "dq3.abbey.2",
         "text": "Story · Obtain <b>Black Pepper</b> from the merchant"
+      },
+      {
+        "shop": "Abbey shop",
+        "offers": [
+          [
+            "Gusterang",
+            6200,
+            "+46 Attack to all enemies, up from 24 on the Edged Boomerang. Buy for a fast attacker if you want faster battles now. A free one comes on the ice island after you get the ship."
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.25",
@@ -3721,6 +3856,21 @@
         "text": "Go upstairs and speak with Peyta"
       },
       "#Shop building",
+      {
+        "shop": "Ground-floor shops",
+        "offers": [
+          [
+            "Magical Robes",
+            5500,
+            "+48 Defence and 33% less spell damage. Prioritize your Priest or Sage if they still wear basic robes."
+          ],
+          [
+            "Ice Shield",
+            3100,
+            "Cuts fire spells and fire breath by 25%. A free shield comes on the ice island, so buy only for an additional wearer."
+          ]
+        ]
+      },
       "Check both pots upstairs in the children’s room, then speak with the merchant downstairs during trading hours.",
       {
         "id": "dq3.route.medals.39",
@@ -4462,6 +4612,21 @@
         "text": "Equipment shop east of the tent, pot · Seed of Luck"
       },
       {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Magic Shield",
+            4300,
+            "Cuts spell damage by 25%. Give the free one from the Mur route to your most vulnerable caster first. Consider another for Theddon."
+          ],
+          [
+            "Magical Robes",
+            5500,
+            "+48 Defence and 33% spell protection. Pick these up for your healer if you skipped Mur."
+          ]
+        ]
+      },
+      {
         "id": "dq3.lanson.10",
         "text": "Tree north of the equipment shop, hanging bag · Thorn Whip"
       },
@@ -4799,6 +4964,21 @@
         "id": "dq3.wayfarer-shrine.2",
         "text": "Inside pot · Wayfarer’s Clothes"
       },
+      {
+        "shop": "Shrine shop",
+        "offers": [
+          [
+            "Full Moon Ring",
+            990,
+            "Resists paralysis. Keep one for your healer and buy another for a backup healer if needed."
+          ],
+          [
+            "Asbestos Earrings",
+            3300,
+            "Cut fire spells and breath by 25%. Check your bag first. The sailing route already includes several pairs."
+          ]
+        ]
+      },
       "Leave in daylight for the northern recruit. Check both sides of the river before sailing away.",
       "#Island · Across the river",
       "Start from the shrine. Sweep the two NW sparkles outward, then use the bridge to reach the north bank and the NE pickup.",
@@ -4933,6 +5113,21 @@
       },
       "#Theddon at night · NE ruins",
       "Step outside Theddon, use the Night Light and go straight back in. If it’s already night, stay in town.",
+      {
+        "shop": "SW equipment shop at night",
+        "offers": [
+          [
+            "Magic Armour",
+            6900,
+            "+50 Defence and 33% less spell damage. Upgrade from Full Plate (+39) before fighting in the jail."
+          ],
+          [
+            "Magical Skirt",
+            1400,
+            "A cheaper way to cut spell damage by 25%. Keep Magical Robes on anyone already wearing them."
+          ]
+        ]
+      },
       "Go to the open building beyond the NE poison pool. Talk to the villagers before heading downstairs.",
       {
         "id": "dq3.theddon.1",
@@ -5610,6 +5805,21 @@
       {
         "id": "dq3.persistence-town.1",
         "text": "Inn · Hanging bag on the north wall · Rabbit Tail"
+      },
+      {
+        "shop": "Item shop",
+        "offers": [
+          [
+            "Agility Ring",
+            3600,
+            "+22 Agility. Put it in slot 2 on a slow healer to act sooner without changing personality."
+          ],
+          [
+            "Anti-Freeze Earrings",
+            3300,
+            "Cut ice spells and freezing breath by 25%. Worth keeping for a party member without ice protection."
+          ]
+        ]
       },
       "Leave the inn and go to the southeast house. Check the pot outside before going in.",
       {
@@ -7202,6 +7412,16 @@
         "text": "SW shop · Upstairs pot · 434 G"
       },
       {
+        "shop": "SW shop · Merchant only",
+        "offers": [
+          [
+            "Abracadabracus",
+            12900,
+            "+82 Attack. Only worth buying for a Merchant in the active party. The Merchant building this town cannot use it while absent."
+          ]
+        ]
+      },
+      {
         "id": "dq3.merchantburg-inn.church-lamp",
         "text": "East of the church · Search the ground beside the lamp · 329 G"
       },
@@ -7347,6 +7567,21 @@
       {
         "id": "dq3.manoza-town.22",
         "text": "North of the bag · Red door room, NE drawer · Spiked Steel Whip"
+      },
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Phantom Mask",
+            4400,
+            "+34 Defence and a 1 in 8 dodge chance. If your Thief has the free mask from the Pirates’ Den, consider a second for your Monster Wrangler."
+          ],
+          [
+            "Dragon Shield",
+            6200,
+            "+47 Defence and 25% less fire and ice breath damage. Check the two free shields from the sailing route and Lanson first."
+          ]
+        ]
       },
       "Walk west toward the castle. Pass the gate and turn left.",
       {
@@ -7738,6 +7973,21 @@
       "#Merchantburg · Cabaret stage",
       "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the Merchantburg inn steps at the start of the Manoza visit for earlier loot.",
       {
+        "shop": "Once the equipment shop opens",
+        "offers": [
+          [
+            "Flame Shield",
+            9600,
+            "Cuts ice spells and freezing breath by 25%. Use against cold attacks. Keep your Dragon Shield for mixed breath fights."
+          ],
+          [
+            "Fire Claws",
+            16500,
+            "+80 Attack. Use as an item for Frizzle. Check for the free set from the sailing route before buying a second pair."
+          ]
+        ]
+      },
+      {
         "id": "dq3.yellow-orb.1",
         "text": "SE cabaret · Drawers left of the stage · Rabbit Ears"
       },
@@ -7791,6 +8041,16 @@
     "lines": [
       "#Crossing to Grimland",
       "!Before trading the Mod Rod, visit Faerie Village west of Norvik. Transform into a form the shopkeeper accepts. Stock up on Elfin Elixirs if affordable. You can win a replacement rod at the arena later.",
+      {
+        "shop": "Faerie Village · With the Mod Rod",
+        "offers": [
+          [
+            "Prayer Ring",
+            2500,
+            "Restores MP but can break. Check your spares before buying. A useful backup if Elfin Elixirs are too expensive."
+          ]
+        ]
+      },
       "Zoom to Mur. Sail north along the east coast of the forest to the snow NW of Shallows Shrine.",
       {
         "id": "dq3.mur-sea.8",
@@ -7840,6 +8100,21 @@
       {
         "id": "dq3.grimland-town.1",
         "text": "Chest west of the round pond · Battle Fork"
+      },
+      {
+        "shop": "Grimland shop",
+        "offers": [
+          [
+            "Zombiesbane",
+            12800,
+            "+68 Attack with bonus damage against undead. Check your bag for the free sword before spending gold on a second one for the Ghost Ship."
+          ],
+          [
+            "Flame Shield",
+            9600,
+            "Cuts ice spells and freezing breath by 25%. Available here if you missed the Merchantburg shop."
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.53",
@@ -8823,7 +9098,16 @@
       },
       "#Merchantburg · After the uprising",
       "Visit the NW house. Find your Merchant at Patty’s Place in Aliahan after the farewell.",
-      "!Save four Epic Aprons for the postgame. The town shop sells them.",
+      {
+        "shop": "Town shop · Save four for the trial",
+        "offers": [
+          [
+            "Epic Apron",
+            10500,
+            "Cuts spell damage by 25%. Save four for the postgame trial. A free one comes later, so buy only the shortfall."
+          ]
+        ]
+      },
       {
         "id": "dq3.merchant-final.1",
         "text": "Confirm the Merchant has returned to Patty’s roster"
@@ -9428,6 +9712,21 @@
       {
         "id": "dq3.tantegel.2",
         "text": "Shop · East plant · Seed of Magic"
+      },
+      {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Silver Shield",
+            13700,
+            "+63 Defence, up from 47 on the Dragon Shield. Use against physical attacks and keep the Dragon Shield for breath attacks."
+          ],
+          [
+            "Dragon Mail",
+            13800,
+            "Cuts fire spells and fire breath by 33%. Use the free suit from the Baramos route first."
+          ]
+        ]
       },
       {
         "id": "dq3.tantegel.3",
@@ -10159,6 +10458,21 @@
         "text": "Barrel by item shop · Chimaera Wing"
       },
       {
+        "shop": "Equipment shop",
+        "offers": [
+          [
+            "Bandit Mail",
+            39800,
+            "+104 Defence for a Warrior, Merchant or Monster Wrangler. A big physical upgrade. Keep Dragon Mail for fire attacks."
+          ],
+          [
+            "Power Shield",
+            32000,
+            "+76 Defence and free Midheal when used as an item. Buy for a frontliner who needs independent healing. Skip if the Sage’s Staff covers you."
+          ]
+        ]
+      },
+      {
         "id": "dq3.damdara.6",
         "text": "Central house · Upstairs bag · 1,620 G"
       },
@@ -10504,7 +10818,21 @@
         "text": "<b>Mini Medal #96</b> · Church · Use the rear entrance and search the NW corner of the upstairs cell"
       },
       "#Weapon shop to inn",
-      "!Keep four suits of Flame Armour for the later west trial. You can buy them here.",
+      {
+        "shop": "West trial · Keep four suits",
+        "offers": [
+          [
+            "Flame Armour",
+            34300,
+            "+94 Defence and 25% less damage from ice spells and freezing breath. Equip on the Hero or Warrior now and count each suit toward the four needed for the trial."
+          ],
+          [
+            "Scourge Whip",
+            14800,
+            "+77 Attack against a group. Use the free whip from the Damdara route first. Buy only for a second whip user."
+          ]
+        ]
+      },
       {
         "id": "dq3.rimuldar.11",
         "text": "North barrel · Iron Axe"
@@ -10630,6 +10958,16 @@
       },
       "#Item shop",
       {
+        "shop": "Weapon shop",
+        "offers": [
+          [
+            "Sage’s Staff",
+            22600,
+            "Use as an item for free Midheal. Only buy if you want a second backup healer alongside the free staff."
+          ]
+        ]
+      },
+      {
         "id": "dq3.kol.6",
         "text": "Middle of rug · Care Riviere"
       },
@@ -10671,6 +11009,21 @@
       {
         "id": "dq3.legendary-gear.8",
         "text": "Kol · Item shop 2F · Bring the hammer, Damdara’s Orichalcum and Cantlin’s Broken Blade to the smith for the Sword of Kings"
+      },
+      {
+        "shop": "After forging · Item shop",
+        "offers": [
+          [
+            "Falcon Blade",
+            38500,
+            "Normal attacks hit twice. Try on a high-Strength Thief for single targets. Skip if you mostly use abilities."
+          ],
+          [
+            "Flowing Dress",
+            26000,
+            "+75 Defence and resistance to elemental spells and breath. Check the free dresses you already have before buying another for a Sage."
+          ]
+        ]
       },
       "#Departure audit",
       "<b>97 medals · 105 recruits · 129 bestiary entries</b> if fully cleared. Faerie Flute, Auroral Helm and Sword of Kings.",
@@ -11237,6 +11590,21 @@
     "lines": [
       "#Cloudsgate Citadel · Three riddles",
       "Continue through the dungeon to Cloudsgate. Register it for Zoom before leaving for rewards.",
+      {
+        "shop": "Citadel shop",
+        "offers": [
+          [
+            "Star Circlet",
+            38600,
+            "+71 Defence and 50% protection against spell sealing. Consider it for your healer if you can spare the Thinking Cap’s 40 Wisdom."
+          ],
+          [
+            "Ogre Shield",
+            49000,
+            "+97 Defence, up from 63 on the Silver Shield. A physical upgrade for a Monster Wrangler or Warrior. Keep elemental shields for breath attacks and reserve gold for the trials."
+          ]
+        ]
+      },
       {
         "id": "dq3.route.friends.116",
         "text": "Recruit · <b>Mendy · Cureslime</b> · Cloudsgate Citadel · SE fountain"
