@@ -103,7 +103,7 @@ body:has(#floorBox[open]){overflow:hidden}
 #floorNote,#floorStatus{font-size:14px;margin:7px 0}
 #floorWindow{overflow:auto;max-height:65dvh;border-radius:8px;background:#101715;overscroll-behavior:contain;margin-bottom:8px}
 #floorCanvas{position:relative;margin:auto;width:var(--fit)}
-#floorCanvas.enlarged{width:max(155%,var(--fit))}
+#floorCanvas.enlarged{width:max(175%,800px)}
 #floorCanvas img{display:block;width:100%;height:auto}
 #floorRing{position:absolute;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;aspect-ratio:1;border:3px solid #fff258;box-shadow:0 0 0 2px #11201d,inset 0 0 0 1px #11201d,0 0 0 200vmax #0003;pointer-events:none}
 #floorBox footer{display:flex;gap:12px;align-items:center;font-size:13px;flex-wrap:wrap}
@@ -238,7 +238,7 @@ function floorButton(page,keys,note,target){
    const key=floorSelect.value,[title,level,url,article]=page.atlas[key];
    const mark=target&&target[0]===key?target:null;
    q('#floorTitle').textContent=title+' · '+level;
-   q('#floorNote').textContent=mark?'Map #'+mark[1]+' · '+note.replace(/^\d+ · /,''):'';
+   q('#floorNote').textContent=mark?note:'';
    q('#floorCredit').href=article;q('#floorFull').href=url;
    floorStatus.hidden=false;floorStatus.textContent='Loading floor map…';
    floorWindow.hidden=floorZoom.hidden=true;
@@ -249,7 +249,7 @@ function floorButton(page,keys,note,target){
    floorRing.hidden=!mark;
    if(mark){
     floorRing.style.left=mark[2]+'%';floorRing.style.top=mark[3]+'%';
-    floorRing.style.width=key==='52-108'||key==='10-81'||key.startsWith('56-')?'8%':'12%';
+    floorRing.style.width='5%';
    }
    function zoom(enlarge){
     floorCanvas.classList.toggle('enlarged',enlarge);
