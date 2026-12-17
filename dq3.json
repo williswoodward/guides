@@ -494,7 +494,8 @@
           2,
           457,
           610
-        ]
+        ],
+        "spot": "2 · Dreamer’s Tower · Outside the south exit"
       },
       "!The disguised visitor near the inn is a later Ra’s Mirror recruit.",
       {
@@ -6926,12 +6927,12 @@
           543
         ]
       },
-      "!Baatholomewe brings the route to 50 rescues. Check your Monster Wrangler for Wild Side after the next level up.",
       {
         "id": "dq3.east.talisman",
         "spot": "Boulder at the north edge of the forest",
         "text": "Pot · Holy Talisman"
       },
+      "!Baatholomewe brings the route to 50 rescues. Check your Monster Wrangler for Wild Side after the next level up.",
       {
         "id": "dq3.pirates-forest.3",
         "text": "Walk north from the boulder to the forest edge at the foot of the mountains · Seed of Strength, Dazzle-me-not ×2, Seed of Defence",
@@ -6978,12 +6979,13 @@
       "Walk northwest to the ring of rocks. Enter it, take the chest, then continue northwest outside.",
       {
         "id": "dq3.east-mountains.2",
-        "text": "Stone circle · Chest · 4,312 G",
+        "text": "Chest · 4,312 G",
         "secret": [
           57,
           596,
           488
-        ]
+        ],
+        "spot": "57 · Stone circle"
       },
       {
         "id": "dq3.east-mountains.3",
@@ -7584,11 +7586,13 @@
           66,
           277,
           626
-        ]
+        ],
+        "spot": "66 · Clearing west of Gaia’s Navel"
       },
       {
         "id": "dq3.lanson-trial.9",
-        "text": "Chest west of Croaker · Dragon Shield"
+        "text": "Chest west of Croaker · Dragon Shield",
+        "spot": "66 · Clearing west of Gaia’s Navel"
       },
       "!If Croaker flees, finish the trial first. Return by day with a Monster Wrangler or Thief leading and revisit only this clearing.",
       "Walk east to the cave entrance.",
@@ -8110,15 +8114,18 @@
           68,
           647,
           417
-        ]
+        ],
+        "spot": "68 · Clearing NW of Wayfarer’s Chapel"
       },
       {
         "id": "dq3.route.medals.65",
-        "text": "<b>Mini Medal #63</b> · Search at the NE tree"
+        "text": "<b>Mini Medal #63</b> · Search at the NE tree",
+        "spot": "68 · Clearing NW of Wayfarer’s Chapel"
       },
       {
         "id": "dq3.manoza-approach.8",
-        "text": "Same clearing · Magic Water"
+        "text": "Magic Water",
+        "spot": "68 · Clearing NW of Wayfarer’s Chapel"
       },
       "!If it’s already night, rest until dusk and return through the chapel. The Night Light skips dusk.",
       "#Mountain path to Manoza",
@@ -8303,20 +8310,23 @@
       "Leave town. Walk SW to the secret spot.",
       {
         "id": "dq3.manoza-jail.10",
-        "text": "SW clearing · 1,151 G",
+        "text": "1,151 G",
         "secret": [
           69,
           602,
           452
-        ]
+        ],
+        "spot": "69 · Clearing SW of Manoza"
       },
       {
         "id": "dq3.manoza-jail.11",
-        "text": "SW clearing · Moonwort Bulb"
+        "text": "Moonwort Bulb",
+        "spot": "69 · Clearing SW of Manoza"
       },
       {
         "id": "dq3.manoza-jail.12",
-        "text": "SW clearing · Restless Heart"
+        "text": "Restless Heart",
+        "spot": "69 · Clearing SW of Manoza"
       },
       "#South hills to the cave",
       "Head east through the low hills south of town toward the poison swamp.",
@@ -8630,12 +8640,13 @@
       "Zoom to Romaria and sail west to the island. Enter the clearing.",
       {
         "id": "dq3.route.friends.69",
-        "text": "Recruit · <b>Merida · Mermaniac</b> · ★ Romaria west · Island woman · Ra’s Mirror",
+        "text": "Recruit · <b>Merida · Mermaniac</b> · Romaria west · Island woman · Ra’s Mirror",
         "secret": [
           25,
           133,
           269
-        ]
+        ],
+        "spot": "25 · Island clearing west of Romaria"
       },
       "Zoom to Teleportal Shrine and speak to the priest with Ra’s Mirror.",
       {
@@ -8660,7 +8671,8 @@
       },
       {
         "id": "dq3.route.friends.71",
-        "text": "Recruit · <b>Damon · Imp</b> · ★ NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror"
+        "text": "Recruit · <b>Damon · Imp</b> · NE continent · Offshore rocks east of Teleportal Shrine · Ra’s Mirror",
+        "spot": "48 · Sea rocks east of Teleportal Shrine"
       },
       "#Merchantburg · Cabaret stage",
       "Zoom to your Merchant’s town. If the theatre is missing, leave town, visit Aliahan and return. Check the Merchantburg inn steps at the start of the Manoza visit for earlier loot.",
@@ -8847,12 +8859,13 @@
       "Leave town on foot. Head west to the secret spot, then south to the southwest sparkle. Finish by following the south side around to the east.",
       {
         "id": "dq3.grimland-town.6",
-        "text": "West of town · Secret spot · 5,614 G",
+        "text": "5,614 G",
         "secret": [
           52,
           525,
           62
-        ]
+        ],
+        "spot": "52 · Clearing west of Grimland"
       },
       {
         "id": "dq3.grimland-town.7",
@@ -9467,12 +9480,13 @@
       "#Necrogond Shrine · Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
-        "text": "Outside the shrine · Banishing Bell, Dragontail Whip",
+        "text": "Banishing Bell, Dragontail Whip",
         "secret": [
           70,
           170,
           496
-        ]
+        ],
+        "spot": "70 · Outside Necrogond Shrine"
       },
       "Enter at night for Oozey.",
       {
@@ -10646,16 +10660,18 @@
       "Enter the clearing at the north edge of the forest.",
       {
         "id": "dq3.west-harbour.7",
-        "text": "Forest clearing · Wizard’s Robe",
+        "text": "Wizard’s Robe",
         "secret": [
           82,
           117,
           152
-        ]
+        ],
+        "spot": "82 · Forest clearing NW of Tantegel"
       },
       {
         "id": "dq3.route.medals.82",
-        "text": "<b>Mini Medal #82</b> · Tantegel NW · Forest secret spot, central tree"
+        "text": "<b>Mini Medal #82</b> · Search the central tree",
+        "spot": "82 · Forest clearing NW of Tantegel"
       },
       "#Field encounters",
       "Leave a Muddy Hand alive to call a Stone Guardian. Another chance comes in Zoma’s Citadel.",
@@ -10832,16 +10848,18 @@
       },
       {
         "id": "dq3.route.friends.90",
-        "text": "Recruit · <b>Gootrude · Slime</b> · ★ Tantegel NE · Boulder",
+        "text": "Recruit · <b>Gootrude · Slime</b> · Tantegel NE · Boulder",
         "secret": [
           81,
           347,
           212
-        ]
+        ],
+        "spot": "81 · Boulder NE of Tantegel"
       },
       {
         "id": "dq3.tantegel-east.2",
-        "text": "Same boulder clearing · 2,211 G"
+        "text": "2,211 G",
+        "spot": "81 · Boulder NE of Tantegel"
       },
       {
         "id": "dq3.tantegel-east.3",
@@ -11104,11 +11122,13 @@
           83,
           235,
           106
-        ]
+        ],
+        "spot": "83 · Eastern islet clearing"
       },
       {
         "id": "dq3.sea-north.4",
-        "text": "Eastern clearing · Seed of Defence"
+        "text": "Seed of Defence",
+        "spot": "83 · Eastern islet clearing"
       },
       {
         "id": "dq3.sea-north.5",
@@ -11146,12 +11166,13 @@
       },
       {
         "id": "dq3.sea-north.8",
-        "text": "Inlet beach · Secret spot · Angel’s Robe, 53 G, Seed of Luck, Goddess Ring",
+        "text": "Angel’s Robe, 53 G, Seed of Luck, Goddess Ring",
         "secret": [
           93,
           443,
           244
-        ]
+        ],
+        "spot": "93 · Inlet beach clearing"
       },
       {
         "id": "dq3.sea-north.9",
@@ -11177,20 +11198,23 @@
       },
       {
         "id": "dq3.sea-north.11",
-        "text": "NW island clearing · Lightning Staff",
+        "text": "Lightning Staff",
         "secret": [
           92,
           409,
           142
-        ]
+        ],
+        "spot": "92 · NW island clearing"
       },
       {
         "id": "dq3.sea-north.12",
-        "text": "Tough Guy Tattoo"
+        "text": "Tough Guy Tattoo",
+        "spot": "92 · NW island clearing"
       },
       {
         "id": "dq3.route.medals.86",
-        "text": "<b>Mini Medal #86</b> · Alefgard north · NW island secret spot, NW rocks"
+        "text": "<b>Mini Medal #86</b> · Search the NW rocks",
+        "spot": "92 · NW island clearing"
       },
       {
         "id": "dq3.sea-north.13",
@@ -11356,15 +11380,18 @@
           94,
           601,
           324
-        ]
+        ],
+        "spot": "94 · Island clearing between the eastern continents"
       },
       {
         "id": "dq3.sea-inner.9",
-        "text": "Island clearing · Asbestos Earrings"
+        "text": "Asbestos Earrings",
+        "spot": "94 · Island clearing between the eastern continents"
       },
       {
         "id": "dq3.sea-inner.10",
-        "text": "Flowing Dress"
+        "text": "Flowing Dress",
+        "spot": "94 · Island clearing between the eastern continents"
       },
       "#Central island",
       "Sail west through the strait. Circle the central island from its west side toward the south.",
@@ -11466,12 +11493,13 @@
       },
       {
         "id": "dq3.sea-inner.17",
-        "text": "East beach clearing · Bastard Sword, Sage’s Elixir, Seed of Magic",
+        "text": "Bastard Sword, Sage’s Elixir, Seed of Magic",
         "secret": [
           96,
           421,
           382
-        ]
+        ],
+        "spot": "96 · East beach clearing"
       },
       "#SE inlet",
       {
@@ -11487,16 +11515,18 @@
       },
       {
         "id": "dq3.route.friends.95",
-        "text": "Recruit · <b>Inky · Squidzilla</b> · ★ Alefgard · Inner sea SE rock",
+        "text": "Recruit · <b>Inky · Squidzilla</b> · Alefgard · Inner sea SE rock",
         "secret": [
           95,
           535,
           496
-        ]
+        ],
+        "spot": "95 · Rocks in the SE inlet"
       },
       {
         "id": "dq3.route.medals.87",
-        "text": "<b>Mini Medal #88</b> · Search inside the same rocks as Inky"
+        "text": "<b>Mini Medal #88</b> · Search inside the same rocks as Inky",
+        "spot": "95 · Rocks in the SE inlet"
       },
       "#Departure audit",
       "<b>88 medals · 97 recruits · 124 bestiary entries</b> if fully cleared.",
@@ -11595,31 +11625,38 @@
           89,
           539,
           671
-        ]
+        ],
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.7",
-        "text": "Blessed Bikini"
+        "text": "Blessed Bikini",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.8",
-        "text": "Garter"
+        "text": "Garter",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.9",
-        "text": "Leather Cape"
+        "text": "Leather Cape",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.10",
-        "text": "Dieamend"
+        "text": "Dieamend",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.11",
-        "text": "Silver Tiara"
+        "text": "Silver Tiara",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.12",
-        "text": "Banishing Bell"
+        "text": "Banishing Bell",
+        "spot": "89 · Sea rocks SW of Sanctum"
       },
       {
         "id": "dq3.sea-south.13",
@@ -11735,16 +11772,18 @@
       },
       {
         "id": "dq3.route.friends.96",
-        "text": "Recruit · <b>Shelley · Seaslime</b> · ★ Alefgard · SW continent, rock in the western inlet",
+        "text": "Recruit · <b>Shelley · Seaslime</b> · Alefgard · SW continent, rock in the western inlet",
         "secret": [
           86,
           165,
           457
-        ]
+        ],
+        "spot": "86 · Rock in the western inlet"
       },
       {
         "id": "dq3.sea-south.22",
-        "text": "Inlet clearing · Musk, 2,654 G, Seed of Strength"
+        "text": "Musk, 2,654 G, Seed of Strength",
+        "spot": "86 · Rock in the western inlet"
       },
       {
         "id": "dq3.alefgard.sparkle.270",
@@ -11919,12 +11958,13 @@
       },
       {
         "id": "dq3.damdara-fields.2",
-        "text": "West clearing · Dragon Scale, Dragon Robe",
+        "text": "Dragon Scale, Dragon Robe",
         "secret": [
           84,
           149,
           384
-        ]
+        ],
+        "spot": "84 · Clearing west of Craggy Cave"
       },
       {
         "id": "dq3.damdara-fields.3",
@@ -12049,15 +12089,18 @@
           87,
           140,
           571
-        ]
+        ],
+        "spot": "87 · Oasis SW of Damdara"
       },
       {
         "id": "dq3.damdara-fields.15",
-        "text": "Oasis · Rabbit Ears"
+        "text": "Rabbit Ears",
+        "spot": "87 · Oasis SW of Damdara"
       },
       {
         "id": "dq3.damdara-fields.16",
-        "text": "Scourge Whip"
+        "text": "Scourge Whip",
+        "spot": "87 · Oasis SW of Damdara"
       },
       {
         "id": "dq3.damdara-fields.17",
@@ -12230,12 +12273,13 @@
       },
       {
         "id": "dq3.cantlin-fields.2",
-        "text": "Secret spot · Forest south of the lake between peaks · Fading Jenny, Iron Claws, Black Bandana",
+        "text": "Fading Jenny, Iron Claws, Black Bandana",
         "secret": [
           88,
           278,
           600
-        ]
+        ],
+        "spot": "88 · Forest south of the lake between the peaks"
       },
       {
         "id": "dq3.cantlin-fields.3",
@@ -12379,16 +12423,18 @@
       "Walk north toward the desert and explore its western side first.",
       {
         "id": "dq3.rimuldar-fields.1",
-        "text": "Clearing across the water east of Damdara · Garter, 168 G",
+        "text": "Garter, 168 G",
         "secret": [
           100,
           303,
           531
-        ]
+        ],
+        "spot": "100 · Clearing across the water east of Damdara"
       },
       {
         "id": "dq3.rimuldar-fields.2",
-        "text": "Small central tree among rocks · Scandalous Swimsuit"
+        "text": "Small central tree among rocks · Scandalous Swimsuit",
+        "spot": "100 · Clearing across the water east of Damdara"
       },
       {
         "id": "dq3.rimuldar-fields.3",
@@ -12414,16 +12460,18 @@
       },
       {
         "id": "dq3.rimuldar-fields.5",
-        "text": "SE desert clearing by the mountains · Great Helm",
+        "text": "Great Helm",
         "secret": [
           99,
           462,
           518
-        ]
+        ],
+        "spot": "99 · SE desert clearing by the mountains"
       },
       {
         "id": "dq3.route.medals.93",
-        "text": "<b>Mini Medal #94</b> · Search NE of the central boulder, just left of the two NE rocks"
+        "text": "<b>Mini Medal #94</b> · Search NE of the central boulder, just left of the two NE rocks",
+        "spot": "99 · SE desert clearing by the mountains"
       },
       "#East through the forest",
       {
@@ -12455,12 +12503,13 @@
       },
       {
         "id": "dq3.route.friends.102",
-        "text": "Recruit · <b>Goldirox · Gold Golem</b> · ★ Alefgard · Eastern continent, south plain",
+        "text": "Recruit · <b>Goldirox · Gold Golem</b> · Alefgard · Eastern continent, south plain",
         "secret": [
           98,
           595,
           531
-        ]
+        ],
+        "spot": "98 · Southern plain on the eastern continent"
       },
       {
         "id": "dq3.rimuldar-fields.8",
@@ -12508,16 +12557,18 @@
       },
       {
         "id": "dq3.rimuldar-fields.11",
-        "text": "Tree NW of Rimuldar · Copper Sword, Leather Shield, Thinking Cap",
+        "text": "Copper Sword, Leather Shield, Thinking Cap",
         "secret": [
           97,
           535,
           374
-        ]
+        ],
+        "spot": "97 · Tree NW of Rimuldar"
       },
       {
         "id": "dq3.route.medals.94",
-        "text": "<b>Mini Medal #95</b> · West path · Small trees NW of the barrels"
+        "text": "<b>Mini Medal #95</b> · West path · Small trees NW of the barrels",
+        "spot": "97 · Tree NW of Rimuldar"
       },
       {
         "id": "dq3.rimuldar-fields.12",
@@ -12684,12 +12735,13 @@
       },
       {
         "id": "dq3.kol-fields.3",
-        "text": "NE clearing · Training Togs, Thorn Whip, Leather Shield, Dragon Claws",
+        "text": "Training Togs, Thorn Whip, Leather Shield, Dragon Claws",
         "secret": [
           90,
           601,
           116
-        ]
+        ],
+        "spot": "90 · NE clearing near Kol"
       },
       {
         "id": "dq3.kol-fields.4",
@@ -12709,16 +12761,18 @@
       },
       {
         "id": "dq3.kol-fields.6",
-        "text": "North desert clearing · Doh-hican, 3,677 G",
+        "text": "Doh-hican, 3,677 G",
         "secret": [
           91,
           590,
           209
-        ]
+        ],
+        "spot": "91 · North desert clearing"
       },
       {
         "id": "dq3.kol-fields.7",
-        "text": "South face of NE rock · Headsman’s Axe"
+        "text": "South face of NE rock · Headsman’s Axe",
+        "spot": "91 · North desert clearing"
       },
       {
         "id": "dq3.kol-fields.8",
@@ -13348,11 +13402,13 @@
           101,
           303,
           362
-        ]
+        ],
+        "spot": "101 · Clearing across the bridge to Zoma’s Citadel"
       },
       {
         "id": "dq3.zoma-gate.2",
-        "text": "Same clearing · Seed of Defence, Seed of Life, Seed of Strength"
+        "text": "Seed of Defence, Seed of Life, Seed of Strength",
+        "spot": "101 · Clearing across the bridge to Zoma’s Citadel"
       },
       "#Zoma’s Citadel · 1F side trip",
       "Continue to the citadel and enter 1F. Take the nearest spiral staircase down to B1. Walk around the pair of stairs in the middle and head to the north wall.",
@@ -13680,7 +13736,8 @@
       },
       {
         "id": "dq3.route.friends.113",
-        "text": "Recruit · <b>Alloy · Metal Slime</b> · NE clearing on the ??? world map"
+        "text": "Recruit · <b>Alloy · Metal Slime</b> · NE clearing on the ??? world map",
+        "spot": "NE clearing on the ??? world map"
       },
       "#Heavens · Room 1",
       {
