@@ -9587,16 +9587,58 @@
     "title": "Ramia · Western mountains & southern ice",
     "chapter": "Everbird world tour",
     "places": [
+      47,
+      33,
       35,
       12,
+      22,
       20,
+      32,
       24,
       26,
-      47
+      29,
+      42,
+      1
     ],
     "lines": [
-      "#Edina to Khoryv",
-      "Fly between the marked regions. Land on open ground and check the clearings on foot.",
+      "#Shrine of the Everbird to Lanson",
+      "From the shrine, ride Ramia west along the ice. Land at the sparkle, then fly east past the shrine for the second one.",
+      {
+        "id": "dq3.flight-east.9",
+        "text": "W of Everbird shrine · Fading Jenny ×2, Seed of Wisdom",
+        "sparkles": [
+          [
+            221,
+            213,
+            1184
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-east.10",
+        "text": "E of Everbird shrine · Seed of Defence, Seed of Luck",
+        "sparkles": [
+          [
+            222,
+            333,
+            1212
+          ]
+        ]
+      },
+      "Fly NE across the water to the SW tip of Lanson’s island.",
+      {
+        "id": "dq3.flight-east.11",
+        "text": "SW of Lanson · Antidotal Herb, Seed of Defence ×2",
+        "sparkles": [
+          [
+            223,
+            463,
+            1093
+          ]
+        ]
+      },
+      "#Edina and Skyfell Tower",
+      "Zoom to Edina. Fly north to the sparkle, then SE across the water to the mountains above Skyfell Tower. Follow the ridge south.",
       {
         "id": "dq3.flight-west.1",
         "text": "N of Edina · Holy Lance, Sage's Elixir",
@@ -9630,17 +9672,8 @@
           ]
         ]
       },
-      {
-        "id": "dq3.flight-west.4",
-        "text": "NW of Portoga · Bronze Knife ×3, 1,560 G, Staff of Resurrection",
-        "sparkles": [
-          [
-            230,
-            103,
-            456
-          ]
-        ]
-      },
+      "#Khoryv and the mountain gap",
+      "Zoom to Khoryv. Fly east and slightly north to the snowy peninsula. Land and enter the clearing on foot.",
       {
         "id": "dq3.route.friends.80",
         "text": "Recruit · <b>Boris · Boreal Serpent</b> · Snowy peninsula NE of Khoryv",
@@ -9648,11 +9681,24 @@
           74,
           262,
           79
-        ]
+        ],
+        "spot": "74 · Snowy peninsula NE of Khoryv"
       },
       {
         "id": "dq3.flight-west.5",
-        "text": "Same clearing · The Eureka Moment"
+        "text": "The Eureka Moment",
+        "spot": "74 · Snowy peninsula NE of Khoryv"
+      },
+      "Fly SW to the gap between the two mountain ranges. Enter the clearing, then check the sparkle just east of it.",
+      {
+        "id": "dq3.flight-west.7",
+        "text": "Words of Wisdom, 254 G",
+        "secret": [
+          75,
+          197,
+          134
+        ],
+        "spot": "75 · Clearing in the mountain gap SE of Khoryv"
       },
       {
         "id": "dq3.flight-west.6",
@@ -9665,402 +9711,16 @@
           ]
         ]
       },
-      {
-        "id": "dq3.flight-west.7",
-        "text": "Inside the gap · Words of Wisdom, 254 G",
-        "secret": [
-          75,
-          197,
-          134
-        ]
-      },
-      "#Ibis to Necrogond",
-      {
-        "id": "dq3.flight-west.8",
-        "text": "Plateau E of Ibis · Seed of Luck ×2, Yggdrasil Leaf",
-        "sparkles": [
-          [
-            227,
-            255,
-            708
-          ]
-        ]
-      },
-      "Use the Night Light before entering the plateau clearing.",
-      {
-        "id": "dq3.route.friends.81",
-        "text": "Recruit · <b>Famine · Mimic</b> · Night · ★ Ibis east · Everbird",
-        "time": "night",
-        "secret": [
-          73,
-          163,
-          401
-        ]
-      },
-      {
-        "id": "dq3.flight-west.9",
-        "text": "Plateau clearing · Seed of Luck"
-      },
-      {
-        "id": "dq3.flight-west.10",
-        "text": "5,000 G"
-      },
-      {
-        "id": "dq3.flight-west.11",
-        "text": "NW of Theddon · Moonwort Bulb, Medicinal Herb ×2, Seed of Strength",
-        "sparkles": [
-          [
-            225,
-            163,
-            892
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-west.12",
-        "text": "SE of Theddon · 465 G, 845 G, Magical Robes",
-        "sparkles": [
-          [
-            224,
-            246,
-            977
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-west.13",
-        "text": "SE of the Maw · Moonwort Bulb ×2, Seed of Stamina, Medicinal Herb ×2",
-        "sparkles": [
-          [
-            226,
-            281,
-            948
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-west.14",
-        "text": "Nearby clearing · Stealth Suit, Thief's Turban",
-        "secret": [
-          72,
-          165,
-          538
-        ]
-      },
-      "#Baharata and Alltrades",
-      {
-        "id": "dq3.flight-east.1",
-        "text": "NW of Wayfarer’s Shrine · Moonwort Bulb ×3, Seed of Agility ×2",
-        "sparkles": [
-          [
-            229,
-            86,
-            614
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.2",
-        "text": "SW of Baharata · Angel Bell ×2, Musk ×3",
-        "sparkles": [
-          [
-            239,
-            548,
-            852
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.3",
-        "text": "NW of Baharata · Moonwort Bulb ×2, Antidotal Herb ×2, Seed of Stamina",
-        "sparkles": [
-          [
-            238,
-            508,
-            646
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.4",
-        "text": "NW clearing · Leather Hat, Boxer Shorts, 347 G, Seed of Wisdom",
-        "secret": [
-          76,
-          286,
-          367
-        ]
-      },
-      {
-        "id": "dq3.flight-east.5",
-        "text": "NE of central boulder · Thinking Cap"
-      },
-      {
-        "id": "dq3.flight-east.6",
-        "text": "E of Alltrades · Mountain gap · Seed of Strength, The Champion's Code",
-        "sparkles": [
-          [
-            240,
-            694,
-            647
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.7",
-        "text": "Clearing E of Tower of Transcendence · 5,200 G, Staff of Resurrection, Elfin Elixir",
-        "secret": [
-          77,
-          400,
-          323
-        ]
-      },
-      {
-        "id": "dq3.flight-east.8",
-        "text": "N of Mur · Antidotal Herb ×2, Seed of Life",
-        "sparkles": [
-          [
-            241,
-            780,
-            467
-          ]
-        ]
-      },
-      "#South polar flight",
-      {
-        "id": "dq3.flight-east.9",
-        "text": "W of Everbird shrine · Fading Jenny ×2, Seed of Wisdom",
-        "sparkles": [
-          [
-            221,
-            213,
-            1184
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.10",
-        "text": "E of Everbird shrine · Seed of Defence, Seed of Luck",
-        "sparkles": [
-          [
-            222,
-            333,
-            1212
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-east.11",
-        "text": "SW of Lanson · Antidotal Herb, Seed of Defence ×2",
-        "sparkles": [
-          [
-            223,
-            464,
-            1092
-          ]
-        ]
-      },
-      "Land on the west plateau of Aliahan island.",
-      {
-        "id": "dq3.route.friends.82",
-        "text": "Recruit · <b>Beaker · Elysium Bird</b> · ★ Aliahan island west · Everbird",
-        "secret": [
-          71,
-          417,
-          584
-        ]
-      },
-      {
-        "id": "dq3.flight-east.12",
-        "text": "Beaker’s clearing · Elevating Shoes"
-      },
-      {
-        "id": "dq3.route.medals.74",
-        "text": "<b>Mini Medal #74</b> · Aliahan west · Everbird secret spot, south of east boulder"
-      },
-      "#Departure audit",
-      "<b>74 medals · 82 recruits · 110 bestiary entries</b> if fully cleared.",
-      "Next · Ramia · Manoza, Grimland & Great Forest"
-    ],
-    "aliases": {
-      "flight-east": "dq3.flight-east.1"
-    }
-  },
-  {
-    "slug": "flight-manoza",
-    "title": "Ramia · Manoza, Grimland & Great Forest",
-    "chapter": "Everbird world tour",
-    "places": [
-      49,
-      39,
-      41,
-      38,
-      58,
-      37
-    ],
-    "lines": [
-      "#Manoza circuit",
-      {
-        "id": "dq3.flight-manoza.1",
-        "text": "SE of Manoza · Full Plate Armour, Steel Broadsword, 2,214 G",
-        "sparkles": [
-          [
-            246,
-            1092,
-            775
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.2",
-        "text": "NW mountain gap · Fading Jenny, Medicinal Herb, Duplic Hat",
-        "sparkles": [
-          [
-            245,
-            1026,
-            732
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.3",
-        "text": "West clearing · Fading Jenny",
-        "secret": [
-          80,
-          566,
-          413
-        ]
-      },
-      {
-        "id": "dq3.route.medals.75",
-        "text": "<b>Mini Medal #75</b> · Search below the eastern rock, beside the SE boulder"
-      },
-      {
-        "id": "dq3.flight-manoza.4",
-        "text": "Fly NE from Manoza to the raised sand east of #176, near the land bridge · Aerofoil Earrings, Seed of Agility",
-        "sparkles": [
-          [
-            244,
-            1145,
-            579
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.5",
-        "text": "E of Manoza Cave · Strong Medicine ×3, Seed of Stamina, Seed of Defence",
-        "sparkles": [
-          [
-            247,
-            1203,
-            824
-          ]
-        ]
-      },
-      "#Northern flight",
-      "Land in the clearing north of Persistence.",
-      {
-        "id": "dq3.route.friends.83",
-        "text": "Recruit · <b>Galahad · Restless Armour</b> · ★ Persistence north · Everbird",
-        "secret": [
-          79,
-          600,
-          195
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.6",
-        "text": "Same clearing · 4,423 G"
-      },
-      {
-        "id": "dq3.route.medals.76",
-        "text": "<b>Mini Medal #76</b> · Search beside the tree SE of the bag"
-      },
-      {
-        "id": "dq3.flight-manoza.7",
-        "text": "NW of Fifer’s Spire · Hill SW of lake · Seed of Stamina, Antidotal Herb ×2, Seed of Strength",
-        "sparkles": [
-          [
-            242,
-            899,
-            414
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.8",
-        "text": "E of Grimland · Fur Hood, Leather Kilt, 600 G",
-        "sparkles": [
-          [
-            243,
-            1028,
-            122
-          ]
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.9",
-        "text": "East clearing · Search NE edge of the SW rock · Blizzard Blade",
-        "secret": [
-          78,
-          579,
-          64
-        ]
-      },
-      {
-        "id": "dq3.flight-manoza.10",
-        "text": "Mesa SW of Asham · Dieamend, 2 Seeds of Strength, 300 G",
-        "sparkles": [
-          [
-            228,
-            426,
-            641
-          ]
-        ]
-      },
-      "#Merchantburg · After the uprising",
-      "Visit the NW house. Find your Merchant at Patty’s Place in Aliahan after the farewell.",
-      {
-        "shop": "Town shop · Save four for the trial",
-        "offers": [
-          [
-            "Epic Apron",
-            10500,
-            "Cuts spell damage by 25%. Save four for the postgame trial. A free one comes later, so buy only the shortfall."
-          ]
-        ]
-      },
-      {
-        "id": "dq3.merchant-final.1",
-        "text": "Confirm the Merchant has returned to Patty’s roster"
-      },
-      {
-        "id": "dq3.merchant-final.2",
-        "text": "Inn · East room drawer · 853 G"
-      },
-      {
-        "id": "dq3.merchant-final.3",
-        "text": "SW building · Upstairs drawer · Gold Chain"
-      },
-      {
-        "id": "dq3.merchant-final.4",
-        "text": "SE building · Drawer · Dummy"
-      },
-      "Use the Night Light outside, then approach the fountain with Ra’s Mirror.",
-      {
-        "id": "dq3.route.friends.84",
-        "text": "Recruit · <b>Jules · Goodybag</b> · Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
-        "time": "night"
-      },
-      "#Dragon Queen’s castle · Outer peaks",
-      "Fly to the ring of peaks on the NW continent. Start SW and follow the west slope north. Leave the castle until after Baramos.",
+      "#Ring of mountains east of Khoryv",
+      "Fly SE to the coast at the foot of the circular mountain range. Land for the coastal sparkle, then climb NE by air to the plateau.",
       {
         "id": "dq3.ring-mountains.1",
         "text": "SW coast · Medicinal Herb, Seed of Wisdom, Seed of Magic",
         "sparkles": [
           [
             128,
-            404,
-            325
+            403,
+            326
           ]
         ]
       },
@@ -10075,34 +9735,37 @@
           ]
         ]
       },
+      "Fly east along the slope. Stop at the clearing before the next sparkle.",
+      {
+        "id": "dq3.ring-mountains.4",
+        "text": "Elfin Elixir, 3 G, Yggdrasil Leaf",
+        "secret": [
+          45,
+          257,
+          153
+        ],
+        "spot": "45 · Clearing on the west slope"
+      },
       {
         "id": "dq3.ring-mountains.3",
         "text": "SW mountain rim · Strong Medicine, Special Medicine",
         "sparkles": [
           [
             127,
-            473,
-            277
+            472,
+            279
           ]
         ]
       },
-      {
-        "id": "dq3.ring-mountains.4",
-        "text": "West clearing · Elfin Elixir, 3 G, Yggdrasil Leaf",
-        "secret": [
-          45,
-          257,
-          153
-        ]
-      },
+      "Turn north to the NW corner, then follow the snow east.",
       {
         "id": "dq3.ring-mountains.5",
         "text": "NW corner · Spirit Bracer, Dieamend",
         "sparkles": [
           [
             126,
-            462,
-            208
+            461,
+            198
           ]
         ]
       },
@@ -10125,16 +9788,404 @@
         "id": "dq3.route.bestiary.76",
         "text": "Bestiary #076 · <b>Rockbomb</b>"
       },
+      "#Portoga to Ibis",
+      "Zoom to Portoga and fly NW to the coast. Follow the coastline south past the lighthouse.",
+      {
+        "id": "dq3.flight-west.4",
+        "text": "NW of Portoga · Bronze Knife ×3, 1,560 G, Staff of Resurrection",
+        "sparkles": [
+          [
+            230,
+            103,
+            456
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-east.1",
+        "text": "NW of Wayfarer’s Shrine · Moonwort Bulb ×3, Seed of Agility ×2",
+        "sparkles": [
+          [
+            229,
+            86,
+            614
+          ]
+        ]
+      },
+      "Zoom to Ibis. Fly east over the desert to the plateau. Land at the sparkle and walk east to the clearing. Use the Night Light before entering if needed.",
+      {
+        "id": "dq3.flight-west.8",
+        "text": "Plateau E of Ibis · Seed of Luck ×2, Yggdrasil Leaf",
+        "sparkles": [
+          [
+            227,
+            255,
+            708
+          ]
+        ]
+      },
+      {
+        "id": "dq3.route.friends.81",
+        "text": "Recruit · <b>Famine · Mimic</b> · Night · Ibis east",
+        "time": "night",
+        "secret": [
+          73,
+          163,
+          401
+        ],
+        "spot": "73 · Plateau clearing east of Ibis"
+      },
+      {
+        "id": "dq3.flight-west.9",
+        "text": "Seed of Luck",
+        "spot": "73 · Plateau clearing east of Ibis"
+      },
+      {
+        "id": "dq3.flight-west.10",
+        "text": "5,000 G",
+        "spot": "73 · Plateau clearing east of Ibis"
+      },
+      "#Theddon and the Maw",
+      "Zoom to Theddon. Fly NW for the first sparkle, then SE past town to the southern coastline.",
+      {
+        "id": "dq3.flight-west.11",
+        "text": "NW of Theddon · Moonwort Bulb, Medicinal Herb ×2, Seed of Strength",
+        "sparkles": [
+          [
+            225,
+            163,
+            892
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-west.12",
+        "text": "SE of Theddon · 465 G, 845 G, Magical Robes",
+        "sparkles": [
+          [
+            224,
+            246,
+            977
+          ]
+        ]
+      },
+      "Fly NE to the mountains. Check the sparkle and the clearing just east of it.",
+      {
+        "id": "dq3.flight-west.13",
+        "text": "SE of the Maw · Moonwort Bulb ×2, Seed of Stamina, Medicinal Herb ×2",
+        "sparkles": [
+          [
+            226,
+            281,
+            948
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-west.14",
+        "text": "Stealth Suit, Thief's Turban",
+        "secret": [
+          72,
+          165,
+          538
+        ],
+        "spot": "72 · Clearing SE of the Maw"
+      },
+      "#Baharata to Alltrades Abbey",
+      "Zoom to Baharata. Fly SW to the coast, then north along the west side of the lakes.",
+      {
+        "id": "dq3.flight-east.2",
+        "text": "SW of Baharata · Angel Bell ×2, Musk ×3",
+        "sparkles": [
+          [
+            239,
+            547,
+            812
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-east.3",
+        "text": "NW of Baharata · Moonwort Bulb ×2, Antidotal Herb ×2, Seed of Stamina",
+        "sparkles": [
+          [
+            238,
+            509,
+            661
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-east.4",
+        "text": "Leather Hat, Boxer Shorts, 347 G, Seed of Wisdom",
+        "secret": [
+          76,
+          286,
+          367
+        ],
+        "spot": "76 · Clearing NW of Baharata"
+      },
+      {
+        "id": "dq3.flight-east.5",
+        "text": "NE of central boulder · Thinking Cap",
+        "spot": "76 · Clearing NW of Baharata"
+      },
+      "Fly west over the mountains to the mesa on the desert rim.",
+      {
+        "id": "dq3.flight-manoza.10",
+        "text": "Mesa SW of Asham · Dieamend, 2 Seeds of Strength, 300 G",
+        "sparkles": [
+          [
+            228,
+            393,
+            621
+          ]
+        ]
+      },
+      "#Alltrades Abbey to Mur and the lake NW of Fifer’s Spire",
+      "Zoom to Alltrades Abbey. Fly east into the mountain gap, then north to the clearing.",
+      {
+        "id": "dq3.flight-east.6",
+        "text": "E of Alltrades · Mountain gap · Seed of Strength, The Champion's Code",
+        "sparkles": [
+          [
+            240,
+            696,
+            649
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-east.7",
+        "text": "5,200 G, Staff of Resurrection, Elfin Elixir",
+        "secret": [
+          77,
+          400,
+          323
+        ],
+        "spot": "77 · Clearing east of the Tower of Transcendence"
+      },
+      "Fly NE to the coast north of Mur.",
+      {
+        "id": "dq3.flight-east.8",
+        "text": "N of Mur · Antidotal Herb ×2, Seed of Life",
+        "sparkles": [
+          [
+            241,
+            779,
+            467
+          ]
+        ]
+      },
+      "Fly east across the narrow channel to the hill just SW of the lake.",
+      {
+        "id": "dq3.flight-manoza.7",
+        "text": "NW of Fifer’s Spire · Hill SW of lake · Seed of Stamina, Antidotal Herb ×2, Seed of Strength",
+        "sparkles": [
+          [
+            242,
+            899,
+            414
+          ]
+        ]
+      },
+      "#Aliahan · West plateau",
+      "Zoom to Aliahan. Fly NW across the island and land on the plateau by the west coast.",
+      {
+        "id": "dq3.route.friends.82",
+        "text": "Recruit · <b>Beaker · Elysium Bird</b> · Aliahan island west",
+        "secret": [
+          71,
+          417,
+          584
+        ],
+        "spot": "71 · West plateau clearing on Aliahan island"
+      },
+      {
+        "id": "dq3.flight-east.12",
+        "text": "Elevating Shoes",
+        "spot": "71 · West plateau clearing on Aliahan island"
+      },
+      {
+        "id": "dq3.route.medals.74",
+        "text": "<b>Mini Medal #74</b> · Search the south side of the eastern boulder",
+        "spot": "71 · West plateau clearing on Aliahan island"
+      },
+      "#Departure audit",
+      "<b>74 medals · 82 recruits · 112 bestiary entries</b> if fully cleared.",
+      "Next · Ramia · Manoza, Grimland & Great Forest"
+    ],
+    "aliases": {
+      "flight-east": "dq3.flight-east.1",
+      "ring-mountains": "dq3.ring-mountains.1"
+    }
+  },
+  {
+    "slug": "flight-manoza",
+    "title": "Ramia · Manoza, Grimland & Great Forest",
+    "chapter": "Everbird world tour",
+    "places": [
+      49,
+      50,
+      39,
+      38,
+      41,
+      37
+    ],
+    "lines": [
+      "#Manoza circuit",
+      "Zoom to Manoza Cave. Fly east to the coast, then NW past the cave toward Manoza.",
+      {
+        "id": "dq3.flight-manoza.5",
+        "text": "E of Manoza Cave · Strong Medicine ×3, Seed of Stamina, Seed of Defence",
+        "sparkles": [
+          [
+            247,
+            1201,
+            826
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-manoza.1",
+        "text": "SE of Manoza · Full Plate Armour, Steel Broadsword, 2,214 G",
+        "sparkles": [
+          [
+            246,
+            1094,
+            779
+          ]
+        ]
+      },
+      "Continue NW through the mountain gap to the west coast.",
+      {
+        "id": "dq3.flight-manoza.2",
+        "text": "NW mountain gap · Fading Jenny, Medicinal Herb, Duplic Hat",
+        "sparkles": [
+          [
+            245,
+            1022,
+            733
+          ]
+        ]
+      },
+      {
+        "id": "dq3.flight-manoza.3",
+        "text": "Fading Jenny",
+        "secret": [
+          80,
+          566,
+          413
+        ],
+        "spot": "80 · Coastal clearing west of Manoza"
+      },
+      {
+        "id": "dq3.route.medals.75",
+        "text": "<b>Mini Medal #75</b> · Search below the eastern rock, beside the SE boulder",
+        "spot": "80 · Coastal clearing west of Manoza"
+      },
+      "Fly NE along the coast to the narrow strip joining the two continents.",
+      {
+        "id": "dq3.flight-manoza.4",
+        "text": "Raised sand at the land bridge · Aerofoil Earrings, Seed of Agility",
+        "sparkles": [
+          [
+            244,
+            1143,
+            581
+          ]
+        ]
+      },
+      "#Persistence · Northern mountains",
+      "Zoom to Persistence. Fly north over the mountains to the clearing.",
+      {
+        "id": "dq3.route.friends.83",
+        "text": "Recruit · <b>Galahad · Restless Armour</b> · Persistence north",
+        "secret": [
+          79,
+          600,
+          195
+        ],
+        "spot": "79 · Clearing north of Persistence"
+      },
+      {
+        "id": "dq3.flight-manoza.6",
+        "text": "4,423 G",
+        "spot": "79 · Clearing north of Persistence"
+      },
+      {
+        "id": "dq3.route.medals.76",
+        "text": "<b>Mini Medal #76</b> · Search beside the tree SE of the bag",
+        "spot": "79 · Clearing north of Persistence"
+      },
+      "#Merchantburg · After the uprising",
+      "Zoom to the town named after your Merchant. Visit the NW house for the farewell.",
+      {
+        "shop": "Town shop · Save four for the trial",
+        "offers": [
+          [
+            "Epic Apron",
+            10500,
+            "Cuts spell damage by 25%. Save four for the postgame trial. A free one comes later, so buy only the shortfall."
+          ]
+        ]
+      },
+      {
+        "id": "dq3.merchant-final.2",
+        "text": "Inn · East room drawer · 853 G"
+      },
+      {
+        "id": "dq3.merchant-final.3",
+        "text": "SW building · Upstairs drawer · Gold Chain"
+      },
+      {
+        "id": "dq3.merchant-final.4",
+        "text": "SE building · Drawer · Dummy"
+      },
+      "Use the Night Light outside, then approach the fountain with Ra’s Mirror.",
+      {
+        "id": "dq3.route.friends.84",
+        "text": "Recruit · <b>Jules · Goodybag</b> · Merchantburg · Fully built, man north of fountain · Night · Ra’s Mirror",
+        "time": "night"
+      },
+      "Zoom to Aliahan and visit Patty’s Place.",
+      {
+        "id": "dq3.merchant-final.1",
+        "text": "Confirm the Merchant has returned to Patty’s roster"
+      },
+      "#Grimland · Eastern snowfield",
+      "Zoom to Grimland. Fly east to the far end of the snowy island. The clearing is just west of the sparkle.",
+      {
+        "id": "dq3.flight-manoza.9",
+        "text": "Search NE edge of the SW rock · Blizzard Blade",
+        "secret": [
+          78,
+          579,
+          64
+        ],
+        "spot": "78 · Snowy clearing east of Grimland"
+      },
+      {
+        "id": "dq3.flight-manoza.8",
+        "text": "E of Grimland · Fur Hood, Leather Kilt, 600 G",
+        "sparkles": [
+          [
+            243,
+            1028,
+            122
+          ]
+        ]
+      },
       "#Great Forest · North edge",
-      "Fly east to the forest south of the Shrine of the Dwarf. Land on the NW mesa by day.",
+      "Zoom to the Shrine of the Dwarf. If it’s night, use the Night Light to switch to day. Fly SW across the water to the mesa at the NW edge of the large forest.",
       {
         "id": "dq3.great-forest.1",
         "text": "NW mesa · Wayfarer's Clothes, Chimaera Wing ×2, Magic Water ×2",
         "sparkles": [
           [
             236,
-            517,
-            348
+            516,
+            347
           ]
         ]
       },
@@ -10144,49 +10195,54 @@
         "sparkles": [
           [
             136,
-            553,
-            350
+            554,
+            353
           ]
         ]
       },
+      "Fly east through the north woods, then NE to the boulder. Bring Ra’s Mirror.",
       {
         "id": "dq3.great-forest.3",
         "text": "North woods · Moonwort Bulb, Medicinal Herb, Seed of Defence",
         "sparkles": [
           [
             130,
-            620,
-            337
+            617,
+            338
           ]
         ]
       },
-      "Enter the boulder clearing just east of the north edge with Ra’s Mirror.",
+      "Land beside the boulder and enter on foot.",
       {
         "id": "dq3.route.friends.85",
-        "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · ★ Forest continent · Boulder at the north edge · Everbird · Ra’s Mirror",
+        "text": "Recruit · <b>Hoodunnit · Hoodlum</b> · Day · North edge of the Great Forest · Ra’s Mirror",
         "time": "day",
         "secret": [
           46,
-          324,
-          240
-        ]
+          368,
+          174
+        ],
+        "spot": "46 · Boulder on the north edge of the Great Forest"
       },
       {
         "id": "dq3.great-forest.4",
-        "text": "North clearing · Seed of Defence"
+        "text": "Seed of Defence",
+        "spot": "46 · Boulder on the north edge of the Great Forest"
       },
       {
         "id": "dq3.great-forest.5",
-        "text": "8,088 G"
+        "text": "8,088 G",
+        "spot": "46 · Boulder on the north edge of the Great Forest"
       },
+      "Fly south from the boulder to the first two sparkles.",
       {
         "id": "dq3.great-forest.6",
         "text": "NE woods · Iron Armour, Iron Shield, Dieamend",
         "sparkles": [
           [
             129,
-            651,
-            312
+            649,
+            314
           ]
         ]
       },
@@ -10197,14 +10253,27 @@
           [
             131,
             670,
-            337
+            338
           ]
         ]
       },
-      "#Centre and south",
+      "#Great Forest · Centre and south",
+      "Head SW into the centre of the forest.",
       {
         "id": "dq3.great-forest.8",
         "text": "Centre · Search the tree inside four rocks for a Yggdrasil Leaf"
+      },
+      "Fly east to the pair of sparkles near the coast. Collect them from north to south.",
+      {
+        "id": "dq3.great-forest.10",
+        "text": "Upper SE sparkle · Seed of Stamina, Seed of Luck ×2",
+        "sparkles": [
+          [
+            132,
+            665,
+            393
+          ]
+        ]
       },
       {
         "id": "dq3.great-forest.9",
@@ -10212,29 +10281,19 @@
         "sparkles": [
           [
             133,
-            662,
-            418
+            661,
+            421
           ]
         ]
       },
-      {
-        "id": "dq3.great-forest.10",
-        "text": "Second SE sparkle · Seed of Stamina, Seed of Luck ×2",
-        "sparkles": [
-          [
-            132,
-            666,
-            390
-          ]
-        ]
-      },
+      "Fly SE to the peninsula, then follow the southern edge west.",
       {
         "id": "dq3.great-forest.11",
         "text": "SE peninsula · Medicinal Herb ×3, Dazzle-me-not ×2",
         "sparkles": [
           [
             135,
-            715,
+            714,
             451
           ]
         ]
@@ -10256,27 +10315,31 @@
         "sparkles": [
           [
             237,
-            590,
-            469
+            591,
+            474
           ]
         ]
       },
+      "Turn NW from the mesa toward the mountains and land by the tree.",
       {
         "id": "dq3.great-forest.14",
-        "text": "SW tree surrounded by rocks · Aerofoil Earrings",
+        "text": "Aerofoil Earrings",
         "secret": [
           47,
-          283,
-          199
-        ]
+          324,
+          241
+        ],
+        "spot": "47 · SW tree surrounded by rocks"
       },
       {
         "id": "dq3.great-forest.15",
-        "text": "Tempest Shield"
+        "text": "Tempest Shield",
+        "spot": "47 · SW tree surrounded by rocks"
       },
       {
         "id": "dq3.route.medals.77",
-        "text": "<b>Mini Medal #77</b> · Search NE of the SE rock"
+        "text": "<b>Mini Medal #77</b> · Search NE of the SE rock",
+        "spot": "47 · SW tree surrounded by rocks"
       },
       "#Departure audit",
       "<b>77 medals · 85 recruits · 112 bestiary entries</b> if fully cleared.",
@@ -10284,7 +10347,6 @@
     ],
     "aliases": {
       "merchant-final": "dq3.merchant-final.1",
-      "ring-mountains": "dq3.ring-mountains.1",
       "great-forest": "dq3.great-forest.1"
     }
   },
