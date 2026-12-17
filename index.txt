@@ -454,9 +454,47 @@ const gearKey=name=>name.replaceAll("’","'").toLowerCase();
 const gearByName=new Map(gearCatalog.map(([name,kind,tip])=>[gearKey(name),{kind,tip}]));
 const gearEscape=s=>s.replace(/[.*+?^$()|[\]{}\\]/g,'\\$&');
 const gearMatch=new RegExp("\\b(?:"+[...gearByName.keys()].sort((a,b)=>b.length-a.length).map(gearEscape).join('|').replaceAll("'", "['’]")+")\\b",'gi');
-const firstGear=new Map();
+// Count opportunities in guide order, independently of the player's checkboxes.
+// A shop is an opportunity, not evidence of a purchase.
+const medalGear=new Map([
+ [2,'Thorn Whip'],[8,'Edged Boomerang'],[15,'Prayer Ring'],[20,'Strength Ring'],
+ [27,'Agility Ring'],[30,'Staff of Resurrection'],[50,'Dragontail Whip'],
+ [65,'Flametang Boomerang'],[70,'Mercury’s Bandana'],[75,'Scourge Whip'],
+ [80,'Dragon Claws'],[90,'Dragon Robe']
+]);
+const additionalGear=new Map([
+ ['dq3.flight-east.5',['Thinking Cap','Give the second cap to another spellcaster for +60 Defence and +40 Wisdom.']],
+ ['dq3.lanson-trial.9',['Dragon Shield','A second shield cuts fire and ice breath by 25% for another frontliner. Useful against Orochi.']],
+ ['dq3.sea-inner.10',['Flowing Dress','If your first dress is in use, a second Mage or Sage can also get 33% protection from fire, ice and Bang spells and both breath types.']],
+ ['dq3.cloudsgate.4',['Sage’s Stone','Give the second stone to a different fast ally so either can heal the party without spending MP.']],
+ ['dq3.trial-ne.11',['Duplic Hat','Keep the first hat on your main caster. A second spellcaster can now cast twice too.']]
+]);
+const firstGear=new Map(),shopGear=new Map(),rewardGear=new Map();
 for(const page of pages)for(const line of page.lines){
+ if(line.shop){
+  // Fully developed Merchantburg stocks Silver Shields before Tantegel.
+  if(page.aliases?.['merchant-final'])firstGear.set('silver shield',line);
+  const offers=[];
+  for(const offer of line.offers){
+   const key=gearKey(offer[0]);
+   if(firstGear.has(key))continue;
+   firstGear.set(key,line);
+   offers.push(offer);
+  }
+  shopGear.set(line,offers);
+  continue;
+ }
+ if(typeof line==='string'){
+  if(line.includes('collect the Agility Gilet'))firstGear.set('agility gilet',line);
+  if(line.includes('100-medal Goddess Shield'))firstGear.set('goddess shield',line);
+  continue;
+ }
  if(!line.id)continue;
+ const reward=medalGear.get(Number(line.text.match(/Mini Medal #(\d+)\b/)?.[1]));
+ if(reward&&!firstGear.has(gearKey(reward))){
+  firstGear.set(gearKey(reward),line.id);
+  rewardGear.set(line.id,reward);
+ }
  for(const [name] of line.text.matchAll(gearMatch)){
   const key=gearKey(name);
   if(!firstGear.has(key))firstGear.set(key,line.id)
@@ -523,9 +561,13 @@ function markGear(root,id,notes){
  for(const node of nodes){
   const str=node.data,parts=[];let start=0;
   for(const m of str.matchAll(gearMatch)){
-   const key=gearKey(m[0]),{kind,tip:base}=gearByName.get(key),tip=notes[key]||base;
-   if(id && kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat'&&!(key==='thinking cap'&&id==='dq3.flight-east.5'))continue;
-   if(id && ['boomerang','edged boomerang','thorn whip','chain whip','strength ring','prayer ring','dieamend','banishing bell','wizard\'s staff'].includes(key)&&firstGear.get(key)!==id)continue;
+   const key=gearKey(m[0]),{kind,tip:base}=gearByName.get(key);
+   let tip=notes[key]||base;
+   if(id && firstGear.get(key)!==id && !/\bcursed\b/i.test(base)){
+    const extra=additionalGear.get(id);
+    if(!extra||gearKey(extra[0])!==key)continue;
+    tip=extra[1];
+   }
    const el=document.createElement('span'),[icon,title]=gearKinds[kind];
    el.className='gear gear-'+kind;el.dataset.icon=icon;el.textContent=m[0];el.tabIndex=0;
    el.setAttribute('role','button');el.setAttribute('aria-label',m[0]+' · '+title);
@@ -566,10 +608,12 @@ function draw(){
  if(floors)group.firstElementChild.append(floorButton(pages[i],floors,l.slice(1)));
  main.append(group);continue}
  if(l.shop){
+  const offers=shopGear.get(l);
+  if(!offers.length)continue;
   const row=document.createElement('p');
   row.className='shop-note';
   row.append(l.shop+' · ');
-  for(const [index,[name,price,tip]] of l.offers.entries()){
+  for(const [index,[name,price,tip]] of offers.entries()){
    if(index)row.append(' · ');
    const offer=document.createElement('span');
    offer.textContent=name;
@@ -599,7 +643,16 @@ function draw(){
  if(l.floorPin){
   const row=document.createElement("div");row.className="mapped";row.append(el,floorButton(pages[i],[l.floorPin[0]],el.textContent,l.floorPin));group.append(row);continue
  }
- (branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
+ (branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el);
+ const reward=rewardGear.get(l.id);
+ if(reward){
+  const note=document.createElement('p');
+  note.className='shop-note';
+  note.textContent='Mini Medal Manor · '+reward;
+  markGear(note,l.id,gearNotes);
+  (branch||group).append(note);
+ }
+ }
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('summary span')?.remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
