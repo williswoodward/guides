@@ -9236,19 +9236,43 @@
       "On B1, cross the bridge west and climb to L1. Go north to the top of the map, then east into the NE corner.",
       {
         "id": "dq3.maw-halls.1",
-        "text": "NE chest · Full Moon Ring"
+        "text": "NE chest · Full Moon Ring",
+        "floorPin": [
+          "37-62",
+          0,
+          77.38,
+          32
+        ]
       },
       {
         "id": "dq3.maw-halls.3",
-        "text": "Head west along the north side · Sage’s Elixir"
+        "text": "Head west along the north side · Sage’s Elixir",
+        "floorPin": [
+          "37-62",
+          0,
+          23.38,
+          36.67
+        ]
       },
       {
         "id": "dq3.maw-halls.2",
-        "text": "Backtrack east to the fork. Take the lower path east, then south and west to the central chest · Thunderbolt Blade"
+        "text": "Backtrack east to the fork. Take the lower path east, then south and west to the central chest · Thunderbolt Blade",
+        "floorPin": [
+          "37-62",
+          0,
+          45.13,
+          53.56
+        ]
       },
       {
         "id": "dq3.maw-halls.4",
-        "text": "Continue west past the south exit to the chest · Spiked Armour"
+        "text": "Continue west past the south exit to the chest · Spiked Armour",
+        "floorPin": [
+          "37-62",
+          0,
+          21.75,
+          57.33
+        ]
       },
       {
         "id": "dq3.route.bestiary.100",
@@ -9262,16 +9286,34 @@
       "Backtrack to the south exit you just passed. On L2, take the NE exit first.",
       {
         "id": "dq3.maw-halls.6",
-        "text": "First chest in the east passage · Mimic"
+        "text": "First chest in the east passage · Mimic",
+        "floorPin": [
+          "37-66",
+          0,
+          31.88,
+          26.44
+        ]
       },
       {
         "id": "dq3.route.friends.77",
-        "text": "Recruit · <b>Trevor · Troll</b> · Follow the passage east from the chest"
+        "text": "Recruit · <b>Trevor · Troll</b> · Follow the passage east from the chest",
+        "floorPin": [
+          "37-66",
+          0,
+          67,
+          58
+        ]
       },
       "Take the east exit. When you reappear at the start of the passage, go west to the first L2 room. Head south at the fork and walk around the holes.",
       {
         "id": "dq3.maw-halls.5",
-        "text": "In the room with holes in the floor, check the north side · Angel Bell"
+        "text": "In the room with holes in the floor, check the north side · Angel Bell",
+        "floorPin": [
+          "37-64",
+          0,
+          52.88,
+          80
+        ]
       },
       {
         "id": "dq3.route.bestiary.101",
@@ -9285,34 +9327,70 @@
       "Climb the ladder east of the Angel Bell. On L3, follow the north passage first.",
       {
         "id": "dq3.maw-halls.7",
-        "text": "North branch · 3,024 G coins"
+        "text": "North branch · 3,024 G coins",
+        "floorPin": [
+          "37-67",
+          0,
+          41.63,
+          4
+        ]
       },
       {
         "id": "dq3.route.friends.78",
-        "text": "Recruit · <b>Death · Mimic</b> · Return to the ladder and follow the south passage to the end"
+        "text": "Recruit · <b>Death · Mimic</b> · Return to the ladder and follow the south passage to the end",
+        "floorPin": [
+          "37-67",
+          0,
+          39.25,
+          87.33
+        ]
       },
       "#Maw of the Necrogond · L3 east ledge",
       "From the south passage, return to the ladder on L3. Walk east to the cliff and step off the edge. You’ll land in a room on L2.",
       {
         "id": "dq3.maw-rivers.1",
-        "text": "NW chest · Assassin’s Dagger"
+        "text": "NW chest · Assassin’s Dagger",
+        "floorPin": [
+          "37-68",
+          0,
+          44,
+          26.67
+        ]
       },
       {
         "id": "dq3.route.medals.72",
-        "text": "<b>Mini Medal #72</b> · Search just SE of the big central rock, west of the eastern boulder"
+        "text": "<b>Mini Medal #72</b> · Search just SE of the big central rock, west of the eastern boulder",
+        "floorPin": [
+          "37-68",
+          0,
+          55,
+          63.11
+        ]
       },
       {
         "id": "dq3.maw-rivers.2",
-        "text": "SE chest · Black Bandana"
+        "text": "SE chest · Black Bandana",
+        "floorPin": [
+          "37-68",
+          0,
+          53.25,
+          88.22
+        ]
       },
       {
         "id": "dq3.maw-rivers.3",
-        "text": "Climb the south ladder to L3 and walk right to the chest · Mythril Helm"
+        "text": "Climb the south ladder to L3 and walk right to the chest · Mythril Helm",
+        "floorPin": [
+          "37-67",
+          0,
+          68.5,
+          93.33
+        ]
       },
       "#Maw of the Necrogond · L4 west side",
       "Step off the ledge just north of the chest. Back on L2, take the north ladder. Walk east past the healing spot to L4.",
       "Start at the stairs in the bottom-left corner. Tap Map beside a chest to see its location circled in yellow.",
-      "From the entrance, cross the bridge east and turn north. At the first bridge on your left, cross west. Follow the passage north and take the short branch east to the chest.",
+      "Walk north a few steps and cross the first bridge east. Continue east to the long passage heading north. Follow it to the chest.",
       {
         "id": "dq3.maw-rivers.4",
         "text": "SW dead end · Magical Robes",
@@ -9323,7 +9401,7 @@
           68.88888888888889
         ]
       },
-      "Return to the path and head north. Pass the bridge on your right and continue north to the dead end.",
+      "Go west from the chest, then north with the water on your left. Cross the bridge west and follow the west bank all the way north.",
       {
         "id": "dq3.maw-rivers.5",
         "text": "NW dead end · Magic Shield",
@@ -9335,8 +9413,8 @@
         ]
       },
       "#L4 · Central bridges",
-      "Backtrack to the bridge you passed and cross east. Continue north to the fork, then go east to the central river. Turn south along its west bank.",
-      "Keep going south until the path bends west around the bottom of the rock wall. Follow the bend, then turn north into the short dead end.",
+      "Go south and cross back east. Turn north, then east around the small loop. At the wide central river, turn south and keep the water on the right side of the screen.",
+      "At the west end of the lower bridge, take the path west just north of the bridge. Follow it around the bend north to the chest. If the bridge is behind you and the water is on your right, turn around and go back to the bridge.",
       {
         "id": "dq3.maw-rivers.6",
         "text": "Side passage west of the river · Magic Water",
@@ -9347,7 +9425,7 @@
           57.55555555555556
         ]
       },
-      "Go south from the chest, then east to the river. Turn south and cross the lower bridge east. Go north along the river and take the branch east into the alcove.",
+      "Return south, then east. Go south to the lower bridge and cross east. Turn north along the water. Take the first passage east, then turn north into the alcove.",
       {
         "id": "dq3.maw-rivers.7",
         "text": "East bank · Mimic",
@@ -9358,8 +9436,8 @@
           44.44444444444444
         ]
       },
-      "Go west back to the river, then north. At the upper junction, turn east and take the north branch.",
-      "Return to the river and head north on its east bank. At the upper bridge, follow the path east to the fork. Take the north branch.",
+      "#L4 · East side and exit",
+      "Walk south out of the alcove, then west to the river. Go north and take the path east around the small loop. Turn north at the fork and follow it to the end.",
       {
         "id": "dq3.maw-rivers.8",
         "text": "North dead end · Yggdrasil Leaf",
@@ -9370,7 +9448,7 @@
           7.555555555555555
         ]
       },
-      "Go south to the junction, then east. Turn south at the far-right river. Cross the bridge east and loop south to the chest.",
+      "Return south to the fork and go east. Turn south along the next stream. Cross the short bridge east onto the little island.",
       {
         "id": "dq3.maw-rivers.9",
         "text": "Far east island · Thinking Cap",
@@ -9385,7 +9463,7 @@
         "id": "dq3.route.bestiary.95",
         "text": "Bestiary #095 · <b>Wyrtoise</b>"
       },
-      "Retrace your steps to the central river. Cross the upper bridge west, turn north and follow the passage east to the stairs. On L5, walk north to the exit.",
+      "Cross back west and head north. At the fork where you came from the west, continue north to the bridge on your right. Cross east and follow the far-right bank north to the stairs. On L5, walk north to the exit.",
       "#Necrogond Shrine · Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
@@ -11211,31 +11289,67 @@
       "Zoom to Tantegel or sail north to the harbour and walk to town. Head SW from Tantegel to the cave. Inside, go east and turn south at the fork.",
       {
         "id": "dq3.craggy.2",
-        "text": "Small room to the south · Banishing Bell"
+        "text": "Small room to the south · Banishing Bell",
+        "floorPin": [
+          "46-35",
+          0,
+          42.88,
+          79.78
+        ]
       },
       {
         "id": "dq3.craggy.3",
-        "text": "Walk east to the room just before the SE stairs · Prayer Ring"
+        "text": "Walk east to the room just before the SE stairs · Prayer Ring",
+        "floorPin": [
+          "46-35",
+          0,
+          76.88,
+          60.22
+        ]
       },
       "#Craggy Cave · SE stairs to B2",
       "Go south down the SE stairs. Check both barrels on the left.",
       {
         "id": "dq3.craggy.4",
-        "text": "First barrel · Cower Ring"
+        "text": "First barrel · Cower Ring",
+        "floorPin": [
+          "46-44",
+          0,
+          38.25,
+          63.11
+        ]
       },
       {
         "id": "dq3.craggy.5",
-        "text": "Second barrel · Ten Ton Toupee"
+        "text": "Second barrel · Ten Ton Toupee",
+        "floorPin": [
+          "46-44",
+          0,
+          31.63,
+          55.33
+        ]
       },
       {
         "id": "dq3.craggy.6",
-        "text": "Search behind the stairs on the right · Goddess Ring"
+        "text": "Search behind the stairs on the right · Goddess Ring",
+        "floorPin": [
+          "46-44",
+          0,
+          64.13,
+          71.11
+        ]
       },
       "#Craggy Cave · NW stairs",
       "Climb back to B1. Return to the fork near the entrance and take the north path into the candlelit room.",
       {
         "id": "dq3.craggy.1",
-        "text": "Check the pot on the right side of the room with candles · Magic Water"
+        "text": "Check the pot on the right side of the room with candles · Magic Water",
+        "floorPin": [
+          "46-35",
+          0,
+          48.75,
+          30.44
+        ]
       },
       "Continue north, take the NW stairs down and use Musk if you lack a Monster Wrangler.",
       {
@@ -11245,26 +11359,56 @@
       "Return up the same stairs to B1.",
       {
         "id": "dq3.craggy.7",
-        "text": "Walk east to the large room. Take the east passage to the chest · Spirit Bracer"
+        "text": "Walk east to the large room. Take the east passage to the chest · Spirit Bracer",
+        "floorPin": [
+          "46-35",
+          0,
+          75.63,
+          30.67
+        ]
       },
       "#Craggy Cave · NE stairs to B2",
       "Return to the large room. Go south and take the stairs down to B2.",
       {
         "id": "dq3.route.medals.89",
-        "text": "<b>Mini Medal #91</b> · From the B2 landing go east. At the fork, keep going east to the chest."
+        "text": "<b>Mini Medal #91</b> · From the B2 landing go east. At the fork, keep going east to the chest.",
+        "floorPin": [
+          "46-40",
+          0,
+          77.88,
+          81.56
+        ]
       },
       {
         "id": "dq3.craggy.8",
-        "text": "Return to the fork and go north to the wall, then west into the small room · Demon Spear"
+        "text": "Return to the fork and go north to the wall, then west into the small room · Demon Spear",
+        "floorPin": [
+          "46-40",
+          0,
+          37,
+          27.78
+        ]
       },
       "Return to the fork and take the south passage. Stay south at the next west turn, then follow the passage around to the far west room.",
       {
         "id": "dq3.craggy.9",
-        "text": "West room · First chest · Sword of Ruin (cursed)"
+        "text": "West room · First chest · Sword of Ruin (cursed)",
+        "floorPin": [
+          "46-40",
+          0,
+          24.13,
+          47.56
+        ]
       },
       {
         "id": "dq3.craggy.10",
-        "text": "Second chest · Hate Mail (cursed)"
+        "text": "Second chest · Hate Mail (cursed)",
+        "floorPin": [
+          "46-40",
+          0,
+          24.13,
+          47.56
+        ]
       },
       "!Both west-room items are cursed.",
       {
@@ -12028,46 +12172,106 @@
       "Return to the entrance and go straight north through the locked door.",
       {
         "id": "dq3.rubiss-front.1",
-        "text": "Left chest · Mimic"
+        "text": "Left chest · Mimic",
+        "floorPin": [
+          "50-69",
+          0,
+          48.25,
+          32.22
+        ]
       },
       {
         "id": "dq3.rubiss-front.2",
-        "text": "Right chest · Gold"
+        "text": "Right chest · Gold",
+        "floorPin": [
+          "50-69",
+          0,
+          51.88,
+          32.22
+        ]
       },
       "#Tower of Rubiss · SW stairs to 2F",
       "From the chests, return to the junction and turn west. Follow the south passage to the SW stairs. Climb to 2F, then go north and east to the room with coloured arrows.",
       "!On arrow tiles, Up moves toward the orange arrow. Down moves away from it. Tap once per tile and recheck the next arrow.",
       {
         "id": "dq3.rubiss-front.3",
-        "text": "North row · 1 · Staff of Sentencing"
+        "text": "North group · NW · Staff of Sentencing",
+        "floorPin": [
+          "50-71",
+          0,
+          48.13,
+          35.11
+        ]
       },
       {
         "id": "dq3.rubiss-front.4",
-        "text": "North row · 2 · Sage’s Elixir"
+        "text": "North group · NE · Sage’s Elixir",
+        "floorPin": [
+          "50-71",
+          0,
+          51.88,
+          35.11
+        ]
       },
       {
         "id": "dq3.rubiss-front.5",
-        "text": "North row · 3 · Mimic"
+        "text": "North group · SW · Mimic",
+        "floorPin": [
+          "50-71",
+          0,
+          48.13,
+          40.22
+        ]
       },
       {
         "id": "dq3.rubiss-front.6",
-        "text": "North row · 4 · Silver Shield"
+        "text": "North group · SE · Silver Shield",
+        "floorPin": [
+          "50-71",
+          0,
+          51.88,
+          40.22
+        ]
       },
       {
         "id": "dq3.rubiss-front.7",
-        "text": "South row · 1 · Full Moon Ring"
+        "text": "South group · NW · Full Moon Ring",
+        "floorPin": [
+          "50-71",
+          0,
+          48.13,
+          60.44
+        ]
       },
       {
         "id": "dq3.rubiss-front.8",
-        "text": "South row · 2 · Care Ring"
+        "text": "South group · NE · Care Ring",
+        "floorPin": [
+          "50-71",
+          0,
+          51.88,
+          60.44
+        ]
       },
       {
         "id": "dq3.rubiss-front.9",
-        "text": "South row · 3 · Stormlord’s Sword"
+        "text": "South group · SW · Stormlord’s Sword",
+        "floorPin": [
+          "50-71",
+          0,
+          48.13,
+          65.78
+        ]
       },
       {
         "id": "dq3.rubiss-front.10",
-        "text": "South row · 4 · Magic Water"
+        "text": "South group · SE · Magic Water",
+        "floorPin": [
+          "50-71",
+          0,
+          51.88,
+          65.78
+        ]
       },
       "#Tower encounters",
       {
@@ -12082,30 +12286,66 @@
       "From the 2F treasury, head east to the NE staircase and climb to 3F. Follow the passage south and take the SE stairs up to 4F.",
       {
         "id": "dq3.rubiss-rear.1",
-        "text": "Cross the arrow tiles to the central chest · Auroral Armour"
+        "text": "Cross the arrow tiles to the central chest · Auroral Armour",
+        "floorPin": [
+          "50-78",
+          0,
+          42,
+          49.33
+        ]
       },
       {
         "id": "dq3.route.friends.107",
-        "text": "Recruit · <b>Slinky · Chimaera</b> · Tower of Rubiss · 4F central room, upper route"
+        "text": "Recruit · <b>Slinky · Chimaera</b> · Tower of Rubiss · 4F central room, upper route",
+        "floorPin": [
+          "50-78",
+          0,
+          45.63,
+          39.56
+        ]
       },
       {
         "id": "dq3.rubiss-rear.2",
-        "text": "West room · Angel’s Robe"
+        "text": "West room · Angel’s Robe",
+        "floorPin": [
+          "50-77",
+          0,
+          31.38,
+          50.44
+        ]
       },
       "Retrace your steps across the arrow tiles and go down the same stairs to 3F.",
       {
         "id": "dq3.route.medals.98",
-        "text": "<b>Mini Medal #98</b> · Search just north of the rubble in the central room"
+        "text": "<b>Mini Medal #98</b> · Search just north of the rubble in the central room",
+        "floorPin": [
+          "50-76",
+          0,
+          50,
+          49.78
+        ]
       },
       {
         "id": "dq3.rubiss-rear.3",
-        "text": "NW room · Holy Talisman"
+        "text": "NW room · Holy Talisman",
+        "floorPin": [
+          "50-76",
+          0,
+          34.88,
+          3.56
+        ]
       },
       "#Rear stairs",
       "Step through the north window on 3F. Climb the stairs on the outside landing to 5F.",
       {
         "id": "dq3.rubiss-rear.4",
-        "text": "East of centre · Elfin Elixir"
+        "text": "East of centre · Elfin Elixir",
+        "floorPin": [
+          "50-79",
+          0,
+          66.25,
+          49.78
+        ]
       },
       "!<b>Lightning</b> · Kazap hits the Ashdemons and Soul of Baramos for ×1.3. If using Zapple, target the Ashdemons first. Save ice for the Soul once they’re gone.",
       "Heal before approaching the statue. Focus on the two Ashdemons before turning to the Soul of Baramos.",
@@ -12231,43 +12471,97 @@
       },
       {
         "id": "dq3.talontear.1",
-        "text": "Branch just west of centre · Snooze Stick"
+        "text": "Branch just west of centre · Snooze Stick",
+        "floorPin": [
+          "51-46",
+          0,
+          36.63,
+          46.89
+        ]
       },
       {
         "id": "dq3.talontear.2",
-        "text": "SW corner · Ice Shield"
+        "text": "SW corner · Ice Shield",
+        "floorPin": [
+          "51-46",
+          0,
+          26.13,
+          89.33
+        ]
       },
       "#Talontear Tunnel · East stairs to B2",
       "Cross to the east side of B1 and take the stairs down. Follow the passage to the SW room.",
       {
         "id": "dq3.talontear.3",
-        "text": "SW corner · 2,205 G"
+        "text": "SW corner · 2,205 G",
+        "floorPin": [
+          "51-47",
+          0,
+          28.25,
+          90.44
+        ]
       },
       {
         "id": "dq3.talontear.4",
-        "text": "From the SW room, go north. Take the south branch off the second horizontal passage from the top of the map · Thief’s Turban"
+        "text": "From the SW room, go north. Take the south branch off the second horizontal passage from the top of the map · Thief’s Turban",
+        "floorPin": [
+          "51-47",
+          0,
+          68.88,
+          43.56
+        ]
       },
       "#Talontear Tunnel · NW stairs to B3",
       "Return to the passage and follow it to the NW corner. Go down the stairs to B3.",
       {
         "id": "dq3.talontear.5",
-        "text": "South chest · Recovery Ring"
+        "text": "South chest · Recovery Ring",
+        "floorPin": [
+          "51-48",
+          0,
+          51,
+          53.78
+        ]
       },
       {
         "id": "dq3.talontear.6",
-        "text": "West chest · Mimic"
+        "text": "West chest · Mimic",
+        "floorPin": [
+          "51-48",
+          0,
+          45.13,
+          49.56
+        ]
       },
       {
         "id": "dq3.talontear.7",
-        "text": "East chest · Blizzard Blade"
+        "text": "East chest · Blizzard Blade",
+        "floorPin": [
+          "51-48",
+          0,
+          52.38,
+          43.78
+        ]
       },
       {
         "id": "dq3.route.medals.100",
-        "text": "<b>Mini Medal #100</b> · Talontear Tunnel · B3 NE chest"
+        "text": "<b>Mini Medal #100</b> · Talontear Tunnel · B3 NE chest",
+        "floorPin": [
+          "51-48",
+          0,
+          55.63,
+          34.67
+        ]
       },
       {
         "id": "dq3.talontear.8",
-        "text": "Far NW chest · Hero’s Shield"
+        "text": "Far NW chest · Hero’s Shield",
+        "floorPin": [
+          "51-48",
+          0,
+          44,
+          6.44
+        ]
       },
       "#Tunnel encounters",
       {
@@ -12355,12 +12649,24 @@
       "Continue to the citadel and enter 1F. Take the nearest spiral staircase down to B1. Walk around the pair of stairs in the middle and head to the north wall.",
       {
         "id": "dq3.zoma-gate.3",
-        "text": "North centre · Hapless Helm (cursed)"
+        "text": "North centre · Hapless Helm (cursed)",
+        "floorPin": [
+          "52-104",
+          0,
+          50.25,
+          2.89
+        ]
       },
       "Go back up the stairs you used to enter B1. On 1F, head to the SE room and cast Safe Passage before stepping on the damage tiles.",
       {
         "id": "dq3.zoma-gate.4",
-        "text": "SE damage tiles · Seed of Magic"
+        "text": "SE damage tiles · Seed of Magic",
+        "floorPin": [
+          "52-102",
+          0,
+          67,
+          64
+        ]
       },
       {
         "id": "dq3.zoma-gate.5",
@@ -12368,7 +12674,13 @@
       },
       {
         "id": "dq3.route.medals.101",
-        "text": "<b>Mini Medal #101</b> · Zoma’s Citadel · 1F before throne"
+        "text": "<b>Mini Medal #101</b> · Zoma’s Citadel · 1F before throne",
+        "floorPin": [
+          "52-102",
+          0,
+          50.25,
+          13.11
+        ]
       },
       {
         "id": "dq3.zoma-gate.6",
@@ -12378,7 +12690,13 @@
       "From the B2 landing, take the stairs down to B3.",
       {
         "id": "dq3.zoma-depths.3",
-        "text": "Chest on the left · Bastard Sword"
+        "text": "Chest on the left · Bastard Sword",
+        "floorPin": [
+          "52-106",
+          0,
+          36.5,
+          50
+        ]
       },
       "Use Fade or a Fading Jenny before approaching the slime if you lack a Monster Wrangler.",
       {
@@ -12389,17 +12707,35 @@
       "Return up the same stairs to B2. Go north to the arrow tiles. Tap Up to move toward the orange arrow or Down to go the opposite way. Take the west and east paths first.",
       {
         "id": "dq3.zoma-depths.1",
-        "text": "NW room · Scourge Whip"
+        "text": "NW room · Scourge Whip",
+        "floorPin": [
+          "52-105",
+          0,
+          43.13,
+          3.56
+        ]
       },
       {
         "id": "dq3.zoma-depths.2",
-        "text": "NE room · 4,989 G"
+        "text": "NE room · 4,989 G",
+        "floorPin": [
+          "52-105",
+          0,
+          57.75,
+          3.56
+        ]
       },
       "#B3 · Main passage",
       "Return to the middle path. Walk north and take the stairs down to B3.",
       {
         "id": "dq3.zoma-depths.4",
-        "text": "NE room · Partly obscured chest · Dragon Dojo Duds"
+        "text": "NE room · Partly obscured chest · Dragon Dojo Duds",
+        "floorPin": [
+          "52-107",
+          0,
+          59.5,
+          6
+        ]
       },
       {
         "id": "dq3.route.friends.112",
@@ -12407,7 +12743,13 @@
       },
       {
         "id": "dq3.zoma-depths.5",
-        "text": "SW corner · Double-edged Sword"
+        "text": "SW corner · Double-edged Sword",
+        "floorPin": [
+          "52-107",
+          0,
+          36.63,
+          92.89
+        ]
       },
       "#Citadel encounters",
       {
@@ -12438,27 +12780,63 @@
       "Loot all six chests in the middle room before moving on.",
       {
         "id": "dq3.route.medals.102",
-        "text": "<b>Mini Medal #102</b> · Zoma’s Citadel · B4 treasury"
+        "text": "<b>Mini Medal #102</b> · Zoma’s Citadel · B4 treasury",
+        "floorPin": [
+          "52-108",
+          0,
+          47.13,
+          28.22
+        ]
       },
       {
         "id": "dq3.zoma-depths.7",
-        "text": "Treasury · Dieamend"
+        "text": "Treasury · Dieamend",
+        "floorPin": [
+          "52-108",
+          0,
+          48.63,
+          28.22
+        ]
       },
       {
         "id": "dq3.zoma-depths.8",
-        "text": "Treasury · Yggdrasil Leaf"
+        "text": "Treasury · Yggdrasil Leaf",
+        "floorPin": [
+          "52-108",
+          0,
+          49.63,
+          33.11
+        ]
       },
       {
         "id": "dq3.zoma-depths.9",
-        "text": "Treasury · Sage’s Stone · Give it to a fast character for reusable party healing"
+        "text": "Treasury · Sage’s Stone · Give it to a fast character for reusable party healing",
+        "floorPin": [
+          "52-108",
+          0,
+          51.5,
+          33.11
+        ]
       },
       {
         "id": "dq3.zoma-depths.10",
-        "text": "Treasury · Prayer Ring"
+        "text": "Treasury · Prayer Ring",
+        "floorPin": [
+          "52-108",
+          0,
+          52.25,
+          28.22
+        ]
       },
       {
         "id": "dq3.zoma-depths.11",
-        "text": "Treasury · Shimmering Dress"
+        "text": "Treasury · Shimmering Dress",
+        "floorPin": [
+          "52-108",
+          0,
+          54.13,
+          28.22
+        ]
       },
       "#Zoma’s Citadel · Three guardians",
       "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories, then save.",
@@ -13179,11 +13557,23 @@
       "!Equip every active character with claws or a boomerang before entering. Ineligible characters are vulnerable to instant defeat. Save before testing the portals.",
       {
         "id": "dq3.trial-nw.1",
-        "text": "Start · NE warp · Iron Claw · Warp back"
+        "text": "Start · NE warp · Iron Claw · Warp back",
+        "floorPin": [
+          "56-155",
+          0,
+          66.36,
+          87.5
+        ]
       },
       {
         "id": "dq3.trial-nw.2",
-        "text": "Start · NW warp · SW chest · Pandora’s Box"
+        "text": "Start · NW warp · SW chest · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          28.86,
+          92.34
+        ]
       },
       {
         "id": "dq3.route.bestiary.138",
@@ -13191,51 +13581,117 @@
       },
       {
         "id": "dq3.trial-nw.3",
-        "text": "Take the far NE warp · Goddess Shield · Warp back"
+        "text": "Take the far NE warp · Goddess Shield · Warp back",
+        "floorPin": [
+          "56-155",
+          0,
+          41.59,
+          72.98
+        ]
       },
       "Take the far NW warp. Go west to four chests.",
       {
         "id": "dq3.trial-nw.4",
-        "text": "NW · Boomerang"
+        "text": "NW · Boomerang",
+        "floorPin": [
+          "56-155",
+          0,
+          30.91,
+          39.11
+        ]
       },
       {
         "id": "dq3.trial-nw.5",
-        "text": "NE · Pandora’s Box"
+        "text": "NE · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          32.95,
+          39.11
+        ]
       },
       {
         "id": "dq3.trial-nw.6",
-        "text": "SW · Pandora’s Box"
+        "text": "SW · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          30.91,
+          41.94
+        ]
       },
       {
         "id": "dq3.trial-nw.7",
-        "text": "SE · Pandora’s Box"
+        "text": "SE · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          32.95,
+          41.94
+        ]
       },
       {
         "id": "dq3.route.medals.109",
-        "text": "<b>Mini Medal #109</b> · South warp below the four chests · Return after opening"
+        "text": "<b>Mini Medal #109</b> · South warp below the four chests · Return after opening",
+        "floorPin": [
+          "56-155",
+          0,
+          37.95,
+          60.89
+        ]
       },
       "#East half",
       "Take the northernmost warp to the east section.",
       {
         "id": "dq3.trial-nw.8",
-        "text": "NW portal · Aurora Staff · Return"
+        "text": "NW portal · Aurora Staff · Return",
+        "floorPin": [
+          "56-155",
+          0,
+          67.73,
+          69.76
+        ]
       },
       "Use the east portal and descend.",
       {
         "id": "dq3.trial-nw.9",
-        "text": "Left · Pandora’s Box"
+        "text": "Left · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          58.41,
+          41.13
+        ]
       },
       {
         "id": "dq3.trial-nw.10",
-        "text": "Middle · Conqueror’s Axe"
+        "text": "Middle · Conqueror’s Axe",
+        "floorPin": [
+          "56-155",
+          0,
+          59.77,
+          39.92
+        ]
       },
       {
         "id": "dq3.trial-nw.11",
-        "text": "Right · Pandora’s Box"
+        "text": "Right · Pandora’s Box",
+        "floorPin": [
+          "56-155",
+          0,
+          61.14,
+          41.13
+        ]
       },
       {
         "id": "dq3.trial-nw.12",
-        "text": "Leftmost portal · Medicinal Herb · Return"
+        "text": "Leftmost portal · Medicinal Herb · Return",
+        "floorPin": [
+          "56-155",
+          0,
+          56.59,
+          64.92
+        ]
       },
       "Take the rightmost portal and go west.",
       {
@@ -13255,55 +13711,127 @@
       "Descend just east of the entrance. Check both chests and return upstairs.",
       {
         "id": "dq3.trial-ne.1",
-        "text": "Lower room · Sage’s Stone"
+        "text": "Lower room · Sage’s Stone",
+        "floorPin": [
+          "56-153",
+          0,
+          27.73,
+          63.31
+        ]
       },
       {
         "id": "dq3.trial-ne.2",
-        "text": "North chest · Gringham Whip (updated game)"
+        "text": "North chest · Gringham Whip (updated game)",
+        "floorPin": [
+          "56-153",
+          0,
+          35.91,
+          59.68
+        ]
       },
       {
         "id": "dq3.trial-ne.3",
-        "text": "SE circular stairs · Wizard’s Staff"
+        "text": "SE circular stairs · Wizard’s Staff",
+        "floorPin": [
+          "56-153",
+          0,
+          67.5,
+          98.39
+        ]
       },
       "#Southern passage",
       {
         "id": "dq3.trial-ne.4",
-        "text": "Left · Pandora’s Box"
+        "text": "Left · Pandora’s Box",
+        "floorPin": [
+          "56-153",
+          0,
+          69.09,
+          66.53
+        ]
       },
       {
         "id": "dq3.trial-ne.5",
-        "text": "Centre · Pandora’s Box"
+        "text": "Centre · Pandora’s Box",
+        "floorPin": [
+          "56-153",
+          0,
+          70.68,
+          66.53
+        ]
       },
       {
         "id": "dq3.trial-ne.6",
-        "text": "Right · Iron Axe"
+        "text": "Right · Iron Axe",
+        "floorPin": [
+          "56-153",
+          0,
+          72.27,
+          66.53
+        ]
       },
       {
         "id": "dq3.trial-ne.7",
-        "text": "NW chest · Pandora’s Box"
+        "text": "NW chest · Pandora’s Box",
+        "floorPin": [
+          "56-153",
+          0,
+          64.55,
+          58.87
+        ]
       },
       {
         "id": "dq3.trial-ne.8",
-        "text": "SW chest · Destructiball"
+        "text": "SW chest · Destructiball",
+        "floorPin": [
+          "56-153",
+          0,
+          61.36,
+          68.95
+        ]
       },
       "#Northern passage",
       "Return to the first room. Take the north branch and descend. Open the NE column from top to bottom.",
       {
         "id": "dq3.trial-ne.9",
-        "text": "Top · Pandora’s Box"
+        "text": "Top · Pandora’s Box",
+        "floorPin": [
+          "56-153",
+          0,
+          68.86,
+          38.71
+        ]
       },
       {
         "id": "dq3.trial-ne.10",
-        "text": "Middle · Godbird Armour"
+        "text": "Middle · Godbird Armour",
+        "floorPin": [
+          "56-153",
+          0,
+          72.27,
+          45.16
+        ]
       },
       {
         "id": "dq3.route.medals.110",
-        "text": "<b>Mini Medal #110</b> · Bottom chest in the NE column"
+        "text": "<b>Mini Medal #110</b> · Bottom chest in the NE column",
+        "floorPin": [
+          "56-153",
+          0,
+          68.86,
+          51.21
+        ]
       },
       "Go up through the left door.",
       {
         "id": "dq3.trial-ne.11",
-        "text": "West chest · Duplic Hat"
+        "text": "West chest · Duplic Hat",
+        "floorPin": [
+          "56-153",
+          0,
+          32.95,
+          39.52
+        ]
       },
       {
         "id": "dq3.route.friends.120",
