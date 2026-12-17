@@ -88,6 +88,8 @@ body:has(#mapBox[open]){overflow:hidden}
 .arena-team{border:0;margin:4px 0 6px;padding:0 10px;background:#eaf2eb;border-radius:8px;font-size:.93rem}
 .arena-team summary{color:#17594d;padding:8px 0}
 .arena-team p{margin:0;padding:0 0 9px}
+.shop-note{font-size:14px;line-height:1.75;margin:6px 0 9px;padding-left:10px;border-left:3px solid #729589}
+.shop-note>span{display:inline-block}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -251,6 +253,16 @@ mapBox.onclick=e=>{if(e.target!==mapBox)return;const r=mapBox.getBoundingClientR
 // Upgrade markers follow the earliest pickup in the current route.
 const gearKinds={up:['↑','Upgrade'],use:['✦','Combat'],kit:['◆','Utility']};
 const gearCatalog=[
+ ["Bandit Mail","up","+104 Defence for a Warrior, Merchant or Monster Wrangler. No elemental protection."],
+ ["Star Circlet","kit","+71 Defence and 50% protection against spell sealing."],
+ ["Epic Apron","kit","Cuts spell damage by 25%. Save four for the Temple of Trials."],
+ ["Leather Armour","up","+12 Defence. Check anyone still in Plain Clothes."],
+ ["Chain Sickle","up","+16 Attack on one target. A step up from the Copper Sword."],
+ ["Abracadabracus","up","+82 Attack for a Merchant."],
+ ["Power Shield","use","+76 Defence. Use as an item for Midheal without spending MP."],
+ ["Flame Armour","kit","+94 Defence for the Hero or Warrior. Cuts ice spells and freezing breath by 25%."],
+ ["Falcon Blade","use","+55 Attack. Normal attacks hit twice."],
+ ["Ogre Shield","up","+97 Defence for the Hero, Warrior or Monster Wrangler. No elemental protection."],
  ["Copper Sword","up","+10 Attack. Give the Hero a single-target weapon for early fights."],
  ["Scale Shield","up","+11 Defence, up from 4 on a Leather Shield. Pass the old shield to a companion."],
  ["Bronze Shield","up","+15 Defence. Try it on the Hero, Thief or Monster Wrangler before the tower fight."],
@@ -431,8 +443,8 @@ function markGear(root,id,notes){
   const str=node.data,parts=[];let start=0;
   for(const m of str.matchAll(gearMatch)){
    const key=gearKey(m[0]),{kind,tip:base}=gearByName.get(key),tip=notes[key]||base;
-   if(kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat')continue;
-   if(['boomerang','edged boomerang','thorn whip','chain whip','strength ring','prayer ring','dieamend','banishing bell','wizard\'s staff'].includes(key)&&firstGear.get(key)!==id)continue;
+   if(id && kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat')continue;
+   if(id && ['boomerang','edged boomerang','thorn whip','chain whip','strength ring','prayer ring','dieamend','banishing bell','wizard\'s staff'].includes(key)&&firstGear.get(key)!==id)continue;
    const el=document.createElement('span'),[icon,title]=gearKinds[kind];
    el.className='gear gear-'+kind;el.dataset.icon=icon;el.textContent=m[0];el.tabIndex=0;
    el.setAttribute('role','button');el.setAttribute('aria-label',m[0]+' · '+title);
@@ -470,6 +482,21 @@ function draw(){
  }
  if(typeof l==='string'&&l.startsWith('#')){
  group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
+ if(l.shop){
+  const row=document.createElement('p');
+  row.className='shop-note';
+  row.append(l.shop+' · ');
+  for(const [index,[name,price,tip]] of l.offers.entries()){
+   if(index)row.append(' · ');
+   const offer=document.createElement('span');
+   offer.textContent=name;
+   markGear(offer,null,tip?{[gearKey(name)]:tip}:{});
+   offer.append(' '+price.toLocaleString('en-US')+'\u00a0G');
+   row.append(offer);
+  }
+  group.append(row);
+  continue;
+ }
  const team=pages[i].arena;
  if(team && team.before===l.id){
   const panel=document.createElement('details');
