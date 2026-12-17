@@ -7737,7 +7737,7 @@
         "text": "Bestiary #089 · <b>Shadow</b>"
       },
       "#B2 · First nine chests",
-      "Descend to B2. Walk around the hole directly south of the stairs. Count the chests from the landing.",
+      "On B2, avoid the hole south of the stairs. Follow the trail of chests west, then north, then east. Count from the first chest near the stairs.",
       "!Give each character a Dieamend if available. Mimics can cause instant death. Use Peep to check a chest if you lose count.",
       {
         "id": "dq3.manoza-cave.7",
@@ -7779,8 +7779,8 @@
         "id": "dq3.manoza-cave.16",
         "text": "9 · Mimic"
       },
-      "#B2 · Four corner chests",
-      "Check each corner, returning to the junction after each chest.",
+      "#Manoza Cave · B2 northeast room",
+      "From chest 9, keep going east to the room with a chest in each corner. Only the bottom-right chest holds loot.",
       {
         "id": "dq3.manoza-cave.19",
         "text": "NW · Mimic"
@@ -7797,12 +7797,13 @@
         "id": "dq3.manoza-cave.22",
         "text": "SE · Iron Mask"
       },
+      "Leave the room and take the passage south. Use Padfoot before approaching Rocky, then walk up to him from the side.",
       {
         "id": "dq3.route.friends.62",
-        "text": "Recruit · <b>Rocky · Rockbomb</b> · B2 · Where the path splits north and south"
+        "text": "Recruit · <b>Rocky · Rockbomb</b> · At the fork south of the four-chest room"
       },
       "#Manoza Cave · B2 south trail",
-      "Follow the southern path and count from the first chest.",
+      "Continue south past Rocky. When the trail of chests bends NE, follow it. Count from the first chest south of Rocky.",
       {
         "id": "dq3.manoza-mirror.2",
         "text": "1 · Mimic"
@@ -7823,7 +7824,8 @@
         "id": "dq3.manoza-mirror.6",
         "text": "5 · Zombiesbane"
       },
-      "#SE cluster",
+      "#B2 · Three chests to the east",
+      "From the Zombiesbane chest, continue east to the last three chests.",
       {
         "id": "dq3.manoza-mirror.8",
         "text": "First chest · Mimic"
