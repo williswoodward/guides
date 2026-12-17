@@ -844,6 +844,12 @@
     ],
     "aliases": {
       "romaria-castle": "dq3.romaria-castle.1"
+    },
+    "arena": {
+      "before": "dq3.romaria.7",
+      "ranks": "1–2 · After the crown",
+      "lineup": "Spiked Hare · Slime · Healslime",
+      "tip": "Come back after Skyfell Tower. Harry and Splatrick attack while Healie heals during each fight."
     }
   },
   {
@@ -1272,6 +1278,12 @@
     "aliases": {
       "skyfell": "dq3.skyfell.1",
       "crown": "dq3.crown.1"
+    },
+    "arena": {
+      "before": "dq3.crown.4",
+      "ranks": "1–2",
+      "lineup": "Spiked Hare · Slime · Healslime",
+      "tip": "Use Harry and Splatrick for damage. Set Healie to Focus on Healing. HP carries over, so heal before the last enemy falls."
     }
   },
   {
@@ -2096,6 +2108,12 @@
       "desert-shrine": "dq3.desert-shrine.1",
       "ibis": "dq3.route.medals.21",
       "ibis-palace": "dq3.ibis-palace.1"
+    },
+    "arena": {
+      "before": "dq3.ibis.14",
+      "ranks": "3–4",
+      "lineup": "Restless Armour · Spiked Hare · Healslime",
+      "tip": "Let Arthur and Harry attack. Set Healslime to Focus on Healing. Hornbert and Fixer strengthen Spiked Hare and Healslime respectively."
     }
   },
   {
@@ -7452,6 +7470,12 @@
       "manoza-town": "dq3.manoza-town.1",
       "manoza-castle": "dq3.route.medals.67",
       "manoza-jail": "dq3.route.medals.68"
+    },
+    "arena": {
+      "before": "dq3.manoza-town.19",
+      "ranks": "5–7",
+      "lineup": "Restless Armour · Wyrtle · Healslime",
+      "tip": "Use Show No Mercy for the two attackers and Focus on Healing for Healslime. If Rank 7 stalls, return after rescuing a second Cureslime and swap it in for Healslime."
     }
   },
   {
@@ -10311,7 +10335,7 @@
       "!Keep the replacement Mod Rod for Faerie Village and the east trial. You can return with a stronger arena team.",
       {
         "id": "dq3.cantlin.19",
-        "text": "Win Rank 9 here for a replacement Mod Rod"
+        "text": "Win Rank 8 here for a replacement Mod Rod"
       },
       "#Departure audit",
       "<b>93 medals · 102 recruits · 128 bestiary entries</b> if fully cleared.",
@@ -10319,6 +10343,12 @@
     ],
     "aliases": {
       "cantlin": "dq3.cantlin.1"
+    },
+    "arena": {
+      "before": "dq3.cantlin.19",
+      "ranks": "8–9",
+      "lineup": "Green Dragon · Restless Armour · Cureslime",
+      "tip": "Start both attackers on Show No Mercy and Cureslime on Focus on Healing. Rank 8 gives the Mod Rod. If Rank 9 is tough, come back after recruiting Scales to strengthen Green Dragon."
     }
   },
   {
@@ -11319,7 +11349,7 @@
       },
       {
         "id": "dq3.trial-prep.4",
-        "text": "Mod Rod · Cantlin arena Rank 9"
+        "text": "Mod Rod · Cantlin arena Rank 8"
       },
       "#Shopping list · Updated game",
       {
@@ -11681,6 +11711,12 @@
     ],
     "aliases": {
       "final-audit": "dq3.final-audit.1"
+    },
+    "arena": {
+      "before": "dq3.final-audit.7",
+      "ranks": "10–11 · Jipang",
+      "lineup": "Green Dragon · Slime · Cureslime",
+      "tip": "With Scales, Goobert and Mendy recruited, all three species are powered up. Let Green Dragon and Slime attack. Keep Cureslime on Focus on Healing for Fullheal and Kazing."
     }
   }
 ]
