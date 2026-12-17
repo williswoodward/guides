@@ -10601,19 +10601,47 @@
       "Walk west through the trees, then turn north across the bridge.",
       {
         "id": "dq3.west-harbour.3",
-        "text": "Woods far west of port · Tangleweb, Seed of Agility, Seed of Stamina"
+        "text": "Woods far west of port · Tangleweb, Seed of Agility, Seed of Stamina",
+        "sparkles": [
+          [
+            248,
+            166,
+            529
+          ]
+        ]
       },
       {
         "id": "dq3.west-harbour.4",
-        "text": "North end of bridge · Seed of Magic, Dazzle-me-not ×2"
+        "text": "North end of bridge · Seed of Magic, Dazzle-me-not ×2",
+        "sparkles": [
+          [
+            262,
+            203,
+            382
+          ]
+        ]
       },
       {
         "id": "dq3.west-harbour.5",
-        "text": "West forest · Strong Medicine ×2, Moonwort Bulb, Seed of Wisdom ×2"
+        "text": "West forest · Strong Medicine ×2, Moonwort Bulb, Seed of Wisdom ×2",
+        "sparkles": [
+          [
+            263,
+            159,
+            359
+          ]
+        ]
       },
       {
         "id": "dq3.west-harbour.6",
-        "text": "West slope of NW mountain · Steel Broadsword, Dragon Scale, Strong Medicine ×2"
+        "text": "West slope of NW mountain · Steel Broadsword, Dragon Scale, Strong Medicine ×2",
+        "sparkles": [
+          [
+            264,
+            145,
+            240
+          ]
+        ]
       },
       "Enter the clearing at the north edge of the forest.",
       {
@@ -10685,37 +10713,93 @@
       "Walk east through the woods toward the sand. Check the trees before stepping into the desert.",
       {
         "id": "dq3.galen.6",
-        "text": "NE woods just before desert · Cloak of Evasion, Feather Cap, Staff of Antimagic"
+        "text": "NE woods just before desert · Cloak of Evasion, Feather Cap, Staff of Antimagic",
+        "sparkles": [
+          [
+            261,
+            271,
+            312
+          ]
+        ]
       },
       "Continue east into the desert. Enter Talontear Tunnel to register Zoom, then come back out.",
       {
         "id": "dq3.galen.7",
-        "text": "NE of tunnel at sand edge · Medicinal Herb ×2, Seed of Luck ×2"
+        "text": "NE of tunnel at sand edge · Medicinal Herb ×2, Seed of Luck ×2",
+        "sparkles": [
+          [
+            259,
+            436,
+            254
+          ]
+        ]
       },
       {
         "id": "dq3.galen.8",
-        "text": "SE of tunnel · Seed of Strength, Dieamend"
+        "text": "SE of tunnel · Seed of Strength, Dieamend",
+        "sparkles": [
+          [
+            260,
+            424,
+            373
+          ]
+        ]
       },
       {
         "id": "dq3.galen.9",
-        "text": "Central forest SE of tunnel · Chimaera Wing ×2, Holy Water ×2, Angel Bell"
+        "text": "Central forest SE of tunnel · Chimaera Wing ×2, Holy Water ×2, Angel Bell",
+        "sparkles": [
+          [
+            252,
+            517,
+            382
+          ]
+        ]
       },
       {
         "id": "dq3.galen.10",
-        "text": "South bank of small northern lake · Coagulant ×2, Magic Water ×3"
+        "text": "South bank of small northern lake · Coagulant ×2, Magic Water ×3",
+        "sparkles": [
+          [
+            258,
+            532,
+            266
+          ]
+        ]
       },
       "Follow the road SE toward Tantegel.",
       {
         "id": "dq3.galen.11",
-        "text": "Outer NW road · Moonwort Bulb ×2, Antidotal Herb, Seed of Luck"
+        "text": "Outer NW road · Moonwort Bulb ×2, Antidotal Herb, Seed of Luck",
+        "sparkles": [
+          [
+            249,
+            392,
+            471
+          ]
+        ]
       },
       {
         "id": "dq3.galen.12",
-        "text": "Inner NW road · Dazzle-me-not, Special Medicine"
+        "text": "Inner NW road · Dazzle-me-not, Special Medicine",
+        "sparkles": [
+          [
+            250,
+            429,
+            506
+          ]
+        ]
       },
       {
         "id": "dq3.galen.13",
-        "text": "North of town · Iron Lance, Iron Shield"
+        "text": "North of town · Iron Lance, Iron Shield",
+        "sparkles": [
+          [
+            251,
+            501,
+            464
+          ]
+        ]
       },
       "#Departure audit",
       "<b>83 medals · 90 recruits · 120 bestiary entries</b> if fully cleared.",
