@@ -362,6 +362,7 @@ const gearCatalog=[
  ["Magic Armour","up","+50 Defence and 33% less spell damage. A strong alternative to Full Plate for the Hero or Warrior."],
  ["Magical Robes","up","+48 Defence and 33% less spell damage for a Priest or Sage. A good way to keep your healer standing."],
  ["Assassin’s Dagger","up","+55 Attack for a Thief or Mage. A chance of an instant kill on normal attacks against susceptible foes."],
+ ["Thinking Cap","up","+60 Defence and +40 Wisdom. Equip one on your most vulnerable spellcaster and give the second to another caster. Keep the Duplic Hat for fights where casting twice matters more than defence."],
  ["Phantom Mask","up","+34 Defence and a 1 in 8 dodge chance. Particularly useful on a Thief or Monster Wrangler."],
  ["Thunderbolt Blade","up","+90 Attack for the Hero or Warrior. Use as an item to cast Boom against all enemies."],
  ["Spiked Armour","up","+88 Defence for the Hero or Warrior. Returns damage to physical attackers. Swap to resistance gear for breath fights."],
@@ -523,7 +524,7 @@ function markGear(root,id,notes){
   const str=node.data,parts=[];let start=0;
   for(const m of str.matchAll(gearMatch)){
    const key=gearKey(m[0]),{kind,tip:base}=gearByName.get(key),tip=notes[key]||base;
-   if(id && kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat')continue;
+   if(id && kind==='up'&&firstGear.get(key)!==id&&key!=='duplic hat'&&!(key==='thinking cap'&&id==='dq3.flight-east.5'))continue;
    if(id && ['boomerang','edged boomerang','thorn whip','chain whip','strength ring','prayer ring','dieamend','banishing bell','wizard\'s staff'].includes(key)&&firstGear.get(key)!==id)continue;
    const el=document.createElement('span'),[icon,title]=gearKinds[kind];
    el.className='gear gear-'+kind;el.dataset.icon=icon;el.textContent=m[0];el.tabIndex=0;
