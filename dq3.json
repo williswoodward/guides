@@ -10821,7 +10821,14 @@
       "Enter Tantegel to register Zoom. Leave town and follow the gap NE between the mountains.",
       {
         "id": "dq3.tantegel-east.1",
-        "text": "Mountain pass · Antidotal Herb ×3, Medicinal Herb, Seed of Defence"
+        "text": "Mountain pass · Antidotal Herb ×3, Medicinal Herb, Seed of Defence",
+        "sparkles": [
+          [
+            253,
+            655,
+            452
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.90",
@@ -10838,19 +10845,47 @@
       },
       {
         "id": "dq3.tantegel-east.3",
-        "text": "Poison marsh · Necklace of Immunity, Bronze Shield"
+        "text": "Poison marsh · Necklace of Immunity, Bronze Shield",
+        "sparkles": [
+          [
+            254,
+            743,
+            515
+          ]
+        ]
       },
       {
         "id": "dq3.tantegel-east.4",
-        "text": "East slope · Seed of Agility, Seed of Strength"
+        "text": "East slope · Seed of Agility, Seed of Strength",
+        "sparkles": [
+          [
+            255,
+            788,
+            471
+          ]
+        ]
       },
       {
         "id": "dq3.tantegel-east.5",
-        "text": "Eastern forest · Hermes’ Hat, Swallowtail, Special Medicine ×2"
+        "text": "Eastern forest · Hermes’ Hat, Swallowtail, Special Medicine ×2",
+        "sparkles": [
+          [
+            256,
+            846,
+            459
+          ]
+        ]
       },
       {
         "id": "dq3.tantegel-east.6",
-        "text": "Follow the foothills to their NE tip · Seed of Stamina, Unsealant ×3"
+        "text": "Follow the foothills to their NE tip · Seed of Stamina, Unsealant ×3",
+        "sparkles": [
+          [
+            257,
+            751,
+            370
+          ]
+        ]
       },
       "#Tantegel · Shop & church",
       "Zoom back to Tantegel.",
@@ -11016,18 +11051,51 @@
     ],
     "lines": [
       "#Galen’s coast",
-      "Zoom to Galen’s House and board nearby. Sail clockwise. Land for beach pickups.",
+      "Zoom to Galen’s House and board the ship. Follow the west coast south to the first sparkle in the water.",
+      {
+        "id": "dq3.alefgard.sparkle.266",
+        "text": "Off the west coast SW of Galen’s House · Plain Clothes ×3, Oaken Club ×2, Morning Star",
+        "sparkles": [
+          [
+            266,
+            100,
+            287
+          ]
+        ]
+      },
+      "Sail back north along the same coast and land on the beach beside the house.",
       {
         "id": "dq3.sea-north.1",
-        "text": "NW beach beside Galen’s House · Gold Chain, Golden Tiara, 3,370 G"
+        "text": "NW beach beside Galen’s House · Gold Chain, Golden Tiara, 3,370 G",
+        "sparkles": [
+          [
+            265,
+            123,
+            179
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.2",
-        "text": "Water below the two NW islets · Would I Lie to You?, Loving Living: A Grinner’s Guide, Scholar’s Specs"
+        "text": "Water below the two NW islets · Would I Lie to You?, Loving Living: A Grinner’s Guide, Scholar’s Specs",
+        "sparkles": [
+          [
+            268,
+            326,
+            207
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.3",
-        "text": "Western islet · Antidotal Herb ×2, Seed of Life"
+        "text": "Western islet · Antidotal Herb ×2, Seed of Life",
+        "sparkles": [
+          [
+            267,
+            336,
+            168
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.93",
@@ -11044,16 +11112,37 @@
       },
       {
         "id": "dq3.sea-north.5",
-        "text": "Open water toward the northern chain · 1,260 G, Leather Cape, 961 G"
+        "text": "Open water toward the northern chain · 1,260 G, Leather Cape, 961 G",
+        "sparkles": [
+          [
+            269,
+            471,
+            81
+          ]
+        ]
       },
       "#Inlet to the tower",
       {
         "id": "dq3.sea-north.6",
-        "text": "NW of island chain · Magic Water ×2, Prayer Ring"
+        "text": "NW of island chain · Magic Water ×2, Prayer Ring",
+        "sparkles": [
+          [
+            310,
+            632,
+            238
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.7",
-        "text": "Inlet below chain · Fizzle-retardant Suit, Sage’s Staff"
+        "text": "Inlet below chain · Fizzle-retardant Suit, Sage’s Staff",
+        "sparkles": [
+          [
+            311,
+            729,
+            413
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.8",
@@ -11066,11 +11155,25 @@
       },
       {
         "id": "dq3.sea-north.9",
-        "text": "Westernmost island · Moonwort Bulb ×2, Dazzle-me-not"
+        "text": "Westernmost island · Moonwort Bulb ×2, Dazzle-me-not",
+        "sparkles": [
+          [
+            309,
+            680,
+            277
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.10",
-        "text": "NW island · Chimaera Wing, Musk ×2, Magic Water ×2"
+        "text": "NW island · Chimaera Wing, Musk ×2, Magic Water ×2",
+        "sparkles": [
+          [
+            304,
+            734,
+            228
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.11",
@@ -11091,7 +11194,14 @@
       },
       {
         "id": "dq3.sea-north.13",
-        "text": "Northern island · Medicinal Herb ×3, Special Medicine, Dieamend"
+        "text": "Northern island · Medicinal Herb ×3, Special Medicine, Dieamend",
+        "sparkles": [
+          [
+            303,
+            776,
+            184
+          ]
+        ]
       },
       {
         "id": "dq3.sea-north.14",
@@ -11131,27 +11241,74 @@
       "#Northern islands to Quagmire Cave",
       {
         "id": "dq3.sea-inner.1",
-        "text": "SE of northern island · Holy Water ×3, Holy Lance, Silk Robe"
+        "text": "SE of northern island · Holy Water ×3, Holy Lance, Silk Robe",
+        "sparkles": [
+          [
+            305,
+            828,
+            231
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.2",
-        "text": "Second island from south · Zombiesbane, Magic Armour, Antidotal Herb, Medicinal Herb ×3, Tangleweb"
+        "text": "Second island from south · Both sparkles · Zombiesbane, Magic Armour, Antidotal Herb, Medicinal Herb ×3, Tangleweb",
+        "sparkles": [
+          [
+            306,
+            821,
+            324
+          ],
+          [
+            307,
+            855,
+            303
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.3",
-        "text": "Southernmost island · Seed of Luck, Seed of Wisdom"
+        "text": "Southernmost island · Seed of Luck, Seed of Wisdom",
+        "sparkles": [
+          [
+            308,
+            883,
+            371
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.4",
-        "text": "North of Kol’s continent · Abracadabracus, 1,812 G, 3,319 G"
+        "text": "North of Kol’s continent · Abracadabracus, 1,812 G, 3,319 G",
+        "sparkles": [
+          [
+            298,
+            940,
+            49
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.5",
-        "text": "SE of Kol’s continent · Leather Dress, Feathered Cap, Recovery Ring"
+        "text": "SE of Kol’s continent · Leather Dress, Feathered Cap, Recovery Ring",
+        "sparkles": [
+          [
+            315,
+            1137,
+            539
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.6",
-        "text": "Land on its south tip · Antidotal Herb ×3, Chimaera Wing, 233 G"
+        "text": "Land on its south tip · Antidotal Herb ×3, Chimaera Wing, 233 G",
+        "sparkles": [
+          [
+            314,
+            1049,
+            536
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.7",
@@ -11183,7 +11340,14 @@
       "Return to the ship and sail to the island between the eastern continents.",
       {
         "id": "dq3.sea-inner.8",
-        "text": "Island between the eastern continents · Dazzle-me-not ×2, Seed of Magic"
+        "text": "Island between the eastern continents · Dazzle-me-not ×2, Seed of Magic",
+        "sparkles": [
+          [
+            316,
+            1044,
+            567
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.94",
@@ -11206,28 +11370,80 @@
       "Sail west through the strait. Circle the central island from its west side toward the south.",
       {
         "id": "dq3.sea-inner.11",
-        "text": "West of central mountains · 2,774 G, 5,831 G, Corsair’s Coat"
+        "text": "West of central mountains · 2,774 G, 5,831 G, Corsair’s Coat",
+        "sparkles": [
+          [
+            317,
+            487,
+            697
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.12",
-        "text": "SW beach · Spiked Armour, Skull Ring, Sword of Ruin (cursed), Mighty Armlet, Tempest Shield"
+        "text": "SW beach · All three sparkles · Spiked Armour, Skull Ring, Sword of Ruin (cursed), Mighty Armlet, Tempest Shield",
+        "sparkles": [
+          [
+            318,
+            480,
+            788
+          ],
+          [
+            319,
+            448,
+            765
+          ],
+          [
+            320,
+            438,
+            792
+          ]
+        ]
       },
       "!Keep the cursed Sword of Ruin unequipped.",
       {
         "id": "dq3.sea-inner.13",
-        "text": "SW inner sea · Narrow inlet · Beastly Bullwhip, Magic Bikini"
+        "text": "SW inner sea · Narrow inlet · Beastly Bullwhip, Magic Bikini",
+        "sparkles": [
+          [
+            321,
+            494,
+            949
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.14",
-        "text": "Land on the middle of the three prongs · Seed of Life, Seed of Magic, Seed of Luck"
+        "text": "Land on the middle of the three prongs · Seed of Life, Seed of Magic, Seed of Luck",
+        "sparkles": [
+          [
+            337,
+            431,
+            937
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.15",
-        "text": "SE of central island · Iron Claws, Dragon Dojo Duds"
+        "text": "SE of central island · Iron Claws, Dragon Dojo Duds",
+        "sparkles": [
+          [
+            322,
+            807,
+            907
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.16",
-        "text": "East beach · Medicinal Herb ×2, Seed of Luck ×2"
+        "text": "East beach · Medicinal Herb ×2, Seed of Luck ×2",
+        "sparkles": [
+          [
+            324,
+            730,
+            664
+          ]
+        ]
       },
       {
         "id": "dq3.sea-inner.17",
@@ -11241,7 +11457,14 @@
       "#SE inlet",
       {
         "id": "dq3.sea-inner.18",
-        "text": "End of SE channel · Holy Talisman, Bastard Sword"
+        "text": "End of SE channel · Holy Talisman, Bastard Sword",
+        "sparkles": [
+          [
+            323,
+            963,
+            900
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.95",
@@ -11287,15 +11510,36 @@
       "Retrace the eastern strait and turn south along the outside coast.",
       {
         "id": "dq3.sea-south.1",
-        "text": "East beach of SE continent · Flame Shield, Ruby Wristband"
+        "text": "East beach of SE continent · Flame Shield, Ruby Wristband",
+        "sparkles": [
+          [
+            325,
+            1133,
+            729
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.2",
-        "text": "Water NE of Sanctum island · Leather Armour ×2, Copper Sword ×2, Rousing Ring"
+        "text": "Water NE of Sanctum island · Leather Armour ×2, Copper Sword ×2, Rousing Ring",
+        "sparkles": [
+          [
+            297,
+            1180,
+            995
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.3",
-        "text": "Tiny SE islet · Seed of Wisdom, Seed of Defence"
+        "text": "Tiny SE islet · Seed of Wisdom, Seed of Defence",
+        "sparkles": [
+          [
+            296,
+            1075,
+            1172
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.4",
@@ -11303,11 +11547,25 @@
       },
       {
         "id": "dq3.sea-south.5",
-        "text": "SW shore of Sanctum island · Strong Medicine ×2"
+        "text": "SW shore of Sanctum island · Strong Medicine ×2",
+        "sparkles": [
+          [
+            294,
+            997,
+            1117
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.6",
-        "text": "Beach west of Sanctum · 1,757 G, Rune Staff, 782 G"
+        "text": "Beach west of Sanctum · 1,757 G, Rune Staff, 782 G",
+        "sparkles": [
+          [
+            293,
+            905,
+            1054
+          ]
+        ]
       },
       "#Offshore clearing",
       "Sail SW of Sanctum to the secret spot.",
@@ -11346,7 +11604,14 @@
       },
       {
         "id": "dq3.sea-south.13",
-        "text": "Sail south from the clearing · Strength Ring, Power Shield"
+        "text": "Sail south from the clearing · Strength Ring, Power Shield",
+        "sparkles": [
+          [
+            295,
+            963,
+            1182
+          ]
+        ]
       },
       "#Southern gulf",
       {
@@ -11374,31 +11639,80 @@
       "Collect the sparkle NE of the shrine, then reboard and sail west.",
       {
         "id": "dq3.sea-south.15",
-        "text": "NE of shrine · Dazzle-me-not ×2, Moonwort Bulb ×2, Seed of Life"
+        "text": "NE of shrine · Dazzle-me-not ×2, Moonwort Bulb ×2, Seed of Life",
+        "sparkles": [
+          [
+            291,
+            816,
+            1089
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.16",
-        "text": "Southern gulf · Tangleweb ×3, Unsealant ×3, Sage’s Elixir"
+        "text": "Southern gulf · Tangleweb ×3, Unsealant ×3, Sage’s Elixir",
+        "sparkles": [
+          [
+            292,
+            625,
+            1110
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.17",
-        "text": "SW mainland beach · Steel Broadsword, Magic Shield, Banishing Bell"
+        "text": "SW mainland beach · Steel Broadsword, Magic Shield, Banishing Bell",
+        "sparkles": [
+          [
+            286,
+            231,
+            1177
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.18",
-        "text": "Due south of SW mainland · Staff of Strife, Flowing Dress"
+        "text": "Due south of SW mainland · Staff of Strife, Flowing Dress",
+        "sparkles": [
+          [
+            287,
+            349,
+            1229
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.19",
-        "text": "Off the SW corner · 655 G, Tangleweb ×3, Oomph Powder ×2"
+        "text": "Off the SW corner · 655 G, Tangleweb ×3, Oomph Powder ×2",
+        "sparkles": [
+          [
+            285,
+            166,
+            1187
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.20",
-        "text": "Far west at sea · Plain Clothes ×3, Bronze Knife ×2, Prayer Ring"
+        "text": "Far west at sea · Plain Clothes ×3, Bronze Knife ×2, Prayer Ring",
+        "sparkles": [
+          [
+            284,
+            77,
+            1012
+          ]
+        ]
       },
       {
         "id": "dq3.sea-south.21",
-        "text": "West of the inlet halfway up the west coast · Iron Shield, Steel Broadsword, Spirit Bracer"
+        "text": "West of the inlet halfway up the west coast · Iron Shield, Steel Broadsword, Spirit Bracer",
+        "sparkles": [
+          [
+            275,
+            137,
+            751
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.96",
@@ -11412,6 +11726,17 @@
       {
         "id": "dq3.sea-south.22",
         "text": "Inlet clearing · Musk, 2,654 G, Seed of Strength"
+      },
+      {
+        "id": "dq3.alefgard.sparkle.270",
+        "text": "Sail north along the west coast to the water just off the NW tip of the SW continent · Holy Water ×3, Magic Water ×2, Oomph Powder",
+        "sparkles": [
+          [
+            270,
+            72,
+            587
+          ]
+        ]
       },
       "#Departure audit",
       "<b>90 medals · 97 recruits · 124 bestiary entries</b> if fully cleared. Sanctum registered and Staff of Rain collected.",
@@ -11564,7 +11889,14 @@
       "#From Craggy Cave",
       {
         "id": "dq3.damdara-fields.1",
-        "text": "West of cave · 617 G, Assassin’s Dagger, Fur Vest"
+        "text": "West of cave · 617 G, Assassin’s Dagger, Fur Vest",
+        "sparkles": [
+          [
+            271,
+            242,
+            650
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.2",
@@ -11577,12 +11909,26 @@
       },
       {
         "id": "dq3.damdara-fields.3",
-        "text": "West marsh · Seed of Magic, Seed of Stamina ×2"
+        "text": "West marsh · Seed of Magic, Seed of Stamina ×2",
+        "sparkles": [
+          [
+            272,
+            228,
+            685
+          ]
+        ]
       },
       "Turn south around the ridge, then east onto the peninsula.",
       {
         "id": "dq3.damdara-fields.4",
-        "text": "NE foot of mountains south of cave · Angel Bell ×2, Silver Rosary, Full Plate Armour"
+        "text": "NE foot of mountains south of cave · Angel Bell ×2, Silver Rosary, Full Plate Armour",
+        "sparkles": [
+          [
+            274,
+            438,
+            851
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.98",
@@ -11599,16 +11945,37 @@
       },
       {
         "id": "dq3.damdara-fields.6",
-        "text": "NE of southern bridge · Medicinal Herb ×2, Seed of Defence"
+        "text": "NE of southern bridge · Medicinal Herb ×2, Seed of Defence",
+        "sparkles": [
+          [
+            273,
+            349,
+            799
+          ]
+        ]
       },
       "#Western desert",
       {
         "id": "dq3.damdara-fields.7",
-        "text": "NW forest · 487 G, Weightlifter’s Belt, Thorn Whip"
+        "text": "NW forest · 487 G, Weightlifter’s Belt, Thorn Whip",
+        "sparkles": [
+          [
+            276,
+            191,
+            825
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.8",
-        "text": "NW desert edge · Leather Hat, Leather Armour, Magic Water"
+        "text": "NW desert edge · Leather Hat, Leather Armour, Magic Water",
+        "sparkles": [
+          [
+            278,
+            263,
+            928
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.9",
@@ -11616,23 +11983,58 @@
       },
       {
         "id": "dq3.damdara-fields.10",
-        "text": "West woods · Strong Medicine ×2, Antidotal Herb ×3, Seed of Strength ×2"
+        "text": "West woods · Strong Medicine ×2, Antidotal Herb ×3, Seed of Strength ×2",
+        "sparkles": [
+          [
+            277,
+            175,
+            921
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.11",
-        "text": "SW of mountains · Unsealant, Chimaera Wing ×2, Mercury’s Bandana"
+        "text": "SW of mountains · Unsealant, Chimaera Wing ×2, Mercury’s Bandana",
+        "sparkles": [
+          [
+            283,
+            168,
+            1060
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.12",
-        "text": "Southern tip · Moonwort Bulb ×2, Seed of Agility"
+        "text": "Southern tip · Moonwort Bulb ×2, Seed of Agility",
+        "sparkles": [
+          [
+            282,
+            221,
+            1149
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.13",
-        "text": "South woods · Seed of Luck, Seed of Defence"
+        "text": "South woods · Seed of Luck, Seed of Defence",
+        "sparkles": [
+          [
+            281,
+            259,
+            1089
+          ]
+        ]
       },
       {
         "id": "dq3.damdara-fields.14",
-        "text": "South-central sand · Holy Water ×2, Dazzle-me-not ×2, Leather Kilt"
+        "text": "South-central sand · Holy Water ×2, Dazzle-me-not ×2, Leather Kilt",
+        "sparkles": [
+          [
+            279,
+            285,
+            993
+          ]
+        ]
       },
       {
         "id": "dq3.route.friends.99",
@@ -11653,7 +12055,14 @@
       },
       {
         "id": "dq3.damdara-fields.17",
-        "text": "SE woods · Special Medicine ×3, Magic Water ×2"
+        "text": "SE woods · Special Medicine ×3, Magic Water ×2",
+        "sparkles": [
+          [
+            280,
+            392,
+            1040
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.115",
@@ -11804,7 +12213,14 @@
       "Zoom back to Damdara. Head east along the south side of the mountains toward Cantlin.",
       {
         "id": "dq3.cantlin-fields.1",
-        "text": "Below the SE ridge · Musk ×2, Iron Mask, Sledgehammer"
+        "text": "Below the SE ridge · Musk ×2, Iron Mask, Sledgehammer",
+        "sparkles": [
+          [
+            288,
+            438,
+            1126
+          ]
+        ]
       },
       {
         "id": "dq3.cantlin-fields.2",
@@ -11817,11 +12233,25 @@
       },
       {
         "id": "dq3.cantlin-fields.3",
-        "text": "Across the water NW of Cantlin · Dazzle-me-not, Seed of Stamina, Special Medicine"
+        "text": "Across the water NW of Cantlin · Dazzle-me-not, Seed of Stamina, Special Medicine",
+        "sparkles": [
+          [
+            289,
+            588,
+            988
+          ]
+        ]
       },
       {
         "id": "dq3.cantlin-fields.4",
-        "text": "East of town · Antidotal Herb, Seed of Strength"
+        "text": "East of town · Antidotal Herb, Seed of Strength",
+        "sparkles": [
+          [
+            290,
+            830,
+            1016
+          ]
+        ]
       },
       {
         "id": "dq3.route.bestiary.117",
@@ -11956,11 +12386,25 @@
       },
       {
         "id": "dq3.rimuldar-fields.3",
-        "text": "NE of three coastal prongs · dieamend, Antidotal Herb ×4"
+        "text": "NE of three coastal prongs · dieamend, Antidotal Herb ×4",
+        "sparkles": [
+          [
+            336,
+            506,
+            919
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.4",
-        "text": "Follow the sand to its northern tip · Mirror Shield"
+        "text": "Follow the sand to its northern tip · Mirror Shield",
+        "sparkles": [
+          [
+            335,
+            730,
+            867
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.5",
@@ -11978,11 +12422,25 @@
       "#East through the forest",
       {
         "id": "dq3.rimuldar-fields.6",
-        "text": "Across the ridge NE of Cantlin · Holy Water ×2, Coagulant, Magic Water ×2"
+        "text": "Across the ridge NE of Cantlin · Holy Water ×2, Coagulant, Magic Water ×2",
+        "sparkles": [
+          [
+            334,
+            900,
+            942
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.7",
-        "text": "Further east in the forest · Unsealant ×2, Antidotal Herb, Seed of Agility"
+        "text": "Further east in the forest · Unsealant ×2, Antidotal Herb, Seed of Agility",
+        "sparkles": [
+          [
+            333,
+            993,
+            948
+          ]
+        ]
       },
       "Watch for a rare Gold Golem while travelling. The friendly recruit is separate.",
       {
@@ -12000,15 +12458,47 @@
       },
       {
         "id": "dq3.rimuldar-fields.8",
-        "text": "Forest west of Rimuldar · Seed of Stamina, Antidotal Herb ×3, Seed of Agility"
+        "text": "Forest west of Rimuldar · Seed of Stamina, Antidotal Herb ×3, Seed of Agility",
+        "sparkles": [
+          [
+            330,
+            919,
+            776
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.9",
-        "text": "Far NW desert · Angel Bell, Magic Water ×2, Chimaera Wing"
+        "text": "Far NW desert · Angel Bell, Magic Water ×2, Chimaera Wing",
+        "sparkles": [
+          [
+            328,
+            797,
+            588
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.10",
-        "text": "Far NW coastal forest · Special Medicine, Seed of Strength"
+        "text": "Far NW coastal forest · Special Medicine, Seed of Strength",
+        "sparkles": [
+          [
+            327,
+            874,
+            594
+          ]
+        ]
+      },
+      {
+        "id": "dq3.alefgard.sparkle.329",
+        "text": "Head south toward Rimuldar and check the ground NW of town · Spiked Steel Whip, Assassin’s Dagger",
+        "sparkles": [
+          [
+            329,
+            904,
+            709
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.11",
@@ -12025,11 +12515,36 @@
       },
       {
         "id": "dq3.rimuldar-fields.12",
-        "text": "NE corner of Rimuldar’s continent · Ring of Clarity, Aerofoil Earrings, Steel Broadsword"
+        "text": "NE corner of Rimuldar’s continent · Ring of Clarity, Aerofoil Earrings, Steel Broadsword",
+        "sparkles": [
+          [
+            326,
+            1096,
+            611
+          ]
+        ]
       },
       {
         "id": "dq3.rimuldar-fields.13",
-        "text": "Far side of eastern mountains · Seed of Luck, Medicinal Herb ×2, Dieamend"
+        "text": "Far side of eastern mountains · Seed of Luck, Medicinal Herb ×2, Dieamend",
+        "sparkles": [
+          [
+            331,
+            1128,
+            764
+          ]
+        ]
+      },
+      {
+        "id": "dq3.alefgard.sparkle.332",
+        "text": "Continue south along the east side of the mountains to the SE coast · Iron Mask, 657 G, Strong Medicine ×3",
+        "sparkles": [
+          [
+            332,
+            1091,
+            860
+          ]
+        ]
       },
       "#Rimuldar · Outer ring",
       "Follow the outside edge before taking the bridges into town.",
@@ -12141,11 +12656,25 @@
       "Zoom to Quagmire Cave and board outside. Sail up the west coast to the NW tip.",
       {
         "id": "dq3.kol-fields.1",
-        "text": "NW corner · Silver Rosary, Sage’s Elixir"
+        "text": "NW corner · Silver Rosary, Sage’s Elixir",
+        "sparkles": [
+          [
+            299,
+            905,
+            219
+          ]
+        ]
       },
       {
         "id": "dq3.kol-fields.2",
-        "text": "NE corner · Seed of Strength, Medicinal Herb ×2"
+        "text": "NE corner · Seed of Strength, Medicinal Herb ×2",
+        "sparkles": [
+          [
+            301,
+            1068,
+            207
+          ]
+        ]
       },
       {
         "id": "dq3.kol-fields.3",
@@ -12163,7 +12692,14 @@
       "#Desert sweep",
       {
         "id": "dq3.kol-fields.5",
-        "text": "SW of Kol · Iron Axe, Leather Kilt"
+        "text": "SW of Kol · Iron Axe, Leather Kilt",
+        "sparkles": [
+          [
+            300,
+            963,
+            291
+          ]
+        ]
       },
       {
         "id": "dq3.kol-fields.6",
@@ -12180,15 +12716,36 @@
       },
       {
         "id": "dq3.kol-fields.8",
-        "text": "Isolated forest in NE desert · Strong Medicine ×2, Seed of Life, Seed of Agility"
+        "text": "Isolated forest in NE desert · Strong Medicine ×2, Seed of Life, Seed of Agility",
+        "sparkles": [
+          [
+            302,
+            1089,
+            371
+          ]
+        ]
       },
       {
         "id": "dq3.kol-fields.9",
-        "text": "South of sand, east of peaks · Seed of Defence, Seed of Luck"
+        "text": "South of sand, east of peaks · Seed of Defence, Seed of Luck",
+        "sparkles": [
+          [
+            312,
+            1126,
+            475
+          ]
+        ]
       },
       {
         "id": "dq3.kol-fields.10",
-        "text": "West of southern peaks · Boxer Shorts, Hardwood Headwear, Oomph Powder ×2"
+        "text": "West of southern peaks · Boxer Shorts, Hardwood Headwear, Oomph Powder ×2",
+        "sparkles": [
+          [
+            313,
+            933,
+            471
+          ]
+        ]
       },
       "#Kol · Hot springs",
       "Zoom back to Kol.",
