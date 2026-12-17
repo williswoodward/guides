@@ -91,6 +91,24 @@ body:has(#mapBox[open]){overflow:hidden}
 .arena-team p{margin:0;padding:0 0 9px}
 .shop-note{font-size:14px;line-height:1.75;margin:6px 0 9px;padding-left:10px;border-left:3px solid #729589}
 .shop-note>span{display:inline-block}
+summary .mapPin{margin:0 0 0 8px;vertical-align:middle}
+body:has(#floorBox[open]){overflow:hidden}
+#floorBox{width:min(760px,96vw);max-height:95dvh;padding:12px;box-sizing:border-box;border:1px solid #81988c;border-radius:14px;background:#faf9f3;color:#203b36}
+#floorBox::backdrop{background:#081e1cd9}
+@media(prefers-color-scheme:dark){#floorBox{background:#162523;color:#e2eee6}}
+#floorBox .controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#floorBox button,#floorBox select{margin:0;width:auto;font-size:14px;min-height:40px;padding:6px 12px}
+#floorBox select{max-width:55%;background:inherit;color:inherit}
+#floorBox option{color:#203b36;background:#faf9f3}
+#floorNote,#floorStatus{font-size:14px;margin:7px 0}
+#floorWindow{overflow:auto;max-height:65dvh;border-radius:8px;background:#101715;overscroll-behavior:contain;margin-bottom:8px}
+#floorCanvas{position:relative;margin:auto;width:var(--fit)}
+#floorCanvas.enlarged{width:max(155%,var(--fit))}
+#floorCanvas img{display:block;width:100%;height:auto}
+#floorRing{position:absolute;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;aspect-ratio:1;border:3px solid #fff258;box-shadow:0 0 0 2px #11201d,inset 0 0 0 1px #11201d,0 0 0 200vmax #0003;pointer-events:none}
+#floorBox footer{display:flex;gap:12px;align-items:center;font-size:13px;flex-wrap:wrap}
+#floorBox footer a{color:inherit}#floorZoom{margin-left:auto!important}
+#floorCanvas{overflow:hidden}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -98,6 +116,15 @@ body:has(#mapBox[open]){overflow:hidden}
 <div id="killTitle"><strong id="killHeading">Log a kill</strong><span id="killTotal"></span><button type="button" id="killClose">Done</button></div>
 <input id="killQuery" type="search" placeholder="Monster name or number" aria-label="Monster name or number" autocomplete="off" autofocus>
 <div id="killError" role="alert"></div><div id="killResults"></div></dialog>
+<dialog id="floorBox" aria-labelledby="floorTitle" aria-describedby="floorNote">
+<div class="controls"><strong id="floorTitle"></strong><button type="button" id="floorClose" autofocus>Close</button></div>
+<div class="controls"><select id="floorSelect" aria-label="Dungeon floor"></select><p id="floorNote"></p></div>
+<p id="floorStatus" role="status"></p>
+<div id="floorWindow" hidden tabindex="0" aria-label="Floor map">
+<div id="floorCanvas"><i id="floorRing" hidden></i></div>
+</div>
+<footer><a id="floorCredit" target="_blank" rel="noopener noreferrer">Game8 guide ↗</a><a id="floorFull" target="_blank" rel="noopener noreferrer">Full image ↗</a><button type="button" id="floorZoom">Zoom in</button></footer>
+</dialog>
 <dialog id="mapBox" aria-labelledby="mapTitle" aria-describedby="mapNote">
 <div class="bar"><strong id="mapTitle"></strong><button type="button" id="mapClose" autofocus>Close</button></div>
 <p id="mapNote"></p>
@@ -197,6 +224,58 @@ function mapButton(coords,note,kind='sparkle',caption='Map'){
  pin.onclick=()=>showMap(coords,note,kind);
  return pin
 }
+const floorBox=q('#floorBox'),floorSelect=q('#floorSelect'),floorWindow=q('#floorWindow'),floorCanvas=q('#floorCanvas'),floorRing=q('#floorRing'),floorZoom=q('#floorZoom'),floorStatus=q('#floorStatus');
+function floorButton(page,keys,note,target){
+ const pin=mapButton([],note,'floor',target?'Map':'Floor map');
+ pin.setAttribute('aria-label',(target?'Show map for ':'Show floor map for ')+note);
+ pin.onclick=e=>{
+  e.preventDefault();e.stopPropagation();closeGear();
+  floorSelect.replaceChildren();
+  for(const key of keys)floorSelect.add(new Option(page.atlas[key][1],key));
+  floorSelect.hidden=keys.length===1;
+  floorSelect.value=target?target[0]:keys[0];
+  function renderFloor(){
+   const key=floorSelect.value,[title,level,url,article]=page.atlas[key];
+   const mark=target&&target[0]===key?target:null;
+   q('#floorTitle').textContent=title+' · '+level;
+   q('#floorNote').textContent=mark?'Map #'+mark[1]+' · '+note.replace(/^\d+ · /,''):'';
+   q('#floorCredit').href=article;q('#floorFull').href=url;
+   floorStatus.hidden=false;floorStatus.textContent='Loading floor map…';
+   floorWindow.hidden=floorZoom.hidden=true;
+   const img=new Image();
+   img.alt=title+' · '+level+(mark?' · '+note:' · Floor plan');
+   img.referrerPolicy='no-referrer';
+   floorCanvas.replaceChildren(img,floorRing);
+   floorRing.hidden=!mark;
+   if(mark){
+    floorRing.style.left=mark[2]+'%';floorRing.style.top=mark[3]+'%';
+    floorRing.style.width=key==='52-108'||key==='10-81'||key.startsWith('56-')?'8%':'12%';
+   }
+   function zoom(enlarge){
+    floorCanvas.classList.toggle('enlarged',enlarge);
+    floorZoom.textContent=enlarge?'Fit floor':'Zoom in';
+    const x=mark?mark[2]/100:.5,y=mark?mark[3]/100:.5;
+    floorWindow.scrollLeft=enlarge?floorCanvas.offsetWidth*x-floorWindow.clientWidth/2:0;
+    floorWindow.scrollTop=enlarge?floorCanvas.offsetHeight*y-floorWindow.clientHeight/2:0;
+   }
+   floorZoom.onclick=()=>zoom(!floorCanvas.classList.contains('enlarged'));
+   img.onload=()=>{
+    if(!img.isConnected)return;
+    floorCanvas.style.setProperty('--fit','min(100%, '+(64*img.naturalWidth/img.naturalHeight)+'dvh)');
+    floorStatus.hidden=true;floorWindow.hidden=floorZoom.hidden=false;
+    zoom(false)
+   };
+   img.onerror=()=>{if(!img.isConnected)return;floorWindow.hidden=floorZoom.hidden=true;floorStatus.hidden=false;floorStatus.textContent='Map unavailable here. Try the full image or Game8 guide below.'};
+   img.src=url;
+  }
+  floorSelect.onchange=renderFloor;
+  renderFloor();floorBox.showModal();floorBox.scrollTop=0
+ };
+ return pin
+}
+q('#floorClose').onclick=()=>floorBox.close();
+floorBox.onclick=e=>{if(e.target!==floorBox)return;const r=floorBox.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)floorBox.close()};
+floorBox.onclose=()=>{if(floorBox.open)return;floorCanvas.replaceChildren();floorSelect.onchange=floorZoom.onclick=null};
 function drawPlaces(numbers){
  if(!numbers?.length)return;
  const bar=document.createElement('div');bar.className='placeMaps';
@@ -469,7 +548,7 @@ main.addEventListener('toggle',e=>{if(!e.target.open)closeGear()},true);
 
 function draw(){
  closeGear();
- const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot;
+ const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot,floors;
  for(const l of pages[i].lines){
  if(typeof l==='string'&&l.startsWith('Next · '))continue; // The navigation button already shows this title.
  if(!l.spot){branch=null;spot=null}
@@ -482,7 +561,9 @@ function draw(){
   tree.append(title,branch);group.append(tree);
  }
  if(typeof l==='string'&&l.startsWith('#')){
- group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';main.append(group);continue}
+ group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';floors=pages[i].floors?.[l];
+ if(floors)group.firstElementChild.append(floorButton(pages[i],floors,l.slice(1)));
+ main.append(group);continue}
  if(l.shop){
   const row=document.createElement('p');
   row.className='shop-note';
@@ -513,7 +594,11 @@ function draw(){
  if(l.id){el.innerHTML='<input type="checkbox" id="'+l.id+'"><span>'+l.text+'</span>';if(/Mini Medal|Magic Key/.test(l.text))el.className='gold';if(l.text.startsWith('Recruit ·'))el.className='recruit';if(bestiaryIds.has(l.id))el.classList.add('bestiary-entry')}
  else{el.innerHTML=l.replace(/^!/,'');if(l.startsWith('!'))el.className='tip'}
  if(l.id&&!bestiaryIds.has(l.id)&&!el.classList.contains("recruit"))markGear(el.querySelector("span"),l.id,gearNotes);
- addTime(el,l.time);(branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
+ addTime(el,l.time);
+ if(l.floorPin){
+  const row=document.createElement("div");row.className="mapped";row.append(el,floorButton(pages[i],[l.floorPin[0]],el.textContent,l.floorPin));group.append(row);continue
+ }
+ (branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el)}
  for(const d of main.querySelectorAll('details'))if(!d.querySelector('input'))d.querySelector('summary span')?.remove();
  btn.hidden=i===pages.length-1;if(!btn.hidden)btn.textContent='Next · '+pages[i+1].title+' →';count()
 }
@@ -522,7 +607,7 @@ menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 const oldStops=new Map(pages.flatMap(p=>Object.entries(p.aliases||{}).map(([slug,id])=>[slug,{page:p.slug,id}])));
 function route(){
  closeGear();
- if(mapBox.open)mapBox.close();
+ if(mapBox.open)mapBox.close();if(floorBox.open)floorBox.close();
  anchor=null;
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
@@ -633,7 +718,7 @@ function refreshKills(){
  q('#killNone').hidden=visible>0
 }
 function openKills(){
- if(killBox.open||mapBox.open)return;
+ if(killBox.open||mapBox.open||floorBox.open)return;
  if(!killResults.children.length){
   for(const [i,row] of beasts.entries()){
    const label=document.createElement('label');
@@ -658,7 +743,7 @@ killQuery.onkeydown=e=>{
  }
 };
 window.addEventListener('keydown',e=>{
- if(killBox.open||mapBox.open)return;
+ if(killBox.open||mapBox.open||floorBox.open)return;
  if(e.key.toLowerCase()==='b'&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.isComposing&&!e.target.isContentEditable&&!e.target.closest?.('select,textarea,input:not([type=checkbox]),[role=textbox]')){
   e.preventDefault();openKills();return
  }
