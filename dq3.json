@@ -12496,14 +12496,14 @@
           ]
         ]
       },
-      "Watch for a rare Gold Golem while travelling. The friendly recruit is separate.",
+      "Watch for a rare Gold Digger while travelling. The friendly recruit is separate.",
       {
         "id": "dq3.route.bestiary.121",
-        "text": "Bestiary #121 · <b>Gold Golem</b>"
+        "text": "Bestiary #121 · <b>Gold Digger</b>"
       },
       {
         "id": "dq3.route.friends.102",
-        "text": "Recruit · <b>Goldirox · Gold Golem</b> · Alefgard · Eastern continent, south plain",
+        "text": "Recruit · <b>Goldirox · Gold Digger</b> · Alefgard · Eastern continent, south plain",
         "secret": [
           98,
           595,
