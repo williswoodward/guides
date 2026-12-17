@@ -8612,23 +8612,24 @@
         "text": "2 · NW dead end · Magic Shield"
       },
       "#L4 · Central bridges",
-      "Return to the bridge you passed and cross east. Turn south on the narrow strip of land. At the next bridge going east, stay on the left bank and walk down to the chest just below the bridge.",
+      "From the Magic Shield, backtrack to the bridge and cross east. Go north, then east to the central river. Locate the lower of the two bridges across this river on your floor map.",
+      "At the west end of the lower bridge, go north and turn west toward the dead end marked 3 on the linked map. If you’re walking south beside the water with the bridge behind you, turn around.",
       {
         "id": "dq3.maw-rivers.6",
-        "text": "3 · West bank · Magic Water"
+        "text": "3 · Side passage west of the river · Magic Water"
       },
-      "Walk back up to the bridge and cross east. The chest on this side is a Mimic. Skip it if you already have the Bestiary entry and want to avoid the fight.",
+      "Retrace your steps to the lower bridge and cross east. Follow the river north and take the side passage on the right for the Mimic.",
       {
         "id": "dq3.maw-rivers.7",
         "text": "6 · East bank · Mimic"
       },
       "#L4 · East side and exit",
-      "From the Mimic, head north on the right side of the river. At the upper crossing, stay on the east side. Take the narrow passage north into the small pocket just right of the river.",
+      "Return to the river and head north on its east bank. At the upper bridge, follow the path east to the fork. Take the north branch.",
       {
         "id": "dq3.maw-rivers.8",
         "text": "4 · North dead end · Yggdrasil Leaf"
       },
-      "Backtrack to the east–west passage. Follow it all the way east across the bridge to the far-right island. Turn south and follow the outside wall to the dead end.",
+      "Return to the fork. Take the east branch and follow it south to the bridge. Cross to the island and follow the path to the chest.",
       {
         "id": "dq3.maw-rivers.9",
         "text": "5 · Far east island · Thinking Cap"
