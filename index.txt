@@ -85,8 +85,9 @@ body:has(#mapBox[open]){overflow:hidden}
 #gearNote{position:fixed;z-index:30;width:min(310px,calc(100vw - 24px));padding:11px 14px;background:#fffef9;color:#203b36;border:1px solid #889d9580;border-left:4px solid var(--ink);border-radius:9px;box-shadow:0 6px 24px #001c2233;font:14px/1.45 system-ui;pointer-events:none}
 #gearNote strong{display:block;color:var(--ink);margin-bottom:4px}
 @media(prefers-color-scheme:dark){.gear-up{--ink:#80e1b3}.gear-use{--ink:#9bcaff}.gear-kit{--ink:#e2b4fd}#gearNote{background:#182c29;color:#f0f6f1}}
-.arena-team{border:0;margin:4px 0 6px;padding:0 10px;background:#eaf2eb;border-radius:8px;font-size:.93rem}
+.arena-team{border:0;margin:4px 0 6px;padding:0 10px;background:#eaf2eb;color:#203b36;border-radius:8px;font-size:.93rem}
 .arena-team summary{color:#17594d;padding:8px 0}
+@media(prefers-color-scheme:dark){.arena-team{background:#203b36;color:#e2eee6}.arena-team summary{color:#85d7b4}}
 .arena-team p{margin:0;padding:0 0 9px}
 .shop-note{font-size:14px;line-height:1.75;margin:6px 0 9px;padding-left:10px;border-left:3px solid #729589}
 .shop-note>span{display:inline-block}
