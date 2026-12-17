@@ -456,7 +456,7 @@
     "lines": [
       "#Shrine of the Plains",
       "From Reeve go south into the forest to find the shrine.",
-      "Both the shrine and Promontory Passage connect to the tower basement. Sweep the shrine first, then use the coastal passage for the full treasure route.",
+      "Search the shrine’s barrel and pot.",
       {
         "id": "dq3.route.medals.3",
         "text": "<b>Mini Medal #3</b> · West barrel"
@@ -615,7 +615,7 @@
       },
       "#Little Shrine",
       "Head east of Aliahan toward the lake on the southeast side of the island.",
-      "On the way to the eastern lake, unlock the shrine with the Thief’s Key. Search both pots.",
+      "At the shrine, use the Thief’s Key to get inside. Search both pots.",
       {
         "id": "dq3.route.medals.6",
         "text": "<b>Mini Medal #6</b> · Pot behind the old man"
@@ -1012,7 +1012,7 @@
         "text": "Bestiary #015 · <b>Vladdy</b>"
       },
       "#Khoryv · Inn & item shop",
-      "Enter Khoryv before heading west.",
+      "Enter Khoryv.",
       {
         "id": "dq3.khoryv.1",
         "text": "Inn barrel outside · 56 G"
@@ -1251,7 +1251,7 @@
         "id": "dq3.skyfell.12",
         "text": "SE exterior pot · 33 G"
       },
-      "Inside the fourth floor, check both sides before climbing.",
+      "On 4F, check both sides of the room.",
       {
         "id": "dq3.skyfell.13",
         "text": "Left pot · Magic Water"
@@ -1487,8 +1487,9 @@
         "id": "dq3.norvik.14",
         "text": "Upstairs chest · Sage’s Elixir"
       },
-      "!The man west of the inn is a later Ra’s Mirror recruit. Head west toward the village in the woods.",
+      "!Leave the man west of the inn for now. You need Ra’s Mirror to recruit him.",
       "#Norvik to Faerie Village · Day",
+      "Leave Norvik by day and head west toward the village in the woods.",
       {
         "id": "dq3.northlands.34",
         "text": "West of Norvik · 374 G, Hardwood Headwear, Holy Water ×3",
@@ -1574,7 +1575,7 @@
         "time": "night"
       },
       "#Underground Lake · B1 stairs",
-      "Head south from Faerie Village to the Underground Lake. Save the restricted shop for a later disguise.",
+      "Leave the restricted shop for now. Head south from Faerie Village to the Underground Lake.",
       {
         "id": "dq3.lake.1",
         "text": "At the first fork, follow the left passage to the chest · 239 G"
@@ -2141,8 +2142,8 @@
         "time": "night"
       },
       "#Ibis Palace · Side entrances",
-      "Continue into the palace while it’s dark for the throne and western 2F recruit.",
-      "Before entering the main doors, check the right side of the southern entrance. Follow the columns around to the NW.",
+      "At night, walk up to the palace and stay outside.",
+      "Check the right side of the southern entrance, then follow the columns around to the NW.",
       {
         "id": "dq3.ibis-palace.1",
         "text": "Right side near entrance · Turban"
@@ -2153,6 +2154,7 @@
       },
       "!Either answer to the skeleton works. Give the bracer to someone who needs to act early.",
       "#1F · Palace rooms",
+      "Now enter the palace and head to the SW room.",
       {
         "id": "dq3.ibis-palace.3",
         "text": "SW pot · Unsealant"
@@ -2304,8 +2306,9 @@
         "id": "dq3.pyramid.18",
         "text": "Story · Cross west to the southwest chamber, press the <b>left</b> button of the pair"
       },
+      "!Return to the middle and face north. Stop at the yellow line. Heal, restore MP and equip Rousing Rings against sleep if available.",
       "!<b>Lightning</b> · If the Hero knows Zap, pick off the Kylla healers (×1.3) before targeting the Ripper (×1.5). Woosh does half damage to the Ripper.",
-      "!Return to the middle and face north. Heal and restore MP before crossing the yellow line. Equip Rousing Rings against sleep if available.",
+      "Cross the yellow line to start the fight.",
       "Focus on one Kylla at a time. Kabuff helps against physical hits, but keep HP high for Swoosh. Fizzle can limit spells. Use Dazzle-me-not if blinded.",
       {
         "id": "dq3.pyramid.19",
@@ -2393,9 +2396,9 @@
         "id": "dq3.pyramid.38",
         "text": "Roof · search the ground near the <b>northwest edge</b> for <b>Mini Medal #24</b>"
       },
-      "Drop off the roof to get outside. Rest and save in Ibis before the optional challenge.",
+      "Drop off the roof, then rest and save in Ibis.",
       "#B1 · Final sweep",
-      "!Both basements block spells. Give each character healing items before dropping in. A Monster Wrangler’s healing abilities still work. Take the claws only after both pots.",
+      "!Both basements block spells. Give each character healing items. A Monster Wrangler’s healing abilities still work.",
       "Re-enter by the front door and walk directly onto the first scales. From the landing, clear the northeast room first, then work back toward the northwest.",
       {
         "id": "dq3.pyramid.39",
@@ -2498,11 +2501,12 @@
         "text": "<b>Mini Medal #25</b> · Search the unoccupied stool south of the candle beside the seated performers"
       },
       "#Northwest house",
-      "Leave the theatre and follow the west side of town north. Look for the locked building beside the merchant who haggles. Check downstairs before using the stairs.",
+      "Leave the theatre and follow the west side of town north. Enter the locked building beside the merchant who haggles. Start downstairs.",
       {
         "id": "dq3.asham-key.2",
         "text": "Downstairs pot · 39 G"
       },
+      "Go upstairs.",
       {
         "id": "dq3.asham-key.3",
         "text": "Upstairs bookcase · Look, No Pants! (Clown)"
@@ -2601,7 +2605,7 @@
       "#Portoga region",
       "From the outpost exit, Portoga is south beyond the mountain. Collect the three shiny spots and the clearing en route.",
       "#Mountain loop",
-      "On the far side of the tunnel, head for the distinctive tree north of the mountain, before dropping south to Portoga. With a Monster Wrangler in the party you can approach shy recruits directly.",
+      "On the far side of the tunnel, head for the distinctive tree north of the mountain. With a Monster Wrangler in the party you can approach shy recruits directly.",
       {
         "id": "dq3.route.friends.16",
         "text": "Recruit · <b>Hoodini · Prestidigitator</b> · Use Musk or a Monster Wrangler",
@@ -2623,7 +2627,7 @@
         "spot": "Tree north of Portoga’s mountain"
       },
       "#Shiny spots",
-      "Start east of the clearing. Follow the east side of the mountain south, then sweep the southwest corner before entering town.",
+      "From the clearing, follow the east side of the mountain south. Sweep the southwest corner.",
       {
         "id": "dq3.portoga-region.4",
         "text": "NE of mountains · Strong Medicine, Dazzle-me-not ×3",
@@ -2662,7 +2666,7 @@
         "text": "Bestiary #038 · <b>Lump Wizard</b>"
       },
       "#Portoga · North entrance & shop yard",
-      "Start by the church and the northeast exit. Work through the locked northern building before moving south to the shops.",
+      "Enter Portoga. Start by the church and the NE exit, then unlock the northern house.",
       {
         "id": "dq3.portoga.1",
         "text": "Barrel by the priest · Moonwort Bulb"
@@ -2675,6 +2679,7 @@
         "id": "dq3.portoga.3",
         "text": "Locked northern house, first room on the left · Seed of Strength in wall bag"
       },
+      "Walk south to the shops.",
       {
         "shop": "Equipment shop",
         "offers": [
@@ -2914,7 +2919,7 @@
         ]
       },
       "#First lake · northeast corner",
-      "Continue south to the first lake. At its top-right corner, collect both the outdoor sparkle and the nearby secret spot before heading west.",
+      "Continue south to the first lake. At its top-right corner, collect the sparkle and enter the nearby secret spot.",
       {
         "id": "dq3.baharata-lakes.2",
         "text": "Sparkle by the rocks · Leather Armour and 422 G",
@@ -3008,7 +3013,7 @@
         "spot": "Desert clearing SW of Baharata"
       },
       "#Coast to Baharata",
-      "Head east out of the sand toward town, then check the shoreline south of town before going in.",
+      "Head east out of the sand toward town. Collect the sparkle on the way, then turn south to the beach.",
       {
         "id": "dq3.baharata-lakes.13",
         "text": "Between sand and town · Antidotal Herb ×4, 321 G, Boomerang",
@@ -3036,6 +3041,7 @@
         "text": "Bestiary #044 · <b>Antguzzler</b> · Southern part of the region"
       },
       "#Baharata · Pepper shop & SW house",
+      "Enter Baharata.",
       {
         "shop": "Equipment shop",
         "offers": [
@@ -3051,7 +3057,7 @@
           ]
         ]
       },
-      "Look for the pepper shop south of the equipment shop. Follow the conversation about the kidnapped girl before leaving town.",
+      "Walk south from the equipment shop. Enter the pepper shop and listen to the conversation about the kidnapped girl.",
       {
         "id": "dq3.baharata.1",
         "text": "Story · Learn about Tanaya and Gopal’s rescue attempt"
@@ -3183,7 +3189,7 @@
         "id": "dq3.route.bestiary.42",
         "text": "Bestiary #042 · <b>Lump Mage</b>"
       },
-      "Follow the cliff northwest. Before crossing west toward the cave, check beyond the trees just NE of that bridge.",
+      "Follow the cliff NW to the bridge. Stay on this side and check beyond the trees just NE of the bridge.",
       {
         "id": "dq3.baharata-east.7",
         "text": "NE of cave bridge · Strong Medicine ×3, Unsealant ×2",
@@ -3257,7 +3263,7 @@
         "id": "dq3.kidnappers.8",
         "text": "SW chest · Iron Helmet"
       },
-      "Before taking the SE exit, check the room one square north and one west of the stairs.",
+      "From the stairs, go one room north and one west.",
       {
         "id": "dq3.kidnappers.9",
         "text": "Barrel · Magic Water"
@@ -3270,7 +3276,7 @@
         "id": "dq3.route.bestiary.47",
         "text": "Bestiary #047 · <b>Hoodie</b>"
       },
-      "#B2 · Vault before the gang",
+      "#B2 · Vault",
       "Go down the SE stairs to B2. Turn NW from the landing and check all four chests.",
       {
         "id": "dq3.kidnappers.12",
@@ -3465,7 +3471,7 @@
       },
       "!Metal Slimes also appear here. This is a convenient place to catch up after a vocation change.",
       "#1F · Southwest stairs",
-      "Take the southwestern staircase on 1F. Leave the stairs in the far NW corner for now.",
+      "Take the southwestern staircase on 1F.",
       {
         "id": "dq3.route.friends.27",
         "text": "Recruit · <b>Alutac · Catula</b> · 2F by the stairs · Use Musk or a Monster Wrangler"
@@ -3735,7 +3741,7 @@
     ],
     "lines": [
       "#Tower of Transcendence to the river mouth",
-      "Zoom to the Tower of Transcendence and board at the river beside it. Check the water before heading east.",
+      "Zoom to the Tower of Transcendence. Board your ship on the river beside the tower and collect the nearby sparkle.",
       {
         "id": "dq3.mur-sea.1",
         "text": "Water beside the tower · Training Togs, 641 G, Tough Guy Tattoo",
@@ -3747,7 +3753,7 @@
           ]
         ]
       },
-      "Follow the river east to the inlet. Check the water, then land on the north bank.",
+      "Follow the river east to the inlet.",
       {
         "id": "dq3.mur-sea.2",
         "text": "Inlet sparkle · Wayfarer’s Clothes, 122 G, Silver Tiara",
@@ -3759,6 +3765,7 @@
           ]
         ]
       },
+      "Land on the north bank and enter the secret spot.",
       {
         "id": "dq3.mur-sea.3",
         "text": "Pot · Magic Water",
@@ -4170,7 +4177,7 @@
         "spot": "27 · Iceberg just NE of the Shrine of the Dwarf"
       },
       "#Snow inlet",
-      "Follow the inlet into the snowy coast for two sparkles. Retrace the channel to open water before turning north.",
+      "Follow the inlet into the snowy coast and collect both sparkles.",
       {
         "id": "dq3.northern-ice.5",
         "text": "Inlet cache · Seed of Life, Special Medicine ×2, Seed of Wisdom",
@@ -4194,6 +4201,7 @@
         ]
       },
       "#Open sea · From the ice island to the snowy cape",
+      "Retrace the channel to open water.",
       "Sail NE across open water toward the long white island in the far NE corner of the world map. Stop west of its tip.",
       {
         "id": "dq3.northern-ice.7",
@@ -4545,7 +4553,7 @@
         "text": "Register Lanson for Zoom"
       },
       "#Lanson · Island sparkles",
-      "Leave Lanson on foot. Check the two land sparkles before shopping.",
+      "Leave Lanson on foot and collect the two land sparkles.",
       {
         "id": "dq3.lanson-fields.1",
         "text": "North to NE of town · Chimaera Wing, Tangleweb ×2, Magic Water",
@@ -4592,7 +4600,7 @@
         "text": "Bedroom drawer · Magical Skirt"
       },
       "#Lanson · Item tent & eastern shop",
-      "Search around the tree between the NW house and the item tent, then buy supplies before changing the time.",
+      "Search around the tree between the NW house and the item tent.",
       {
         "id": "dq3.lanson.6",
         "text": "First pot NW of tent · 41 G"
@@ -4922,7 +4930,7 @@
         ]
       },
       "#Wayfarer’s Shrine · Two-bridge island",
-      "Sail south to the island with two bridges. Look for a shrine on the island. Check the water SW of it before landing.",
+      "Sail south to the island with two bridges. Stay aboard and look for the sparkle in the water SW of the shrine.",
       {
         "id": "dq3.ibis-sea.4",
         "text": "SW of the shrine · 378 G, Aerofoil Earrings",
@@ -4934,6 +4942,7 @@
           ]
         ]
       },
+      "Enter the nearby offshore secret spot.",
       {
         "id": "dq3.ibis-sea.5",
         "text": "Chest · Staff of Strife",
@@ -4979,7 +4988,7 @@
           ]
         ]
       },
-      "Leave in daylight for the northern recruit. Check both sides of the river before sailing away.",
+      "Leave the shrine in daylight.",
       "#Island · Across the river",
       "Start from the shrine. Sweep the two NW sparkles outward, then use the bridge to reach the north bank and the NE pickup.",
       {
@@ -5143,7 +5152,7 @@
         "id": "dq3.theddon.3",
         "text": "Pot east of the pool near the old man’s position · 351 G"
       },
-      "Take the stairs in the building beyond the pool. Check the floor around the two coffins before climbing back out.",
+      "Take the stairs in the building beyond the pool. Search around the two coffins.",
       {
         "id": "dq3.route.friends.40",
         "text": "Recruit · <b>Hades · Walking Corpse</b> · Night · Basement · Look near the coffins",
@@ -5154,8 +5163,8 @@
         "text": "West of the coffins, beside the fallen barrel · Seed of Life"
       },
       "#Theddon · Northern jail",
-      "Go north to the jail with the Ultimate Key.",
-      "!Heal and save before talking to the prisoner. Give each party member a Dieamend for Whack. Keep someone ready to wake your healer.",
+      "Climb back out and walk north to the jail.",
+      "!Heal and save. Give each party member a Dieamend for Whack. Keep someone ready to wake your healer.",
       "!<b>Lightning</b> · Have the Hero cast Zapple or Zap on Phantasms (×1.7), then Dying Fires (×1.8). Both resist ordinary physical hits. Ice helps against Phantasms but loses damage against Dying Fires.",
       {
         "id": "dq3.theddon-green.1",
@@ -5287,7 +5296,7 @@
         ]
       },
       "!Squidzilla can hit hard this early. Heal between encounters. A Thief’s Assassin’s Stab can occasionally end the fight immediately.",
-      "Sail SE toward the ice island at the bottom left of the world map. Take sparkle #87 before continuing south to the iceberg.",
+      "Sail SE toward the ice island at the bottom left of the world map. Stop at the sparkle NW of the island.",
       {
         "id": "dq3.everbird-sea.1",
         "text": "NW of the ice island · Full Plate Armour, Iron Mask",
@@ -5299,6 +5308,7 @@
           ]
         ]
       },
+      "Continue south to the iceberg.",
       {
         "id": "dq3.route.friends.33",
         "text": "Recruit · <b>Frosty · Firn Fiend</b> · Aim for dusk or night",
@@ -5336,7 +5346,7 @@
         "text": "Bestiary #053 · <b>Mermaniac</b>"
       },
       "#Shrine of the Everbird · Ladder",
-      "Enter the shrine with the Green Orb. Before climbing, walk into the top-right corner of the room.",
+      "Enter the shrine with the Green Orb. Walk to the top-right corner of the room.",
       {
         "id": "dq3.route.medals.53",
         "text": "<b>Mini Medal #47</b> · Search the floor northeast of the ladder’s base"
@@ -5977,7 +5987,7 @@
         ]
       },
       "#Western beach · Medal detour",
-      "Zoom to Persistence and board the ship. From the river mouth south of town, count the channels heading west. Take the fourth westward branch to the beach. Land and collect the sparkle before entering the clearing beside it.",
+      "Zoom to Persistence and board the ship. From the river mouth south of town, count the channels heading west. Take the fourth westward branch to the beach. Land and collect the sparkle.",
       {
         "id": "dq3.persistence-inlets.10",
         "text": "Beach sparkle · Iron Lance, Leather Cape",
@@ -5989,6 +5999,7 @@
           ]
         ]
       },
+      "Enter the clearing beside the beach.",
       {
         "id": "dq3.route.medals.41",
         "text": "<b>Mini Medal #49</b> · Search the middle barrel",
@@ -6086,7 +6097,7 @@
       "!The Dragontail Whip unlocks at 50 medals. Check the well next time you visit Aliahan.",
       "#Romarian Outpost · Southern gate",
       "Zoom to Romarian Outpost and look for the southern gate.",
-      "Descend and take the middle path south. Unlock the grey gate. Walk around the glowing portal before stepping onto it.",
+      "Descend and take the middle path south. Unlock the grey gate. Walk around the glowing portal to the NE corner.",
       {
         "id": "dq3.route.friends.48",
         "text": "Recruit · <b>Steelie · Metal Slime</b> · NE corner of the portal room"
@@ -6100,7 +6111,7 @@
         "id": "dq3.outpost-ultimate.3",
         "text": "Story route · Step onto the portal to Teleportal Shrine"
       },
-      "From the arrival pad, check the pond in the middle before taking the upper portal.",
+      "From the arrival pad, walk to the north edge of the pond in the middle of the room.",
       {
         "id": "dq3.route.medals.51",
         "text": "<b>Mini Medal #51</b> · Search along the pond’s northern edge"
@@ -6605,7 +6616,7 @@
     "lines": [
       "#Beach west of Pirates’ Den",
       "Zoom to Pirates’ Den and board on the west side for the coastal route.",
-      "Check both sparkles on the beach west of Pirates’ Den before sailing toward the equator.",
+      "Sail along the beach west of Pirates’ Den and collect both sparkles.",
       {
         "id": "dq3.fifer-sea.1",
         "text": "First beach cache · Wayfarer’s Clothes, Scholar’s Specs",
@@ -7219,7 +7230,7 @@
       },
       "#Jipang at dusk · East entrance",
       "Rest until dusk at an inn, then Zoom back to Jipang.",
-      "Check the NE corner first while the light lasts. Turn north immediately from the east entrance. Use a Fading Jenny or Fade before rounding the NE house if you lack a Monster Wrangler.",
+      "From the east entrance, turn north immediately. If you lack a Monster Wrangler, use a Fading Jenny or cast Fade. Round the NE house and follow the side path to the tree.",
       {
         "id": "dq3.route.friends.45",
         "text": "Recruit · <b>Luna · Catula</b> · Dusk · Side path by the tree behind the NE house",
@@ -7238,13 +7249,13 @@
         "id": "dq3.jipang.4",
         "text": "NE wall bag · Seed of Wisdom"
       },
-      "Go down the village well before crossing to the western houses. Search at the base of the rock formation on the right.",
+      "Climb down the village well. Search at the base of the rock formation on the right.",
       {
         "id": "dq3.jipang.5",
         "text": "Eastern stalagmite · Dummy"
       },
       "#West houses & shrine",
-      "Use the larger NW house for the first pair of items. Then enter the smaller western shrine with the large jars.",
+      "Cross to the west side of the village and enter the larger NW house.",
       {
         "id": "dq3.jipang.6",
         "text": "Large house, hanging bag near NE window · Coagulant"
@@ -7253,6 +7264,7 @@
         "id": "dq3.jipang.7",
         "text": "Large house, left pot · Seed of Magic"
       },
+      "Enter the smaller western shrine with the large jars.",
       {
         "id": "dq3.jipang.8",
         "text": "Shrine, west pot · Seed of Strength"
@@ -7282,11 +7294,12 @@
       },
       "#Jipang Palace · North steps & kitchen",
       "Rest until morning at an inn and Zoom back to Jipang for the palace audience.",
-      "Approach the central palace at the north end. At the top of its wide staircase turn left before going indoors.",
+      "Walk north to the palace. Climb the wide staircase and turn left at the top. Stay outside.",
       {
         "id": "dq3.jipang-palace.1",
         "text": "Hidden on the west side of the approach · Dragon Scale"
       },
+      "Enter the palace and head to the NW kitchen.",
       {
         "id": "dq3.jipang-palace.2",
         "text": "NW kitchen pot · Seed of Magic"
@@ -7477,7 +7490,7 @@
       "!If it’s already night, rest until dusk and return through the chapel. The Night Light skips dusk.",
       "#Mountain path to Manoza",
       "Walk counterclockwise around the mountain until you see the town. Watch for Ursa Major along the way.",
-      "Before entering Manoza, collect the sparkle just east of town.",
+      "Stop at the sparkle just east of Manoza.",
       {
         "id": "dq3.manoza-jail.17",
         "text": "East of town · Seed of Agility ×2, Seed of Wisdom, Tangleweb ×3",
@@ -7863,9 +7876,8 @@
         "time": "night"
       },
       "#Manoza Castle · King’s bedroom",
-      "!Keep the Mod Rod for the Faerie Village shop before trading it in Grimland.",
       "Enter the castle through its east door. Climb two flights in the NE tower. Step off the SW corner onto the roof and walk west to the bedroom door.",
-      "!Equip Rings of Clarity against confusion. Heal and save before approaching the bed.",
+      "!Equip Rings of Clarity against confusion. Heal and save, then walk up to the bed.",
       "!<b>Boss Troll</b> · Use Frizz spells (×1.3) or Crack spells (×1.2). Skip Bang (×0.3) and Woosh (×0.7).",
       {
         "id": "dq3.manoza-troll.6",
@@ -7880,6 +7892,7 @@
         "id": "dq3.manoza-troll.9",
         "text": "Finish the scene · <b>Mod Rod</b>, Mighty Armlet and Elfin Elixir"
       },
+      "!Keep the Mod Rod handy. You can now visit the Faerie Village shop in disguise.",
       "#Departure audit",
       "<b>67 medals · 62 recruits · 101 bestiary entries</b> if fully cleared. Ra’s Mirror, the cemetery recruit, Boss Troll and the Mod Rod.",
       "Next · Disguised monsters & the Yellow Orb"
@@ -8042,7 +8055,7 @@
     ],
     "lines": [
       "#Crossing to Grimland",
-      "!Before trading the Mod Rod, visit Faerie Village west of Norvik. Transform into a form the shopkeeper accepts. Stock up on Elfin Elixirs if affordable. You can win a replacement rod at the arena later.",
+      "!Visit Faerie Village west of Norvik. Use the Mod Rod to take a form the shopkeeper accepts. Stock up on Elfin Elixirs if affordable.",
       {
         "shop": "Faerie Village · With the Mod Rod",
         "offers": [
@@ -8123,11 +8136,12 @@
         "text": "Recruit · <b>Ramsdale · Rampage</b> · Northwest corner of town"
       },
       "#Across to the northeast house",
-      "Head back toward the centre. Check the pot by the tree before continuing to the house in the northeast.",
+      "Head back toward the centre of town. Look for the tree just NW of centre.",
       {
         "id": "dq3.grimland-town.2",
         "text": "Pot by the tree just northwest of centre · 3,260 G"
       },
+      "Walk NE and enter the house.",
       {
         "id": "dq3.route.medals.60",
         "text": "<b>Mini Medal #69</b> · Search both drawers inside the northeast house"
@@ -8227,9 +8241,10 @@
     ],
     "lines": [
       "#Romaria · Inland sea",
-      "Zoom to Romaria and restock before boarding the Ghost Ship.",
-      "Sail SE into the inland sea. Use the Boatman’s Bone for a bearing and sail into the Ghost Ship.",
+      "Zoom to Romaria and restock. Leave town, use the Night Light if it’s daytime, then board your ship.",
+      "Sail SE into the inland sea. Use the Boatman’s Bone and follow its bearing. When you see the Ghost Ship, sail into it to board.",
       "#Ghost Ship · Upper deck",
+      "Walk to the north end of the upper deck.",
       {
         "id": "dq3.route.friends.74",
         "text": "Recruit · <b>Tenda · Squidzilla</b> · Night · Ghost Ship · North",
@@ -8253,7 +8268,7 @@
         "text": "Bestiary #093 · <b>Minidemon</b>"
       },
       "#Ghost Ship · B1",
-      "Descend below deck. Check the NE corner before entering the treasury.",
+      "Go below deck and walk to the NE corner.",
       {
         "id": "dq3.route.friends.75",
         "text": "Recruit · <b>Grim · Walking Corpse</b> · Ghost Ship · B1 NE"
@@ -8263,6 +8278,7 @@
         "text": "North centre · Drawer · Garter"
       },
       "#Treasury",
+      "Enter the treasury and start at the NW chest.",
       {
         "id": "dq3.ghost-hold.2",
         "text": "NW chest · Sizable Scissors"
@@ -8309,6 +8325,7 @@
         ]
       },
       "#Shrine of Shackles · Prison",
+      "Land on the shrine island and enter the prison.",
       {
         "id": "dq3.route.medals.71",
         "text": "<b>Mini Medal #71</b> · Shrine of Shackles · NW pot"
@@ -8330,7 +8347,7 @@
         "text": "Search the SE cell for the <b>Mountaincleaver</b>"
       },
       "#River detour",
-      "Sail north from the shrine and follow the river to the fourth sparkle.",
+      "Return to your ship. Sail north from the shrine and follow the river, collecting four sparkles along the way.",
       {
         "id": "dq3.shackles.2",
         "text": "First bend · Holy Talisman, Fading Jenny ×2",
@@ -8455,7 +8472,7 @@
       "#Mt. Necrogond · Summit",
       "Zoom back to Mt. Necrogond with the Mountaincleaver. Equip fire resistance and climb directly to the crater.",
       "!<b>Garboyle</b> · Use ice breath (×1.5), Crack spells (×1.4) or Woosh spells (×1.3). The Hero can use Zapple (×1.2). Avoid fire.",
-      "!Heal before approaching the rim. Use Insulatle against breath, Magic Barrier against spells and keep a healer free each round.",
+      "!Heal, then walk up to the crater rim. Use Insulatle against breath and Magic Barrier against spells. Keep a healer free each round.",
       {
         "id": "dq3.route.bestiary.155",
         "text": "Bestiary #155 · <b>Garboyle</b>"
@@ -8470,6 +8487,7 @@
         "text": "Recruit · <b>Bernie · Magmalice</b> · Mt. Necrogond · Summit after Garboyle"
       },
       "#New path south",
+      "Leave the summit and follow the new path south from the volcano.",
       {
         "id": "dq3.volcano.2",
         "text": "South of the volcano · Dazzle-me-not, Seed of Luck, Fading Jenny",
@@ -8501,7 +8519,7 @@
         "text": "Bestiary #097 · <b>Freezing Fog</b>"
       },
       "#Maw of the Necrogond · L1",
-      "Restock MP recovery items before entering the Maw.",
+      "Check your MP recovery items and restock if needed. Enter the Maw of the Necrogond.",
       "On B1, cross the bridge west and climb to L1. Go north to the top of the map, then east into the NE corner.",
       {
         "id": "dq3.maw-halls.1",
@@ -9450,7 +9468,7 @@
         "text": "<b>Mini Medal #79</b> · Baramos’s Lair · Throne skeleton"
       },
       "#Baramos",
-      "Go outside and follow the path east. Use the exit portal to rest if needed before the fight.",
+      "Go outside and follow the path east. Use the exit portal to rest if needed.",
       "!<b>Baramos</b> · Use Crack spells (×1.4) or Woosh spells (×1.2). Try Gust Slash on the Hero. Frizz, Sizz and Bang deal only 30% damage.",
       "!Keep Insulatle up. Try Snooze to buy time, then concentrate damage to overcome regeneration. Reapply protection after a dispel.",
       {
@@ -11263,7 +11281,7 @@
         "id": "dq3.zoma-gate.1",
         "text": "Use the Rainbow Drop to form the bridge"
       },
-      "Cross and enter the clearing on the way to the citadel.",
+      "Cross the bridge and enter the clearing.",
       {
         "id": "dq3.route.friends.110",
         "text": "Recruit · <b>Soaron · Infernal Serpent</b> · Clearing on the road from the bridge to Zoma’s Citadel",
@@ -11278,7 +11296,7 @@
         "text": "Same clearing · Seed of Defence, Seed of Life, Seed of Strength"
       },
       "#Zoma’s Citadel · 1F side trip",
-      "The four spiral staircases on 1F all reach B1. Take the nearest one down. Walk around the pair of stairs in the middle of B1 and head to the north wall.",
+      "Continue to the citadel and enter 1F. Take the nearest spiral staircase down to B1. Walk around the pair of stairs in the middle and head to the north wall.",
       {
         "id": "dq3.zoma-gate.3",
         "text": "North centre · Hapless Helm (cursed)"
@@ -11301,7 +11319,7 @@
         "text": "Search behind the throne. Press the button, then descend the stairs that appear."
       },
       "#Zoma’s Citadel · B2 landing",
-      "From the B2 landing, take the stairs down to B3 before heading north onto the arrow tiles. Walk west to the wall and turn north.",
+      "From the B2 landing, take the stairs down to B3.",
       {
         "id": "dq3.zoma-depths.3",
         "text": "Chest on the left · Bastard Sword"
@@ -11387,7 +11405,7 @@
         "text": "Treasury · Shimmering Dress"
       },
       "#Zoma’s Citadel · Three guardians",
-      "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories. Save before the boss sequence.",
+      "Heal and restore MP. Put the Sage’s Stone and Sphere of Light in personal inventories, then save.",
       "!<b>King Hydra</b> · No elemental weakness. Use dragon-slaying attacks or gear. Frizz, Sizz and fire breath do nothing.",
       "Use breath protection against King Hydra. Keep damage high between heals.",
       {
