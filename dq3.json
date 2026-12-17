@@ -8254,13 +8254,15 @@
         "id": "dq3.ghost-deck.2",
         "text": "North barrel · Fading Jenny"
       },
+      "From the Fading Jenny barrel, follow the ship’s right edge south. Climb the stairs going up.",
       {
         "id": "dq3.ghost-deck.3",
-        "text": "Upper SE pot · Boxer Shorts"
+        "text": "Pot on the right at the top of the stairs · Boxer Shorts"
       },
+      "Walk west from the pot and go back down to the main deck. Stop at the stairs leading down to B1.",
       {
         "id": "dq3.ghost-deck.4",
-        "text": "South exit · Right barrel · Silver Rosary"
+        "text": "Barrel to the right of the B1 stairs · Silver Rosary"
       },
       "Talk to the Minidemon at the south end and win the fight.",
       {
