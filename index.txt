@@ -180,7 +180,7 @@ function listCount(){
  box.checked=collected(row);box.disabled=!ready||(auto&&mode!=='bestiary');
  el.querySelector('em').textContent=auto?'Guide':'';
  if(box.checked)n++;
- el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
+ el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')+' '+(row.alias||'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
  if(!el.hidden)shown++;
  });
  q('#empty').hidden=shown>0;totals(n,lists[mode].length)
@@ -757,7 +757,7 @@ main.addEventListener('toggle',scheduleButtons,true);
 const killBox=q('#killBox'),killQuery=q('#killQuery'),killResults=q('#killResults');
 function matchesKill(row,term){
  const key=term.trim().toLowerCase().replace(/^#/,'').replaceAll('’',"'");
- return /^\d+$/.test(key)?Number(row.id.split('.').pop())===Number(key):row.name.toLowerCase().replaceAll('’',"'").includes(key)
+ return /^\d+$/.test(key)?Number(row.id.split('.').pop())===Number(key):(row.name+' '+(row.alias||'')).toLowerCase().replaceAll('’',"'").includes(key)
 }
 function refreshKills(){
  q('#killTotal').textContent=beasts.filter(collected).length+' / '+beasts.length;
