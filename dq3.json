@@ -7183,7 +7183,10 @@
         "id": "dq3.merchantburg-inn.3",
         "text": "SW shop · Upstairs pot · 434 G"
       },
-      "Check the ground beside the lamp east of the church while you’re here.",
+      {
+        "id": "dq3.merchantburg-inn.church-lamp",
+        "text": "East of the church · Search the ground beside the lamp · 329 G"
+      },
       "#Teleportal Shrine to Wayfarer’s Chapel",
       "Rest at an inn until dusk. Zoom to Teleportal Shrine and take the east portal to Wayfarer’s Chapel.",
       "#Wayfarer’s Chapel · Dusk",
