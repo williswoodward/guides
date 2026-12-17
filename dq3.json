@@ -8598,37 +8598,46 @@
         "id": "dq3.maw-rivers.3",
         "text": "Climb the south ladder to L3 and walk right to the chest · Mythril Helm"
       },
-      "#L4 · River maze",
+      "#Maw of the Necrogond · L4 west side",
       "Step off the ledge just north of the chest. Back on L2, take the north ladder. Walk east past the healing spot to L4.",
-      "Clear the west bank first. Return to the central river and work east.",
+      "<a href=\"https://img.game8.jp/10742641/784513b263995e51da6cffcd8271631e.jpeg/show\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:inherit;text-decoration:underline\">Open Game8’s numbered L4 map ↗</a> · Start at the bottom-centre stairs. The numbers below match the map.",
+      "From the stairs, go west across the bridge. Turn north, then take the branch left toward the outer wall. Follow it south to the bottom-left corner.",
       {
         "id": "dq3.maw-rivers.4",
-        "text": "Long SW branch · Magical Robes"
+        "text": "1 · SW dead end · Magical Robes"
       },
+      "Retrace the long passage north. Stay on the west side and continue north past the turn back to the entrance. At the bridge leading east toward the middle, stay on this bank. Follow the passage north, then west along the top wall.",
       {
         "id": "dq3.maw-rivers.5",
-        "text": "NW corner · Magic Shield"
+        "text": "2 · NW dead end · Magic Shield"
       },
+      "#L4 · Central bridges",
+      "Return to the bridge you passed and cross east. Turn south on the narrow strip of land. At the next bridge going east, stay on the left bank and walk down to the chest just below the bridge.",
       {
         "id": "dq3.maw-rivers.6",
-        "text": "West of middle channel · Magic Water"
+        "text": "3 · West bank · Magic Water"
       },
+      "Walk back up to the bridge and cross east. The chest on this side is a Mimic. Skip it if you already have the Bestiary entry and want to avoid the fight.",
       {
         "id": "dq3.maw-rivers.7",
-        "text": "East of middle channel · Mimic"
+        "text": "6 · East bank · Mimic"
       },
+      "#L4 · East side and exit",
+      "From the Mimic, head north on the right side of the river. At the upper crossing, stay on the east side. Take the narrow passage north into the small pocket just right of the river.",
       {
         "id": "dq3.maw-rivers.8",
-        "text": "Follow the NE passage to the end · Yggdrasil Leaf"
+        "text": "4 · North dead end · Yggdrasil Leaf"
       },
+      "Backtrack to the east–west passage. Follow it all the way east across the bridge to the far-right island. Turn south and follow the outside wall to the dead end.",
       {
         "id": "dq3.maw-rivers.9",
-        "text": "Easternmost channel · NE island · Thinking Cap"
+        "text": "5 · Far east island · Thinking Cap"
       },
       {
         "id": "dq3.route.bestiary.95",
         "text": "Bestiary #095 · <b>Wyrtoise</b>"
       },
+      "Retrace your steps west to the upper crossing near the Leaf passage. Cross west toward the centre, then follow the path north to the stairs at the top of the map. Continue through L5 to the exit.",
       "#Necrogond Shrine · Beyond the Maw",
       {
         "id": "dq3.silver-orb.1",
