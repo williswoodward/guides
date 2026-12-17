@@ -1619,7 +1619,8 @@
     },
     {
       "id": "dq3.bestiary.121",
-      "name": "Gold Golem",
+      "name": "Gold Digger",
+      "alias": "Gold Golem",
       "from": [
         "dq3.route.bestiary.121"
       ]
@@ -2788,7 +2789,7 @@
     },
     {
       "id": "dq3.friend.102",
-      "name": "Goldirox · Gold Golem",
+      "name": "Goldirox · Gold Digger",
       "place": "★ Alefgard · Eastern continent, south plain",
       "from": [
         "dq3.route.friends.102"
