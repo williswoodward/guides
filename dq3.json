@@ -13743,11 +13743,14 @@
     ],
     "lines": [
       "#Dragon Queen’s castle",
-      "Load the marked clear save. Return to the stained glass at the back of the Dragon Queen’s castle and enter the new light. The new area appears as ???.",
+      "Load the marked clear save.",
+      "!<b>Without a Monster Wrangler</b> · Bring two Musk from Jipang (150 G each). If nobody knows Fade, bring two Fading Jennies from Lanson (300 G each). Save one Jenny for the Temple of Trials.",
+      "Return to the stained glass at the back of the Dragon Queen’s castle and enter the new light. The new area appears as ???.",
       {
         "id": "dq3.heavens.1",
         "text": "NE of the arrival map · Seed of Luck, Angel Bell"
       },
+      "Enter the rock clearing in the NE of the ??? map. Cast Fade or use a Fading Jenny as soon as you enter the clearing. Approach the Metal Slime while invisible.",
       {
         "id": "dq3.route.friends.113",
         "text": "Recruit · <b>Alloy · Metal Slime</b> · NE clearing on the ??? world map",
@@ -13788,6 +13791,7 @@
         "id": "dq3.heavens.9",
         "text": "NW · Anti-Freeze Earrings"
       },
+      "Walk straight up to the Green Dragon in the north-central room. No item or spell needed.",
       {
         "id": "dq3.route.friends.114",
         "text": "Recruit · <b>Scales · Green Dragon</b> · Heavens · Level 3 north-central room"
@@ -13842,6 +13846,7 @@
         "id": "dq3.route.medals.105",
         "text": "<b>Mini Medal #105</b> · Postgame · Room 8, jail NW cell pot"
       },
+      "Use Musk before walking up to the NE cell. Open the cell and talk to the She-Slime.",
       {
         "id": "dq3.route.friends.115",
         "text": "Recruit · <b>Oozebeth · She-Slime</b> · Heavens · Prison"
@@ -13987,6 +13992,7 @@
           ]
         ]
       },
+      "Walk up to the Cureslime by the SE fountain. No item or spell needed.",
       {
         "id": "dq3.route.friends.116",
         "text": "Recruit · <b>Mendy · Cureslime</b> · Cloudsgate Citadel · SE fountain"
@@ -14040,6 +14046,7 @@
         "id": "dq3.citadel-tower.3",
         "text": "4F NW branch · Elevating Shoes"
       },
+      "Use Musk as a precaution before entering the north room, then approach the Franticore.",
       {
         "id": "dq3.route.friends.117",
         "text": "Recruit · <b>Frantico · Franticore</b> · 4F · North end"
@@ -14208,7 +14215,8 @@
       },
       "#Temple of Trials · Arrival",
       "!Keep extra MP items for battles. Take four eligible weapons for each northern trial. Check everyone’s vocation can equip one before flying out.",
-      "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Go south from the centre with Fading Jenny ready.",
+      "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Stop at the top of the south stairs.",
+      "Cast Fade or use a Fading Jenny before going down the south stairs. Approach the Slime on the right before the warp.",
       {
         "id": "dq3.route.friends.118",
         "text": "Recruit · <b>Goobert · Slime</b> · Temple of Trials · South"
@@ -14473,7 +14481,8 @@
           64.92
         ]
       },
-      "Take the rightmost portal and go west.",
+      "Take the rightmost portal.",
+      "Walk west from the rightmost portal landing and talk to the Baramonster. No item or spell needed.",
       {
         "id": "dq3.route.friends.119",
         "text": "Recruit · <b>Barry Moss · Baramonster</b> · West of the landing after the rightmost portal"
@@ -14613,6 +14622,7 @@
           39.52
         ]
       },
+      "Walk up to the Great Keeper in the NW corner. No item or spell needed.",
       {
         "id": "dq3.route.friends.120",
         "text": "Recruit · <b>Goldie · Great Keeper</b> · Temple of Trials · NE trial, NW corner"
@@ -14696,6 +14706,7 @@
     "lines": [
       "#Temple of Trials · North door",
       "Confirm five pedestals are lit. Restore normal equipment outside the restricted wings. Enter the north passage.",
+      "Walk up to Xenlon on the path beyond the north door. No item or spell needed.",
       {
         "id": "dq3.route.friends.121",
         "text": "Recruit · <b>Xenwrong · Xenlon</b> · Temple of Trials · Final path"
