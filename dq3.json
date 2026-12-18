@@ -14273,38 +14273,40 @@
       },
       "!Check the three pedestals before leaving the hub. You can return to finish a missing check after the northern wings.",
       "#Temple encounters · Both wings",
-      "Check these as you explore. Use the Bestiary’s Missing filter before leaving the temple.",
+      "Use the Bestiary’s Missing filter to track these across both wings. Once you have the entries, use Padfoot to cut down on fights.",
+      "!<b>Check weapons first.</b> A wrong weapon makes that character take much more damage and deal much less, even with spells. Check all four slots after changing wings. A cheap legal weapon is enough.",
+      "!<b>First turn</b> · Give your fastest Thwack caster the Duplic Hat and Meteorite Bracer if available. Target one dangerous group. Keep the Hero ready for Omniheal or Kazap. Use Whack on a single target. Instant death can miss, so have another ally ready to attack.",
       {
         "id": "dq3.route.bestiary.136",
-        "text": "Bestiary #136 · <b>Golden Gloom</b>"
+        "text": "Bestiary #136 · <b>Golden Gloom</b> · Use Kazap or Kaswoosh. Skip Thwack. Snooze can stop both spells and breath while you deal with another group."
       },
       {
         "id": "dq3.route.bestiary.143",
-        "text": "Bestiary #143 · <b>Blue Dragon</b>"
+        "text": "Bestiary #143 · <b>Blue Dragon</b> · Thwack or fire. Use Insulatle against freezing breath if several survive. Avoid ice."
       },
       {
         "id": "dq3.route.bestiary.139",
-        "text": "Bestiary #139 · <b>Ursa Argentum</b>"
+        "text": "Bestiary #139 · <b>Ursa Argentum</b> · Thwack or Dazzle early. Finish with fire before it calls more bears. Ice does nothing."
       },
       {
         "id": "dq3.route.bestiary.142",
-        "text": "Bestiary #142 · <b>Arcticore</b>"
+        "text": "Bestiary #142 · <b>Arcticore</b> · Use Thwack or fire. Fizzle can shut down its spells. Use magic if Dodgy Dance makes physical attacks miss."
       },
       {
         "id": "dq3.route.bestiary.137",
-        "text": "Bestiary #137 · <b>Iron Knight</b>"
+        "text": "Bestiary #137 · <b>Iron Knight</b> · Thwack the group or cast Kafrizz on one. Fizzle blocks Oomph and Kasap. Avoid lightning."
       },
       {
         "id": "dq3.route.bestiary.144",
-        "text": "Bestiary #144 · <b>Dread Dragon</b>"
+        "text": "Bestiary #144 · <b>Dread Dragon</b> · Thwack, ice or lightning. Insulatle helps against Inferno. Avoid fire."
       },
       {
         "id": "dq3.route.bestiary.141",
-        "text": "Bestiary #141 · <b>Hardy Hand</b>"
+        "text": "Bestiary #141 · <b>Hardy Hand</b> · Thwack immediately to stop reinforcements and Assassin’s Stab. Use Critical Claim on a survivor if learned. Most damage spells hit weakly."
       },
       {
         "id": "dq3.route.bestiary.140",
-        "text": "Bestiary #140 · <b>Steely Statue</b>"
+        "text": "Bestiary #140 · <b>Steely Statue</b> · Prioritize this group. Thwack or Snooze before they flatten the party. Use Kafrizz on survivors instead of regular attacks."
       },
       "#Departure audit",
       "<b>108 medals · 118 recruits · 161 bestiary entries</b> if fully cleared.",
@@ -14358,8 +14360,21 @@
       59
     ],
     "lines": [
+      "#Temple of Trials · Combat guide for both wings",
+      "!<b>Check weapons first.</b> A wrong weapon makes that character take much more damage and deal much less, even with spells. Check all four slots after changing wings. A cheap legal weapon is enough.",
+      "!<b>First turn</b> · Give your fastest Thwack caster the Duplic Hat and Meteorite Bracer if available. Target one dangerous group. Keep the Hero ready for Omniheal or Kazap. Use Whack on a single target. Instant death can miss, so have another ally ready to attack.",
+      "!<b>Golden Gloom</b> · Use Kazap or Kaswoosh. Skip Thwack. Snooze can stop both spells and breath while you deal with another group.",
+      "!<b>Iron Knight</b> · Thwack the group or cast Kafrizz on one. Fizzle blocks Oomph and Kasap. Avoid lightning.",
+      "!<b>Pandora’s Box</b> · For trapped chests, open with Snooze and focus lightning on one box at a time. Keep a Dieamend on each ally against Thwack. Save Blasto for the trial bosses.",
+      "!<b>Ursa Argentum</b> · Thwack or Dazzle early. Finish with fire before it calls more bears. Ice does nothing.",
+      "!<b>Steely Statue</b> · Prioritize this group. Thwack or Snooze before they flatten the party. Use Kafrizz on survivors instead of regular attacks.",
+      "!<b>Hardy Hand</b> · Thwack immediately to stop reinforcements and Assassin’s Stab. Use Critical Claim on a survivor if learned. Most damage spells hit weakly.",
+      "!<b>Arcticore</b> · Use Thwack or fire. Fizzle can shut down its spells. Use magic if Dodgy Dance makes physical attacks miss.",
+      "!<b>Blue Dragon</b> · Thwack or fire. Use Insulatle against freezing breath if several survive. Avoid ice.",
+      "!<b>Dread Dragon</b> · Thwack, ice or lightning. Insulatle helps against Inferno. Avoid fire.",
+      "!After logging the kills, use Padfoot and flee repeats to save MP for the pedestal fights.",
       "#NW trial · West half",
-      "!Equip every active character with claws or a boomerang before entering. Ineligible characters are vulnerable to instant defeat. Save before testing the portals.",
+      "Equip every active character with claws or a boomerang. Save before entering the NW portal.",
       {
         "id": "dq3.trial-nw.1",
         "text": "Start · NE warp · Iron Claw · Warp back",
@@ -14370,6 +14385,7 @@
           87.5
         ]
       },
+      "Defeat one chest box normally for Bestiary #138. Use Snooze, then Kazap or Monster Pile-On.",
       {
         "id": "dq3.trial-nw.2",
         "text": "Start · NW warp · SW chest · Pandora’s Box",
@@ -14506,8 +14522,8 @@
       },
       "#SE portal",
       "Take the SE portal. Follow the tiles until you see another warp. Heal before stepping onto it.",
-      "!<b>Pandora’s Boxes</b> · Use Kazap (×1.3) to damage the whole wave. Ice spells and ice breath deal only 30% damage.",
-      "!Two Pandora’s Boxes are followed by four. Use Blasto to remove boxes before they heal. Defeat one normally first if you still need the Bestiary entry.",
+      "!<b>Pedestal fight only</b> · Cast Blasto with the Duplic Hat to remove boxes before they revive each other. If they put up Bounce, stop targeting them with spells and use Monster Pile-On. Heal before the next wave.",
+      "Two boxes are followed by four. Use Blasto again as soon as the second wave starts.",
       {
         "id": "dq3.trial-nw.13",
         "text": "Win both waves and light the NW pedestal"
@@ -14662,8 +14678,8 @@
         "id": "dq3.trial-ne.15",
         "text": "Finish pushing the rocks onto the floor pads. Complete the east room as well"
       },
-      "!<b>Pandora’s Boxes</b> · If any survive Blasto, hit them with lightning (×1.3). Avoid ice.",
-      "Restore MP before the last fight. Use Blasto again on the two waves.",
+      "!<b>Pedestal fight only</b> · Cast Blasto with the Duplic Hat to remove boxes before they revive each other. If they put up Bounce, stop targeting them with spells and use Monster Pile-On. Heal before the next wave.",
+      "Restore MP before starting the fight. Have a second caster ready to use Blasto.",
       {
         "id": "dq3.trial-ne.16",
         "text": "Light the NE pedestal and return to the hub"
