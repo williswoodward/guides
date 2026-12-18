@@ -10135,12 +10135,12 @@
       "#Merchantburg · After the uprising",
       "Zoom to the town named after your Merchant. Visit the NW house for the farewell.",
       {
-        "shop": "Town shop · Save four for the trial",
+        "shop": "Town shop · Postgame donation",
         "offers": [
           [
             "Epic Apron",
             10500,
-            "Cuts spell damage by 25%. Save four for the postgame trial. A free one comes later, so buy only the shortfall."
+            "Cuts spell damage by 25%. Keep any spares. The Temple of Trials will take four permanently, and you’ll find one free in the Great Forest. Wait until then to buy extras."
           ]
         ]
       },
@@ -12660,12 +12660,12 @@
       },
       "#Weapon shop to inn",
       {
-        "shop": "West trial · Keep four suits",
+        "shop": "Rimuldar equipment shop",
         "offers": [
           [
             "Flame Armour",
             34300,
-            "+94 Defence and 25% less damage from ice spells and freezing breath. Equip on the Hero or Warrior now and count each suit toward the four needed for the trial."
+            "+94 Defence and 25% less damage from ice spells and freezing breath. Buy only what you’ll wear now. A postgame trial takes four suits permanently, so save old ones and buy any extras later."
           ],
           [
             "Scourge Whip",
@@ -14166,8 +14166,12 @@
       59
     ],
     "lines": [
-      "#Temple of Trials · Supplies",
-      "Keep the four display items. The supply trial takes its items, so stash gear you want to keep and bring spares.",
+      "#Temple of Trials · How it works",
+      "Xenlon’s blank wish opens this optional postgame dungeon. Five paths lead out of a central hall. Complete each trial to light its pedestal. All five lights open the north door to the last friendly monster and Grand Dragon.",
+      "<b>South</b> checks your monster rescues. <b>SE</b> checks four rare items. <b>SW</b> takes seven kinds of supplies permanently. <b>NW and NE</b> are combat dungeons with different weapon rules.",
+      "This page covers preparation and the three short trials. The next page covers both combat wings. You can start now and come back with missing supplies later. The northern wings also hold Mini Medals #109 and #110.",
+      "#SE trial · Four items you keep",
+      "Check off each item you already have. Bring all four to show the flame. You need only one of each, and you keep them afterward. The Mod Rod also lets you shop in Faerie Village.",
       {
         "id": "dq3.trial-prep.1",
         "text": "Sword of Kings · Kol smith"
@@ -14184,7 +14188,9 @@
         "id": "dq3.trial-prep.4",
         "text": "Mod Rod · Cantlin arena Rank 8"
       },
-      "#Shopping list · Updated game",
+      "#SW trial · Supplies you give up permanently",
+      "These boxes track what you have ready to donate. Count spares in your bag first. Buy only the difference. If you want to keep one suit of Flame Armour, for example, you need five total.",
+      "!The biggest expense is Elfin Elixirs. Ten cost 400,000 G from scratch. Each spare saves 40,000 G. The updated game asks for 10 Elfin Elixirs and 25 Magic Waters.",
       {
         "id": "dq3.trial-prep.5",
         "text": "Khoryv · Hardwood Headwear ×4"
@@ -14207,14 +14213,17 @@
       },
       {
         "id": "dq3.trial-prep.10",
-        "text": "Faerie Village · Transform with the Mod Rod and purchase Elfin Elixir ×10"
+        "text": "Faerie Village · Use the Mod Rod to become a Slime, then buy only enough to reach 10 Elfin Elixirs · 40,000 G each"
       },
       {
         "id": "dq3.trial-prep.11",
-        "text": "Rimuldar · Flame Armour ×4"
+        "text": "Rimuldar · Flame Armour ×4 · 34,300 G each"
       },
+      "#Northern wings · Weapons you keep",
+      "Check each character’s Equip menu before leaving town. For the NW wing, each active character needs claws or a boomerang. For the NE wing, each needs an axe or a staff. Mix the two allowed types freely within each wing.",
+      "The weapon must be equipped, even on a spellcaster. A cheap compatible weapon works. Bring your usual gear to switch back to after you leave each wing.",
       "#Temple of Trials · Arrival",
-      "!Keep extra MP items for battles. Take four eligible weapons for each northern trial. Check everyone’s vocation can equip one before flying out.",
+      "Bring extra MP recovery items for battles. If you plan to use a Staff of Sentencing in the NE wing, keep one in addition to the four for the SW flame.",
       "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Stop at the top of the south stairs.",
       "Cast Fade or use a Fading Jenny before going down the south stairs. Approach the Slime on the right before the warp.",
       {
@@ -14242,19 +14251,22 @@
         "text": "East path above semicircle · 5 G"
       },
       "#Three short trials",
+      "From the central hall, follow the south path first. Return to the hall after each trial. If you followed the guide, you have 118 rescues including Goobert. You don’t need a Monster Wrangler in the party.",
       {
         "id": "dq3.trial-hub.6",
-        "text": "South · Show your rescue count to the flame"
+        "text": "South · Speak to the flame to check your rescue count and light the pedestal"
       },
+      "Follow the lower-right path. If you still need the Gringham Whip, come back after collecting it in the NE wing.",
       {
         "id": "dq3.trial-hub.7",
-        "text": "East · Show the four pieces of equipment"
+        "text": "SE · Show the Sword of Kings, Auroral Helm, Gringham Whip and Mod Rod. You keep all four."
       },
+      "Follow the lower-left path. Check that you can spare everything before handing it over. If you need these supplies for combat, finish the northern wings first.",
       {
         "id": "dq3.trial-hub.8",
-        "text": "West · Hand in the seven supply stacks"
+        "text": "SW · Give the seven requested quantities to the flame and light the pedestal"
       },
-      "!If you need the extra whip, finish the NE chest detour before returning to the east flame.",
+      "!Check the three pedestals before leaving the hub. You can return to finish a missing check after the northern wings.",
       "#Temple encounters · Both wings",
       "Check these as you explore. Use the Bestiary’s Missing filter before leaving the temple.",
       {
