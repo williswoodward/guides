@@ -12259,7 +12259,7 @@
     ],
     "lines": [
       "#East from Damdara",
-      "Zoom back to Damdara. Head east along the south side of the mountains toward Cantlin.",
+      "Zoom back to Damdara. Take the lower of the two bridges east of town. Follow the south side of the mountains toward Cantlin.",
       {
         "id": "dq3.cantlin-fields.1",
         "text": "Below the SE ridge · Musk ×2, Iron Mask, Sledgehammer",
@@ -12415,12 +12415,25 @@
     "title": "Rimuldar · Approach & town",
     "chapter": "Alefgard · Southern towns",
     "places": [
+      65,
       66,
       72
     ],
     "lines": [
-      "#North of Cantlin",
-      "Walk north toward the desert and explore its western side first.",
+      "#Damdara · Upper bridge to the northern desert",
+      "Zoom to Damdara. Take the upper of the two bridges east of town. The lower bridge leads back toward Cantlin. On the far bank, follow the coast toward the three narrow fingers of land.",
+      {
+        "id": "dq3.rimuldar-fields.3",
+        "text": "Just NE of the three coastal prongs · Dieamend, Antidotal Herb ×4",
+        "sparkles": [
+          [
+            336,
+            506,
+            919
+          ]
+        ]
+      },
+      "Walk a short way SE from the sparkle to the clearing.",
       {
         "id": "dq3.rimuldar-fields.1",
         "text": "Garter, 168 G",
@@ -12436,17 +12449,7 @@
         "text": "Small central tree among rocks · Scandalous Swimsuit",
         "spot": "100 · Clearing across the water east of Damdara"
       },
-      {
-        "id": "dq3.rimuldar-fields.3",
-        "text": "NE of three coastal prongs · dieamend, Antidotal Herb ×4",
-        "sparkles": [
-          [
-            336,
-            506,
-            919
-          ]
-        ]
-      },
+      "Continue east along the north side of the mountains until you reach the sand.",
       {
         "id": "dq3.rimuldar-fields.4",
         "text": "Follow the sand to its northern tip · Mirror Shield",
@@ -12458,6 +12461,7 @@
           ]
         ]
       },
+      "Double back south from the tip, then follow the sand SE to the mountains.",
       {
         "id": "dq3.rimuldar-fields.5",
         "text": "Great Helm",
