@@ -2870,7 +2870,7 @@
     {
       "id": "dq3.friend.113",
       "name": "Alloy · Metal Slime",
-      "place": "★ Heavens · Postgame overworld",
+      "place": "★ Heavens · NE rock clearing · Cast Fade or use a Fading Jenny as soon as you enter the clearing. Approach the Metal Slime while invisible.",
       "from": [
         "dq3.route.friends.113"
       ]
@@ -2878,7 +2878,7 @@
     {
       "id": "dq3.friend.114",
       "name": "Scales · Green Dragon",
-      "place": "Heavens · Level 3 north-central room",
+      "place": "Heavens · Room 3 · North-central room · Walk straight up to the Green Dragon in the north-central room. No item or spell needed.",
       "from": [
         "dq3.route.friends.114"
       ]
@@ -2886,7 +2886,7 @@
     {
       "id": "dq3.friend.115",
       "name": "Oozebeth · She-Slime",
-      "place": "Heavens · Prison",
+      "place": "Heavens · Room 8 · NE jail cell · Use Musk before walking up to the NE cell. Open the cell and talk to the She-Slime.",
       "from": [
         "dq3.route.friends.115"
       ]
@@ -2894,7 +2894,7 @@
     {
       "id": "dq3.friend.116",
       "name": "Mendy · Cureslime",
-      "place": "Cloudsgate Citadel · SE fountain",
+      "place": "Cloudsgate Citadel · SE fountain · Walk up to the Cureslime by the SE fountain. No item or spell needed.",
       "from": [
         "dq3.route.friends.116"
       ]
@@ -2902,7 +2902,7 @@
     {
       "id": "dq3.friend.117",
       "name": "Frantico · Franticore",
-      "place": "Citadel Tower · 4F",
+      "place": "Citadel Tower · 4F · North room · Use Musk as a precaution before entering the north room, then approach the Franticore.",
       "from": [
         "dq3.route.friends.117"
       ]
@@ -2910,7 +2910,7 @@
     {
       "id": "dq3.friend.118",
       "name": "Goobert · Slime",
-      "place": "Temple of Trials · South",
+      "place": "Temple of Trials · South stairs · Cast Fade or use a Fading Jenny before going down the south stairs. Approach the Slime on the right before the warp.",
       "from": [
         "dq3.route.friends.118"
       ]
@@ -2918,7 +2918,7 @@
     {
       "id": "dq3.friend.119",
       "name": "Barry Moss · Baramonster",
-      "place": "Temple of Trials · NW portal dungeon",
+      "place": "Temple of Trials · NW trial · East room · Walk west from the rightmost portal landing and talk to the Baramonster. No item or spell needed.",
       "from": [
         "dq3.route.friends.119"
       ]
@@ -2926,7 +2926,7 @@
     {
       "id": "dq3.friend.120",
       "name": "Goldie · Great Keeper",
-      "place": "Temple of Trials · NE trial, NW corner",
+      "place": "Temple of Trials · NE trial · NW corner · Walk up to the Great Keeper in the NW corner. No item or spell needed.",
       "from": [
         "dq3.route.friends.120"
       ]
@@ -2934,7 +2934,7 @@
     {
       "id": "dq3.friend.121",
       "name": "Xenwrong · Xenlon",
-      "place": "Temple of Trials · Final path",
+      "place": "Temple of Trials · Final north passage · Walk up to Xenlon on the path beyond the north door. No item or spell needed.",
       "from": [
         "dq3.route.friends.121"
       ]
