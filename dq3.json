@@ -14161,13 +14161,18 @@
     "title": "Temple of Trials · Preparation & hub",
     "chapter": "Temple of Trials",
     "places": [
+      59,
+      1,
       15,
-      72,
-      59
+      72
     ],
     "lines": [
+      "#Temple of Trials · How to get there",
+      "The entrance appears after you choose the blank wish at the bottom of Xenlon’s list. Tap <b>Temple of Trials</b> above to see the location.",
+      "<b>Zoom to Aliahan</b>, leave town and mount Ramia. Fly almost straight north, bearing slightly east. Keep going well beyond the island’s north coast, about two-fifths of the world map’s height from Aliahan.",
+      "Look for a bright light floating high above the open ocean. Fly up to it and press Confirm while still airborne.",
       "#Temple of Trials · How it works",
-      "Xenlon’s blank wish opens this optional postgame dungeon. Five paths lead out of a central hall. Complete each trial to light its pedestal. All five lights open the north door to the last friendly monster and Grand Dragon.",
+      "Five paths lead out of a central hall. Complete each trial to light its pedestal. All five lights open the north door to the last friendly monster and Grand Dragon.",
       "<b>South</b> checks your monster rescues. <b>SE</b> checks four rare items. <b>SW</b> takes seven kinds of supplies permanently. <b>NW and NE</b> are combat dungeons with different weapon rules.",
       "This page covers preparation and the three short trials. The next page covers both combat wings. You can start now and come back with missing supplies later. The northern wings also hold Mini Medals #109 and #110.",
       "#SE trial · Four items you keep",
@@ -14224,7 +14229,7 @@
       "The weapon must be equipped, even on a spellcaster. A cheap compatible weapon works. Bring your usual gear to switch back to after you leave each wing.",
       "#Temple of Trials · Arrival",
       "Bring extra MP recovery items for battles. If you plan to use a Staff of Sentencing in the NE wing, keep one in addition to the four for the SW flame.",
-      "Fly NNE from Aliahan on Ramia. Enter the bright light over the sea. Stop at the top of the south stairs.",
+      "After shopping, Zoom to Aliahan and ride Ramia north and slightly east to the light over the ocean. Enter it, then stop at the top of the south stairs.",
       "Cast Fade or use a Fading Jenny before going down the south stairs. Approach the Slime on the right before the warp.",
       {
         "id": "dq3.route.friends.118",
