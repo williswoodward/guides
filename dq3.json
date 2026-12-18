@@ -12930,13 +12930,8 @@
     ],
     "lines": [
       "#Tower of Rubiss · 1F",
-      "Bring the Faerie Flute from Kol. Zoom to the tower NW of Kol. Open the SW door with Ra’s Mirror in your bag.",
+      "Bring the Faerie Flute from Kol and Ra’s Mirror. Zoom to the Tower of Rubiss. From the 1F entrance, go straight north across the damaging tiles and through the door. At the four-way junction, continue north into the room with two chests.",
       "!Still missing #069? Liquid Metal Slimes can appear in groups on 1F and 5F. Use Log Kill if you defeat one during the climb.",
-      {
-        "id": "dq3.route.friends.106",
-        "text": "Recruit · <b>Triton · Mermaniac</b> · Tower of Rubiss · NPC beyond SW locked door · Ra’s Mirror"
-      },
-      "Return to the entrance and go straight north through the locked door.",
       {
         "id": "dq3.rubiss-front.1",
         "text": "Left chest · Mimic",
@@ -12957,8 +12952,19 @@
           32.22
         ]
       },
+      "Return south to the four-way junction and turn west. Pass the corridor branching south and go down the short steps at the far west end. Of the two doors here, take the one facing south.",
+      {
+        "id": "dq3.route.friends.106",
+        "text": "Recruit · <b>Triton · Mermaniac</b> · Talk to the sailor outside with Ra’s Mirror.",
+        "floorPin": [
+          "50-69",
+          0,
+          30.75,
+          59.11
+        ]
+      },
       "#Tower of Rubiss · SW stairs to 2F",
-      "From the chests, return to the junction and turn west. Follow the south passage to the SW stairs. Climb to 2F, then go north and east to the room with coloured arrows.",
+      "Go back inside through the same door. Climb the short steps, then turn south at the first branch. Follow it to the SW stairs. Climb to 2F, then go north and east to the room with coloured arrows.",
       "!On arrow tiles, Up moves toward the orange arrow. Down moves away from it. Tap once per tile and recheck the next arrow.",
       {
         "id": "dq3.rubiss-front.3",
