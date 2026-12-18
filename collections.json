@@ -782,840 +782,960 @@
       "name": "Slime",
       "from": [
         "dq3.route.bestiary.1"
-      ]
+      ],
+      "place": "Aliahan Island · Fields outside Aliahan"
     },
     {
       "id": "dq3.bestiary.2",
       "name": "Stark Raven",
       "from": [
         "dq3.route.bestiary.2"
-      ]
+      ],
+      "place": "Aliahan Island · Fields outside Aliahan"
     },
     {
       "id": "dq3.bestiary.3",
       "name": "Bunicorn",
       "from": [
         "dq3.route.bestiary.3"
-      ]
+      ],
+      "place": "Aliahan Island · Fields outside Aliahan"
     },
     {
       "id": "dq3.bestiary.4",
       "name": "Antnibbler",
       "from": [
         "dq3.route.bestiary.4"
-      ]
+      ],
+      "place": "Aliahan Island · Western mountains or north coast"
     },
     {
       "id": "dq3.bestiary.5",
       "name": "Batterfly",
       "from": [
         "dq3.route.bestiary.5"
-      ]
+      ],
+      "place": "Aliahan Island · Fields outside Aliahan"
     },
     {
       "id": "dq3.bestiary.6",
       "name": "Toady",
       "from": [
         "dq3.route.bestiary.6"
-      ]
+      ],
+      "place": "Aliahan Island · NE fields near Reeve"
     },
     {
       "id": "dq3.bestiary.7",
       "name": "Bubble Slime",
       "from": [
         "dq3.route.bestiary.7"
-      ]
+      ],
+      "place": "Aliahan Island · NE fields near Reeve"
     },
     {
       "id": "dq3.bestiary.8",
       "name": "Prestidigitator",
       "from": [
         "dq3.route.bestiary.8"
-      ]
+      ],
+      "place": "Aliahan Island · NE fields near Reeve"
     },
     {
       "id": "dq3.bestiary.9",
       "name": "Waspion",
       "from": [
         "dq3.route.bestiary.9"
-      ]
+      ],
+      "place": "Aliahan Island · NE fields near Reeve"
     },
     {
       "id": "dq3.bestiary.10",
       "name": "Healslime",
       "from": [
         "dq3.route.bestiary.10"
-      ]
+      ],
+      "place": "NE Aliahan Island near Reeve or outside Asham"
     },
     {
       "id": "dq3.bestiary.11",
       "name": "Spiked Hare",
       "from": [
         "dq3.route.bestiary.11"
-      ]
+      ],
+      "place": "Path of Promise · Also rare on eastern Aliahan Island"
     },
     {
       "id": "dq3.bestiary.12",
       "name": "Antgobbler",
       "from": [
         "dq3.route.bestiary.12"
-      ]
+      ],
+      "place": "Path of Promise"
     },
     {
       "id": "dq3.bestiary.13",
       "name": "Killerpillar",
       "from": [
         "dq3.route.bestiary.13"
-      ]
+      ],
+      "place": "Path of Promise or the road from Romaria to Khoryv"
     },
     {
       "id": "dq3.bestiary.14",
       "name": "Toxic Toad",
       "from": [
         "dq3.route.bestiary.14"
-      ]
+      ],
+      "place": "Fields west of Romaria"
     },
     {
       "id": "dq3.bestiary.15",
       "name": "Vladdy",
       "from": [
         "dq3.route.bestiary.15"
-      ]
+      ],
+      "place": "Romaria–Khoryv canyon or Skyfell Tower"
     },
     {
       "id": "dq3.bestiary.16",
       "name": "Putrefido",
       "from": [
         "dq3.route.bestiary.16"
-      ]
+      ],
+      "place": "Fields west of Romaria"
     },
     {
       "id": "dq3.bestiary.17",
       "name": "Scornet",
       "from": [
         "dq3.route.bestiary.17"
-      ]
+      ],
+      "place": "Skyfell Tower or the road north of Khoryv to Norvik"
     },
     {
       "id": "dq3.bestiary.18",
       "name": "Crabid",
       "from": [
         "dq3.route.bestiary.18"
-      ]
+      ],
+      "place": "West of Khoryv toward Skyfell Tower"
     },
     {
       "id": "dq3.bestiary.19",
       "name": "Restless Armour",
       "from": [
         "dq3.route.bestiary.19"
-      ]
+      ],
+      "place": "Romaria–Khoryv canyon or Skyfell Tower"
     },
     {
       "id": "dq3.bestiary.20",
       "name": "Cumaulus",
       "from": [
         "dq3.route.bestiary.20"
-      ]
+      ],
+      "place": "Skyfell Tower or the road north of Khoryv to Norvik"
     },
     {
       "id": "dq3.bestiary.21",
       "name": "Funghoul",
       "from": [
         "dq3.route.bestiary.21"
-      ]
+      ],
+      "place": "Skyfell Tower · 2F"
     },
     {
       "id": "dq3.bestiary.22",
       "name": "Illerpillar",
       "from": [
         "dq3.route.bestiary.22"
-      ]
+      ],
+      "place": "Skyfell Tower or the road north of Khoryv to Norvik"
     },
     {
       "id": "dq3.bestiary.23",
       "name": "Raven Lunatic",
       "from": [
         "dq3.route.bestiary.23"
-      ]
+      ],
+      "place": "Norvik region or Underground Lake"
     },
     {
       "id": "dq3.bestiary.24",
       "name": "Bullmustiff",
       "from": [
         "dq3.route.bestiary.24"
-      ]
+      ],
+      "place": "Norvik region or Underground Lake"
     },
     {
       "id": "dq3.bestiary.25",
       "name": "Shade",
       "from": [
         "dq3.pyramid.48"
-      ]
+      ],
+      "place": "Norvik region or the Pyramid"
     },
     {
       "id": "dq3.bestiary.26",
       "name": "Morphean Mushroom",
       "from": [
         "dq3.route.bestiary.26"
-      ]
+      ],
+      "place": "Underground Lake or fields near Portoga"
     },
     {
       "id": "dq3.bestiary.27",
       "name": "Drac The Vlad",
       "from": [
         "dq3.route.bestiary.27"
-      ]
+      ],
+      "place": "Underground Lake or fields near Portoga"
     },
     {
       "id": "dq3.bestiary.28",
       "name": "Betterfly",
       "from": [
         "dq3.route.bestiary.28"
-      ]
+      ],
+      "place": "Underground Lake or the Ibis region"
     },
     {
       "id": "dq3.bestiary.29",
       "name": "Vampire Cat",
       "from": [
         "dq3.route.bestiary.29"
-      ]
+      ],
+      "place": "Fields around Asham"
     },
     {
       "id": "dq3.bestiary.30",
       "name": "Jackanape",
       "from": [
         "dq3.route.bestiary.30"
-      ]
+      ],
+      "place": "Fields around Asham"
     },
     {
       "id": "dq3.bestiary.31",
       "name": "Crabber Dabber Doo",
       "from": [
         "dq3.route.bestiary.31"
-      ]
+      ],
+      "place": "Ibis desert · Around the Desert Shrine"
     },
     {
       "id": "dq3.bestiary.32",
       "name": "Mummy Boy",
       "from": [
         "dq3.pyramid.49"
-      ]
+      ],
+      "place": "Ibis desert · Around the Desert Shrine"
     },
     {
       "id": "dq3.bestiary.33",
       "name": "Grillerpillar",
       "from": [
         "dq3.pyramid.50"
-      ]
+      ],
+      "place": "Ibis desert · Around the Desert Shrine"
     },
     {
       "id": "dq3.bestiary.34",
       "name": "Overtoad",
       "from": [
         "dq3.pyramid.44"
-      ]
+      ],
+      "place": "Pyramid or fields around Jipang"
     },
     {
       "id": "dq3.bestiary.35",
       "name": "Bag o’ Laughs",
       "from": [
         "dq3.pyramid.47"
-      ]
+      ],
+      "place": "Pyramid or Kidnapper’s Cave"
     },
     {
       "id": "dq3.bestiary.36",
       "name": "Mummy",
       "from": [
         "dq3.pyramid.45"
-      ]
+      ],
+      "place": "Pyramid north of Ibis"
     },
     {
       "id": "dq3.bestiary.37",
       "name": "Cannibox",
       "from": [
         "dq3.pyramid.4"
-      ]
+      ],
+      "place": "Pyramid · Open a trapped treasure chest"
     },
     {
       "id": "dq3.bestiary.38",
       "name": "Lump Wizard",
       "from": [
         "dq3.route.bestiary.38"
-      ]
+      ],
+      "place": "Fields around Portoga"
     },
     {
       "id": "dq3.bestiary.39",
       "name": "Mushroom Mage",
       "from": [
         "dq3.route.bestiary.39"
-      ]
+      ],
+      "place": "Baharata region · North toward Olivia’s Promontory"
     },
     {
       "id": "dq3.bestiary.40",
       "name": "Rumble Bee",
       "from": [
         "dq3.route.bestiary.40"
-      ]
+      ],
+      "place": "Baharata region or Tower of Transcendence"
     },
     {
       "id": "dq3.bestiary.41",
       "name": "Rottenweiler",
       "from": [
         "dq3.route.bestiary.41"
-      ]
+      ],
+      "place": "Between Baharata and Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.42",
       "name": "Lump Mage",
       "from": [
         "dq3.route.bestiary.42"
-      ]
+      ],
+      "place": "Kidnapper’s Cave or fields around Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.43",
       "name": "Hell Niño",
       "from": [
         "dq3.route.bestiary.43"
-      ]
+      ],
+      "place": "Baharata region · North toward Olivia’s Promontory"
     },
     {
       "id": "dq3.bestiary.44",
       "name": "Antguzzler",
       "from": [
         "dq3.route.bestiary.44"
-      ]
+      ],
+      "place": "Between Baharata and Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.45",
       "name": "Walking Corpse",
       "from": [
         "dq3.pyramid.46"
-      ]
+      ],
+      "place": "Pyramid · Let a Mummy call one. Also in Orochi’s Lair"
     },
     {
       "id": "dq3.bestiary.46",
       "name": "Catula",
       "from": [
         "dq3.route.bestiary.46"
-      ]
+      ],
+      "place": "Kidnapper’s Cave or fields around Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.47",
       "name": "Hoodie",
       "from": [
         "dq3.route.bestiary.47"
-      ]
+      ],
+      "place": "Kidnapper’s Cave or fields around Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.48",
       "name": "Seaslime",
       "from": [
         "dq3.route.bestiary.48"
-      ]
+      ],
+      "place": "Inland sea between Portoga and Romaria · By ship"
     },
     {
       "id": "dq3.bestiary.49",
       "name": "Man o’ War",
       "from": [
         "dq3.route.bestiary.49"
-      ]
+      ],
+      "place": "Romaria Gulf by ship or aboard the Ghost Ship"
     },
     {
       "id": "dq3.bestiary.50",
       "name": "Merman",
       "from": [
         "dq3.route.bestiary.50"
-      ]
+      ],
+      "place": "Inland sea between Portoga and Romaria · By ship"
     },
     {
       "id": "dq3.bestiary.51",
       "name": "King Squid",
       "from": [
         "dq3.route.bestiary.51"
-      ]
+      ],
+      "place": "Inland sea between Portoga and Romaria · By ship"
     },
     {
       "id": "dq3.bestiary.52",
       "name": "Handsome Crab",
       "from": [
         "dq3.route.bestiary.52"
-      ]
+      ],
+      "place": "Open sea by ship or aboard the Ghost Ship"
     },
     {
       "id": "dq3.bestiary.53",
       "name": "Mermaniac",
       "from": [
         "dq3.route.bestiary.53"
-      ]
+      ],
+      "place": "Open sea by ship or aboard the Ghost Ship"
     },
     {
       "id": "dq3.bestiary.54",
       "name": "Hades Condor",
       "from": [
         "dq3.route.bestiary.54"
-      ]
+      ],
+      "place": "Northern sea by ship or Rimland ice island"
     },
     {
       "id": "dq3.bestiary.55",
       "name": "Dread Admiral",
       "from": [
         "dq3.route.bestiary.55"
-      ]
+      ],
+      "place": "Open sea by ship or Tower of Transcendence"
     },
     {
       "id": "dq3.bestiary.56",
       "name": "Wyrtle",
       "from": [
         "dq3.route.bestiary.56"
-      ]
+      ],
+      "place": "Open sea by ship or Manoza Cave"
     },
     {
       "id": "dq3.bestiary.57",
       "name": "Squidzilla",
       "from": [
         "dq3.route.bestiary.57"
-      ]
+      ],
+      "place": "Open sea by ship or aboard the Ghost Ship"
     },
     {
       "id": "dq3.bestiary.58",
       "name": "Ram Raider",
       "from": [
         "dq3.route.bestiary.58"
-      ]
+      ],
+      "place": "Alltrades Abbey region or Tower of Transcendence"
     },
     {
       "id": "dq3.bestiary.59",
       "name": "Whackanape",
       "from": [
         "dq3.route.bestiary.59"
-      ]
+      ],
+      "place": "Alltrades Abbey region or Tower of Transcendence"
     },
     {
       "id": "dq3.bestiary.60",
       "name": "Metal Slime",
       "from": [
         "dq3.route.bestiary.60"
-      ]
+      ],
+      "place": "Tower of Transcendence · 5F near the tightrope or fields around Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.61",
       "name": "Ursa Minor",
       "from": [
         "dq3.route.bestiary.61"
-      ]
+      ],
+      "place": "Mountain pass east of Alltrades Abbey toward Mur"
     },
     {
       "id": "dq3.bestiary.62",
       "name": "Garuda",
       "from": [
         "dq3.route.bestiary.62"
-      ]
+      ],
+      "place": "Tower of Transcendence or Mur region"
     },
     {
       "id": "dq3.bestiary.63",
       "name": "Beakon",
       "from": [
         "dq3.route.bestiary.63"
-      ]
+      ],
+      "place": "Tower of Transcendence north of Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.64",
       "name": "Ethereal Serpent",
       "from": [
         "dq3.route.bestiary.64"
-      ]
+      ],
+      "place": "Tower of Transcendence or Mur region"
     },
     {
       "id": "dq3.bestiary.65",
       "name": "Lump Shaman",
       "from": [
         "dq3.route.bestiary.65"
-      ]
+      ],
+      "place": "Persistence region or Orochi’s Lair"
     },
     {
       "id": "dq3.bestiary.66",
       "name": "Battering Ram",
       "from": [
         "dq3.route.bestiary.66"
-      ]
+      ],
+      "place": "Persistence region or near Fifer’s Spire"
     },
     {
       "id": "dq3.bestiary.67",
       "name": "Toxic Zombie",
       "from": [
         "dq3.route.bestiary.67"
-      ]
+      ],
+      "place": "Persistence region or near Fifer’s Spire"
     },
     {
       "id": "dq3.bestiary.68",
       "name": "Belisha Beakon",
       "from": [
         "dq3.route.bestiary.68"
-      ]
+      ],
+      "place": "Persistence region or near the Pirates’ Den"
     },
     {
       "id": "dq3.bestiary.69",
       "name": "Liquid Metal Slime",
       "from": [
         "dq3.route.bestiary.69"
-      ]
+      ],
+      "place": "Tower of Rubiss · 1F and 5F. Also in the Maw of the Necrogond"
     },
     {
       "id": "dq3.bestiary.70",
       "name": "Hoodlum",
       "from": [
         "dq3.route.bestiary.70"
-      ]
+      ],
+      "place": "Fifer’s Spire"
     },
     {
       "id": "dq3.bestiary.71",
       "name": "Lethal Armour",
       "from": [
         "dq3.route.bestiary.71"
-      ]
+      ],
+      "place": "Fifer’s Spire or Manoza region"
     },
     {
       "id": "dq3.bestiary.72",
       "name": "Voodoogooder",
       "from": [
         "dq3.route.bestiary.72"
-      ]
+      ],
+      "place": "Manoza Cave or fields around Manoza"
     },
     {
       "id": "dq3.bestiary.73",
       "name": "Imp",
       "from": [
         "dq3.route.bestiary.73"
-      ]
+      ],
+      "place": "Mur region or Gaia’s Navel"
     },
     {
       "id": "dq3.bestiary.74",
       "name": "Shell Slime",
       "from": [
         "dq3.route.bestiary.74"
-      ]
+      ],
+      "place": "Mur region · East of Alltrades Abbey"
     },
     {
       "id": "dq3.bestiary.75",
       "name": "Heavy Hood",
       "from": [
         "dq3.route.bestiary.75"
-      ]
+      ],
+      "place": "Near the Shrine of the Dwarf or the Dragon Queen’s castle"
     },
     {
       "id": "dq3.bestiary.76",
       "name": "Rockbomb",
       "from": [
         "dq3.route.bestiary.76"
-      ]
+      ],
+      "place": "Near the Shrine of the Dwarf or the Dragon Queen’s castle"
     },
     {
       "id": "dq3.bestiary.77",
       "name": "Cureslime",
       "from": [
         "dq3.route.bestiary.77"
-      ]
+      ],
+      "place": "Edina island · Wild encounter outside the castle"
     },
     {
       "id": "dq3.bestiary.78",
       "name": "Vladiator",
       "from": [
         "dq3.route.bestiary.78"
-      ]
+      ],
+      "place": "Edina island or Fifer’s Spire"
     },
     {
       "id": "dq3.bestiary.79",
       "name": "Heedoo Voodoo",
       "from": [
         "dq3.route.bestiary.79"
-      ]
+      ],
+      "place": "Theddon or Lanson region"
     },
     {
       "id": "dq3.bestiary.80",
       "name": "Mimic",
       "from": [
         "dq3.route.bestiary.80"
-      ]
+      ],
+      "place": "Manoza Cave · B2 trapped chests or Maw of the Necrogond L4 east bank"
     },
     {
       "id": "dq3.bestiary.81",
       "name": "Magmalice",
       "from": [
         "dq3.route.bestiary.81"
-      ]
+      ],
+      "place": "Orochi’s Lair near Jipang · Wild encounter"
     },
     {
       "id": "dq3.bestiary.82",
       "name": "Rampage",
       "from": [
         "dq3.route.bestiary.82"
-      ]
+      ],
+      "place": "Near Wayfarer’s Shrine or Lanson"
     },
     {
       "id": "dq3.bestiary.83",
       "name": "Crone",
       "from": [
         "dq3.route.bestiary.83"
-      ]
+      ],
+      "place": "Near Wayfarer’s Shrine or on Edina island"
     },
     {
       "id": "dq3.bestiary.84",
       "name": "Weaken Beakon",
       "from": [
         "dq3.route.bestiary.84"
-      ]
+      ],
+      "place": "Near Wayfarer’s Shrine or Mur"
     },
     {
       "id": "dq3.bestiary.85",
       "name": "Infernal Armour",
       "from": [
         "dq3.route.bestiary.85"
-      ]
+      ],
+      "place": "Near Wayfarer’s Shrine or on Edina island"
     },
     {
       "id": "dq3.bestiary.86",
       "name": "Crone Ranger",
       "from": [
         "dq3.route.bestiary.86"
-      ]
+      ],
+      "place": "Manoza region or near the Shrine of the Dwarf"
     },
     {
       "id": "dq3.bestiary.87",
       "name": "Smackanape",
       "from": [
         "dq3.route.bestiary.87"
-      ]
+      ],
+      "place": "Near the Pirates’ Den or Manoza"
     },
     {
       "id": "dq3.bestiary.88",
       "name": "Ursa Major",
       "from": [
         "dq3.route.bestiary.88"
-      ]
+      ],
+      "place": "Mountain path to Manoza from Wayfarer’s Chapel"
     },
     {
       "id": "dq3.bestiary.89",
       "name": "Shadow",
       "from": [
         "dq3.route.bestiary.89"
-      ]
+      ],
+      "place": "Manoza Cave · B1"
     },
     {
       "id": "dq3.bestiary.90",
       "name": "Skeleton Swordsman",
       "from": [
         "dq3.route.bestiary.90"
-      ]
+      ],
+      "place": "Manoza Cave · B3 or aboard the Ghost Ship"
     },
     {
       "id": "dq3.bestiary.91",
       "name": "Firn Fiend",
       "from": [
         "dq3.route.bestiary.91"
-      ]
+      ],
+      "place": "Grimland or southern ice island around the Shrine of the Everbird"
     },
     {
       "id": "dq3.bestiary.92",
       "name": "Boreal Serpent",
       "from": [
         "dq3.route.bestiary.92"
-      ]
+      ],
+      "place": "Near Baramos’s Lair or Grimland · Rare on the southern ice island"
     },
     {
       "id": "dq3.bestiary.93",
       "name": "Minidemon",
       "from": [
         "dq3.route.bestiary.93"
-      ]
+      ],
+      "place": "Ghost Ship · Talk to the Minidemon at the south end of the upper deck"
     },
     {
       "id": "dq3.bestiary.94",
       "name": "Elysium Bird",
       "from": [
         "dq3.route.bestiary.94"
-      ]
+      ],
+      "place": "Near Baramos’s Lair or the Dragon Queen’s castle"
     },
     {
       "id": "dq3.bestiary.95",
       "name": "Wyrtoise",
       "from": [
         "dq3.route.bestiary.95"
-      ]
+      ],
+      "place": "Maw of the Necrogond · L4 river passages"
     },
     {
       "id": "dq3.bestiary.96",
       "name": "Troll",
       "from": [
         "dq3.route.bestiary.96"
-      ]
+      ],
+      "place": "South of Mt. Necrogond or inside the Maw of the Necrogond"
     },
     {
       "id": "dq3.bestiary.97",
       "name": "Freezing Fog",
       "from": [
         "dq3.route.bestiary.97"
-      ]
+      ],
+      "place": "South of Mt. Necrogond or inside the Maw of the Necrogond"
     },
     {
       "id": "dq3.bestiary.98",
       "name": "Goodybag",
       "from": [
         "dq3.route.bestiary.98"
-      ]
+      ],
+      "place": "Maw of the Necrogond · L2"
     },
     {
       "id": "dq3.bestiary.99",
       "name": "Armful",
       "from": [
         "dq3.route.bestiary.99"
-      ]
+      ],
+      "place": "Maw of the Necrogond · L1"
     },
     {
       "id": "dq3.bestiary.100",
       "name": "Silhouette",
       "from": [
         "dq3.route.bestiary.100"
-      ]
+      ],
+      "place": "Maw of the Necrogond · L1"
     },
     {
       "id": "dq3.bestiary.101",
       "name": "Infanticore",
       "from": [
         "dq3.route.bestiary.101"
-      ]
+      ],
+      "place": "Maw of the Necrogond · L2"
     },
     {
       "id": "dq3.bestiary.102",
       "name": "Leger-de-man",
       "from": [
         "dq3.route.bestiary.102"
-      ]
+      ],
+      "place": "Baramos’s Lair · East Tower"
     },
     {
       "id": "dq3.bestiary.103",
       "name": "Living Statue",
       "from": [
         "dq3.route.bestiary.103"
-      ]
+      ],
+      "place": "Baramos’s Lair · East Tower"
     },
     {
       "id": "dq3.bestiary.104",
       "name": "Merking",
       "from": [
         "dq3.route.bestiary.104"
-      ]
+      ],
+      "place": "Alefgard · Open sea by ship"
     },
     {
       "id": "dq3.bestiary.105",
       "name": "Tentacular",
       "from": [
         "dq3.route.bestiary.105"
-      ]
+      ],
+      "place": "Alefgard · Open sea by ship"
     },
     {
       "id": "dq3.bestiary.106",
       "name": "Infernal Serpent",
       "from": [
         "dq3.route.bestiary.106"
-      ]
+      ],
+      "place": "NW of Tantegel or inside Talontear Tunnel"
     },
     {
       "id": "dq3.bestiary.107",
       "name": "She-Slime",
       "from": [
         "dq3.route.bestiary.107"
-      ]
+      ],
+      "place": "Tantegel or Damdara region"
     },
     {
       "id": "dq3.bestiary.108",
       "name": "Muddy Hand",
       "from": [
         "dq3.route.bestiary.108"
-      ]
+      ],
+      "place": "NW of Tantegel or around Kol"
     },
     {
       "id": "dq3.bestiary.109",
       "name": "Ghoul",
       "from": [
         "dq3.route.bestiary.109"
-      ]
+      ],
+      "place": "NW of Tantegel or around Kol"
     },
     {
       "id": "dq3.bestiary.110",
       "name": "Hocus-Poker",
       "from": [
         "dq3.route.bestiary.110"
-      ]
+      ],
+      "place": "Talontear Tunnel or Zoma’s Citadel"
     },
     {
       "id": "dq3.bestiary.111",
       "name": "Flying Flayer",
       "from": [
         "dq3.route.bestiary.111"
-      ]
+      ],
+      "place": "Talontear Tunnel or Tower of Rubiss"
     },
     {
       "id": "dq3.bestiary.112",
       "name": "Hydra",
       "from": [
         "dq3.route.bestiary.112"
-      ]
+      ],
+      "place": "Talontear Tunnel NW of Tantegel"
     },
     {
       "id": "dq3.bestiary.113",
       "name": "Great Troll",
       "from": [
         "dq3.route.bestiary.113"
-      ]
+      ],
+      "place": "Talontear Tunnel NW of Tantegel"
     },
     {
       "id": "dq3.bestiary.114",
       "name": "Ursa Mega",
       "from": [
         "dq3.route.bestiary.114"
-      ]
+      ],
+      "place": "Craggy Cave · B2"
     },
     {
       "id": "dq3.bestiary.115",
       "name": "Umbra",
       "from": [
         "dq3.route.bestiary.115"
-      ]
+      ],
+      "place": "Damdara desert or Tower of Rubiss"
     },
     {
       "id": "dq3.bestiary.116",
       "name": "Chimaera",
       "from": [
         "dq3.route.bestiary.116"
-      ]
+      ],
+      "place": "Damdara or Kol region"
     },
     {
       "id": "dq3.bestiary.117",
       "name": "Troobloovoodoo",
       "from": [
         "dq3.route.bestiary.117"
-      ]
+      ],
+      "place": "Road from Damdara to Cantlin or near Zoma’s Citadel"
     },
     {
       "id": "dq3.bestiary.118",
       "name": "Skelegon",
       "from": [
         "dq3.route.bestiary.118"
-      ]
+      ],
+      "place": "Damdara or Kol region"
     },
     {
       "id": "dq3.bestiary.119",
       "name": "Hocus Chimaera",
       "from": [
         "dq3.route.bestiary.119"
-      ]
+      ],
+      "place": "Tower of Rubiss or Rimuldar region"
     },
     {
       "id": "dq3.bestiary.120",
       "name": "Manticore",
       "from": [
         "dq3.route.bestiary.120"
-      ]
+      ],
+      "place": "Tower of Rubiss"
     },
     {
       "id": "dq3.bestiary.121",
@@ -1623,301 +1743,344 @@
       "alias": "Gold Golem",
       "from": [
         "dq3.route.bestiary.121"
-      ]
+      ],
+      "place": "Rimuldar region or Zoma’s Citadel · Wild encounter"
     },
     {
       "id": "dq3.bestiary.122",
       "name": "Green Dragon",
       "from": [
         "dq3.route.bestiary.122"
-      ]
+      ],
+      "place": "Tower of Rubiss or Zoma’s Citadel"
     },
     {
       "id": "dq3.bestiary.123",
       "name": "Stone Guardian",
       "from": [
         "dq3.route.bestiary.123"
-      ]
+      ],
+      "place": "NW of Tantegel · Let a Muddy Hand call one, or fight one in Zoma’s Citadel"
     },
     {
       "id": "dq3.bestiary.124",
       "name": "Soaring Scourger",
       "from": [
         "dq3.route.bestiary.124"
-      ]
+      ],
+      "place": "Zoma’s Citadel or Heavens (??? dungeon)"
     },
     {
       "id": "dq3.bestiary.125",
       "name": "Dragon Zombie",
       "from": [
         "dq3.route.bestiary.125"
-      ]
+      ],
+      "place": "Zoma’s Citadel or Heavens (??? dungeon)"
     },
     {
       "id": "dq3.bestiary.126",
       "name": "Franticore",
       "from": [
         "dq3.route.bestiary.126"
-      ]
+      ],
+      "place": "Zoma’s Citadel or Heavens (??? dungeon)"
     },
     {
       "id": "dq3.bestiary.127",
       "name": "One-Man Army",
       "from": [
         "dq3.route.bestiary.127"
-      ]
+      ],
+      "place": "Zoma’s Citadel"
     },
     {
       "id": "dq3.bestiary.128",
       "name": "Metal Chimaera",
       "from": [
         "dq3.route.bestiary.128"
-      ]
+      ],
+      "place": "Heavens (??? dungeon) or Citadel Tower above Cloudsgate"
     },
     {
       "id": "dq3.bestiary.129",
       "name": "Abracadabrer",
       "from": [
         "dq3.route.bestiary.129"
-      ]
+      ],
+      "place": "Heavens (??? dungeon) or Citadel Tower above Cloudsgate"
     },
     {
       "id": "dq3.bestiary.130",
       "name": "King Crab",
       "from": [
         "dq3.route.bestiary.130"
-      ]
+      ],
+      "place": "Heavens · ??? dungeon between the Dragon Queen’s castle and Cloudsgate"
     },
     {
       "id": "dq3.bestiary.131",
       "name": "Terror Troll",
       "from": [
         "dq3.route.bestiary.131"
-      ]
+      ],
+      "place": "Heavens (??? dungeon) or Citadel Tower above Cloudsgate"
     },
     {
       "id": "dq3.bestiary.132",
       "name": "Grievous Bodily Arm",
       "from": [
         "dq3.route.bestiary.132"
-      ]
+      ],
+      "place": "Heavens (??? dungeon) or Citadel Tower above Cloudsgate"
     },
     {
       "id": "dq3.bestiary.133",
       "name": "Baramonster",
       "from": [
         "dq3.route.bestiary.133"
-      ]
+      ],
+      "place": "Heavens (??? dungeon) or Citadel Tower above Cloudsgate"
     },
     {
       "id": "dq3.bestiary.134",
       "name": "Phoenix",
       "from": [
         "dq3.route.bestiary.134"
-      ]
+      ],
+      "place": "Citadel Tower above Cloudsgate · Upper floors"
     },
     {
       "id": "dq3.bestiary.135",
       "name": "Great Keeper",
       "from": [
         "dq3.route.bestiary.135"
-      ]
+      ],
+      "place": "Citadel Tower above Cloudsgate · Upper floors"
     },
     {
       "id": "dq3.bestiary.136",
       "name": "Golden Gloom",
       "from": [
         "dq3.route.bestiary.136"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.137",
       "name": "Iron Knight",
       "from": [
         "dq3.route.bestiary.137"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.138",
       "name": "Pandora’s Box",
       "from": [
         "dq3.route.bestiary.138"
-      ]
+      ],
+      "place": "Temple of Trials · Trapped chests in the NW and NE wings"
     },
     {
       "id": "dq3.bestiary.139",
       "name": "Ursa Argentum",
       "from": [
         "dq3.route.bestiary.139"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.140",
       "name": "Steely Statue",
       "from": [
         "dq3.route.bestiary.140"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.141",
       "name": "Hardy Hand",
       "from": [
         "dq3.route.bestiary.141"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.142",
       "name": "Arcticore",
       "from": [
         "dq3.route.bestiary.142"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.143",
       "name": "Blue Dragon",
       "from": [
         "dq3.route.bestiary.143"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.144",
       "name": "Dread Dragon",
       "from": [
         "dq3.route.bestiary.144"
-      ]
+      ],
+      "place": "Temple of Trials · Northern combat wings"
     },
     {
       "id": "dq3.bestiary.145",
       "name": "Robbin’ ‘Ood",
       "from": [
         "dq3.route.bestiary.145"
-      ]
+      ],
+      "place": "Skyfell Tower · King’s Crown boss fight"
     },
     {
       "id": "dq3.bestiary.146",
       "name": "Robbin’ Oodlum",
       "from": [
         "dq3.route.bestiary.146"
-      ]
+      ],
+      "place": "Skyfell Tower · King’s Crown boss fight"
     },
     {
       "id": "dq3.bestiary.147",
       "name": "Kylla",
       "from": [
         "dq3.pyramid.19"
-      ]
+      ],
+      "place": "Pyramid · 3F boss fight beyond the stone door"
     },
     {
       "id": "dq3.bestiary.148",
       "name": "Ripper of the Rift",
       "from": [
         "dq3.pyramid.20"
-      ]
+      ],
+      "place": "Pyramid · 3F boss fight beyond the stone door"
     },
     {
       "id": "dq3.bestiary.149",
       "name": "Phantasm",
       "from": [
         "dq3.route.bestiary.149"
-      ]
+      ],
+      "place": "Theddon · Jail at night during the Green Orb fight"
     },
     {
       "id": "dq3.bestiary.150",
       "name": "Dying Fire",
       "from": [
         "dq3.route.bestiary.150"
-      ]
+      ],
+      "place": "Theddon · Jail at night during the Green Orb fight"
     },
     {
       "id": "dq3.bestiary.151",
       "name": "Madvlad",
       "from": [
         "dq3.route.bestiary.151"
-      ]
+      ],
+      "place": "Gaia’s Navel · B3 Blue Orb chamber, solo boss fight"
     },
     {
       "id": "dq3.bestiary.152",
       "name": "Chiromancer",
       "from": [
         "dq3.route.bestiary.152"
-      ]
+      ],
+      "place": "Gaia’s Navel · B3 Blue Orb chamber, solo boss fight"
     },
     {
       "id": "dq3.bestiary.153",
       "name": "Orochi",
       "from": [
         "dq3.route.bestiary.153"
-      ]
+      ],
+      "place": "Orochi’s Lair B2 and Jipang Palace · Both fights share this entry"
     },
     {
       "id": "dq3.bestiary.154",
       "name": "Boss Troll",
       "from": [
         "dq3.route.bestiary.154"
-      ]
+      ],
+      "place": "Manoza Castle · King’s bedroom at night"
     },
     {
       "id": "dq3.bestiary.155",
       "name": "Garboyle",
       "from": [
         "dq3.route.bestiary.155"
-      ]
+      ],
+      "place": "Mt. Necrogond · Summit boss fight"
     },
     {
       "id": "dq3.bestiary.156",
       "name": "Baramos",
       "from": [
         "dq3.route.bestiary.156"
-      ]
+      ],
+      "place": "Baramos’s Lair · Throne room"
     },
     {
       "id": "dq3.bestiary.157",
       "name": "Ashdemon",
       "from": [
         "dq3.route.bestiary.157"
-      ]
+      ],
+      "place": "Tower of Rubiss · 5F alongside the Soul of Baramos"
     },
     {
       "id": "dq3.bestiary.158",
       "name": "King Hydra",
       "from": [
         "dq3.route.bestiary.158"
-      ]
+      ],
+      "place": "Zoma’s Citadel · Final sequence before Zoma"
     },
     {
       "id": "dq3.bestiary.159",
       "name": "Soul of Baramos",
       "from": [
         "dq3.route.bestiary.159"
-      ]
+      ],
+      "place": "Tower of Rubiss · 5F statue or Zoma’s Citadel before Zoma"
     },
     {
       "id": "dq3.bestiary.160",
       "name": "Bones of Baramos",
       "from": [
         "dq3.route.bestiary.160"
-      ]
+      ],
+      "place": "Zoma’s Citadel · Final sequence before Zoma"
     },
     {
       "id": "dq3.bestiary.161",
       "name": "Zoma",
       "from": [
         "dq3.route.bestiary.161"
-      ]
+      ],
+      "place": "Zoma’s Citadel · Final boss"
     },
     {
       "id": "dq3.bestiary.162",
       "name": "Xenlon",
       "from": [
         "dq3.route.bestiary.162"
-      ]
+      ],
+      "place": "Citadel Tower above Cloudsgate · Summit wish battle"
     },
     {
       "id": "dq3.bestiary.163",
       "name": "Grand Dragon",
       "from": [
         "dq3.route.bestiary.163"
-      ]
+      ],
+      "place": "Temple of Trials · North door after all five trials"
     }
   ],
   "friends": [
