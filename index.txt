@@ -677,9 +677,9 @@ function route(){
  q("#steps").hidden=!!mode;menu.hidden=main.hidden=btn.hidden=!!mode;
  if(mode){
  [search.value,missing.checked]=filters[mode]||['',false];
- search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster or number';
+ search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster, location or number';
  q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.';
- if(mode==='bestiary')q('#info').textContent='Check a monster here or use Log kill (B) on any page. Matching guide steps update automatically.';
+ if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
