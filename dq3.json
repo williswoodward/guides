@@ -12965,7 +12965,8 @@
       },
       "#Tower of Rubiss · SW stairs to 2F",
       "Go back inside through the same door. Climb the short steps, then turn south at the first branch. Follow it to the SW stairs. Climb to 2F, then go north and east to the room with coloured arrows.",
-      "!On arrow tiles, Up moves toward the orange arrow. Down moves away from it. Tap once per tile and recheck the next arrow.",
+      "!<b>Arrow tiles rotate your controls.</b> Look at the tile under your leader. Up moves toward orange and Down moves toward blue. Tap one step at a time. Normal controls return on plain ground.",
+      "<b>To move north</b>, press Left if orange is on the right, or Right if orange is on the left. For south, reverse those inputs.",
       {
         "id": "dq3.rubiss-front.3",
         "text": "North group · NW · Staff of Sentencing",
@@ -13057,9 +13058,11 @@
       },
       "#Tower of Rubiss · NE stairs to 3F",
       "From the 2F treasury, head east to the NE staircase and climb to 3F. Follow the passage south and take the SE stairs up to 4F.",
+      "On 4F, head north from the SE stairs and turn west into the central room. Take the middle lane toward the chest.",
+      "!<b>To move left</b>, look at the left half of the tile under your leader. Orange on the left → tap Up. Blue on the left → tap Down. Check again after every step. To come back, use the colour on the right.",
       {
         "id": "dq3.rubiss-rear.1",
-        "text": "Cross the arrow tiles to the central chest · Auroral Armour",
+        "text": "Middle lane · Chest at the west end · Auroral Armour",
         "floorPin": [
           "50-78",
           0,
@@ -13479,7 +13482,8 @@
         "text": "Recruit · <b>Quicksilver · Liquid Metal Slime</b> · B3 · NW corner of the room"
       },
       "#B2 · Arrow tiles",
-      "Return up the same stairs to B2. Go north to the arrow tiles. Tap Up to move toward the orange arrow or Down to go the opposite way. Take the west and east paths first.",
+      "Return up the same stairs to B2. Go north to the arrow tiles. Take the west and east paths first.",
+      "!<b>Arrow tiles</b> · To go north, tap Left if orange is on the right, or Right if orange is on the left. Reverse for south. To go sideways, tap Up toward orange or Down toward blue. Check the tile under your leader after each step.",
       {
         "id": "dq3.zoma-depths.1",
         "text": "NW room · Scourge Whip",
