@@ -14514,11 +14514,11 @@
           64.92
         ]
       },
-      "Take the rightmost portal.",
-      "Walk west from the rightmost portal landing and talk to the Baramonster. No item or spell needed.",
+      "From the Conqueror’s Axe chests, go down to the east–west hallway. Walk right to the far wall and climb the outer staircase. Try the upper of the two blue squares on the right of the minimap.",
+      "Check the landing for a small square room directly west. If you don’t see it, warp back and use the other pad on the right.",
       {
         "id": "dq3.route.friends.119",
-        "text": "Recruit · <b>Barry Moss · Baramonster</b> · West of the landing after the rightmost portal"
+        "text": "Recruit · <b>Barry Moss · Baramonster</b> · Talk to him in the west side room. No item or spell needed."
       },
       "#SE portal",
       "Take the SE portal. Follow the tiles until you see another warp. Heal before stepping onto it.",
