@@ -107,7 +107,7 @@
           "id": "dq1.tantegel.20",
           "text": "Search at the cross by the equipment shop · Seed of Life"
         },
-        "!Keep your Copper Sword. You can find a free shield and a dagger on the opening route. If you need healing supplies, buy Medicinal Herbs at the feather icon.",
+        "!Keep your Copper Sword for now. A free shield and dagger are on the way. Save 1,700 G for a stronger sword in the next town. Buy Medicinal Herbs at the feather icon if needed.",
         {
           "id": "dq1.tantegel.21",
           "text": "Save at the church"
@@ -557,6 +557,22 @@
           "id": "dq1.galenholm.7",
           "text": "Cabinet · 122 G"
         },
+        "Go to the crossed swords on the town map. Buy the sword first. If you have 2,380 G, pick up both pieces.",
+        {
+          "shop": "Equipment shop",
+          "offers": [
+            [
+              "Steel Broadsword",
+              1700,
+              "Use this for single targets. It beats the Iron Lance sold in Kol. Keep the Thorn Whip for groups once you find it."
+            ],
+            [
+              "Bronze Shield",
+              680,
+              "Equip this over the Leather Shield. If gold is tight, a free Scale Shield is on the road west of Kol and a Bronze Shield is in Craggy Cave."
+            ]
+          ]
+        },
         "Walk out onto the western pier.",
         {
           "id": "dq1.medal.4",
@@ -771,13 +787,14 @@
           "id": "dq1.ruins.11",
           "text": "Left of the weapon shop · Barrel · Musk"
         },
+        "Keep the Steel Broadsword from Galenholm. If you missed it, the item shop (feather icon) sells it for 1,700 G.",
         {
           "shop": "Equipment shop",
           "offers": [
             [
-              "Iron Lance",
-              660,
-              "Use for a single enemy if your sword is falling behind. A free lance is available later in Quagmire Cave."
+              "Fur Hood",
+              510,
+              "14 Defence. Gain 4 over the Hardwood Headwear west of Kol or 8 over the Turban. A free copy comes later near Rimuldar."
             ]
           ]
         },
@@ -837,6 +854,7 @@
             ]
           ]
         },
+        "!If you still have the Leather Shield, equip the Scale Shield. Keep the Bronze Shield if you bought it in Galenholm.",
         "#Shrine of Rain · 1F",
         "Follow the path north to the tower at the tip of the peninsula. Inside, take the west passage first.",
         {
@@ -5317,11 +5335,6 @@
         "Read it to learn a way to reduce enemy accuracy against physical attacks."
       ],
       [
-        "Iron Lance",
-        "up",
-        "Use for a single enemy if your sword is falling behind. A free lance is available later in Quagmire Cave."
-      ],
-      [
         "Dragon Mail",
         "up",
         "Consider for breath attacks if you can afford it. Gold Golems outside town are a good source of cash."
@@ -5330,11 +5343,6 @@
         "Thorn Whip",
         "use",
         "Hits one enemy group. Try it on the pair of henchmen in Craggy Cave."
-      ],
-      [
-        "Scale Shield",
-        "up",
-        "Swap out the Leather Shield before your first boss."
       ],
       [
         "Prayer Ring",
@@ -5355,11 +5363,6 @@
         "Iron Axe",
         "up",
         "A single-target upgrade over the early swords. Keep the Boomerang for groups."
-      ],
-      [
-        "Bronze Shield",
-        "up",
-        "Compare with your Scale Shield before fighting the Sorcerer."
       ],
       [
         "Nose for Treasure Scroll",
@@ -5465,6 +5468,21 @@
         "Erdrick’s Helm",
         "up",
         "Equip all four pieces at once for Erdrick’s Legacy."
+      ],
+      [
+        "Steel Broadsword",
+        "up",
+        "Use this for single targets. It beats the Iron Lance sold in Kol. Keep the Thorn Whip for groups once you find it."
+      ],
+      [
+        "Bronze Shield",
+        "up",
+        "Equip this over the Leather Shield. If gold is tight, a free Scale Shield is on the road west of Kol and a Bronze Shield is in Craggy Cave."
+      ],
+      [
+        "Fur Hood",
+        "up",
+        "14 Defence. Gain 4 over the Hardwood Headwear west of Kol or 8 over the Turban. A free copy comes later near Rimuldar."
       ]
     ],
     "prizes": [
