@@ -1237,11 +1237,12 @@
           "id": "dq1.red.1",
           "text": "Same room · Seed of Defence"
         },
-        "Zoom to Tantegel. Start at the curse researcher’s house, then go to the inn.",
+        "Zoom to Tantegel. Unlock the red door in the house immediately right of the church.",
         {
           "id": "dq1.red.2",
-          "text": "Researcher’s house · Seed of Life, Magic Water, 100 G and Pure Water"
+          "text": "1F · Kitchen barrel · Magic Water<br>1F · Pot in the room on the right with the curse researcher · <b>Seed of Life</b><br>2F · Right bookshelf · 100 G<br>2F · Bucket beside the bathtub · Pure Water"
         },
+        "Leave the two locked chests upstairs. Head to the inn.",
         {
           "id": "dq1.red.3",
           "text": "Inn · Red door · Rousing Ring and 342 G"
