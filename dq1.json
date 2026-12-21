@@ -1327,6 +1327,7 @@
           "id": "dq1.red.9",
           "text": "Other two chests · 284 G and cursed Cower Ring"
         },
+        "!<b>Nose for Treasure · 1 left on B1 is correct.</b> The last pot (Medicinal Herb) and the stairs down are behind a door that requires the Ultimate Key. You’re done here for now. We’ll return for the <a href=\"#lyre\">Lyre of Ire</a> after collecting all five sigils.",
         "#Kol · West house",
         "Zoom to Kol. Open the red door in the western house.",
         {
@@ -3033,10 +3034,10 @@
       ],
       "lines": [
         "#Galenholm · Grave of Galen B1",
-        "Zoom to Galenholm and watch the scene. Return through the dock building to the tomb. Take the SW route on B1 to the black door.",
+        "Zoom to Galenholm and watch the scene. Return through the dock building to the tomb. On B1, use the Ultimate Key to open the door on the way to the SW stairs.",
         {
           "id": "dq1.lyre.1",
-          "text": "Pot beyond the door · Medicinal Herb"
+          "text": "Last B1 treasure · Pot beyond the locked door · Medicinal Herb"
         },
         "#Grave of Galen · B2",
         "Descend stairs 1. Walk west along the north wall past stairs 2 and 3. At the west wall turn south and check the barrels to your left.",
