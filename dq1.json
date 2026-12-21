@@ -236,7 +236,8 @@
               221
             ]
           ]
-        }
+        },
+        "!<b>Departure audit</b> · 0 medals · 0 scrolls · 6 bestiary entries if fully cleared."
       ]
     },
     {
@@ -273,47 +274,101 @@
         "Walk south past the other adventurers. At the bottom fork, take the SE branch.",
         {
           "id": "dq1.hollow.1",
-          "text": "SW part of the floor · Chest · Divine Dagger"
+          "text": "SW part of the floor · Chest · Divine Dagger",
+          "floorPin": [
+            "map4",
+            0,
+            13.5,
+            89
+          ]
         },
         "Go NE to the priest. Turn west at his junction and follow the passage to its end.",
         {
           "id": "dq1.scroll.1",
-          "text": "Erdrick’s Hollow B1 · West of the priest · Read the <b>Sandstorm Scroll</b>"
+          "text": "Erdrick’s Hollow B1 · West of the priest · Read the <b>Sandstorm Scroll</b>",
+          "floorPin": [
+            "map4",
+            0,
+            14,
+            53
+          ]
         },
         "Return to the priest and head north. Look to the right for a barrel.",
         {
           "id": "dq1.hollow.2",
-          "text": "North barrel · 56 G"
+          "text": "North barrel · 56 G",
+          "floorPin": [
+            "map4",
+            0,
+            30,
+            17
+          ]
         },
         "Head east. Take the short turn north to the chest.",
         {
           "id": "dq1.hollow.3",
-          "text": "NE corner · Leather Shield"
+          "text": "NE corner · Leather Shield",
+          "floorPin": [
+            "map4",
+            0,
+            47,
+            20
+          ]
         },
         "Head south to the fork and turn east. Check the alcove on your left before going down.",
         {
           "id": "dq1.hollow.4",
-          "text": "Eastern chest · Dragon Scale"
+          "text": "Eastern chest · Dragon Scale",
+          "floorPin": [
+            "map4",
+            0,
+            45,
+            59
+          ]
         },
         "#Erdrick’s Hollow · B2",
         "Go south past the mage and take the stairs down. Walk west and count the openings on your right. Take the second one north.",
         {
           "id": "dq1.hollow.5",
-          "text": "Chest · 314 G"
+          "text": "Chest · 314 G",
+          "floorPin": [
+            "map4",
+            0,
+            76,
+            57
+          ]
         },
         "Backtrack south past the junction to the warrior. Head west, then take the south passage into the room with the slime.",
         {
           "id": "dq1.hollow.6",
-          "text": "SW room · Pots · Magic Water, Medicinal Herb ×2, 103 G"
+          "text": "SW room · Pots · Magic Water, Medicinal Herb ×2, 103 G",
+          "floorPin": [
+            "map4",
+            0,
+            62,
+            85
+          ]
         },
         {
           "id": "dq1.medal.1",
-          "text": "<b>Mini Medal #1</b> · Erdrick’s Hollow B2 · Chest in the SW room with the slime"
+          "text": "<b>Mini Medal #1</b> · Erdrick’s Hollow B2 · Chest in the SW room with the slime",
+          "floorPin": [
+            "map4",
+            0,
+            56.5,
+            92
+          ]
         },
         "Leave the room to the north. Check the chest on the west side of the floor.",
         {
           "id": "dq1.hollow.7",
-          "text": "West chest · Chimaera Wing"
+          "text": "West chest · Chimaera Wing",
+          "floorPin": [
+            "map4",
+            0,
+            63,
+            64
+          ]
         },
         {
           "id": "dq1.kill.12",
@@ -322,9 +377,32 @@
         "Follow the objective marker to the gravestone. Interact again after the scene ends.",
         {
           "id": "dq1.hollow.8",
-          "text": "Examine Erdrick’s grave twice"
-        }
-      ]
+          "text": "Examine Erdrick’s grave twice",
+          "floorPin": [
+            "map4",
+            0,
+            79,
+            21
+          ]
+        },
+        "!<b>Departure audit</b> · 1 medal · 1 scroll · 9 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Erdrick’s Hollow · B1": [
+          "map4"
+        ],
+        "#Erdrick’s Hollow · B2": [
+          "map4"
+        ]
+      },
+      "atlas": {
+        "map4": [
+          "Erdrick’s Hollow",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25661?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25661-dq1-erdricks-hollow-map"
+        ]
+      }
     },
     {
       "slug": "galenholm",
@@ -484,7 +562,3195 @@
           "id": "dq1.medal.4",
           "text": "<b>Mini Medal #4</b> · Galenholm · Pot on the western pier"
         },
-        "!<b>Departure audit</b> · 4 medals, 2 scrolls, 12 bestiary entries if fully cleared. The published route ends here. Overall progress counts published objectives only."
+        "!<b>Departure audit</b> · 4 medals, 2 scrolls and 12 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Galenholm · Beach to western pier": [
+          "map5"
+        ]
+      },
+      "atlas": {
+        "map5": [
+          "Galenholm",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
+        ]
+      }
+    },
+    {
+      "slug": "ruins",
+      "title": "Forgotten Ruins & Kol",
+      "chapter": "The Sage of Rain",
+      "places": [
+        6,
+        7
+      ],
+      "lines": [
+        "#Wayfarer’s Chapel · East crossing",
+        "Use a Chimaera Wing to return to Wayfarer’s Chapel. Once you learn Zoom at level 13, use it for these trips instead. Walk SE along the river to the crossing and follow the path south between the mountains.",
+        {
+          "id": "dq1.spark.9",
+          "text": "At the south end of the pass · Medicinal Herb ×2",
+          "sparkles": [
+            [
+              9,
+              659,
+              440
+            ]
+          ]
+        },
+        "Cast Safe Passage before stepping onto purple ground. Follow its western edge south.",
+        {
+          "id": "dq1.spark.10",
+          "text": "South coast beside the swamp · Antidotal Herb, Holy Water, Divine Dagger",
+          "sparkles": [
+            [
+              10,
+              682,
+              495
+            ]
+          ]
+        },
+        "Turn NE along the bottom of the mountain ridge, then north between the hills.",
+        {
+          "id": "dq1.spark.11",
+          "text": "North of the marsh · 33 G, Chimaera Wing ×2",
+          "sparkles": [
+            [
+              11,
+              816,
+              443
+            ]
+          ]
+        },
+        "Walk NW to the south side of the ruined settlement on the river.",
+        {
+          "id": "dq1.spark.12",
+          "text": "Below the ruins · Seed of Wisdom, Seed of Luck",
+          "sparkles": [
+            [
+              12,
+              707,
+              379
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.13",
+          "text": "Bestiary #013 · <b>Healslime</b>"
+        },
+        {
+          "id": "dq1.kill.14",
+          "text": "Bestiary #014 · <b>Funghoul</b>"
+        },
+        {
+          "id": "dq1.kill.15",
+          "text": "Bestiary #015 · <b>Putrefido</b>"
+        },
+        "#Forgotten Ruins · Zalen",
+        "Enter the ruins from the world map.",
+        {
+          "id": "dq1.ruins.1",
+          "text": "Speak with Zalen · First meeting"
+        },
+        {
+          "id": "dq1.medal.5",
+          "text": "<b>Mini Medal #5</b> · Forgotten Ruins · Search the containers inside the south house"
+        },
+        {
+          "id": "dq1.ruins.2",
+          "text": "NW corner · Pot · Seed of Strength"
+        },
+        "Return east toward the long diagonal ridge. Check the trees at its east end before heading farther east.",
+        {
+          "id": "dq1.ruins.3",
+          "text": "Barrels · Thorn Whip and 308 G",
+          "spot": "Forest east of Forgotten Ruins",
+          "secret": [
+            2,
+            864,
+            378
+          ]
+        },
+        {
+          "id": "dq1.ruins.4",
+          "text": "Remaining barrels · Musk and Holy Water ×2",
+          "spot": "Forest east of Forgotten Ruins"
+        },
+        "#Eastern bridge to Kol",
+        "Follow the road east across the bridge. After the guards’ scene, take the NE route toward the desert. Stay west of the sand.",
+        {
+          "id": "dq1.spark.13",
+          "text": "Foot of the mountains · Copper Sword, Wayfarer’s Clothes, Musk",
+          "sparkles": [
+            [
+              13,
+              933,
+              410
+            ]
+          ]
+        },
+        "Walk north beside the water before turning east toward the village.",
+        {
+          "id": "dq1.spark.23",
+          "text": "West of town · River bend · Plain Clothes, Hardwood Headwear, Tangleweb",
+          "sparkles": [
+            [
+              23,
+              846,
+              253
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.16",
+          "text": "Bestiary #016 · <b>Bag O' Laughs</b>"
+        },
+        {
+          "id": "dq1.kill.17",
+          "text": "Bestiary #017 · <b>Dragonfry</b>"
+        },
+        {
+          "id": "dq1.kill.19",
+          "text": "Bestiary #019 · <b>Corpse Corporal</b>"
+        },
+        {
+          "id": "dq1.kill.20",
+          "text": "Bestiary #020 · <b>Illerpillar</b>"
+        },
+        {
+          "id": "dq1.kill.22",
+          "text": "Bestiary #022 · <b>Drackolyte</b>"
+        },
+        "Look for the pulsing ring just west of the houses.",
+        {
+          "id": "dq1.ruins.5",
+          "text": "Enter to mark the spot · No treasure",
+          "spot": "Forest west of Kol",
+          "secret": [
+            4,
+            956,
+            267
+          ]
+        },
+        "#Kol · Shops and hot spring",
+        "Enter town. Start by the horse at the south end and head to the shop marked with a feather.",
+        {
+          "id": "dq1.ruins.6",
+          "text": "Southern pot · Unsealant"
+        },
+        {
+          "id": "dq1.ruins.7",
+          "text": "Shop barrel · 47 G"
+        },
+        {
+          "id": "dq1.medal.6",
+          "text": "<b>Mini Medal #6</b> · Kol · Climb the stairs in the shop building and search the upstairs pot"
+        },
+        "Walk NW toward the patch of purple ground.",
+        {
+          "id": "dq1.medal.7",
+          "text": "<b>Mini Medal #7</b> · Kol · Pot beside the NW poison patch"
+        },
+        {
+          "id": "dq1.ruins.8",
+          "text": "Hot spring · Pot · Boxer Shorts"
+        },
+        "Walk directly south from the baths. Look for a glint on the ground.",
+        {
+          "id": "dq1.ruins.9",
+          "text": "Pick up the <b>Faerie Flute</b> · Keep it for Cantlin"
+        },
+        {
+          "id": "dq1.ruins.10",
+          "text": "Outside the inn · Barrel · 115 G"
+        },
+        {
+          "id": "dq1.ruins.11",
+          "text": "Left of the weapon shop · Barrel · Musk"
+        },
+        {
+          "shop": "Equipment shop",
+          "offers": [
+            [
+              "Iron Lance",
+              660,
+              "Use for a single enemy if your sword is falling behind. A free lance is available later in Quagmire Cave."
+            ]
+          ]
+        },
+        "!<b>Departure audit</b> · 7 medals · 2 scrolls · 20 bestiary entries if fully cleared."
+      ]
+    },
+    {
+      "slug": "rain",
+      "title": "Shrine of Rain & the king’s report",
+      "chapter": "The Sage of Rain",
+      "places": [
+        7,
+        8
+      ],
+      "lines": [
+        "#Kol · Northern coast",
+        "Leave Kol and circle around the NE edge of the village.",
+        {
+          "id": "dq1.spark.22",
+          "text": "Between the village and the north coast · Seed of Magic",
+          "sparkles": [
+            [
+              22,
+              1029,
+              221
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.18",
+          "text": "Bestiary #018 · <b>Scorpion</b>"
+        },
+        {
+          "id": "dq1.kill.21",
+          "text": "Bestiary #021 · <b>Crabid</b>"
+        },
+        "Head west from Kol. Cross the narrow strip of land and follow the path between the water and the mountain wall.",
+        {
+          "id": "dq1.spark.14",
+          "text": "First stretch south of the tower · Dazzle-Me-Not ×2",
+          "sparkles": [
+            [
+              14,
+              800,
+              329
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.15",
+          "text": "Farther west along the same path · Leather Armour, Scale Shield, 227 G",
+          "sparkles": [
+            [
+              15,
+              702,
+              228
+            ]
+          ]
+        },
+        "#Shrine of Rain · 1F",
+        "Follow the path north to the tower at the tip of the peninsula. Inside, take the west passage first.",
+        {
+          "id": "dq1.medal.8",
+          "text": "<b>Mini Medal #8</b> · Shrine of Rain · NW pots on 1F"
+        },
+        {
+          "id": "dq1.rain.1",
+          "text": "Other pot · Chimaera Wing"
+        },
+        {
+          "id": "dq1.rain.2",
+          "text": "Search the square floor marking SW of centre · Prayer Ring"
+        },
+        {
+          "id": "dq1.scroll.3",
+          "text": "Shrine of Rain 1F · SE chest · Read the <b>Crack Scroll</b>"
+        },
+        {
+          "id": "dq1.rain.3",
+          "text": "Talk to the Sage of Rain about Rubiss"
+        },
+        "#Tantegel Castle · Audience",
+        "Zoom to Tantegel or use a Wing. Walk north through town and climb to the throne room.",
+        {
+          "id": "dq1.rain.4",
+          "text": "Report to the king and watch Gwaelin’s memory"
+        },
+        "!<b>Departure audit</b> · 8 medals · 3 scrolls · 22 bestiary entries if fully cleared."
+      ]
+    },
+    {
+      "slug": "west",
+      "title": "Galenholm to Faerie Village",
+      "chapter": "The Thief’s Key",
+      "places": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "lines": [
+        "#Galenholm and the Roadside Inn",
+        "Zoom to Galenholm. Walk into town to trigger the next scene.",
+        {
+          "id": "dq1.west.1",
+          "text": "Follow the swindler’s trail in Galenholm"
+        },
+        "Zoom to the Roadside Inn SW of Erdrick’s Hollow.",
+        {
+          "id": "dq1.west.2",
+          "text": "See the swindler again at the inn"
+        },
+        "#Western pass · Nameless Ruins",
+        "Leave through the south exit and head SW along the coast.",
+        {
+          "id": "dq1.spark.20",
+          "text": "South of the inn · Dazzle-Me-Not ×2, Medicinal Herb",
+          "sparkles": [
+            [
+              20,
+              208,
+              499
+            ]
+          ]
+        },
+        "Continue south. At the break in the mountains, walk east into the long gap.",
+        {
+          "id": "dq1.spark.21",
+          "text": "Between the mountain ridges · Seed of Defence, Unsealant ×2, 227 G",
+          "sparkles": [
+            [
+              21,
+              285,
+              590
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.23",
+          "text": "Bestiary #023 · <b>Shade</b>"
+        },
+        {
+          "id": "dq1.kill.24",
+          "text": "Bestiary #024 · <b>Antgobbler</b>"
+        },
+        {
+          "id": "dq1.kill.25",
+          "text": "Bestiary #025 · <b>Betterfly</b>"
+        },
+        {
+          "id": "dq1.kill.26",
+          "text": "Bestiary #026 · <b>Legerdeman</b>"
+        },
+        {
+          "id": "dq1.kill.27",
+          "text": "Bestiary #027 · <b>Skeleton</b>"
+        },
+        "Walk west back out of the gap and turn SW. Enter the ruins beside the purple ground.",
+        {
+          "id": "dq1.west.3",
+          "text": "Find Zalen for his second scene"
+        },
+        {
+          "id": "dq1.west.4",
+          "text": "SW barrel · Strong Medicine"
+        },
+        {
+          "id": "dq1.west.5",
+          "text": "North pot · 274 G"
+        },
+        {
+          "id": "dq1.west.6",
+          "text": "Walk around the north house and search behind it · Ruby Wristband"
+        },
+        "#Faerie Village · First visit",
+        "Leave the ruins and follow the land SE around the south end of the mountains.",
+        {
+          "id": "dq1.spark.32",
+          "text": "South of the small desert patch · Medicinal Herb, Strong Medicine",
+          "sparkles": [
+            [
+              32,
+              321,
+              730
+            ]
+          ]
+        },
+        "Head east to the settlement near the water. The houses are accessible even when the village looks deserted. Start in the west house.",
+        {
+          "id": "dq1.scroll.4",
+          "text": "Faerie Village · West house bookshelves · Read the <b>Snub Scroll</b>"
+        },
+        {
+          "id": "dq1.scroll.5",
+          "text": "Faerie Village · West house unlocked chest · Read the <b>Crackle Scroll</b>"
+        },
+        "Walk to the pond and search NW of the large central tree.",
+        {
+          "id": "dq1.west.7",
+          "text": "Ground by the pond · Seed of Magic"
+        },
+        {
+          "id": "dq1.west.8",
+          "text": "NE outdoor pot · Slippery Sap"
+        },
+        {
+          "id": "dq1.west.9",
+          "text": "NE house · Pot · Magic Water"
+        },
+        {
+          "id": "dq1.medal.9",
+          "text": "<b>Mini Medal #9</b> · Faerie Village · NE house · Search the barrels"
+        },
+        {
+          "id": "dq1.west.10",
+          "text": "Remaining barrels · Holy Water and Full Moon Ring"
+        },
+        "!<b>Departure audit</b> · 9 medals · 5 scrolls · 27 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Galenholm and the Roadside Inn": [
+          "map5"
+        ]
+      },
+      "atlas": {
+        "map5": [
+          "Galenholm",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
+        ]
+      }
+    },
+    {
+      "slug": "craggy",
+      "title": "Craggy Cave & the Thief’s Key",
+      "chapter": "The Thief’s Key",
+      "places": [
+        9,
+        11
+      ],
+      "lines": [
+        "#Craggy Cave · Entrance battle",
+        "Return to Nameless Ruins. Walk NE into the gap between the two mountain ridges and follow it all the way east to the cave. Heal before entering.",
+        "!<b>Robbin’ ’Ood</b> · Hit the two henchmen together with the Thorn Whip or Crackle. Once they fall, switch to your strongest single-target attack. Heal early while three enemies can act.",
+        {
+          "id": "dq1.craggy.1",
+          "text": "Defeat the gang at the entrance"
+        },
+        {
+          "id": "dq1.kill.105",
+          "text": "Bestiary #105 · <b>Robbin' 'Ood</b>"
+        },
+        {
+          "id": "dq1.kill.106",
+          "text": "Bestiary #106 · <b>Robbin' 'Oodlum</b>"
+        },
+        "#Craggy Cave · B1 west",
+        "Walk east to the first crossing. Go north and turn right into the short alcove.",
+        {
+          "id": "dq1.medal.10",
+          "text": "<b>Mini Medal #10</b> · Craggy Cave B1 · Chest east of the first northbound passage",
+          "floorPin": [
+            "map2",
+            0,
+            27.5,
+            21
+          ]
+        },
+        "Backtrack to the passage, continue north and turn west. Take the NW stairs (1) down, open the single chest and return by the same stairs.",
+        {
+          "id": "dq1.scroll.6",
+          "text": "Craggy Cave B2 · NW stairs from B1 · Read the <b>Muster Strength Scroll</b>",
+          "floorPin": [
+            "map2",
+            0,
+            60,
+            13
+          ]
+        },
+        {
+          "id": "dq1.craggy.2",
+          "text": "Return to the first crossing, go south and loop around to the middle of the U · Chest · 340 G",
+          "floorPin": [
+            "map2",
+            0,
+            21,
+            38
+          ]
+        },
+        {
+          "id": "dq1.kill.29",
+          "text": "Bestiary #029 · <b>Fightgeist</b>"
+        },
+        {
+          "id": "dq1.kill.30",
+          "text": "Bestiary #030 · <b>Morphean Mushroom</b>"
+        },
+        "#Craggy Cave · B1 east and SE stairs",
+        "Return to the first crossing and head east. Start with the southernmost staircase on this side (2).",
+        {
+          "id": "dq1.craggy.3",
+          "text": "Downstairs · Eastern pots · Iron Axe and Strong Medicine ×3"
+        },
+        "Climb back up to B1 and check the room directly north.",
+        {
+          "id": "dq1.craggy.4",
+          "text": "Barrel · Antidotal Herb ×2"
+        },
+        {
+          "id": "dq1.craggy.5",
+          "text": "Chest · Boomerang",
+          "floorPin": [
+            "map2",
+            0,
+            46,
+            30
+          ]
+        },
+        "Return west to the first crossing. Follow the corridor north past the medal alcove, then east to the large square room.",
+        {
+          "id": "dq1.craggy.6",
+          "text": "NE pot and barrel · Tangleweb and 26 G"
+        },
+        {
+          "id": "dq1.craggy.7",
+          "text": "Chest just north of the stairs · Ten Ton Toupee (cursed)"
+        },
+        {
+          "id": "dq1.scroll.7",
+          "text": "Craggy Cave B1 · Follow the east corridor from the square room and turn south to the chest · Read the <b>Nose for Treasure Scroll</b>",
+          "floorPin": [
+            "map2",
+            0,
+            46.5,
+            19.5
+          ]
+        },
+        "!Use Nose for Treasure before leaving a floor. It counts unopened treasure, including things you may need a key to reach.",
+        "#Craggy Cave · B2 main passages",
+        "Return to the square room. Follow the hall south and turn west to stairs 3. Take them down. Clear the SE side first.",
+        {
+          "id": "dq1.craggy.8",
+          "text": "SE chest · Bronze Shield"
+        },
+        {
+          "id": "dq1.craggy.9",
+          "text": "Pot just SE of the middle · Strong Medicine ×2"
+        },
+        {
+          "id": "dq1.craggy.10",
+          "text": "Follow the NW passage · Chest · Magic Water ×2",
+          "floorPin": [
+            "map2",
+            0,
+            59,
+            19
+          ]
+        },
+        {
+          "id": "dq1.craggy.11",
+          "text": "Walk down the west side · SW barrel and pot · Seed of Stamina and 37 G",
+          "floorPin": [
+            "map2",
+            0,
+            66,
+            39
+          ]
+        },
+        {
+          "id": "dq1.kill.28",
+          "text": "Bestiary #028 · <b>Drohl Drone</b>"
+        },
+        {
+          "id": "dq1.kill.31",
+          "text": "Bestiary #031 · <b>Drackyma</b>"
+        },
+        "Heal and restore MP before approaching the story marker. Try Fizzle to block spells, then use the Iron Axe while the Sorcerer is silenced.",
+        {
+          "id": "dq1.craggy.12",
+          "text": "Defeat the Sorcerer and watch the faeries’ scene"
+        },
+        {
+          "id": "dq1.kill.107",
+          "text": "Bestiary #107 · <b>Sorcerer</b>"
+        },
+        {
+          "id": "dq1.craggy.13",
+          "text": "Open both chests beyond the fight · Choker and Zombie Mail · Leave cursed gear unequipped"
+        },
+        "Return to the entrance and speak to Robbin’ ’Ood.",
+        {
+          "id": "dq1.craggy.14",
+          "text": "Receive the <b>Thief’s Key</b> · Red locks"
+        },
+        "!<b>Departure audit</b> · 10 medals · 7 scrolls · 34 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Craggy Cave · Entrance battle": [
+          "map2"
+        ],
+        "#Craggy Cave · B1 west": [
+          "map2"
+        ],
+        "#Craggy Cave · B1 east and SE stairs": [
+          "map2"
+        ],
+        "#Craggy Cave · B2 main passages": [
+          "map2"
+        ]
+      },
+      "atlas": {
+        "map2": [
+          "Craggy Cave",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25660?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25660-dq1-craggy-cave-map"
+        ]
+      }
+    },
+    {
+      "slug": "red",
+      "title": "Red locks & the Grave of Galen",
+      "chapter": "The Thief’s Key",
+      "places": [
+        2,
+        1,
+        5,
+        7
+      ],
+      "lines": [
+        "#Wayfarer’s Chapel and Tantegel",
+        "Zoom to Wayfarer’s Chapel. Open the red door and check the furniture inside.",
+        {
+          "id": "dq1.medal.11",
+          "text": "<b>Mini Medal #11</b> · Wayfarer’s Chapel · Cabinet behind the red door"
+        },
+        {
+          "id": "dq1.red.1",
+          "text": "Same room · Seed of Defence"
+        },
+        "Zoom to Tantegel. Start at the curse researcher’s house, then go to the inn.",
+        {
+          "id": "dq1.red.2",
+          "text": "Researcher’s house · Seed of Life, Magic Water, 100 G and Pure Water"
+        },
+        {
+          "id": "dq1.red.3",
+          "text": "Inn · Red door · Rousing Ring and 342 G"
+        },
+        "Enter the castle. On 1F unlock the east stairs and go up.",
+        {
+          "id": "dq1.medal.12",
+          "text": "<b>Mini Medal #12</b> · Tantegel Castle · East side of 2F via the red door"
+        },
+        {
+          "id": "dq1.red.4",
+          "text": "Same area · 434 G and Leather Armour"
+        },
+        "#Galenholm · Dock and tomb",
+        "Zoom to Galenholm. Unlock the building by the boat dock.",
+        {
+          "id": "dq1.red.5",
+          "text": "Dock building · Medicinal Herb, 29 G and Arriviste’s Vest"
+        },
+        "Enter the Grave of Galen from town. Stay on B1 until you have the black key. Start south of the entrance, then check the two passages to the right.",
+        {
+          "id": "dq1.red.6",
+          "text": "South room · Barrel · Seed of Life"
+        },
+        {
+          "id": "dq1.red.7",
+          "text": "East passage · Barrel · Plain Clothes"
+        },
+        {
+          "id": "dq1.medal.13",
+          "text": "<b>Mini Medal #13</b> · Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
+          "floorPin": [
+            "map6",
+            0,
+            33,
+            16
+          ]
+        },
+        {
+          "id": "dq1.kill.32",
+          "text": "Bestiary #032 · <b>Vladdy</b>"
+        },
+        "Cross to the NW room and work east across the north side.",
+        {
+          "id": "dq1.red.8",
+          "text": "NW pots · 164 G and Magic Water"
+        },
+        {
+          "id": "dq1.scroll.8",
+          "text": "Grave of Galen B1 · North row of three chests · Read the <b>Whistle Scroll</b>"
+        },
+        {
+          "id": "dq1.red.9",
+          "text": "Other two chests · 284 G and cursed Cower Ring"
+        },
+        "#Kol · West house",
+        "Zoom to Kol. Open the red door in the western house.",
+        {
+          "id": "dq1.red.10",
+          "text": "Watch the scene and collect the Seed of Luck"
+        },
+        "!<b>Departure audit</b> · 13 medals · 8 scrolls · 35 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Galenholm · Dock and tomb": [
+          "map5",
+          "map6"
+        ]
+      },
+      "atlas": {
+        "map5": [
+          "Galenholm",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
+        ],
+        "map6": [
+          "Grave of Galen",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691-dq1-grave-of-galen-map"
+        ]
+      }
+    },
+    {
+      "slug": "quagmire",
+      "title": "Quagmire Cave & Rimuldar",
+      "chapter": "The Magic Key",
+      "places": [
+        7,
+        12,
+        13
+      ],
+      "lines": [
+        "#Kol · Desert coast",
+        "Walk SE from Kol to the oasis in the eastern desert.",
+        {
+          "id": "dq1.spark.24",
+          "text": "At the oasis · Dragon Scale, Magic Water",
+          "sparkles": [
+            [
+              24,
+              1069,
+              360
+            ]
+          ]
+        },
+        "Follow the east shore south until the sand ends.",
+        {
+          "id": "dq1.spark.25",
+          "text": "Coast south of the oasis · Antidotal Herb, Seed of Strength",
+          "sparkles": [
+            [
+              25,
+              1085,
+              447
+            ]
+          ]
+        },
+        "Turn SW to the purple marsh. Use Safe Passage and enter the cave at the south end.",
+        "#Quagmire Cave · B1 crossing",
+        "Check the north corners before following the main passage south.",
+        {
+          "id": "dq1.medal.14",
+          "text": "<b>Mini Medal #14</b> · Quagmire Cave B1 · NE barrel",
+          "floorPin": [
+            "map7",
+            0,
+            28,
+            17
+          ]
+        },
+        {
+          "id": "dq1.quagmire.1",
+          "text": "NW barrel and pot · Chimaera Wing and Strong Medicine"
+        },
+        {
+          "id": "dq1.kill.33",
+          "text": "Bestiary #033 · <b>Fat Rat</b>"
+        },
+        "Follow the passage toward the southern exit. Watch the scene at the blue door and stay on B1.",
+        {
+          "id": "dq1.quagmire.2",
+          "text": "SE chest · Iron Lance"
+        },
+        "#Northern Rimuldar · Coastal loop",
+        "Leave by the south exit. Walk west along the north coast, keeping the sea on your right.",
+        {
+          "id": "dq1.spark.26",
+          "text": "Woods west of the cave · Seed of Stamina, Medicinal Herb ×2",
+          "sparkles": [
+            [
+              26,
+              915,
+              559
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.27",
+          "text": "Sand at the NW tip · Chimaera Wing, Musk, Magic Water",
+          "sparkles": [
+            [
+              27,
+              764,
+              565
+            ]
+          ]
+        },
+        "Turn SE through the break between the mountains. Follow the north side of the lake east.",
+        {
+          "id": "dq1.spark.28",
+          "text": "North of the lake · Leather Suit, Fur Hood",
+          "sparkles": [
+            [
+              28,
+              932,
+              627
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.29",
+          "text": "Forest toward the east coast · Strong Medicine, Seed of Luck",
+          "sparkles": [
+            [
+              29,
+              1076,
+              632
+            ]
+          ]
+        },
+        "Step into the pulsing ring in the small sandy patch nearby.",
+        {
+          "id": "dq1.quagmire.3",
+          "text": "Barrels · Coagulant ×2 and Seed of Agility",
+          "spot": "Palm trees NE of Rimuldar",
+          "secret": [
+            5,
+            1006,
+            634
+          ]
+        },
+        {
+          "id": "dq1.quagmire.4",
+          "text": "Search under the left of the two central palms · Edged Boomerang",
+          "spot": "Palm trees NE of Rimuldar"
+        },
+        {
+          "id": "dq1.quagmire.5",
+          "text": "Walk north from the palms and check behind the rock · Garish Garb",
+          "spot": "Palm trees NE of Rimuldar"
+        },
+        {
+          "id": "dq1.kill.35",
+          "text": "Bestiary #035 · <b>Bullmustiff</b>"
+        },
+        {
+          "id": "dq1.kill.36",
+          "text": "Bestiary #036 · <b>Imp</b>"
+        },
+        {
+          "id": "dq1.kill.37",
+          "text": "Bestiary #037 · <b>Bewarewolf</b>"
+        },
+        {
+          "id": "dq1.kill.38",
+          "text": "Bestiary #038 · <b>Skeleton Scrapper</b>"
+        },
+        {
+          "id": "dq1.kill.39",
+          "text": "Bestiary #039 · <b>Restless Armour</b>"
+        },
+        {
+          "id": "dq1.kill.40",
+          "text": "Bestiary #040 · <b>Lump Wizard</b>"
+        },
+        {
+          "id": "dq1.kill.41",
+          "text": "Bestiary #041 · <b>Skeleton Soldier</b>"
+        },
+        {
+          "id": "dq1.kill.42",
+          "text": "Bestiary #042 · <b>Madusa</b>"
+        },
+        {
+          "id": "dq1.kill.43",
+          "text": "Bestiary #043 · <b>Chimaera</b>"
+        },
+        {
+          "id": "dq1.kill.45",
+          "text": "Bestiary #045 · <b>Iron Scorpion</b>"
+        },
+        "#Rimuldar · Town and outer bank",
+        "Follow the lakeshore to the crossing into the town in the middle of the lake. Watch the guards’ scene. Start at the north house.",
+        {
+          "id": "dq1.quagmire.6",
+          "text": "Outside pot · Pure Water"
+        },
+        {
+          "id": "dq1.medal.15",
+          "text": "<b>Mini Medal #15</b> · Rimuldar · Drawer inside the north house"
+        },
+        {
+          "id": "dq1.quagmire.7",
+          "text": "Weapon shop · Barrel · Tangleweb"
+        },
+        {
+          "id": "dq1.quagmire.8",
+          "text": "Inn · Hanging bag · 228 G"
+        },
+        {
+          "id": "dq1.quagmire.9",
+          "text": "Rear entrance of the church · Barrel · Seed of Luck"
+        },
+        {
+          "id": "dq1.quagmire.10",
+          "text": "Haystack in the SW · Barrel · Bamboo Pole"
+        },
+        "Walk around the outer edge of the town, heading west and then north.",
+        {
+          "id": "dq1.quagmire.11",
+          "text": "Far SW barrel · 165 G"
+        },
+        {
+          "id": "dq1.quagmire.12",
+          "text": "Pots by the NW red door · Magic Water and Seed of Wisdom"
+        },
+        "Open the red door.",
+        {
+          "id": "dq1.scroll.9",
+          "text": "Rimuldar · NW house · Read the <b>Magic Barrier Scroll</b>"
+        },
+        {
+          "id": "dq1.quagmire.13",
+          "text": "Talk to the Warlock of Doorlocks"
+        },
+        "!<b>Departure audit</b> · 15 medals · 9 scrolls · 46 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Quagmire Cave · B1 crossing": [
+          "map7"
+        ]
+      },
+      "atlas": {
+        "map7": [
+          "Quagmire Cave",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25687?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25687-dq1-quagmire-cave-map"
+        ]
+      }
+    },
+    {
+      "slug": "dwarves",
+      "title": "Cave of the Dwarves · Caverns, settlement & well",
+      "chapter": "The Magic Key",
+      "places": [
+        13,
+        14
+      ],
+      "lines": [
+        "#Rimuldar · Southern approach",
+        "Leave Rimuldar and head west around the lake. Walk into the ring between the lake and the west coast.",
+        {
+          "id": "dq1.dwarves.1",
+          "text": "Register the secret spot · No treasure",
+          "spot": "West of Rimuldar",
+          "secret": [
+            6,
+            924,
+            757
+          ]
+        },
+        "Head south to the coast, then follow it east.",
+        {
+          "id": "dq1.spark.30",
+          "text": "Below the secret spot · Unsealant ×2, Seed of Magic",
+          "sparkles": [
+            [
+              30,
+              944,
+              814
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.31",
+          "text": "North of the cave on the southern peninsula · Antidotal Herb ×2, Medicinal Herb, Seed of Wisdom",
+          "sparkles": [
+            [
+              31,
+              1038,
+              851
+            ]
+          ]
+        },
+        "Walk south to the cave at the tip of the peninsula. Save before entering.",
+        {
+          "id": "dq1.kill.44",
+          "text": "Bestiary #044 · <b>Scarewolf</b>"
+        },
+        {
+          "id": "dq1.kill.46",
+          "text": "Bestiary #046 · <b>Antguzzler</b>"
+        },
+        "#B1 · Red doors",
+        {
+          "id": "dq1.dwarves.2",
+          "text": "Pots through the left red door · Chimaera Wing and Medicinal Herbs"
+        },
+        {
+          "id": "dq1.dwarves.3",
+          "text": "Through the red door on the right · Follow the NE passage to the barrel · Magic Water"
+        },
+        "#B2 · West stairs",
+        "Take stairs 1 on the left. From the landing walk west along the barrels.",
+        {
+          "id": "dq1.dwarves.4",
+          "text": "Barrels · Ten Ton Toupee, Fur Vest and Oaken Club"
+        },
+        {
+          "id": "dq1.dwarves.5",
+          "text": "Follow the south corridor east and climb stairs 3 · B1 chest · Ice Shield",
+          "floorPin": [
+            "map0",
+            0,
+            44,
+            38
+          ]
+        },
+        "Backtrack through the barrel room and climb back to the original B1 entrance area.",
+        "#B2 · Middle and east stairs",
+        "Take stairs 2 just right of centre. Follow the north branch first.",
+        {
+          "id": "dq1.dwarves.6",
+          "text": "North pots · Twitching Powder and Dieamend"
+        },
+        "!Cast Peep before opening suspicious chests. Heal before the NE chest here.",
+        {
+          "id": "dq1.dwarves.7",
+          "text": "NE chest · Defeat the Cannibox",
+          "floorPin": [
+            "map0",
+            0,
+            93,
+            29
+          ]
+        },
+        {
+          "id": "dq1.kill.34",
+          "text": "Bestiary #034 · <b>Cannibox</b>"
+        },
+        "Return to B1 and walk NE to the far right room and take stairs 4 down.",
+        {
+          "id": "dq1.dwarves.8",
+          "text": "Pot · Strong Medicine"
+        },
+        "Climb stairs 5 in the NE back up to the isolated chest.",
+        {
+          "id": "dq1.scroll.10",
+          "text": "Cave of the Dwarves B1 · Via the NE stairs from eastern B2 · Read the <b>Miracle Slash Scroll</b>",
+          "floorPin": [
+            "map0",
+            0,
+            46,
+            7
+          ]
+        },
+        "#B1 and B2 · Central rooms",
+        "Go back down 5. Walk west to stairs 6 and climb up to the north centre of B1. Check both ends of that room.",
+        {
+          "id": "dq1.dwarves.9",
+          "text": "North pots · Seed of Defence and 76 G"
+        },
+        {
+          "id": "dq1.dwarves.10",
+          "text": "South end · Search the floor · Ruby Wristband"
+        },
+        "Take stairs 7 in the west wing to B2. Walk to its southern end.",
+        {
+          "id": "dq1.medal.16",
+          "text": "<b>Mini Medal #16</b> · Cave of the Dwarves B2 · South chest in the west room",
+          "floorPin": [
+            "map0",
+            0,
+            64,
+            30
+          ]
+        },
+        "Go NW to stairs 9. Cross the small B1 room to stairs 10. On B2 follow the path east around the pool, then south.",
+        {
+          "id": "dq1.scroll.11",
+          "text": "Cave of the Dwarves B2 · South chest in the north room · Read the <b>Undead Undoer Scroll</b>",
+          "floorPin": [
+            "map0",
+            0,
+            78,
+            20
+          ]
+        },
+        "#B3 · Dwarven settlement",
+        "Go NE past the pool and descend stairs 11 to the settlement. Check the left side first.",
+        {
+          "id": "dq1.dwarves.11",
+          "text": "Pots · Seed of Stamina and Hextract"
+        },
+        {
+          "id": "dq1.dwarves.12",
+          "text": "NW room · Drawers and cabinet · Oomph Powder and Iron Lance"
+        },
+        {
+          "id": "dq1.dwarves.13",
+          "text": "Speak to the sick craftsman"
+        },
+        "Climb down the well (12) and examine the crystal at the spring.",
+        {
+          "id": "dq1.dwarves.14",
+          "text": "Take the <b>Wellspring Crystal</b>"
+        },
+        "!<b>Departure audit</b> · 16 medals · 11 scrolls · 49 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#B1 · Red doors": [
+          "map0"
+        ],
+        "#B2 · West stairs": [
+          "map0"
+        ],
+        "#B2 · Middle and east stairs": [
+          "map0"
+        ],
+        "#B1 and B2 · Central rooms": [
+          "map0"
+        ],
+        "#B3 · Dwarven settlement": [
+          "map0"
+        ]
+      },
+      "atlas": {
+        "map0": [
+          "Cave of the Dwarves",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685-dq1-cave-of-the-dwarves-map"
+        ]
+      }
+    },
+    {
+      "slug": "damdara",
+      "title": "Faerie Village, Damdara & the flowers",
+      "chapter": "The Magic Key",
+      "places": [
+        10,
+        15,
+        16,
+        17
+      ],
+      "lines": [
+        "#Faerie Village · The dream",
+        "Zoom to Faerie Village. Enter the west house and unlock the red chest.",
+        {
+          "id": "dq1.damdara.1",
+          "text": "Red chest · Faerie Foil"
+        },
+        {
+          "id": "dq1.damdara.2",
+          "text": "Ask the faerie here to let you sleep · Watch Gwaelin’s dream"
+        },
+        "#Southwestern desert · Forest clearing",
+        "Walk SE from the village and follow the shoreline south.",
+        {
+          "id": "dq1.spark.33",
+          "text": "South of the village · Divine Dagger, Cloak of Evasion, Magic Water ×2",
+          "sparkles": [
+            [
+              33,
+              515,
+              814
+            ]
+          ]
+        },
+        "Turn SW to the desert. Search along the south edge of the northern mountains.",
+        {
+          "id": "dq1.spark.34",
+          "text": "Under the mountains west of centre · Dazzle-Me-Not ×2, Strong Medicine, Seed of Strength",
+          "sparkles": [
+            [
+              34,
+              207,
+              803
+            ]
+          ]
+        },
+        "Head SW across the sand until the forest comes into view.",
+        {
+          "id": "dq1.spark.35",
+          "text": "SW desert · Chimaera Wing, Frazzled Feathers, Agility Ring",
+          "sparkles": [
+            [
+              35,
+              278,
+              932
+            ]
+          ]
+        },
+        "Enter the pulsing ring in the forest just south of the sand.",
+        {
+          "id": "dq1.damdara.3",
+          "text": "Search by the left entrance, SW of the bandit · 2,455 G",
+          "spot": "Forest clearing south of the desert",
+          "secret": [
+            7,
+            265,
+            974
+          ]
+        },
+        {
+          "id": "dq1.medal.17",
+          "text": "<b>Mini Medal #17</b> · Forest SW of Damdara · Search at the middle tree NE of the bandit",
+          "spot": "Forest clearing south of the desert"
+        },
+        {
+          "id": "dq1.damdara.4",
+          "text": "Search by the right tree NE of the soldier · Stealth Suit",
+          "spot": "Forest clearing south of the desert"
+        },
+        {
+          "id": "dq1.kill.47",
+          "text": "Bestiary #047 · <b>Rumble Bee</b>"
+        },
+        {
+          "id": "dq1.kill.48",
+          "text": "Bestiary #048 · <b>Hell Niño</b>"
+        },
+        {
+          "id": "dq1.kill.49",
+          "text": "Bestiary #049 · <b>Walking Corpse</b>"
+        },
+        {
+          "id": "dq1.kill.50",
+          "text": "Bestiary #050 · <b>Knight Errant</b>"
+        },
+        {
+          "id": "dq1.kill.51",
+          "text": "Bestiary #051 · <b>Dark Skeleton</b>"
+        },
+        {
+          "id": "dq1.kill.52",
+          "text": "Bestiary #052 · <b>Mean Spirit</b>"
+        },
+        {
+          "id": "dq1.kill.56",
+          "text": "Bestiary #056 · <b>Grillerpillar</b>"
+        },
+        "#Field of Flowers",
+        "Walk west from the clearing to the far SW coastline. Enter the field and inspect both flowers from the dream.",
+        {
+          "id": "dq1.damdara.5",
+          "text": "Pick Wakerobin and Glimmer Grass · Receive the seeds"
+        },
+        "#Citadel of the Monarch of Medals",
+        "Head east along the southern shore to the castle. Check just north of it before entering.",
+        {
+          "id": "dq1.spark.36",
+          "text": "North of the castle · 173 G, Oomph Powder, Asbestos Earrings",
+          "sparkles": [
+            [
+              36,
+              273,
+              1028
+            ]
+          ]
+        },
+        "!Metal Slimes can appear along this beach. Log one if you catch it. There’s no need to grind here.",
+        {
+          "id": "dq1.kill.64",
+          "text": "Bestiary #064 · <b>Metal Slime</b>"
+        },
+        "Enter the castle and speak to the Monarch. With 17 medals, collect all six rewards available.",
+        {
+          "id": "dq1.damdara.6",
+          "text": "5 and 8 · Prayer Ring and Scholar’s Specs"
+        },
+        {
+          "id": "dq1.scroll.12",
+          "text": "Medal Citadel · 10 medals · Read the <b>Wild Side Scroll</b>"
+        },
+        {
+          "id": "dq1.damdara.7",
+          "text": "12, 15 and 17 · Glombolero, Dragon Shield and Swallowtail"
+        },
+        "Open the two red chests.",
+        {
+          "id": "dq1.scroll.13",
+          "text": "Medal Citadel · Red chest · Read the <b>Reheal Scroll</b>"
+        },
+        {
+          "id": "dq1.damdara.8",
+          "text": "Other red chest · Sage’s Elixir"
+        },
+        "#Damdara · Ruined town",
+        "Head NE across the desert to the ruins on its far side. Avoid crossing the poison strip on the east side into the armoured knight’s area.",
+        {
+          "id": "dq1.damdara.9",
+          "text": "SW barrel · Hermes Hat"
+        },
+        {
+          "id": "dq1.medal.18",
+          "text": "<b>Mini Medal #18</b> · Damdara · SE pot by the stables"
+        },
+        {
+          "id": "dq1.damdara.10",
+          "text": "Central barrel · Ruinous Shield (cursed)"
+        },
+        "Enter the building near the centre.",
+        {
+          "id": "dq1.medal.19",
+          "text": "<b>Mini Medal #19</b> · Damdara · Pot inside the central building"
+        },
+        {
+          "id": "dq1.scroll.14",
+          "text": "Damdara · Barrel in the central building · Read the <b>Demon Demeaner Scroll</b>"
+        },
+        "Circle north outside the building.",
+        {
+          "id": "dq1.damdara.11",
+          "text": "NW pot and northern barrel · 426 G and Musk"
+        },
+        {
+          "id": "dq1.scroll.15",
+          "text": "Damdara · Search by the table and chairs north of the NE poison patch · Read the <b>Padfoot Scroll</b>"
+        },
+        {
+          "id": "dq1.kill.57",
+          "text": "Bestiary #057 · <b>Death Scorpion</b>"
+        },
+        {
+          "id": "dq1.kill.58",
+          "text": "Bestiary #058 · <b>Goodybag</b>"
+        },
+        {
+          "id": "dq1.kill.59",
+          "text": "Bestiary #059 · <b>Rottenweiler</b>"
+        },
+        "!<b>Departure audit</b> · 19 medals · 15 scrolls · 60 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Citadel of the Monarch of Medals": [
+          "map1"
+        ],
+        "#Damdara · Ruined town": [
+          "map3"
+        ]
+      },
+      "atlas": {
+        "map1": [
+          "Medal Citadel",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
+        ],
+        "map3": [
+          "Damdara",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689-dq1-damdara-map"
+        ]
+      }
+    },
+    {
+      "slug": "magic",
+      "title": "Sunup Syrup, Magic Key & Sunstone",
+      "chapter": "The Magic Key",
+      "places": [
+        10,
+        13,
+        14,
+        1
+      ],
+      "lines": [
+        "#Faerie Village · Defend the village",
+        "Heal and save before Zooming to Faerie Village. The fight starts on arrival.",
+        "!Open with Wild Side if you have it. Use the Swallowtail or Crackle on the four Dark Skeletons, then Miracle Slash on the Knight Errant to recover HP as you attack.",
+        {
+          "id": "dq1.magic.1",
+          "text": "Win the fight and receive two doses of Sunup Syrup"
+        },
+        "#Rimuldar and the dwarves",
+        "Zoom to Rimuldar. Find the captain of the guards who fell ill on your first visit.",
+        {
+          "id": "dq1.magic.2",
+          "text": "Give him one dose · Receive the Princess’s Necklace"
+        },
+        "Zoom to the Cave of the Dwarves to return directly to B3.",
+        {
+          "id": "dq1.magic.3",
+          "text": "Give the second dose to the craftsman"
+        },
+        "Zoom back to Rimuldar and revisit the NW house.",
+        {
+          "id": "dq1.magic.4",
+          "text": "Speak to the Warlock · Receive the <b>Magic Key</b> for blue locks"
+        },
+        {
+          "id": "dq1.magic.5",
+          "text": "Enter the inn from behind · Special Medicine"
+        },
+        "#Damdara and Faerie Village",
+        "Zoom to Damdara and find Zalen in the ruins.",
+        {
+          "id": "dq1.magic.6",
+          "text": "Zalen · Third meeting"
+        },
+        "Zoom to Faerie Village and visit the NE house.",
+        {
+          "id": "dq1.magic.7",
+          "text": "Watch the scene · Soul Sigil"
+        },
+        {
+          "id": "dq1.magic.8",
+          "text": "Give the Craft-Master the Wellspring Crystal · Water Sigil"
+        },
+        {
+          "id": "dq1.magic.9",
+          "text": "Open the blue chest · Tempest Shield"
+        },
+        "#Tantegel · Castle and shrine",
+        "Zoom to Tantegel. Open the upstairs blue lock in town before walking north into the castle.",
+        {
+          "id": "dq1.magic.10",
+          "text": "House 2F · 3,300 G"
+        },
+        {
+          "id": "dq1.magic.11",
+          "text": "Castle 1F east room · Seed of Agility and Prayer Ring"
+        },
+        "Walk out through the back of the castle. Unlock the shrine in the garden.",
+        {
+          "id": "dq1.magic.12",
+          "text": "Speak to the Sage of the Sun · Sunstone"
+        },
+        {
+          "id": "dq1.magic.13",
+          "text": "Shrine · Seed of Strength and Dog Suit"
+        },
+        {
+          "id": "dq1.medal.20",
+          "text": "<b>Mini Medal #20</b> · Tantegel Castle · Back garden shrine behind the blue lock"
+        },
+        "#Blue locks · Galenholm and the Citadel",
+        "Zoom to Galenholm and return to the dock building.",
+        {
+          "id": "dq1.magic.14",
+          "text": "Blue lock · Cat Suit and Ring of Clarity"
+        },
+        "Zoom to the Medal Citadel. Open the blue chests and speak to the Monarch.",
+        {
+          "id": "dq1.magic.15",
+          "text": "Pirate King’s Pendant and Phantom Mask"
+        },
+        {
+          "id": "dq1.magic.16",
+          "text": "20 medals · Banishing Bell"
+        },
+        "!<b>Departure audit</b> · 20 medals · 15 scrolls · 60 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Rimuldar and the dwarves": [
+          "map0"
+        ],
+        "#Damdara and Faerie Village": [
+          "map3"
+        ],
+        "#Blue locks · Galenholm and the Citadel": [
+          "map5",
+          "map1"
+        ]
+      },
+      "atlas": {
+        "map0": [
+          "Cave of the Dwarves",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685-dq1-cave-of-the-dwarves-map"
+        ],
+        "map3": [
+          "Damdara",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689-dq1-damdara-map"
+        ],
+        "map5": [
+          "Galenholm",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
+        ],
+        "map1": [
+          "Medal Citadel",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
+        ]
+      }
+    },
+    {
+      "slug": "rescue",
+      "title": "Sanctum, Quagmire Cave & Gwaelin",
+      "chapter": "Rescuing Gwaelin",
+      "places": [
+        14,
+        18,
+        12
+      ],
+      "lines": [
+        "#Cave of the Dwarves · Blue locks",
+        "Zoom to the dwarves’ settlement. Use the blue key on B3.",
+        {
+          "id": "dq1.rescue.1",
+          "text": "Collect the Strength Ring and Tectonic Plate"
+        },
+        "#Sanctum · Southern island",
+        "Save, use Evac and walk south across the narrow crossing. The monsters here hit hard. Use Padfoot to limit fights if necessary.",
+        {
+          "id": "dq1.kill.96",
+          "text": "Bestiary #096 · <b>Chasmonaut</b>"
+        },
+        {
+          "id": "dq1.kill.97",
+          "text": "Bestiary #097 · <b>Treevil</b>"
+        },
+        {
+          "id": "dq1.kill.92",
+          "text": "Bestiary #092 · <b>Cosmic Chimaera</b>"
+        },
+        "Head down the east side of the island. Enter the pulsing circle NE of the shrine surrounded by mountains.",
+        {
+          "id": "dq1.rescue.2",
+          "text": "Pot · Agility Gilet",
+          "spot": "Clearing NE of Sanctum",
+          "secret": [
+            10,
+            1072,
+            994
+          ]
+        },
+        {
+          "id": "dq1.rescue.3",
+          "text": "Search the hill east of the tree near the dragonfly · Banishing Bell",
+          "spot": "Clearing NE of Sanctum"
+        },
+        "Cast Safe Passage and follow the south coast west around the mountains.",
+        {
+          "id": "dq1.spark.47",
+          "text": "Southern poison marsh · Frazzled Feathers, Hapless Helm (Cursed), Staff of Divine Wrath",
+          "sparkles": [
+            [
+              47,
+              1019,
+              1095
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.46",
+          "text": "SW of the shrine · Seed of Life, Strong Medicine",
+          "sparkles": [
+            [
+              46,
+              971,
+              1058
+            ]
+          ]
+        },
+        "Follow the gap in the mountains inward. Enter the shrine and walk to the window at the back.",
+        {
+          "id": "dq1.medal.21",
+          "text": "<b>Mini Medal #21</b> · Sanctum · Search directly against the stained glass"
+        },
+        "#Kol and Quagmire Cave · Blue door",
+        "Zoom to Kol and climb down the well.",
+        {
+          "id": "dq1.rescue.4",
+          "text": "Blue chest · Orochi’s Sword"
+        },
+        "Zoom to Quagmire Cave. From the north entrance follow the long straight passage south. Turn east near the south exit. Unlock the blue door and descend via stairs 1.",
+        "#Quagmire Cave · B2",
+        "Follow the lower passage west around the bend. Check each spur as you come back east.",
+        {
+          "id": "dq1.rescue.5",
+          "text": "First side passage · Special Medicine"
+        },
+        {
+          "id": "dq1.rescue.6",
+          "text": "Middle spur · Search for the Moonbeam Dew"
+        },
+        {
+          "id": "dq1.kill.53",
+          "text": "Bestiary #053 · <b>Muddy Hand</b>"
+        },
+        {
+          "id": "dq1.kill.54",
+          "text": "Bestiary #054 · <b>Drohl Diabolist</b>"
+        },
+        {
+          "id": "dq1.kill.55",
+          "text": "Bestiary #055 · <b>Raving Lunatick</b>"
+        },
+        "Take the eastern corridor north. Cast Peep on the pair of chests along the north side.",
+        {
+          "id": "dq1.rescue.7",
+          "text": "Northern chests · Mad Cap and a Cannibox"
+        },
+        {
+          "id": "dq1.rescue.8",
+          "text": "Barrel beside the torch · Magic Water ×2"
+        },
+        {
+          "id": "dq1.medal.22",
+          "text": "<b>Mini Medal #22</b> · Quagmire Cave B2 · NW chest off the northern passage",
+          "floorPin": [
+            "map7",
+            0,
+            67,
+            18
+          ]
+        },
+        "Follow the west loop to stairs 2. Go up to the isolated section of B1.",
+        {
+          "id": "dq1.rescue.9",
+          "text": "Eastern pot and barrel · Seed of Luck and 211 G"
+        },
+        "Return down stairs 2. Approach the marker in the central chamber from the south. Restore HP and MP first.",
+        "!<b>Green Dragon</b> · Equip the Dragon Shield. Use Wild Side, then Dragon Slash. Use Reheal or Miracle Slash before your health drops into range of another breath attack.",
+        {
+          "id": "dq1.rescue.10",
+          "text": "Defeat the dragon and rescue Gwaelin"
+        },
+        {
+          "id": "dq1.kill.108",
+          "text": "Bestiary #108 · <b>Green Dragon</b>"
+        },
+        "#Tantegel and Faerie Village",
+        "Zoom to Tantegel. This route takes Gwaelin home now to keep the castle treasure accessible. Carrying her longer adds optional dialogue.",
+        {
+          "id": "dq1.rescue.11",
+          "text": "Enter the throne room, then step south onto the balcony for the second scene"
+        },
+        "Zoom to Faerie Village and visit the Craft-Master.",
+        {
+          "id": "dq1.rescue.12",
+          "text": "Trade the Moonbeam Dew for the Moon Sigil · 3 of 5"
+        },
+        "!<b>Departure audit</b> · 22 medals · 15 scrolls · 67 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Cave of the Dwarves · Blue locks": [
+          "map0"
+        ],
+        "#Kol and Quagmire Cave · Blue door": [
+          "map7"
+        ],
+        "#Quagmire Cave · B2": [
+          "map7"
+        ]
+      },
+      "atlas": {
+        "map0": [
+          "Cave of the Dwarves",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685-dq1-cave-of-the-dwarves-map"
+        ],
+        "map7": [
+          "Quagmire Cave",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25687?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25687-dq1-quagmire-cave-map"
+        ]
+      }
+    },
+    {
+      "slug": "weirdwood",
+      "title": "Weirdwood & Wayfarer’s Inn",
+      "chapter": "The Ultimate Key",
+      "places": [
+        17,
+        19,
+        20
+      ],
+      "lines": [
+        "#From the Medal Citadel",
+        "Zoom to the Citadel. Walk east on the southern shore toward the gap in the mountains.",
+        {
+          "id": "dq1.spark.37",
+          "text": "East of the castle · Iron Armour, Ring of Clarity",
+          "sparkles": [
+            [
+              37,
+              337,
+              1060
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.61",
+          "text": "Bestiary #061 · <b>Hocus Chimaera</b>"
+        },
+        {
+          "id": "dq1.kill.62",
+          "text": "Bestiary #062 · <b>Ram Raider</b>"
+        },
+        {
+          "id": "dq1.kill.63",
+          "text": "Bestiary #063 · <b>Shadow</b>"
+        },
+        {
+          "id": "dq1.kill.65",
+          "text": "Bestiary #065 · <b>Lump Mage</b>"
+        },
+        "Follow the shore east into the dark forest. Have the Princess’s Necklace and Moon Sigil with you.",
+        "#Weirdwood · First clearing",
+        "Walk through the exits until Gwaelin breaks the illusion. Once your map works, start on the east side.",
+        {
+          "id": "dq1.medal.23",
+          "text": "<b>Mini Medal #23</b> · Weirdwood · First area · East chest",
+          "floorPin": [
+            "map9",
+            0,
+            44,
+            61
+          ]
+        },
+        {
+          "id": "dq1.weirdwood.1",
+          "text": "Follow the south edge west · SW chest · Slippery Sap"
+        },
+        {
+          "id": "dq1.weirdwood.2",
+          "text": "North along the west edge · Siren Sword"
+        },
+        {
+          "id": "dq1.weirdwood.3",
+          "text": "NW corner · 1,409 G"
+        },
+        {
+          "id": "dq1.kill.66",
+          "text": "Bestiary #066 · <b>Goregon</b>"
+        },
+        {
+          "id": "dq1.kill.67",
+          "text": "Bestiary #067 · <b>Treeface</b>"
+        },
+        "Heal before crossing into the second area. Use Wild Side and attacks that hit several enemies to reduce the number of incoming attacks.",
+        {
+          "id": "dq1.weirdwood.4",
+          "text": "Defeat all three Mirages"
+        },
+        {
+          "id": "dq1.kill.110",
+          "text": "Bestiary #110 · <b>Mirage</b>"
+        },
+        "#Faerie Village · Dream-Whisperer",
+        "After the scene, talk to the villagers until your objective changes.",
+        {
+          "id": "dq1.weirdwood.5",
+          "text": "Speak to Dream-Whisperer"
+        },
+        "#Weirdwood · Second clearing",
+        "Zoom back to Weirdwood. Cross the first map and enter the second. Check the west branches before the middle.",
+        {
+          "id": "dq1.weirdwood.6",
+          "text": "SW chest · Cannibox"
+        },
+        {
+          "id": "dq1.weirdwood.7",
+          "text": "NW chest · Thief’s Turban"
+        },
+        {
+          "id": "dq1.scroll.16",
+          "text": "Weirdwood · Second area · Central chest · Read the <b>Focus Pocus Scroll</b>",
+          "floorPin": [
+            "map9",
+            0,
+            69,
+            44
+          ]
+        },
+        {
+          "id": "dq1.weirdwood.8",
+          "text": "Follow the NE branch to the end · Undying Flame"
+        },
+        "#Wayfarer’s Inn · Well",
+        "Leave the forest to the NE and cross the bridge east. Follow the southern path to the single red building. This is a different inn from the Roadside Inn.",
+        {
+          "id": "dq1.spark.38",
+          "text": "SW of the inn · Antidotal Herb, Dazzle-Me-Not, Medicinal Herb ×2",
+          "sparkles": [
+            [
+              38,
+              568,
+              1053
+            ]
+          ]
+        },
+        {
+          "id": "dq1.weirdwood.9",
+          "text": "Inn drawer · Slime Earrings"
+        },
+        "Climb down the well.",
+        {
+          "id": "dq1.medal.24",
+          "text": "<b>Mini Medal #24</b> · Wayfarer’s Inn · Search beside the rocks in the centre of the well"
+        },
+        "Zoom to Faerie Village.",
+        {
+          "id": "dq1.weirdwood.10",
+          "text": "Give the Craft-Master the Undying Flame · Sun Sigil · 4 of 5"
+        },
+        "!<b>Departure audit</b> · 24 medals · 16 scrolls · 74 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Weirdwood · First clearing": [
+          "map9"
+        ],
+        "#Weirdwood · Second clearing": [
+          "map9"
+        ]
+      },
+      "atlas": {
+        "map9": [
+          "Weirdwood",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25690?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25690-dq1-weirdwood-map"
+        ]
+      }
+    },
+    {
+      "slug": "cantlin",
+      "title": "Cantlin · Golem, shops & bridge repairs",
+      "chapter": "The Ultimate Key",
+      "places": [
+        20,
+        21
+      ],
+      "lines": [
+        "#Cantlin · Approach",
+        "Zoom to Wayfarer’s Inn. Head north to the strip of land on the west side of the water.",
+        {
+          "id": "dq1.spark.39",
+          "text": "NW of the walled town · Strong Medicine, Seed of Defence",
+          "sparkles": [
+            [
+              39,
+              586,
+              933
+            ]
+          ]
+        },
+        "Turn east along the water to the town. Have the Faerie Flute from Kol ready to use in battle. Heal and save outside.",
+        {
+          "id": "dq1.kill.68",
+          "text": "Bestiary #068 · <b>Dread Admiral</b>"
+        },
+        {
+          "id": "dq1.kill.69",
+          "text": "Bestiary #069 · <b>Cureslime</b>"
+        },
+        {
+          "id": "dq1.kill.70",
+          "text": "Bestiary #070 · <b>Infernal Armour</b>"
+        },
+        {
+          "id": "dq1.kill.71",
+          "text": "Bestiary #071 · <b>Deadnaut</b>"
+        },
+        {
+          "id": "dq1.kill.72",
+          "text": "Bestiary #072 · <b>Gold Golem</b>"
+        },
+        {
+          "id": "dq1.kill.86",
+          "text": "Bestiary #086 · <b>Silhouette</b>"
+        },
+        "!<b>Golem</b> · Use the Faerie Flute from Items to put it to sleep. Use the opening to heal or set up Wild Side. Reapply the flute when it wakes.",
+        {
+          "id": "dq1.cantlin.1",
+          "text": "Enter Cantlin and defeat the Golem"
+        },
+        {
+          "id": "dq1.kill.111",
+          "text": "Bestiary #111 · <b>Golem</b>"
+        },
+        "#Cantlin · West side",
+        {
+          "id": "dq1.cantlin.2",
+          "text": "NW barrel · 31 G"
+        },
+        {
+          "id": "dq1.cantlin.3",
+          "text": "Inn chest and cabinet · Magic Water ×2 and Boxer Shorts"
+        },
+        "Walk to the western house and go upstairs after checking the pot.",
+        {
+          "id": "dq1.cantlin.4",
+          "text": "1F pot · Seed of Wisdom"
+        },
+        {
+          "id": "dq1.cantlin.5",
+          "text": "2F · Iron Armour"
+        },
+        {
+          "id": "dq1.scroll.17",
+          "text": "Cantlin · West house upstairs · Read the <b>Attack Attacker Scroll</b>"
+        },
+        {
+          "id": "dq1.scroll.18",
+          "text": "Cantlin · West house upstairs · Read the <b>Moreheal Scroll</b>"
+        },
+        "Enter the southernmost SW house.",
+        {
+          "id": "dq1.cantlin.6",
+          "text": "Talk to the resident about the family shop in Damdara"
+        },
+        {
+          "id": "dq1.cantlin.7",
+          "text": "Check the cabinets · Hardwood Headwear and Chain Mail"
+        },
+        "#Cantlin · Bridge and east side",
+        "Head back toward the central bridge.",
+        {
+          "id": "dq1.cantlin.8",
+          "text": "Search left of the palm trees on the west path · Two-Leaf Clover"
+        },
+        {
+          "id": "dq1.cantlin.9",
+          "text": "Pot west of the bridge · Medicinal Herb ×3"
+        },
+        "Cross east and walk down to the SE shop. Go around to its back entrance.",
+        {
+          "id": "dq1.cantlin.10",
+          "text": "Back room · Seed of Luck, Unsealant, Leather Suit and Oomph Powder"
+        },
+        {
+          "shop": "Equipment shop",
+          "offers": [
+            [
+              "Dragon Mail",
+              13800,
+              "Consider for breath attacks if you can afford it. Gold Golems outside town are a good source of cash."
+            ]
+          ]
+        },
+        {
+          "id": "dq1.cantlin.11",
+          "text": "Talk to the person in the SE corner about buried treasure"
+        },
+        "Walk north up the east side.",
+        {
+          "id": "dq1.cantlin.12",
+          "text": "East barrel · Wayfarer’s Clothes"
+        },
+        {
+          "id": "dq1.cantlin.13",
+          "text": "Pot beside the NE weapon shop · Holy Water ×2"
+        },
+        {
+          "id": "dq1.cantlin.14",
+          "text": "NE building upstairs · Barrel · Seed of Agility"
+        },
+        "Walk to the cemetery.",
+        {
+          "id": "dq1.medal.25",
+          "text": "<b>Mini Medal #25</b> · Cantlin · Search the rightmost gravestone"
+        },
+        "#Citadel and the dwarves",
+        "Zoom to the Citadel and turn in your medals.",
+        {
+          "id": "dq1.cantlin.15",
+          "text": "25 medals · Scourge Whip"
+        },
+        "Zoom to the Cave of the Dwarves. Visit the craftsman on B3.",
+        {
+          "id": "dq1.cantlin.16",
+          "text": "Watch the bridge west of Cantlin being repaired"
+        },
+        "!<b>Departure audit</b> · 25 medals · 18 scrolls · 81 bestiary entries if fully cleared."
+      ]
+    },
+    {
+      "slug": "weeping",
+      "title": "Weeping Isle · Mountain path and both levels",
+      "chapter": "The Ultimate Key",
+      "places": [
+        21,
+        22
+      ],
+      "lines": [
+        "#Repaired bridge · Mountain pass",
+        "Return to the west side of Cantlin’s region. Follow the water west to the repaired bridge. Cross it and take the north spur first.",
+        {
+          "id": "dq1.spark.41",
+          "text": "Tip of the spur north of the crossing · Antidotal Herb ×3, Jeeper Creeper ×2, Dieamend",
+          "sparkles": [
+            [
+              41,
+              411,
+              923
+            ]
+          ]
+        },
+        "Walk NE into the valley between the mountain ridges. Follow the sand east.",
+        {
+          "id": "dq1.spark.42",
+          "text": "First short branch in the desert · Magic Water, Chimaera Wing",
+          "sparkles": [
+            [
+              42,
+              682,
+              846
+            ]
+          ]
+        },
+        {
+          "id": "dq1.spark.43",
+          "text": "Woods at the east end of the pass · Slippery Sap ×2, Two-Leaf Clover, Jeeper Creeper",
+          "sparkles": [
+            [
+              43,
+              846,
+              871
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.60",
+          "text": "Bestiary #060 · <b>Shell Slime</b>"
+        },
+        {
+          "id": "dq1.kill.73",
+          "text": "Bestiary #073 · <b>Rampage</b>"
+        },
+        {
+          "id": "dq1.kill.74",
+          "text": "Bestiary #074 · <b>Lump Shaman</b>"
+        },
+        {
+          "id": "dq1.kill.75",
+          "text": "Bestiary #075 · <b>Dragonfly</b>"
+        },
+        "Enter the pulsing ring inside the mountain valley south of the cave.",
+        {
+          "id": "dq1.weeping.1",
+          "text": "Open the red and blue chests · Strength Ring and Spiked Armour",
+          "spot": "Treasure clearing south of Weeping Isle",
+          "secret": [
+            8,
+            716,
+            818
+          ]
+        },
+        {
+          "id": "dq1.medal.26",
+          "text": "<b>Mini Medal #26</b> · South of Weeping Isle · Unlocked chest beside the three coloured chests",
+          "spot": "Treasure clearing south of Weeping Isle"
+        },
+        "!Leave the black chest until you have the Ultimate Key.",
+        "#Weeping Isle · L1 entrance",
+        "Follow the valley north to the cave on the coast. Enter and follow the path NW. The numbers in the floor map pair each doorway with its destination.",
+        {
+          "id": "dq1.weeping.2",
+          "text": "At the central fork take the north branch · Hextract"
+        },
+        {
+          "id": "dq1.weeping.3",
+          "text": "Double back and follow the south branch · Musk"
+        },
+        {
+          "id": "dq1.weeping.4",
+          "text": "SW spur · Search the middle of the open patch · Zombie Mail"
+        },
+        "Walk up the west side, past stairs 1. Explore both branches at the top.",
+        {
+          "id": "dq1.medal.27",
+          "text": "<b>Mini Medal #27</b> · Weeping Isle L1 · Chest at the end of the far NW branch",
+          "floorPin": [
+            "map8",
+            0,
+            3,
+            16
+          ]
+        },
+        {
+          "id": "dq1.weeping.5",
+          "text": "Other NW branch · Search its north edge · Choker"
+        },
+        {
+          "id": "dq1.kill.76",
+          "text": "Bestiary #076 · <b>Handsome Crab</b>"
+        },
+        {
+          "id": "dq1.kill.77",
+          "text": "Bestiary #077 · <b>Man O' War</b>"
+        },
+        {
+          "id": "dq1.kill.78",
+          "text": "Bestiary #078 · <b>Minidemon</b>"
+        },
+        {
+          "id": "dq1.kill.79",
+          "text": "Bestiary #079 · <b>Heyedra</b>"
+        },
+        "#Weeping Isle · L2 west and L1 north",
+        "Take stairs 1. Walk north through the western room before taking stairs 2.",
+        {
+          "id": "dq1.weeping.6",
+          "text": "West room · 4,452 G",
+          "floorPin": [
+            "map8",
+            0,
+            68,
+            30
+          ]
+        },
+        "Climb stairs 2 and check the east end of the upper passage on L1.",
+        {
+          "id": "dq1.weeping.7",
+          "text": "North room · Coagulant",
+          "floorPin": [
+            "map8",
+            0,
+            37,
+            16
+          ]
+        },
+        "Follow the passage to exit 3. Walk around the outside ledge to door 4. Take stairs 5 in the small room.",
+        "#Weeping Isle · L2 southeast and exterior",
+        "Follow the bend down through the SE room. Check the loop before leaving through 6.",
+        {
+          "id": "dq1.medal.28",
+          "text": "<b>Mini Medal #28</b> · Weeping Isle L2 · Chest in the SE loop between stairs 5 and exit 6",
+          "floorPin": [
+            "map8",
+            0,
+            88,
+            46
+          ]
+        },
+        {
+          "id": "dq1.kill.80",
+          "text": "Bestiary #080 · <b>Vis Mager</b>"
+        },
+        {
+          "id": "dq1.kill.81",
+          "text": "Bestiary #081 · <b>Gargoyle</b>"
+        },
+        "Outside, walk left to door 7. Follow the corridor to exit 8 and search the whole isolated ledge.",
+        {
+          "id": "dq1.scroll.19",
+          "text": "Weeping Isle · Outside past passage 7–8 · Read the <b>Kacrack Scroll</b>"
+        },
+        {
+          "id": "dq1.weeping.8",
+          "text": "Thorn Whip, Magic Water ×3 and Staff of Sentencing"
+        },
+        {
+          "id": "dq1.weeping.9",
+          "text": "Jeeper Creepers ×2 and <b>Stardust</b> · Keep for the fifth sigil"
+        },
+        "#Weeping Isle · L2 central chamber",
+        "Retrace 8 to 7. Follow the lower ledge to door 9. Cross the small room to stairs 10. Follow the winding path north, then check the spur just below the large chamber.",
+        {
+          "id": "dq1.weeping.10",
+          "text": "Central branch approached from the west · Seed of Magic",
+          "floorPin": [
+            "map8",
+            0,
+            79,
+            29
+          ]
+        },
+        "Heal before entering. Open with Wild Side and use Kacrack against the group.",
+        {
+          "id": "dq1.weeping.11",
+          "text": "Defeat six Dragonflies and return to Cantlin"
+        },
+        "!<b>Departure audit</b> · 28 medals · 19 scrolls · 91 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Weeping Isle · L1 entrance": [
+          "map8"
+        ],
+        "#Weeping Isle · L2 west and L1 north": [
+          "map8"
+        ],
+        "#Weeping Isle · L2 southeast and exterior": [
+          "map8"
+        ],
+        "#Weeping Isle · L2 central chamber": [
+          "map8"
+        ]
+      },
+      "atlas": {
+        "map8": [
+          "Weeping Isle",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25688?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25688-dq1-weeping-isle-map"
+        ]
+      }
+    },
+    {
+      "slug": "ultimate",
+      "title": "Cantlin, Faerie Village & the Ultimate Key",
+      "chapter": "The Ultimate Key",
+      "places": [
+        21,
+        10,
+        7
+      ],
+      "lines": [
+        "#Cantlin · Cemetery",
+        "After the scenes in town, walk to the graves where you found medal 25.",
+        {
+          "id": "dq1.ultimate.1",
+          "text": "Watch the cemetery scene"
+        },
+        "#Faerie Village and Kol",
+        "Heal before Zooming to Faerie Village. Use Undead Undoer against the Dragon Zombies.",
+        {
+          "id": "dq1.ultimate.2",
+          "text": "Defeat both Dragon Zombies"
+        },
+        {
+          "id": "dq1.kill.87",
+          "text": "Bestiary #087 · <b>Dragon Zombie</b>"
+        },
+        "!The dwarves’ shop is open now. Save your gold on a Mirror Shield. There’s one in a chest later.",
+        "Heal, save and Zoom to Kol. The fight starts when you enter. Use Attack Attacker to reduce incoming physical damage and Moreheal to recover.",
+        {
+          "id": "dq1.ultimate.3",
+          "text": "Defeat Spiketail · Collect the <b>Ultimate Key</b>"
+        },
+        {
+          "id": "dq1.kill.112",
+          "text": "Bestiary #112 · <b>Spiketail</b>"
+        },
+        "#Tantegel · Black locks",
+        "Zoom to Tantegel. Revisit the upstairs room in town, then go to the church.",
+        {
+          "id": "dq1.ultimate.4",
+          "text": "House 2F · Hextract ×3"
+        },
+        {
+          "id": "dq1.medal.29",
+          "text": "<b>Mini Medal #29</b> · Tantegel · Unlock the prison upstairs in the church and search the cell"
+        },
+        {
+          "id": "dq1.ultimate.5",
+          "text": "Prison · Spider Web"
+        },
+        "Head to the castle and open the west room on 1F.",
+        {
+          "id": "dq1.scroll.20",
+          "text": "Tantegel Castle · West treasury on 1F · Read the <b>Snoop Scroll</b>"
+        },
+        {
+          "id": "dq1.ultimate.6",
+          "text": "Remaining treasure · 12,000 G, Elfin Elixir and Headsman’s Axe"
+        },
+        "!Nose for Treasure counts remaining finds. Cast Snoop to light up their precise positions.",
+        "#Citadel, Rimuldar and Wayfarer’s Inn",
+        "Zoom to the Citadel. Open both black chests before speaking to the Monarch.",
+        {
+          "id": "dq1.medal.30",
+          "text": "<b>Mini Medal #30</b> · Medal Citadel · Left black chest"
+        },
+        {
+          "id": "dq1.ultimate.7",
+          "text": "Other chest · Demon Whip (cursed)"
+        },
+        {
+          "id": "dq1.ultimate.8",
+          "text": "30 medals · Saviour’s Staff"
+        },
+        "Zoom to Rimuldar and visit the church.",
+        {
+          "id": "dq1.ultimate.9",
+          "text": "Prison · Sage’s Elixir"
+        },
+        "Zoom to Wayfarer’s Inn. Climb down the well again.",
+        {
+          "id": "dq1.ultimate.10",
+          "text": "Well · Seed of Stamina, Sage’s Elixir and cursed Mask of Implacability"
+        },
+        "#Cantlin and Cave of the Dwarves",
+        "Zoom to Cantlin. Stop on the bridge before going to the NE house.",
+        {
+          "id": "dq1.ultimate.11",
+          "text": "Speak with Zalen · Fourth meeting"
+        },
+        {
+          "id": "dq1.medal.31",
+          "text": "<b>Mini Medal #31</b> · Cantlin · NE house · Black chest upstairs"
+        },
+        "Zoom to the Cave of the Dwarves. If you appear on B3, use Evac and walk back in from outside.",
+        {
+          "id": "dq1.medal.32",
+          "text": "<b>Mini Medal #32</b> · Cave of the Dwarves B1 · Locked room immediately west of the entrance",
+          "floorPin": [
+            "map0",
+            0,
+            4.5,
+            28
+          ]
+        },
+        "#Weeping Isle · Return for the shield",
+        "Zoom to Weeping Isle. Walk south through the mountain valley to the treasure clearing.",
+        {
+          "id": "dq1.ultimate.12",
+          "text": "Open the last black chest · Agility Ring"
+        },
+        "Return to the cave. Follow doors 1 through 6 in order. Go left through 7 and 8 again.",
+        {
+          "id": "dq1.ultimate.13",
+          "text": "Black chest on the Stardust ledge · <b>Erdrick’s Shield</b>"
+        },
+        "Go back through 8 and 7. Take 9 and 10 to the Dragonfly chamber. Use Peep and Snoop.",
+        {
+          "id": "dq1.ultimate.14",
+          "text": "Rabbit Tail, Rousing Ring and Ice Shield"
+        },
+        {
+          "id": "dq1.ultimate.15",
+          "text": "Defeat the Mimic"
+        },
+        {
+          "id": "dq1.kill.82",
+          "text": "Bestiary #082 · <b>Mimic</b>"
+        },
+        {
+          "id": "dq1.ultimate.16",
+          "text": "Ruby Wristband, Copper Sword and Oomph Powder"
+        },
+        {
+          "id": "dq1.ultimate.17",
+          "text": "Garish Garb and Pirate King’s Pendant"
+        },
+        "Zoom to Faerie Village and visit the Craft-Master.",
+        {
+          "id": "dq1.ultimate.18",
+          "text": "Give the Stardust for the Star Sigil · 5 of 5"
+        },
+        "!<b>Departure audit</b> · 32 medals · 20 scrolls · 94 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Citadel, Rimuldar and Wayfarer’s Inn": [
+          "map1"
+        ],
+        "#Cantlin and Cave of the Dwarves": [
+          "map0"
+        ],
+        "#Weeping Isle · Return for the shield": [
+          "map8"
+        ]
+      },
+      "atlas": {
+        "map1": [
+          "Medal Citadel",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
+        ],
+        "map0": [
+          "Cave of the Dwarves",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25685-dq1-cave-of-the-dwarves-map"
+        ],
+        "map8": [
+          "Weeping Isle",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25688?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25688-dq1-weeping-isle-map"
+        ]
+      }
+    },
+    {
+      "slug": "lyre",
+      "title": "Grave of Galen & the Lyre of Ire",
+      "chapter": "The Rainbow Drop",
+      "places": [
+        5,
+        10
+      ],
+      "lines": [
+        "#Galenholm · Grave of Galen B1",
+        "Zoom to Galenholm and watch the scene. Return through the dock building to the tomb. Take the SW route on B1 to the black door.",
+        {
+          "id": "dq1.lyre.1",
+          "text": "Pot beyond the door · Medicinal Herb"
+        },
+        "#Grave of Galen · B2",
+        "Descend stairs 1. Walk west along the north wall past stairs 2 and 3. At the west wall turn south and check the barrels to your left.",
+        {
+          "id": "dq1.lyre.3",
+          "text": "West barrels · Spider Web ×2 and 34 G"
+        },
+        "Explore the centre before leaving. Use Peep and heal before each trapped chest.",
+        {
+          "id": "dq1.lyre.4",
+          "text": "Central chest · Mimic",
+          "floorPin": [
+            "map6",
+            0,
+            89,
+            37
+          ]
+        },
+        {
+          "id": "dq1.kill.83",
+          "text": "Bestiary #083 · <b>Skeleton Swordsman</b>"
+        },
+        {
+          "id": "dq1.kill.84",
+          "text": "Bestiary #084 · <b>Spitegeist</b>"
+        },
+        {
+          "id": "dq1.kill.85",
+          "text": "Bestiary #085 · <b>Ghoul</b>"
+        },
+        {
+          "id": "dq1.kill.88",
+          "text": "Bestiary #088 · <b>Umbra</b>"
+        },
+        {
+          "id": "dq1.kill.89",
+          "text": "Bestiary #089 · <b>Skelegon</b>"
+        },
+        "#Grave of Galen · B3 side passages",
+        "Descend stairs 4 in the centre. Turn east at the bottom of the passage.",
+        {
+          "id": "dq1.lyre.5",
+          "text": "Central chest · Mimic",
+          "floorPin": [
+            "map6",
+            0,
+            31,
+            81
+          ]
+        },
+        "Go back up 4 and return to the north corridor of B2. From the NE corner count two stairs going west. Take the second one (3). Follow the corridor west and take the north branch at the fork.",
+        {
+          "id": "dq1.scroll.21",
+          "text": "Grave of Galen B3 · NW chest · Read the <b>Kacrackle Slash Scroll</b>",
+          "floorPin": [
+            "map6",
+            0,
+            7,
+            58
+          ]
+        },
+        "Go back to the fork, then south to the bottom junction. Head north on the other path and take the second left.",
+        {
+          "id": "dq1.lyre.6",
+          "text": "Search the pots along the lower corridor · Seed of Agility and Dark Robe",
+          "floorPin": [
+            "map6",
+            0,
+            27,
+            88
+          ]
+        },
+        "Return to the bottom junction. Follow the corridor east, then north to stairs 5. Go up to B2 and turn west. Look along the north edge of this corridor.",
+        {
+          "id": "dq1.lyre.2",
+          "text": "South pots · Seed of Life and Seed of Stamina"
+        },
+        "#Grave of Galen · Statue and B4",
+        "Keep west and go down stairs 6. Follow the passage to the east turn and walk north toward the mermaid statue.",
+        {
+          "id": "dq1.medal.33",
+          "text": "<b>Mini Medal #33</b> · Grave of Galen B3 · Search the floor in front of the large statue near stairs 7",
+          "floorPin": [
+            "map6",
+            0,
+            16,
+            75
+          ]
+        },
+        "Continue north to stairs 7. Descend and head SE.",
+        {
+          "id": "dq1.lyre.7",
+          "text": "B4 chest · Magic Water ×2",
+          "floorPin": [
+            "map6",
+            0,
+            94,
+            60
+          ]
+        },
+        "Follow the south wall west and take the steps down. Circle back east along the lower level to stairs 8. Search the centre of the round room.",
+        {
+          "id": "dq1.lyre.8",
+          "text": "Recover the <b>Lyre of Ire</b>",
+          "floorPin": [
+            "map6",
+            0,
+            65,
+            61
+          ]
+        },
+        "#Faerie Village and Galenholm",
+        "Zoom to Faerie Village. If the scene doesn’t start, check your inventory for Soul, Water, Moon, Sun and Star.",
+        {
+          "id": "dq1.lyre.9",
+          "text": "Watch the five-sigil scene"
+        },
+        "Zoom to Galenholm and walk to the beach.",
+        {
+          "id": "dq1.lyre.10",
+          "text": "Meet Zalen for the fifth time"
+        },
+        "!<b>Departure audit</b> · 33 medals · 21 scrolls · 99 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Galenholm · Grave of Galen B1": [
+          "map6",
+          "map5"
+        ],
+        "#Grave of Galen · B2": [
+          "map6"
+        ],
+        "#Grave of Galen · B3 side passages": [
+          "map6"
+        ],
+        "#Grave of Galen · Statue and B4": [
+          "map6"
+        ],
+        "#Faerie Village and Galenholm": [
+          "map5"
+        ]
+      },
+      "atlas": {
+        "map6": [
+          "Grave of Galen",
+          "All floors",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691-dq1-grave-of-galen-map"
+        ],
+        "map5": [
+          "Galenholm",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
+        ]
+      }
+    },
+    {
+      "slug": "tower",
+      "title": "Shrine of Rain · Tower and Rubiss",
+      "chapter": "The Rainbow Drop",
+      "places": [
+        8
+      ],
+      "lines": [
+        "#Shrine of Rain · 1F and 2F",
+        "Zoom to the Shrine of Rain. Approach the Sage’s usual position. Climb north and unlock the metal gate.",
+        {
+          "id": "dq1.tower.1",
+          "text": "1F · East chest · Dieamend"
+        },
+        "Take the west stairs up. Cross to the east side and turn north.",
+        {
+          "id": "dq1.tower.2",
+          "text": "2F · North barrel on the east side · Unsealant"
+        },
+        {
+          "id": "dq1.kill.90",
+          "text": "Bestiary #090 · <b>Freezing Fog</b>"
+        },
+        {
+          "id": "dq1.kill.91",
+          "text": "Bestiary #091 · <b>Stone Golem</b>"
+        },
+        "#Shrine of Rain · 3F and 4F",
+        "Climb to 3F. Walk north from the stairs first.",
+        {
+          "id": "dq1.medal.34",
+          "text": "<b>Mini Medal #34</b> · Shrine of Rain 3F · Barrel north of the east landing"
+        },
+        {
+          "id": "dq1.tower.3",
+          "text": "Cross to the west room · Central chest · Oomph Powder"
+        },
+        "Return east and climb to 4F.",
+        {
+          "id": "dq1.tower.4",
+          "text": "Search the square tile at the east landing · Seed of Life"
+        },
+        {
+          "id": "dq1.tower.5",
+          "text": "West side · Pots under the stairs · 436 G and Seed of Strength"
+        },
+        "#Shrine of Rain · 5F and summit",
+        "Climb to 5F. Head east to the far NE room, then turn south.",
+        {
+          "id": "dq1.tower.6",
+          "text": "NE pot · Seed of Luck"
+        },
+        {
+          "id": "dq1.tower.7",
+          "text": "Next room · West and east chests · Full Moon Ring and Special Medicine"
+        },
+        "Go south, then west through the intersection. Turn north into the western room.",
+        {
+          "id": "dq1.tower.8",
+          "text": "West pots · Seed of Defence and Pure Water"
+        },
+        "Return to the intersection. Heal before going north. Bring an Unsealant in case Goregoyle seals your spells. Use Magic Barrier against Kaswoosh and Miracle Slash if you cannot cast Heal.",
+        {
+          "id": "dq1.tower.9",
+          "text": "Defeat Goregoyle and finish the Rubiss scenes"
+        },
+        {
+          "id": "dq1.kill.113",
+          "text": "Bestiary #113 · <b>Goregoyle</b>"
+        },
+        {
+          "id": "dq1.medal.35",
+          "text": "<b>Mini Medal #35</b> · Shrine of Rain · Chest just left of centre in the upper chamber reached from the 5F intersection"
+        },
+        "Go back to the shrine entrance and speak with the Sage of Rain.",
+        {
+          "id": "dq1.tower.10",
+          "text": "Receive the <b>Staff of Rain</b>"
+        },
+        "Zoom to the Medal Citadel and speak with the Monarch.",
+        {
+          "id": "dq1.scroll.22",
+          "text": "Medal Citadel · 35 medals · Read the <b>Meditation Scroll</b>"
+        },
+        "!<b>Departure audit</b> · 35 medals · 22 scrolls · 102 bestiary entries if fully cleared."
+      ],
+      "floors": {},
+      "atlas": {}
+    },
+    {
+      "slug": "rubiss",
+      "title": "Rubiss’s secret spots & Erdrick’s armour",
+      "chapter": "The Rainbow Drop",
+      "places": [
+        1,
+        4,
+        10,
+        15,
+        13
+      ],
+      "lines": [
+        "#Tantegel and Roadside Inn",
+        "Five new rings appear after summoning Rubiss. Collect the Duplic Hat before the next boss. Zoom to Tantegel and walk NW toward the mountain pass.",
+        {
+          "id": "dq1.rubiss.1",
+          "text": "Chest · Dieamend",
+          "spot": "Forest NW of Tantegel",
+          "secret": [
+            11,
+            399,
+            465
+          ]
+        },
+        "Zoom to Roadside Inn. Leave by the south exit and follow the coast SE toward the mountains.",
+        {
+          "id": "dq1.rubiss.2",
+          "text": "Cast Snoop by the SW tree near the south exit · Duplic Hat",
+          "spot": "Mountain clearing SE of Roadside Inn",
+          "secret": [
+            12,
+            313,
+            447
+          ]
+        },
+        {
+          "id": "dq1.rubiss.3",
+          "text": "Black chest · Mirror Shield",
+          "spot": "Mountain clearing SE of Roadside Inn"
+        },
+        "#Damdara · Knight Aberrant",
+        "Zoom to Damdara. Equip the Duplic Hat, heal and save. Go east from the central building, cast Safe Passage and cross the poison toward the knight.",
+        "!Use Wild Side and your strongest single-target spell. If HP is falling faster than you can attack, use Miracle Slash to heal while dealing damage.",
+        {
+          "id": "dq1.rubiss.4",
+          "text": "Defeat the Knight Aberrant · Search the treasure beyond him for <b>Erdrick’s Armour</b>"
+        },
+        {
+          "id": "dq1.kill.109",
+          "text": "Bestiary #109 · <b>Knight Aberrant</b>"
+        },
+        "#Rimuldar · Eastern forest",
+        "Zoom to Rimuldar. Go NE around the mountains to the east coast, just east of the palm-tree clearing.",
+        {
+          "id": "dq1.rubiss.5",
+          "text": "Pot · Seed of Strength",
+          "spot": "East coast NE of Rimuldar",
+          "secret": [
+            15,
+            1044,
+            652
+          ]
+        },
+        {
+          "id": "dq1.rubiss.6",
+          "text": "Chest · Sword of Ruin (cursed)",
+          "spot": "East coast NE of Rimuldar"
+        },
+        "!<b>Departure audit</b> · 35 medals · 22 scrolls · 103 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Damdara · Knight Aberrant": [
+          "map3"
+        ]
+      },
+      "atlas": {
+        "map3": [
+          "Damdara",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25689-dq1-damdara-map"
+        ]
+      }
+    },
+    {
+      "slug": "spirit",
+      "title": "Shrine of the Spirit & Sanctum",
+      "chapter": "The Rainbow Drop",
+      "places": [
+        21,
+        23,
+        18
+      ],
+      "lines": [
+        "#Cantlin · Eastern shore",
+        "Zoom to Cantlin. Leave town and walk east into the woods.",
+        {
+          "id": "dq1.spark.40",
+          "text": "Forest east of the walls · 613 G, Light Shield, Edged Boomerang",
+          "sparkles": [
+            [
+              40,
+              800,
+              971
+            ]
+          ]
+        },
+        "Turn NE toward the narrow strip of land beside the sea.",
+        {
+          "id": "dq1.spark.45",
+          "text": "North end of the east coast · Prayer Ring, Anti-Freeze Earrings",
+          "sparkles": [
+            [
+              45,
+              846,
+              935
+            ]
+          ]
+        },
+        "Follow the beach south to the ring east of the mountain ridge.",
+        {
+          "id": "dq1.spirit.1",
+          "text": "Barrel · Twitching Powder",
+          "spot": "Sea-facing clearing NE of the shrine",
+          "secret": [
+            9,
+            858,
+            1031
+          ]
+        },
+        {
+          "id": "dq1.spirit.2",
+          "text": "Search just north of the SW boulder and check the barrels · 8,803 G",
+          "spot": "Sea-facing clearing NE of the shrine"
+        },
+        "Continue south. Cast Safe Passage before crossing the purple ground. Stop at the south shore below the shrine.",
+        {
+          "id": "dq1.spark.44",
+          "text": "Southern marsh · Hextract, Seed of Strength, Dieamend",
+          "sparkles": [
+            [
+              44,
+              819,
+              1110
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.93",
+          "text": "Bestiary #093 · <b>Bloody Hand</b>"
+        },
+        {
+          "id": "dq1.kill.94",
+          "text": "Bestiary #094 · <b>Troll</b>"
+        },
+        {
+          "id": "dq1.kill.95",
+          "text": "Bestiary #095 · <b>Blue Dragon</b>"
+        },
+        "#Shrine of the Spirit · Armageddon",
+        "Walk north into the shrine. Check the rubble on the left near the entrance before going farther.",
+        {
+          "id": "dq1.medal.36",
+          "text": "<b>Mini Medal #36</b> · Shrine of the Spirit 1F · Search the rubble NW of the entrance"
+        },
+        "Heal and save. Equip the Duplic Hat. Use Wild Side and Kazap if learned. If Bounce appears, switch to physical skills and heal with Meditation.",
+        {
+          "id": "dq1.spirit.3",
+          "text": "Defeat Armageddon · Receive the Sacred Amulet and let it change into the Mark of Erdrick"
+        },
+        {
+          "id": "dq1.kill.114",
+          "text": "Bestiary #114 · <b>Armageddon</b>"
+        },
+        {
+          "id": "dq1.spirit.4",
+          "text": "Search behind the chair · Sage’s Elixir"
+        },
+        "#Sanctum · Rainbow Drop",
+        "Zoom to Sanctum on the small SE island. Check that you have the Sunstone, Staff of Rain and Mark of Erdrick.",
+        {
+          "id": "dq1.spirit.5",
+          "text": "Speak with the Sage of Rainbows · Receive the <b>Rainbow Drop</b>"
+        },
+        "!<b>Departure audit</b> · 36 medals · 22 scrolls · 107 bestiary entries if fully cleared."
+      ]
+    },
+    {
+      "slug": "zalen",
+      "title": "Western Isle, Zalen & final preparations",
+      "chapter": "The Rainbow Drop",
+      "places": [
+        10,
+        16,
+        8,
+        13
+      ],
+      "lines": [
+        "#Faerie Village and the repaired bridge",
+        "Zoom to Faerie Village and walk NW to the mountain edge.",
+        {
+          "id": "dq1.medal.37",
+          "text": "<b>Mini Medal #37</b> · NW of Faerie Village · Barrel inside the new clearing",
+          "spot": "Clearing NW of Faerie Village",
+          "secret": [
+            13,
+            413,
+            673
+          ]
+        },
+        {
+          "id": "dq1.zalen.1",
+          "text": "Other barrel and chest · Slippery Sap and 7,244 G",
+          "spot": "Clearing NW of Faerie Village"
+        },
+        "Zoom to Damdara. Follow the SE edge of the desert toward the repaired bridge. Look on the NW side of the crossing.",
+        {
+          "id": "dq1.medal.38",
+          "text": "<b>Mini Medal #38</b> · NW of the repaired bridge · Search the hanging bag",
+          "spot": "Clearing NW of the repaired bridge",
+          "secret": [
+            14,
+            449,
+            914
+          ]
+        },
+        {
+          "id": "dq1.zalen.2",
+          "text": "Barrel · Pot Lid",
+          "spot": "Clearing NW of the repaired bridge"
+        },
+        {
+          "id": "dq1.zalen.3",
+          "text": "Search by the bush near the small western rocks · Yggdrasil Dress Coat",
+          "spot": "Clearing NW of the repaired bridge"
+        },
+        "#Zalen · Western Isle",
+        "Zoom to the Field of Flowers. If Zalen is missing, check the meetings in Forgotten Ruins, Nameless Ruins, Damdara, Cantlin and on Galenholm beach.",
+        {
+          "id": "dq1.zalen.4",
+          "text": "Watch the scene in the flowers"
+        },
+        "Zoom to the Shrine of Rain. Speak to Dream-Whisperer to travel to Western Isle.",
+        {
+          "id": "dq1.zalen.5",
+          "text": "Pick up <b>Erdrick’s Helm</b> in front of you"
+        },
+        {
+          "id": "dq1.zalen.6",
+          "text": "Check the bare patch SE of the grave · Two-Leaf Clover"
+        },
+        {
+          "id": "dq1.medal.39",
+          "text": "<b>Mini Medal #39</b> · Western Isle · Walk the northernmost pier to the very end and search"
+        },
+        "Speak to Dream-Whisperer to return. Zoom to Rimuldar and speak to Zalen.",
+        {
+          "id": "dq1.zalen.7",
+          "text": "Steam · A New Song of Erdrick"
+        },
+        "#Faerie Village · Master Crafter",
+        "Zoom to Faerie Village. Ask the Craft-Master to make each recipe once.",
+        {
+          "id": "dq1.zalen.8",
+          "text": "Pure Water → Holy Water"
+        },
+        {
+          "id": "dq1.zalen.9",
+          "text": "Spider Web → Tangleweb"
+        },
+        {
+          "id": "dq1.zalen.10",
+          "text": "Twitching Powder → Coagulant"
+        },
+        {
+          "id": "dq1.zalen.11",
+          "text": "Hextract → Oomph Powder"
+        },
+        {
+          "id": "dq1.zalen.12",
+          "text": "Frazzled Feathers → Chimaera Wing"
+        },
+        {
+          "id": "dq1.zalen.13",
+          "text": "Jeeper Creeper → Musk"
+        },
+        {
+          "id": "dq1.zalen.14",
+          "text": "Slippery Sap → Unsealant"
+        },
+        {
+          "id": "dq1.zalen.15",
+          "text": "Two-Leaf Clover → Strong Medicine"
+        },
+        "#Citadel · Medal rewards",
+        "Zoom to the Citadel and hand over your medals.",
+        {
+          "id": "dq1.zalen.16",
+          "text": "37 medals · Metal Wing Boomerang"
+        },
+        {
+          "id": "dq1.zalen.17",
+          "text": "39 medals · War Drum"
+        },
+        "!<b>Departure audit</b> · 39 medals · 22 scrolls · 107 bestiary entries if fully cleared."
+      ],
+      "floors": {
+        "#Citadel · Medal rewards": [
+          "map1"
+        ]
+      },
+      "atlas": {
+        "map1": [
+          "Medal Citadel",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
+        ]
+      }
+    },
+    {
+      "slug": "dragonlord",
+      "title": "Dragonlord’s Castle · Erdrick’s Legacy & finale",
+      "chapter": "The Dragonlord",
+      "places": [
+        13,
+        24
+      ],
+      "lines": [
+        "#Rainbow bridge · Central island",
+        "Zoom to Rimuldar. Walk NW to the coast facing the central island. Use the Rainbow Drop at the narrow gap and cross the bridge.",
+        {
+          "id": "dq1.dragonlord.1",
+          "text": "Create the crossing and reach the central island"
+        },
+        "Follow the winding route south around the mountain wall.",
+        {
+          "id": "dq1.spark.48",
+          "text": "South of the castle · Frazzled Feathers ×2, Hextract",
+          "sparkles": [
+            [
+              48,
+              536,
+              663
+            ]
+          ]
+        },
+        "Continue north up the western approach. Save outside the castle.",
+        {
+          "id": "dq1.kill.98",
+          "text": "Bestiary #098 · <b>Tearwolf</b>"
+        },
+        {
+          "id": "dq1.kill.99",
+          "text": "Bestiary #099 · <b>Great Troll</b>"
+        },
+        "#Dragonlord’s Castle · 1F and side stairs",
+        "!Liquid Metal Slimes appear near the entrance. If you still need levels for Gigaslash, this is a good place to train. Use Whistle for quick battles.",
+        {
+          "id": "dq1.kill.100",
+          "text": "Bestiary #100 · <b>One-Man Army</b>"
+        },
+        {
+          "id": "dq1.kill.101",
+          "text": "Bestiary #101 · <b>Liquid Metal Slime</b>"
+        },
+        {
+          "id": "dq1.kill.102",
+          "text": "Bestiary #102 · <b>Eyelasher</b>"
+        },
+        {
+          "id": "dq1.kill.103",
+          "text": "Bestiary #103 · <b>Knight Abhorrent</b>"
+        },
+        {
+          "id": "dq1.kill.104",
+          "text": "Bestiary #104 · <b>Dread Dragon</b>"
+        },
+        "Check the two northern chests if you want to open everything. Both are empty.",
+        "Follow the east corridor to the empty chest, continue south and turn into the room to the east. Walk north to the tile.",
+        {
+          "id": "dq1.dragonlord.2",
+          "text": "North tile · Steel Broadsword"
+        },
+        "Take the east stairs down to B1. Pass the empty east chest and approach the NE branch from the right.",
+        {
+          "id": "dq1.dragonlord.3",
+          "text": "NE branch · Cower Ring (cursed)"
+        },
+        "Return to 1F and take the west stairs down. The chest to the south is empty.",
+        {
+          "id": "dq1.dragonlord.4",
+          "text": "Search the central spur from the left · Seed of Wisdom"
+        },
+        "Return upstairs and enter the throne room.",
+        {
+          "id": "dq1.dragonlord.5",
+          "text": "Inspect the cracked floor left of the throne · Frazzled Feathers"
+        },
+        "#Dragonlord’s Castle · B2 and B3",
+        "Stand behind the throne and examine it. Follow the passage down to B2.",
+        {
+          "id": "dq1.dragonlord.6",
+          "text": "West and east chests · Ruinous Shield and Hapless Helm · Both cursed"
+        },
+        {
+          "id": "dq1.dragonlord.7",
+          "text": "South chest · Mimic"
+        },
+        "Descend to B3 and start in the SW.",
+        {
+          "id": "dq1.dragonlord.8",
+          "text": "SW pair · 502 G and Medicinal Herb"
+        },
+        {
+          "id": "dq1.dragonlord.9",
+          "text": "West chest · Mimic"
+        },
+        {
+          "id": "dq1.dragonlord.10",
+          "text": "Take the NE stairs down to the isolated chest · Hate Mail (cursed)"
+        },
+        "#Dragonlord’s Castle · B4 and B5",
+        "Return to B3 and take the other way down to the main part of B4.",
+        {
+          "id": "dq1.dragonlord.11",
+          "text": "NW chest · Mimic"
+        },
+        "Of the two central stairways, take the left one first. Stay on this route until you reach the sword.",
+        {
+          "id": "dq1.dragonlord.12",
+          "text": "Collect <b>Erdrick’s Sword</b>"
+        },
+        {
+          "id": "dq1.dragonlord.13",
+          "text": "Equip Erdrick’s Sword, Shield, Helm and Armour together · Erdrick’s Legacy"
+        },
+        "Return to B4. Take the right of the two central stairways down to the isolated northern section of B5.",
+        {
+          "id": "dq1.medal.40",
+          "text": "<b>Mini Medal #40</b> · Dragonlord’s Castle B5 · Northern chest via the centre-right stairs on B4"
+        },
+        "Back on B4, take the far NE stairs to the rest of B5.",
+        {
+          "id": "dq1.dragonlord.14",
+          "text": "South chest · Double-Edged Sword"
+        },
+        {
+          "id": "dq1.dragonlord.15",
+          "text": "West chest · Mimic"
+        },
+        "#Dragonlord’s Castle · B6 shortcut",
+        "Descend to B6. Use Peep on the nine chests and heal before fighting the Mimic.",
+        {
+          "id": "dq1.dragonlord.16",
+          "text": "Chimaera Wing, 500 G and Dieamend"
+        },
+        {
+          "id": "dq1.dragonlord.17",
+          "text": "Mimic, Prayer Ring and 420 G"
+        },
+        {
+          "id": "dq1.dragonlord.18",
+          "text": "Medicinal Herb, Waistband and Seed of Magic"
+        },
+        {
+          "id": "dq1.dragonlord.19",
+          "text": "Watch the B6 scene and activate the warp back to the entrance"
+        },
+        "#Medal Citadel · Achievement check",
+        "Take the shortcut out and Zoom to the Citadel.",
+        {
+          "id": "dq1.dragonlord.20",
+          "text": "40 medals · Collect the Gringham Whip · Medal Maniac"
+        },
+        "!Check Steam before grinding. Some achievements are shared with DQ II. A complete bestiary is optional.",
+        {
+          "id": "dq1.dragonlord.21",
+          "text": "Learn Gigaslash at level 40 and read all 22 scrolls · A Man of Many Talents"
+        },
+        "!<b>Wipeout</b> · If you have never fallen in battle, save separately before attempting this. Check Steam first since DQ II can also award it.",
+        {
+          "id": "dq1.dragonlord.22",
+          "text": "Defeat 800 enemies · Ally to Alefgard"
+        },
+        {
+          "id": "dq1.dragonlord.23",
+          "text": "Obtain 150 different items · Item Enthusiast"
+        },
+        "#Dragonlord · Both choices",
+        "Rest, save and Zoom back to the castle. Use the entrance warp to B6 and approach the throne.",
+        {
+          "id": "dq1.dragonlord.24",
+          "text": "Accept the Dragonlord’s offer first · Dealing with the Devil"
+        },
+        "You wake up in Rimuldar. Return to the castle and use the shortcut again. Refuse the offer this time.",
+        "!<b>First form</b> · Keep MP for the second fight. Use Wild Side and attack with Erdrick’s Sword. Use Meditation between hits if you need to conserve MP.",
+        {
+          "id": "dq1.dragonlord.25",
+          "text": "Defeat the first form"
+        },
+        {
+          "id": "dq1.kill.115",
+          "text": "Bestiary #115 · <b>Dragonlord</b>"
+        },
+        "!<b>Dragon form</b> · Cast Insulatle to reduce breath damage. Use Dragon Slash under Wild Side. Heal before another full round of attacks and renew protection when it fades.",
+        {
+          "id": "dq1.dragonlord.26",
+          "text": "Defeat the Dragonlord’s true form · Light Bringer"
+        },
+        {
+          "id": "dq1.kill.116",
+          "text": "Bestiary #116 · <b>Dragonlord's True Form</b>"
+        },
+        {
+          "id": "dq1.dragonlord.27",
+          "text": "Finish the ending and save your cleared adventure"
+        },
+        "!<b>Final audit</b> · 40 medals · 22 scrolls · 116 bestiary entries if fully cleared."
       ]
     }
   ],
@@ -517,6 +3783,258 @@
         "from": [
           "dq1.medal.4"
         ]
+      },
+      {
+        "id": "dq1.medals.5",
+        "name": "Forgotten Ruins · Search the containers inside the south house",
+        "from": [
+          "dq1.medal.5"
+        ]
+      },
+      {
+        "id": "dq1.medals.6",
+        "name": "Kol · Climb the stairs in the shop building and search the upstairs pot",
+        "from": [
+          "dq1.medal.6"
+        ]
+      },
+      {
+        "id": "dq1.medals.7",
+        "name": "Kol · Pot beside the NW poison patch",
+        "from": [
+          "dq1.medal.7"
+        ]
+      },
+      {
+        "id": "dq1.medals.8",
+        "name": "Shrine of Rain · NW pots on 1F",
+        "from": [
+          "dq1.medal.8"
+        ]
+      },
+      {
+        "id": "dq1.medals.9",
+        "name": "Faerie Village · NE house · Search the barrels",
+        "from": [
+          "dq1.medal.9"
+        ]
+      },
+      {
+        "id": "dq1.medals.10",
+        "name": "Craggy Cave B1 · Chest east of the first northbound passage",
+        "from": [
+          "dq1.medal.10"
+        ]
+      },
+      {
+        "id": "dq1.medals.11",
+        "name": "Wayfarer’s Chapel · Cabinet behind the red door",
+        "from": [
+          "dq1.medal.11"
+        ]
+      },
+      {
+        "id": "dq1.medals.12",
+        "name": "Tantegel Castle · East side of 2F via the red door",
+        "from": [
+          "dq1.medal.12"
+        ]
+      },
+      {
+        "id": "dq1.medals.13",
+        "name": "Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
+        "from": [
+          "dq1.medal.13"
+        ]
+      },
+      {
+        "id": "dq1.medals.14",
+        "name": "Quagmire Cave B1 · NE barrel",
+        "from": [
+          "dq1.medal.14"
+        ]
+      },
+      {
+        "id": "dq1.medals.15",
+        "name": "Rimuldar · Drawer inside the north house",
+        "from": [
+          "dq1.medal.15"
+        ]
+      },
+      {
+        "id": "dq1.medals.16",
+        "name": "Cave of the Dwarves B2 · South chest in the west room",
+        "from": [
+          "dq1.medal.16"
+        ]
+      },
+      {
+        "id": "dq1.medals.17",
+        "name": "Forest SW of Damdara · Search at the middle tree NE of the bandit",
+        "from": [
+          "dq1.medal.17"
+        ]
+      },
+      {
+        "id": "dq1.medals.18",
+        "name": "Damdara · SE pot by the stables",
+        "from": [
+          "dq1.medal.18"
+        ]
+      },
+      {
+        "id": "dq1.medals.19",
+        "name": "Damdara · Pot inside the central building",
+        "from": [
+          "dq1.medal.19"
+        ]
+      },
+      {
+        "id": "dq1.medals.20",
+        "name": "Tantegel Castle · Back garden shrine behind the blue lock",
+        "from": [
+          "dq1.medal.20"
+        ]
+      },
+      {
+        "id": "dq1.medals.21",
+        "name": "Sanctum · Search directly against the stained glass",
+        "from": [
+          "dq1.medal.21"
+        ]
+      },
+      {
+        "id": "dq1.medals.22",
+        "name": "Quagmire Cave B2 · NW chest off the northern passage",
+        "from": [
+          "dq1.medal.22"
+        ]
+      },
+      {
+        "id": "dq1.medals.23",
+        "name": "Weirdwood · First area · East chest",
+        "from": [
+          "dq1.medal.23"
+        ]
+      },
+      {
+        "id": "dq1.medals.24",
+        "name": "Wayfarer’s Inn · Search beside the rocks in the centre of the well",
+        "from": [
+          "dq1.medal.24"
+        ]
+      },
+      {
+        "id": "dq1.medals.25",
+        "name": "Cantlin · Search the rightmost gravestone",
+        "from": [
+          "dq1.medal.25"
+        ]
+      },
+      {
+        "id": "dq1.medals.26",
+        "name": "South of Weeping Isle · Unlocked chest beside the three coloured chests",
+        "from": [
+          "dq1.medal.26"
+        ]
+      },
+      {
+        "id": "dq1.medals.27",
+        "name": "Weeping Isle L1 · Chest at the end of the far NW branch",
+        "from": [
+          "dq1.medal.27"
+        ]
+      },
+      {
+        "id": "dq1.medals.28",
+        "name": "Weeping Isle L2 · Chest in the SE loop between stairs 5 and exit 6",
+        "from": [
+          "dq1.medal.28"
+        ]
+      },
+      {
+        "id": "dq1.medals.29",
+        "name": "Tantegel · Unlock the prison upstairs in the church and search the cell",
+        "from": [
+          "dq1.medal.29"
+        ]
+      },
+      {
+        "id": "dq1.medals.30",
+        "name": "Medal Citadel · Left black chest",
+        "from": [
+          "dq1.medal.30"
+        ]
+      },
+      {
+        "id": "dq1.medals.31",
+        "name": "Cantlin · NE house · Black chest upstairs",
+        "from": [
+          "dq1.medal.31"
+        ]
+      },
+      {
+        "id": "dq1.medals.32",
+        "name": "Cave of the Dwarves B1 · Locked room immediately west of the entrance",
+        "from": [
+          "dq1.medal.32"
+        ]
+      },
+      {
+        "id": "dq1.medals.33",
+        "name": "Grave of Galen B3 · Search the floor in front of the large statue near stairs 7",
+        "from": [
+          "dq1.medal.33"
+        ]
+      },
+      {
+        "id": "dq1.medals.34",
+        "name": "Shrine of Rain 3F · Barrel north of the east landing",
+        "from": [
+          "dq1.medal.34"
+        ]
+      },
+      {
+        "id": "dq1.medals.35",
+        "name": "Shrine of Rain · Chest just left of centre in the upper chamber reached from the 5F intersection",
+        "from": [
+          "dq1.medal.35"
+        ]
+      },
+      {
+        "id": "dq1.medals.36",
+        "name": "Shrine of the Spirit 1F · Search the rubble NW of the entrance",
+        "from": [
+          "dq1.medal.36"
+        ]
+      },
+      {
+        "id": "dq1.medals.37",
+        "name": "NW of Faerie Village · Barrel inside the new clearing",
+        "from": [
+          "dq1.medal.37"
+        ]
+      },
+      {
+        "id": "dq1.medals.38",
+        "name": "NW of the repaired bridge · Search the hanging bag",
+        "from": [
+          "dq1.medal.38"
+        ]
+      },
+      {
+        "id": "dq1.medals.39",
+        "name": "Western Isle · Walk the northernmost pier to the very end and search",
+        "from": [
+          "dq1.medal.39"
+        ]
+      },
+      {
+        "id": "dq1.medals.40",
+        "name": "Dragonlord’s Castle B5 · Northern chest via the centre-right stairs on B4",
+        "from": [
+          "dq1.medal.40"
+        ]
       }
     ],
     "scrolls": [
@@ -534,6 +4052,166 @@
         "place": "Galenholm · SW house · Bookshelf",
         "from": [
           "dq1.scroll.2"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.3",
+        "name": "Crack Scroll",
+        "place": "Shrine of Rain 1F · SE chest",
+        "from": [
+          "dq1.scroll.3"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.4",
+        "name": "Snub Scroll",
+        "place": "Faerie Village · West house bookshelves",
+        "from": [
+          "dq1.scroll.4"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.5",
+        "name": "Crackle Scroll",
+        "place": "Faerie Village · West house unlocked chest",
+        "from": [
+          "dq1.scroll.5"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.6",
+        "name": "Muster Strength Scroll",
+        "place": "Craggy Cave B2 · NW stairs from B1",
+        "from": [
+          "dq1.scroll.6"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.7",
+        "name": "Nose for Treasure Scroll",
+        "place": "Craggy Cave B1 · Follow the east corridor from the square room and turn south to the chest",
+        "from": [
+          "dq1.scroll.7"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.8",
+        "name": "Whistle Scroll",
+        "place": "Grave of Galen B1 · North row of three chests",
+        "from": [
+          "dq1.scroll.8"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.9",
+        "name": "Magic Barrier Scroll",
+        "place": "Rimuldar · NW house",
+        "from": [
+          "dq1.scroll.9"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.10",
+        "name": "Miracle Slash Scroll",
+        "place": "Cave of the Dwarves B1 · Via the NE stairs from eastern B2",
+        "from": [
+          "dq1.scroll.10"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.11",
+        "name": "Undead Undoer Scroll",
+        "place": "Cave of the Dwarves B2 · South chest in the north room",
+        "from": [
+          "dq1.scroll.11"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.12",
+        "name": "Wild Side Scroll",
+        "place": "Medal Citadel · 10 medals",
+        "from": [
+          "dq1.scroll.12"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.13",
+        "name": "Reheal Scroll",
+        "place": "Medal Citadel · Red chest",
+        "from": [
+          "dq1.scroll.13"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.14",
+        "name": "Demon Demeaner Scroll",
+        "place": "Damdara · Barrel in the central building",
+        "from": [
+          "dq1.scroll.14"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.15",
+        "name": "Padfoot Scroll",
+        "place": "Damdara · Search by the table and chairs north of the NE poison patch",
+        "from": [
+          "dq1.scroll.15"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.16",
+        "name": "Focus Pocus Scroll",
+        "place": "Weirdwood · Second area · Central chest",
+        "from": [
+          "dq1.scroll.16"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.17",
+        "name": "Attack Attacker Scroll",
+        "place": "Cantlin · West house upstairs",
+        "from": [
+          "dq1.scroll.17"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.18",
+        "name": "Moreheal Scroll",
+        "place": "Cantlin · West house upstairs",
+        "from": [
+          "dq1.scroll.18"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.19",
+        "name": "Kacrack Scroll",
+        "place": "Weeping Isle · Outside past passage 7–8",
+        "from": [
+          "dq1.scroll.19"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.20",
+        "name": "Snoop Scroll",
+        "place": "Tantegel Castle · West treasury on 1F",
+        "from": [
+          "dq1.scroll.20"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.21",
+        "name": "Kacrackle Slash Scroll",
+        "place": "Grave of Galen B3 · NW chest",
+        "from": [
+          "dq1.scroll.21"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.22",
+        "name": "Meditation Scroll",
+        "place": "Medal Citadel · 35 medals",
+        "from": [
+          "dq1.scroll.22"
         ]
       }
     ],
@@ -638,625 +4316,833 @@
         "id": "dq1.beast.13",
         "name": "Healslime",
         "place": "Eastern Tantegel Region",
-        "from": []
+        "from": [
+          "dq1.kill.13"
+        ]
       },
       {
         "id": "dq1.beast.14",
         "name": "Funghoul",
         "place": "Eastern Tantegel Region",
-        "from": []
+        "from": [
+          "dq1.kill.14"
+        ]
       },
       {
         "id": "dq1.beast.15",
         "name": "Putrefido",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.15"
+        ]
       },
       {
         "id": "dq1.beast.16",
         "name": "Bag O' Laughs",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.16"
+        ]
       },
       {
         "id": "dq1.beast.17",
         "name": "Dragonfry",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.17"
+        ]
       },
       {
         "id": "dq1.beast.18",
         "name": "Scorpion",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.18"
+        ]
       },
       {
         "id": "dq1.beast.19",
         "name": "Corpse Corporal",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.19"
+        ]
       },
       {
         "id": "dq1.beast.20",
         "name": "Illerpillar",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.20"
+        ]
       },
       {
         "id": "dq1.beast.21",
         "name": "Crabid",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.21"
+        ]
       },
       {
         "id": "dq1.beast.22",
         "name": "Drackolyte",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.22"
+        ]
       },
       {
         "id": "dq1.beast.23",
         "name": "Shade",
         "place": "Craggy Cave Region",
-        "from": []
+        "from": [
+          "dq1.kill.23"
+        ]
       },
       {
         "id": "dq1.beast.24",
         "name": "Antgobbler",
         "place": "Craggy Cave Region",
-        "from": []
+        "from": [
+          "dq1.kill.24"
+        ]
       },
       {
         "id": "dq1.beast.25",
         "name": "Betterfly",
         "place": "Craggy Cave Region",
-        "from": []
+        "from": [
+          "dq1.kill.25"
+        ]
       },
       {
         "id": "dq1.beast.26",
         "name": "Legerdeman",
         "place": "Craggy Cave Region",
-        "from": []
+        "from": [
+          "dq1.kill.26"
+        ]
       },
       {
         "id": "dq1.beast.27",
         "name": "Skeleton",
         "place": "Kol Region",
-        "from": []
+        "from": [
+          "dq1.kill.27"
+        ]
       },
       {
         "id": "dq1.beast.28",
         "name": "Drohl Drone",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.28"
+        ]
       },
       {
         "id": "dq1.beast.29",
         "name": "Fightgeist",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.29"
+        ]
       },
       {
         "id": "dq1.beast.30",
         "name": "Morphean Mushroom",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.30"
+        ]
       },
       {
         "id": "dq1.beast.31",
         "name": "Drackyma",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.31"
+        ]
       },
       {
         "id": "dq1.beast.32",
         "name": "Vladdy",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.32"
+        ]
       },
       {
         "id": "dq1.beast.33",
         "name": "Fat Rat",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.33"
+        ]
       },
       {
         "id": "dq1.beast.34",
         "name": "Cannibox",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.34"
+        ]
       },
       {
         "id": "dq1.beast.35",
         "name": "Bullmustiff",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.35"
+        ]
       },
       {
         "id": "dq1.beast.36",
         "name": "Imp",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.36"
+        ]
       },
       {
         "id": "dq1.beast.37",
         "name": "Bewarewolf",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.37"
+        ]
       },
       {
         "id": "dq1.beast.38",
         "name": "Skeleton Scrapper",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.38"
+        ]
       },
       {
         "id": "dq1.beast.39",
         "name": "Restless Armour",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.39"
+        ]
       },
       {
         "id": "dq1.beast.40",
         "name": "Lump Wizard",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.40"
+        ]
       },
       {
         "id": "dq1.beast.41",
         "name": "Skeleton Soldier",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.41"
+        ]
       },
       {
         "id": "dq1.beast.42",
         "name": "Madusa",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.42"
+        ]
       },
       {
         "id": "dq1.beast.43",
         "name": "Chimaera",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.43"
+        ]
       },
       {
         "id": "dq1.beast.44",
         "name": "Scarewolf",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.44"
+        ]
       },
       {
         "id": "dq1.beast.45",
         "name": "Iron Scorpion",
         "place": "Rimuldar Region",
-        "from": []
+        "from": [
+          "dq1.kill.45"
+        ]
       },
       {
         "id": "dq1.beast.46",
         "name": "Antguzzler",
         "place": "Cave of the Dwarves",
-        "from": []
+        "from": [
+          "dq1.kill.46"
+        ]
       },
       {
         "id": "dq1.beast.47",
         "name": "Rumble Bee",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.47"
+        ]
       },
       {
         "id": "dq1.beast.48",
         "name": "Hell Niño",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.48"
+        ]
       },
       {
         "id": "dq1.beast.49",
         "name": "Walking Corpse",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.49"
+        ]
       },
       {
         "id": "dq1.beast.50",
         "name": "Knight Errant",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.50"
+        ]
       },
       {
         "id": "dq1.beast.51",
         "name": "Dark Skeleton",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.51"
+        ]
       },
       {
         "id": "dq1.beast.52",
         "name": "Mean Spirit",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.52"
+        ]
       },
       {
         "id": "dq1.beast.53",
         "name": "Muddy Hand",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.53"
+        ]
       },
       {
         "id": "dq1.beast.54",
         "name": "Drohl Diabolist",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.54"
+        ]
       },
       {
         "id": "dq1.beast.55",
         "name": "Raving Lunatick",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.55"
+        ]
       },
       {
         "id": "dq1.beast.56",
         "name": "Grillerpillar",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.56"
+        ]
       },
       {
         "id": "dq1.beast.57",
         "name": "Death Scorpion",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.57"
+        ]
       },
       {
         "id": "dq1.beast.58",
         "name": "Goodybag",
         "place": "Sanctum Region",
-        "from": []
+        "from": [
+          "dq1.kill.58"
+        ]
       },
       {
         "id": "dq1.beast.59",
         "name": "Rottenweiler",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.59"
+        ]
       },
       {
         "id": "dq1.beast.60",
         "name": "Shell Slime",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.60"
+        ]
       },
       {
         "id": "dq1.beast.61",
         "name": "Hocus Chimaera",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.61"
+        ]
       },
       {
         "id": "dq1.beast.62",
         "name": "Ram Raider",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.62"
+        ]
       },
       {
         "id": "dq1.beast.63",
         "name": "Shadow",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.63"
+        ]
       },
       {
         "id": "dq1.beast.64",
         "name": "Metal Slime",
         "place": "Citadel of the Monarch of Medals Region",
-        "from": []
+        "from": [
+          "dq1.kill.64"
+        ]
       },
       {
         "id": "dq1.beast.65",
         "name": "Lump Mage",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.65"
+        ]
       },
       {
         "id": "dq1.beast.66",
         "name": "Goregon",
         "place": "Weirdwood",
-        "from": []
+        "from": [
+          "dq1.kill.66"
+        ]
       },
       {
         "id": "dq1.beast.67",
         "name": "Treeface",
         "place": "Weirdwood",
-        "from": []
+        "from": [
+          "dq1.kill.67"
+        ]
       },
       {
         "id": "dq1.beast.68",
         "name": "Dread Admiral",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.68"
+        ]
       },
       {
         "id": "dq1.beast.69",
         "name": "Cureslime",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.69"
+        ]
       },
       {
         "id": "dq1.beast.70",
         "name": "Infernal Armour",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.70"
+        ]
       },
       {
         "id": "dq1.beast.71",
         "name": "Deadnaut",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.71"
+        ]
       },
       {
         "id": "dq1.beast.72",
         "name": "Gold Golem",
         "place": "Damdara Region",
-        "from": []
+        "from": [
+          "dq1.kill.72"
+        ]
       },
       {
         "id": "dq1.beast.73",
         "name": "Rampage",
         "place": "Weeping Isle Region",
-        "from": []
+        "from": [
+          "dq1.kill.73"
+        ]
       },
       {
         "id": "dq1.beast.74",
         "name": "Lump Shaman",
         "place": "Weeping Isle Region",
-        "from": []
+        "from": [
+          "dq1.kill.74"
+        ]
       },
       {
         "id": "dq1.beast.75",
         "name": "Dragonfly",
         "place": "Weeping Isle Region",
-        "from": []
+        "from": [
+          "dq1.kill.75"
+        ]
       },
       {
         "id": "dq1.beast.76",
         "name": "Handsome Crab",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.76"
+        ]
       },
       {
         "id": "dq1.beast.77",
         "name": "Man O' War",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.77"
+        ]
       },
       {
         "id": "dq1.beast.78",
         "name": "Minidemon",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.78"
+        ]
       },
       {
         "id": "dq1.beast.79",
         "name": "Heyedra",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.79"
+        ]
       },
       {
         "id": "dq1.beast.80",
         "name": "Vis Mager",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.80"
+        ]
       },
       {
         "id": "dq1.beast.81",
         "name": "Gargoyle",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.81"
+        ]
       },
       {
         "id": "dq1.beast.82",
         "name": "Mimic",
         "place": "Weeping Isle",
-        "from": []
+        "from": [
+          "dq1.kill.82"
+        ]
       },
       {
         "id": "dq1.beast.83",
         "name": "Skeleton Swordsman",
         "place": "Grave of Galen",
-        "from": []
+        "from": [
+          "dq1.kill.83"
+        ]
       },
       {
         "id": "dq1.beast.84",
         "name": "Spitegeist",
         "place": "Grave of Galen",
-        "from": []
+        "from": [
+          "dq1.kill.84"
+        ]
       },
       {
         "id": "dq1.beast.85",
         "name": "Ghoul",
         "place": "Grave of Galen",
-        "from": []
+        "from": [
+          "dq1.kill.85"
+        ]
       },
       {
         "id": "dq1.beast.86",
         "name": "Silhouette",
         "place": "Shrine of the Spirit Region",
-        "from": []
+        "from": [
+          "dq1.kill.86"
+        ]
       },
       {
         "id": "dq1.beast.87",
         "name": "Dragon Zombie",
         "place": "Faerie Village",
-        "from": []
+        "from": [
+          "dq1.kill.87"
+        ]
       },
       {
         "id": "dq1.beast.88",
         "name": "Umbra",
         "place": "Grave of Galen",
-        "from": []
+        "from": [
+          "dq1.kill.88"
+        ]
       },
       {
         "id": "dq1.beast.89",
         "name": "Skelegon",
         "place": "Grave of Galen",
-        "from": []
+        "from": [
+          "dq1.kill.89"
+        ]
       },
       {
         "id": "dq1.beast.90",
         "name": "Freezing Fog",
         "place": "Shrine of Rain",
-        "from": []
+        "from": [
+          "dq1.kill.90"
+        ]
       },
       {
         "id": "dq1.beast.91",
         "name": "Stone Golem",
         "place": "Shrine of Rain",
-        "from": []
+        "from": [
+          "dq1.kill.91"
+        ]
       },
       {
         "id": "dq1.beast.92",
         "name": "Cosmic Chimaera",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.92"
+        ]
       },
       {
         "id": "dq1.beast.93",
         "name": "Bloody Hand",
         "place": "Shrine of the Spirit Region",
-        "from": []
+        "from": [
+          "dq1.kill.93"
+        ]
       },
       {
         "id": "dq1.beast.94",
         "name": "Troll",
         "place": "Shrine of the Spirit Region",
-        "from": []
+        "from": [
+          "dq1.kill.94"
+        ]
       },
       {
         "id": "dq1.beast.95",
         "name": "Blue Dragon",
         "place": "Shrine of the Spirit Region",
-        "from": []
+        "from": [
+          "dq1.kill.95"
+        ]
       },
       {
         "id": "dq1.beast.96",
         "name": "Chasmonaut",
         "place": "Sanctum Region",
-        "from": []
+        "from": [
+          "dq1.kill.96"
+        ]
       },
       {
         "id": "dq1.beast.97",
         "name": "Treevil",
         "place": "Sanctum Region",
-        "from": []
+        "from": [
+          "dq1.kill.97"
+        ]
       },
       {
         "id": "dq1.beast.98",
         "name": "Tearwolf",
         "place": "Cantlin Region",
-        "from": []
+        "from": [
+          "dq1.kill.98"
+        ]
       },
       {
         "id": "dq1.beast.99",
         "name": "Great Troll",
         "place": "Dragonlord's Castle Region",
-        "from": []
+        "from": [
+          "dq1.kill.99"
+        ]
       },
       {
         "id": "dq1.beast.100",
         "name": "One-Man Army",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.100"
+        ]
       },
       {
         "id": "dq1.beast.101",
         "name": "Liquid Metal Slime",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.101"
+        ]
       },
       {
         "id": "dq1.beast.102",
         "name": "Eyelasher",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.102"
+        ]
       },
       {
         "id": "dq1.beast.103",
         "name": "Knight Abhorrent",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.103"
+        ]
       },
       {
         "id": "dq1.beast.104",
         "name": "Dread Dragon",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.104"
+        ]
       },
       {
         "id": "dq1.beast.105",
         "name": "Robbin' 'Ood",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.105"
+        ]
       },
       {
         "id": "dq1.beast.106",
         "name": "Robbin' 'Oodlum",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.106"
+        ]
       },
       {
         "id": "dq1.beast.107",
         "name": "Sorcerer",
         "place": "Craggy Cave",
-        "from": []
+        "from": [
+          "dq1.kill.107"
+        ]
       },
       {
         "id": "dq1.beast.108",
         "name": "Green Dragon",
         "place": "Quagmire Cave",
-        "from": []
+        "from": [
+          "dq1.kill.108"
+        ]
       },
       {
         "id": "dq1.beast.109",
         "name": "Knight Aberrant",
         "place": "Damdara",
-        "from": []
+        "from": [
+          "dq1.kill.109"
+        ]
       },
       {
         "id": "dq1.beast.110",
         "name": "Mirage",
         "place": "Weirdwood",
-        "from": []
+        "from": [
+          "dq1.kill.110"
+        ]
       },
       {
         "id": "dq1.beast.111",
         "name": "Golem",
         "place": "Cantlin",
-        "from": []
+        "from": [
+          "dq1.kill.111"
+        ]
       },
       {
         "id": "dq1.beast.112",
         "name": "Spiketail",
         "place": "Kol",
-        "from": []
+        "from": [
+          "dq1.kill.112"
+        ]
       },
       {
         "id": "dq1.beast.113",
         "name": "Goregoyle",
         "place": "Shrine of Rain",
-        "from": []
+        "from": [
+          "dq1.kill.113"
+        ]
       },
       {
         "id": "dq1.beast.114",
         "name": "Armageddon",
         "place": "Shrine of the Spirit",
-        "from": []
+        "from": [
+          "dq1.kill.114"
+        ]
       },
       {
         "id": "dq1.beast.115",
         "name": "Dragonlord",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.115"
+        ]
       },
       {
         "id": "dq1.beast.116",
         "name": "Dragonlord's True Form",
         "place": "Dragonlord's Castle",
-        "from": []
+        "from": [
+          "dq1.kill.116"
+        ]
       }
     ]
   },
@@ -1291,13 +5177,111 @@
         "Galenholm",
         162,
         183
+      ],
+      [
+        "Forgotten Ruins",
+        705,
+        353
+      ],
+      [
+        "Kol",
+        999,
+        251
+      ],
+      [
+        "Shrine of Rain",
+        798,
+        171
+      ],
+      [
+        "Nameless Ruins",
+        248,
+        648
+      ],
+      [
+        "Faerie Village",
+        474,
+        707
+      ],
+      [
+        "Craggy Cave",
+        372,
+        604
+      ],
+      [
+        "Quagmire Cave",
+        981,
+        517
+      ],
+      [
+        "Rimuldar",
+        969,
+        734
+      ],
+      [
+        "Cave of the Dwarves",
+        1017,
+        908
+      ],
+      [
+        "Damdara",
+        347,
+        860
+      ],
+      [
+        "Field of Flowers",
+        205,
+        1001
+      ],
+      [
+        "Medal Citadel",
+        274,
+        1065
+      ],
+      [
+        "Sanctum",
+        1001,
+        1026
+      ],
+      [
+        "Weirdwood",
+        458,
+        1054
+      ],
+      [
+        "Wayfarer’s Inn",
+        598,
+        1021
+      ],
+      [
+        "Cantlin",
+        723,
+        976
+      ],
+      [
+        "Weeping Isle",
+        686,
+        732
+      ],
+      [
+        "Shrine of the Spirit",
+        809,
+        1079
+      ],
+      [
+        "Dragonlord’s Castle",
+        513,
+        552
       ]
     ],
     "sources": {
       "RPG Site": "https://www.rpgsite.net/guide/18688-dragon-quest-i-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide",
       "Maps": "https://www.realmofdarkness.net/dq/hd2d-dq-sparkly-spots/",
       "Bestiary": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq1-monsters-by-id-number",
-      "Cave": "https://www.neoseeker.com/dragon-quest-i-hd-2d-remake/Erdrick%27s_Hollow"
+      "Cave": "https://www.neoseeker.com/dragon-quest-i-hd-2d-remake/Erdrick%27s_Hollow",
+      "Medals": "https://www.rpgsite.net/guide/18689-dragon-quest-i-hd-2d-remake-all-mini-medals-locations",
+      "Scrolls": "https://www.rpgsite.net/guide/18769-dragon-quest-i-hd-2d-remake-all-scroll-locations",
+      "Achievements": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/achievements"
     },
     "rewards": [],
     "gear": [
@@ -1330,6 +5314,210 @@
         "Sandstorm Scroll",
         "use",
         "Read it to learn a way to reduce enemy accuracy against physical attacks."
+      ],
+      [
+        "Iron Lance",
+        "up",
+        "Use for a single enemy if your sword is falling behind. A free lance is available later in Quagmire Cave."
+      ],
+      [
+        "Dragon Mail",
+        "up",
+        "Consider for breath attacks if you can afford it. Gold Golems outside town are a good source of cash."
+      ],
+      [
+        "Thorn Whip",
+        "use",
+        "Hits one enemy group. Try it on the pair of henchmen in Craggy Cave."
+      ],
+      [
+        "Scale Shield",
+        "up",
+        "Swap out the Leather Shield before your first boss."
+      ],
+      [
+        "Prayer Ring",
+        "kit",
+        "Use as an item to regain MP. It can break, so carry Magic Water too."
+      ],
+      [
+        "Full Moon Ring",
+        "kit",
+        "Keep for paralysis protection. Losing a turn is especially dangerous when fighting alone."
+      ],
+      [
+        "Boomerang",
+        "use",
+        "Hits all enemies. Switch to this for mixed groups and back to the axe for one target."
+      ],
+      [
+        "Iron Axe",
+        "up",
+        "A single-target upgrade over the early swords. Keep the Boomerang for groups."
+      ],
+      [
+        "Bronze Shield",
+        "up",
+        "Compare with your Scale Shield before fighting the Sorcerer."
+      ],
+      [
+        "Nose for Treasure Scroll",
+        "kit",
+        "Counts remaining finds in your current area. Check each floor separately."
+      ],
+      [
+        "Edged Boomerang",
+        "use",
+        "Stronger all-enemy attacks. Replace the plain Boomerang."
+      ],
+      [
+        "Ice Shield",
+        "kit",
+        "Keep this shield available when facing fire attacks."
+      ],
+      [
+        "Miracle Slash Scroll",
+        "use",
+        "Deals damage and recovers HP in one action. Particularly useful against single enemies."
+      ],
+      [
+        "Cloak of Evasion",
+        "kit",
+        "Try this against hard physical hits for the extra chance to dodge."
+      ],
+      [
+        "Dragon Shield",
+        "kit",
+        "Use against breath attacks, especially the Green Dragon in Quagmire Cave."
+      ],
+      [
+        "Swallowtail",
+        "use",
+        "All-enemy weapon. Equip it before returning to the faeries for the skeleton battle."
+      ],
+      [
+        "Wild Side Scroll",
+        "use",
+        "Gives you extra actions. Use it early in long fights to fit attacks and healing into the same round."
+      ],
+      [
+        "Padfoot Scroll",
+        "kit",
+        "Reduces encounters while backtracking. Leave it off if you are filling the bestiary."
+      ],
+      [
+        "Pirate King’s Pendant",
+        "kit",
+        "Wear while hunting monster drops. Switch back to protective gear for bosses."
+      ],
+      [
+        "Orochi’s Sword",
+        "up",
+        "Check your single-target Attack before the dragon fight."
+      ],
+      [
+        "Scourge Whip",
+        "use",
+        "Strong against groups of the same enemy, including the Dragonflies on Weeping Isle."
+      ],
+      [
+        "Snoop Scroll",
+        "kit",
+        "Highlights nearby hidden treasure. Use after Nose for Treasure reports a remaining item."
+      ],
+      [
+        "Duplic Hat",
+        "use",
+        "Casts spells twice. Try it with Kazap before Armageddon puts up Bounce."
+      ],
+      [
+        "Metal Wing Boomerang",
+        "use",
+        "Late all-enemy weapon for clearing encounters on the way through the castle."
+      ],
+      [
+        "War Drum",
+        "use",
+        "Use in battle to raise Attack before committing to physical skills."
+      ],
+      [
+        "Gringham Whip",
+        "use",
+        "Final medal prize. Use against groups and keep Erdrick’s Sword for one target."
+      ],
+      [
+        "Erdrick’s Sword",
+        "up",
+        "Equip all four pieces at once for Erdrick’s Legacy."
+      ],
+      [
+        "Erdrick’s Armour",
+        "up",
+        "Equip all four pieces at once for Erdrick’s Legacy."
+      ],
+      [
+        "Erdrick’s Shield",
+        "up",
+        "Equip all four pieces at once for Erdrick’s Legacy."
+      ],
+      [
+        "Erdrick’s Helm",
+        "up",
+        "Equip all four pieces at once for Erdrick’s Legacy."
+      ]
+    ],
+    "prizes": [
+      [
+        5,
+        "Prayer Ring"
+      ],
+      [
+        8,
+        "Scholar's Specs"
+      ],
+      [
+        10,
+        "Wild Side Scroll"
+      ],
+      [
+        12,
+        "Glombolero"
+      ],
+      [
+        15,
+        "Dragon Shield"
+      ],
+      [
+        17,
+        "Swallowtail"
+      ],
+      [
+        20,
+        "Banishing Bell"
+      ],
+      [
+        25,
+        "Scourge Whip"
+      ],
+      [
+        30,
+        "Saviour's Staff"
+      ],
+      [
+        35,
+        "Meditation Scroll"
+      ],
+      [
+        37,
+        "Metal Wing Boomerang"
+      ],
+      [
+        39,
+        "War Drum"
+      ],
+      [
+        40,
+        "Gringham Whip"
       ]
     ]
   },
