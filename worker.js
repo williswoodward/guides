@@ -28,7 +28,7 @@ small{letter-spacing:.12em;font-weight:700}h1{margin:6px 0 24px}a{display:flex;a
 a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2em}span{font-size:14px}b{font-size:24px}
 @media(prefers-color-scheme:dark){body{background:#162523;color:#e2eee6}}
 </style><main><small>GUIDES</small><h1>Game library</h1>
-<a href="/dq1" style="margin-bottom:12px"><div><strong>Dragon Quest I HD-2D Remake</strong><span>Opening walkthrough · Through Galenholm</span></div><b aria-hidden="true">→</b></a>
+<a href="/dq1" style="margin-bottom:12px"><div><strong>Dragon Quest I HD-2D Remake</strong><span>Tantegel to the Dragonlord · 40 Mini Medals</span></div><b aria-hidden="true">→</b></a>
 <a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname==='/dq1/')return Response.redirect(url.origin+'/dq1',302);
   if(url.pathname==='/dq1')
