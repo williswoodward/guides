@@ -296,7 +296,7 @@
         "Return to the priest and head north. Look to the right for a barrel.",
         {
           "id": "dq1.hollow.2",
-          "text": "North barrel · 56 G",
+          "text": "Barrel just east of the north end of the priest’s passage · 56 G",
           "floorPin": [
             "map4",
             0,
@@ -341,7 +341,7 @@
         "Backtrack south past the junction to the warrior. Head west, then take the south passage into the room with the slime.",
         {
           "id": "dq1.hollow.6",
-          "text": "SW room · Pots · Magic Water, Medicinal Herb ×2, 103 G",
+          "text": "In the room with the warrior’s companion and the slime, check the pots just NE of the medal chest · Magic Water, Medicinal Herb ×2 and 103 G",
           "floorPin": [
             "map4",
             0,
@@ -859,11 +859,11 @@
         "Follow the path north to the tower at the tip of the peninsula. Inside, take the west passage first.",
         {
           "id": "dq1.medal.8",
-          "text": "<b>Mini Medal #8</b> · Shrine of Rain · NW pots on 1F"
+          "text": "<b>Mini Medal #8</b> · Shrine of Rain 1F · Follow the west passage north and check the pair of pots at the end"
         },
         {
           "id": "dq1.rain.1",
-          "text": "Other pot · Chimaera Wing"
+          "text": "Second pot beside the medal · Chimaera Wing"
         },
         {
           "id": "dq1.rain.2",
@@ -1095,15 +1095,16 @@
           "text": "Bestiary #030 · <b>Morphean Mushroom</b>"
         },
         "#Craggy Cave · B1 east and SE stairs",
-        "Return to the first crossing and head east. Start with the southernmost staircase on this side (2).",
-        {
-          "id": "dq1.craggy.3",
-          "text": "Downstairs · Eastern pots · Iron Axe and Strong Medicine ×3"
-        },
-        "Climb back up to B1 and check the room directly north.",
+        "Return to the first crossing. Follow the east passage to the room just north of stairs 2.",
         {
           "id": "dq1.craggy.4",
-          "text": "Barrel · Antidotal Herb ×2"
+          "text": "Barrel beside the Boomerang chest · Antidotal Herb ×2",
+          "floorPin": [
+            "map2",
+            0,
+            46,
+            30
+          ]
         },
         {
           "id": "dq1.craggy.5",
@@ -1115,14 +1116,35 @@
             30
           ]
         },
-        "Return west to the first crossing. Follow the corridor north past the medal alcove, then east to the large square room.",
+        "Walk south from the chest and descend stairs 2.",
+        {
+          "id": "dq1.craggy.3",
+          "text": "Downstairs, cross to the right wall and search the pots · Iron Axe and Strong Medicine ×3",
+          "floorPin": [
+            "map2",
+            0,
+            43.5,
+            77
+          ]
+        },
+        "Go back up stairs 2. Return west to the first crossing, then head north past the medal alcove. Follow either corridor east into the large square room.",
         {
           "id": "dq1.craggy.6",
-          "text": "NE pot and barrel · Tangleweb and 26 G"
+          "text": "Check the pot against the west wall for a Tangleweb, then the barrel on the north wall for 26 G.",
+          "floorPin": [
+            "map2",
+            0,
+            35,
+            11,
+            [
+              39,
+              8
+            ]
+          ]
         },
         {
           "id": "dq1.craggy.7",
-          "text": "Chest just north of the stairs · Ten Ton Toupee (cursed)"
+          "text": "Chest in the SW corner of the same room · Ten Ton Toupee (cursed)"
         },
         {
           "id": "dq1.scroll.7",
@@ -1136,18 +1158,24 @@
         },
         "!Use Nose for Treasure before leaving a floor. It counts unopened treasure, including things you may need a key to reach.",
         "#Craggy Cave · B2 main passages",
-        "Return to the square room. Follow the hall south and turn west to stairs 3. Take them down. Clear the SE side first.",
+        "Return to the square room. Follow the hall south and turn west to stairs 3. Downstairs, follow the passage to the large junction and take the east branch to the chest.",
         {
           "id": "dq1.craggy.8",
           "text": "SE chest · Bronze Shield"
         },
         {
           "id": "dq1.craggy.9",
-          "text": "Pot just SE of the middle · Strong Medicine ×2"
+          "text": "Backtrack to the junction. Go south into the bedroom and check the pot against the north wall · Strong Medicine ×2",
+          "floorPin": [
+            "map2",
+            0,
+            85,
+            30
+          ]
         },
         {
           "id": "dq1.craggy.10",
-          "text": "Follow the NW passage · Chest · Magic Water ×2",
+          "text": "Leave the bedroom west. Keep west at the first crossing, turn north, then west again · Chest · Magic Water ×2",
           "floorPin": [
             "map2",
             0,
@@ -1157,7 +1185,7 @@
         },
         {
           "id": "dq1.craggy.11",
-          "text": "Walk down the west side · SW barrel and pot · Seed of Stamina and 37 G",
+          "text": "Take the south passage and turn west into the small room. Check the west wall · Barrel · Seed of Stamina. Pot · 37 G.",
           "floorPin": [
             "map2",
             0,
@@ -1301,10 +1329,10 @@
         },
         "Turn SW to the purple marsh. Use Safe Passage and enter the cave at the south end.",
         "#Quagmire Cave · B1 crossing",
-        "Check the north corners before following the main passage south.",
+        "From the north entrance, turn right immediately. Follow the short tunnel east to its end.",
         {
           "id": "dq1.medal.14",
-          "text": "<b>Mini Medal #13</b> · Quagmire Cave B1 · NE barrel",
+          "text": "<b>Mini Medal #13</b> · Quagmire Cave B1 · Barrel at the end of the entrance tunnel",
           "floorPin": [
             "map7",
             0,
@@ -1314,13 +1342,23 @@
         },
         {
           "id": "dq1.quagmire.1",
-          "text": "NW barrel and pot · Chimaera Wing and Strong Medicine"
+          "text": "Walk a few steps SW from the medal barrel. Check the barrel in the first alcove · Chimaera Wing<br>Continue south to the next alcove. Search the pot beside the table · Strong Medicine",
+          "floorPin": [
+            "map7",
+            0,
+            22.8,
+            21.5,
+            [
+              22.5,
+              32
+            ]
+          ]
         },
         {
           "id": "dq1.kill.33",
           "text": "Bestiary #033 · <b>Fat Rat</b>"
         },
-        "Follow the passage toward the southern exit. Watch the scene at the blue door and stay on B1.",
+        "Return to the long passage along the west wall. Head south past the soldiers. Stay on B1 and take the east branch near the south exit.",
         {
           "id": "dq1.quagmire.2",
           "text": "SE chest · Iron Lance"
@@ -1375,7 +1413,7 @@
         "Step into the pulsing ring in the small sandy patch nearby.",
         {
           "id": "dq1.quagmire.3",
-          "text": "Barrels · Coagulant ×2 and Seed of Agility",
+          "text": "Check the two barrels in the middle of the clearing · Coagulant ×2 and Seed of Agility",
           "spot": "Palm trees NE of Rimuldar",
           "secret": [
             5,
@@ -1546,24 +1584,32 @@
           "id": "dq1.kill.46",
           "text": "Bestiary #046 · <b>Antguzzler</b>"
         },
-        "#B1 · Red doors",
+        "#B1 · West red door",
         {
           "id": "dq1.dwarves.2",
-          "text": "Pots through the left red door · Chimaera Wing and Medicinal Herbs"
-        },
-        {
-          "id": "dq1.dwarves.3",
-          "text": "Through the red door on the right · Follow the NE passage to the barrel · Magic Water"
+          "text": "Walk north from the entrance, then west through the red door. Check both pots beside stairs 1 · Chimaera Wing and Medicinal Herb",
+          "floorPin": [
+            "map0",
+            0,
+            16.5,
+            31
+          ]
         },
         "#B2 · West stairs",
-        "Take stairs 1 on the left. From the landing walk west along the barrels.",
+        "Descend stairs 1. Go south to the junction and follow the corridor west to the end.",
         {
           "id": "dq1.dwarves.4",
-          "text": "Barrels · Ten Ton Toupee, Fur Vest and Oaken Club"
+          "text": "Three barrels at the end of the passage · Ten Ton Toupee, Fur Vest and Oaken Club",
+          "floorPin": [
+            "map0",
+            0,
+            57.5,
+            47
+          ]
         },
         {
           "id": "dq1.dwarves.5",
-          "text": "Follow the south corridor east and climb stairs 3 · B1 chest · Ice Shield",
+          "text": "Return to the junction. Go east and climb stairs 3 · B1 chest · Ice Shield",
           "floorPin": [
             "map0",
             0,
@@ -1573,12 +1619,18 @@
         },
         "Backtrack through the barrel room and climb back to the original B1 entrance area.",
         "#B2 · Middle and east stairs",
-        "Take stairs 2 just right of centre. Follow the north branch first.",
+        "From the B1 entrance go east, then north to stairs 2. Downstairs, keep north past the west turn until you reach the dwarf.",
         {
           "id": "dq1.dwarves.6",
-          "text": "North pots · Twitching Powder and Dieamend"
+          "text": "Both pots beside the dwarf · Twitching Powder and Dieamend",
+          "floorPin": [
+            "map0",
+            0,
+            85.5,
+            20
+          ]
         },
-        "!Cast Peep before opening suspicious chests. Heal before the NE chest here.",
+        "Return to stairs 2. Follow the eastern branch to the chest. Heal and cast Peep before opening it.",
         {
           "id": "dq1.dwarves.7",
           "text": "NE chest · Defeat the Cannibox",
@@ -1593,12 +1645,18 @@
           "id": "dq1.kill.34",
           "text": "Bestiary #034 · <b>Cannibox</b>"
         },
-        "Return to B1 and walk NE to the far right room and take stairs 4 down.",
+        "Return up stairs 2. Follow the NE passage through the red door.",
         {
-          "id": "dq1.dwarves.8",
-          "text": "Pot · Strong Medicine"
+          "id": "dq1.dwarves.3",
+          "text": "Walk north past the dwarf to the barrel against the wall · Magic Water",
+          "floorPin": [
+            "map0",
+            0,
+            38.5,
+            16
+          ]
         },
-        "Climb stairs 5 in the NE back up to the isolated chest.",
+        "Take stairs 4 down. Head north to stairs 5 and climb up to the isolated chest.",
         {
           "id": "dq1.scroll.10",
           "text": "Cave of the Dwarves B1 · Via the NE stairs from eastern B2 · Read the <b>Miracle Slash Scroll</b>",
@@ -1610,14 +1668,30 @@
           ]
         },
         "#B1 and B2 · Central rooms",
-        "Go back down 5. Walk west to stairs 6 and climb up to the north centre of B1. Check both ends of that room.",
+        "Go back down 5. Head south, then take the west branch toward stairs 6.",
+        {
+          "id": "dq1.dwarves.8",
+          "text": "Check the pots beside stairs 6 before climbing · Strong Medicine",
+          "floorPin": [
+            "map0",
+            0,
+            85.5,
+            29
+          ]
+        },
         {
           "id": "dq1.dwarves.9",
-          "text": "North pots · Seed of Defence and 76 G"
+          "text": "Climb stairs 6. Walk north past the dwarf and stairs 8 to the two pots against the wall · Seed of Defence and 76 G",
+          "floorPin": [
+            "map0",
+            0,
+            27,
+            9
+          ]
         },
         {
           "id": "dq1.dwarves.10",
-          "text": "South end · Search the floor · Ruby Wristband"
+          "text": "Follow the narrow path south beside the underground lake. Search the tip of land · Ruby Wristband"
         },
         "Take stairs 7 in the west wing to B2. Walk to its southern end.",
         {
@@ -1642,10 +1716,16 @@
           ]
         },
         "#B3 · Dwarven settlement",
-        "Go NE past the pool and descend stairs 11 to the settlement. Check the left side first.",
+        "Go NE past the pool and descend stairs 11. Walk north and take the second left, where the wooden flooring begins.",
         {
           "id": "dq1.dwarves.11",
-          "text": "Pots · Seed of Stamina and Hextract"
+          "text": "Two pots beside the little pool south of the well · Seed of Stamina and Hextract",
+          "floorPin": [
+            "map0",
+            0,
+            18,
+            76
+          ]
         },
         {
           "id": "dq1.dwarves.12",
@@ -1663,9 +1743,6 @@
         "!<b>Departure audit</b> · 15 medals · 10 scrolls · 48 bestiary entries if fully cleared."
       ],
       "floors": {
-        "#B1 · Red doors": [
-          "map0"
-        ],
         "#B2 · West stairs": [
           "map0"
         ],
@@ -1676,6 +1753,9 @@
           "map0"
         ],
         "#B3 · Dwarven settlement": [
+          "map0"
+        ],
+        "#B1 · West red door": [
           "map0"
         ]
       },
@@ -2145,7 +2225,13 @@
         },
         {
           "id": "dq1.rescue.8",
-          "text": "Barrel beside the torch · Magic Water ×2"
+          "text": "From the pair of chests, look NW for a lit torch. Search the barrel beside it · Magic Water ×2",
+          "floorPin": [
+            "map7",
+            0,
+            76.5,
+            21
+          ]
         },
         {
           "id": "dq1.medal.22",
@@ -2160,7 +2246,13 @@
         "Follow the west loop to stairs 2. Go up to the isolated section of B1.",
         {
           "id": "dq1.rescue.9",
-          "text": "Eastern pot and barrel · Seed of Luck and 211 G"
+          "text": "From stairs 2 on B1, turn right at the fork and follow the passage to the end. Search the pot for a Seed of Luck and the barrel for 211 G.",
+          "floorPin": [
+            "map7",
+            0,
+            32,
+            45
+          ]
         },
         "Return down stairs 2. Approach the marker in the central chamber from the south. Restore HP and MP first.",
         "!<b>Green Dragon</b> · Equip the Dragon Shield. Use Wild Side, then Dragon Slash. Use Reheal or Miracle Slash before your health drops into range of another breath attack.",
@@ -3017,13 +3109,25 @@
         "Return to the entrance room. Head toward the SW stairs and use the Ultimate Key on the locked door.",
         {
           "id": "dq1.lyre.1",
-          "text": "Last B1 treasure · Pot beyond the locked door · Medicinal Herb"
+          "text": "Beyond the locked door, check the pot on the way west to stairs 1 · Medicinal Herb",
+          "floorPin": [
+            "map6",
+            0,
+            16,
+            42
+          ]
         },
         "#Grave of Galen · B2",
         "Descend stairs 1. Walk west along the north wall past stairs 2 and 3. At the west wall turn south and check the barrels to your left.",
         {
           "id": "dq1.lyre.3",
-          "text": "West barrels · Spider Web ×2 and 34 G"
+          "text": "Barrels against the inside wall east of the west corridor · Spider Web ×2 and 34 G",
+          "floorPin": [
+            "map6",
+            0,
+            60,
+            27
+          ]
         },
         "Explore the centre before leaving. Use Peep and heal before each trapped chest.",
         {
@@ -3093,7 +3197,13 @@
         "Return to the bottom junction. Follow the corridor east, then north to stairs 5. Go up to B2 and turn west. Look along the north edge of this corridor.",
         {
           "id": "dq1.lyre.2",
-          "text": "South pots · Seed of Life and Seed of Stamina"
+          "text": "Between stairs 5 and 6, check both pots against the north wall · Seed of Life and Seed of Stamina",
+          "floorPin": [
+            "map6",
+            0,
+            81,
+            39
+          ]
         },
         "#Grave of Galen · Statue and B4",
         "Keep west and go down stairs 6. Follow the passage to the east turn and walk north toward the mermaid statue.",
@@ -3219,14 +3329,15 @@
         },
         {
           "id": "dq1.tower.5",
-          "text": "West side · Pots under the stairs · 436 G and Seed of Strength"
+          "text": "Cross to the west side. Search both pots under the stairs to 5F · 436 G and Seed of Strength"
         },
         "#Shrine of Rain · 5F and summit",
-        "Climb to 5F. Head east to the far NE room, then turn south.",
+        "Climb to 5F. Walk east all the way to the NE room.",
         {
           "id": "dq1.tower.6",
-          "text": "NE pot · Seed of Luck"
+          "text": "Pot in the middle of the room · Seed of Luck"
         },
+        "Go south into the next chamber and open both chests.",
         {
           "id": "dq1.tower.7",
           "text": "Next room · West and east chests · Full Moon Ring and Special Medicine"
@@ -3234,7 +3345,7 @@
         "Go south, then west through the intersection. Turn north into the western room.",
         {
           "id": "dq1.tower.8",
-          "text": "West pots · Seed of Defence and Pure Water"
+          "text": "Both pots against the west wall of this room · Seed of Defence and Pure Water"
         },
         "Return to the intersection. Heal before going north. Bring an Unsealant in case Goregoyle seals your spells. Use Magic Barrier against Kaswoosh and Miracle Slash if you cannot cast Heal.",
         {
@@ -3874,7 +3985,7 @@
       },
       {
         "id": "dq1.medals.14",
-        "name": "Quagmire Cave B1 · NE barrel",
+        "name": "Quagmire Cave B1 · From the north entrance turn right and search the barrel at the end",
         "from": [
           "dq1.medal.14"
         ]
