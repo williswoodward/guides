@@ -1218,12 +1218,11 @@
     },
     {
       "slug": "red",
-      "title": "Red locks & the Grave of Galen",
+      "title": "Red locks · Wayfarer’s Chapel, Tantegel & Kol",
       "chapter": "The Thief’s Key",
       "places": [
         2,
         1,
-        5,
         7
       ],
       "lines": [
@@ -1256,108 +1255,14 @@
           "id": "dq1.red.4",
           "text": "Same area · 434 G and Leather Armour"
         },
-        "#Galenholm · Dock and tomb",
-        "Zoom to Galenholm. Unlock the building by the boat dock.",
-        {
-          "id": "dq1.red.5",
-          "text": "Dock building · Medicinal Herb, 29 G and Arriviste’s Vest"
-        },
-        "Enter the Grave of Galen from town.",
-        "#Grave of Galen · B1",
-        "From the entrance room, take the lower-right door and follow the passage to the barrel.",
-        {
-          "id": "dq1.red.6",
-          "text": "South room · Barrel · Seed of Life",
-          "floorPin": [
-            "map6",
-            0,
-            28,
-            31
-          ]
-        },
-        "Return to the entrance room and take the upper-right door. Go east past the first steps, then south. Take the second passage west.",
-        {
-          "id": "dq1.red.7",
-          "text": "East passage · Barrel · Plain Clothes",
-          "floorPin": [
-            "map6",
-            0,
-            38,
-            38
-          ]
-        },
-        "Retrace your steps north to the east–west hall. Climb the first steps east of the entrance room’s upper-right door.",
-        {
-          "id": "dq1.medal.13",
-          "text": "<b>Mini Medal #13</b> · Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
-          "floorPin": [
-            "map6",
-            0,
-            33,
-            16
-          ]
-        },
-        {
-          "id": "dq1.kill.32",
-          "text": "Bestiary #032 · <b>Vladdy</b>"
-        },
-        "From the Mini Medal pot, go back down the steps and walk west to the door above the entrance room. Stay in the hall. Go north, turn left, then take the lower-left passage into the room.",
-        {
-          "id": "dq1.red.8",
-          "text": "Two pots in the bottom-right corner · 164 G and Magic Water",
-          "floorPin": [
-            "map6",
-            0,
-            21,
-            19.5
-          ]
-        },
-        "Return to the door above the entrance room. Head east past the steps to the medal pot. Skip the next staircase and climb the one after it to reach three chests.",
-        {
-          "id": "dq1.scroll.8",
-          "text": "Grave of Galen B1 · North row of three chests · Read the <b>Whistle Scroll</b>",
-          "floorPin": [
-            "map6",
-            0,
-            28,
-            8
-          ]
-        },
-        {
-          "id": "dq1.red.9",
-          "text": "Other two chests · 284 G and cursed Cower Ring"
-        },
-        "!<b>Nose for Treasure · 1 left on B1 is correct.</b> The last pot (Medicinal Herb) and the stairs down are behind a door that requires the Ultimate Key. You’re done here for now. We’ll return for the <a href=\"#lyre\">Lyre of Ire</a> after collecting all five sigils.",
         "#Kol · West house",
         "Zoom to Kol. Open the red door in the western house.",
         {
           "id": "dq1.red.10",
           "text": "Watch the scene and collect the Seed of Luck"
         },
-        "!<b>Departure audit</b> · 13 medals · 8 scrolls · 35 bestiary entries if fully cleared."
-      ],
-      "floors": {
-        "#Galenholm · Dock and tomb": [
-          "map5"
-        ],
-        "#Grave of Galen · B1": [
-          "map6"
-        ]
-      },
-      "atlas": {
-        "map5": [
-          "Galenholm",
-          "Town map",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
-        ],
-        "map6": [
-          "Grave of Galen",
-          "All floors",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691?raw=1",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25691-dq1-grave-of-galen-map"
-        ]
-      }
+        "!<b>Departure audit</b> · 12 medals · 7 scrolls · 34 bestiary entries if fully cleared."
+      ]
     },
     {
       "slug": "quagmire",
@@ -1399,7 +1304,7 @@
         "Check the north corners before following the main passage south.",
         {
           "id": "dq1.medal.14",
-          "text": "<b>Mini Medal #14</b> · Quagmire Cave B1 · NE barrel",
+          "text": "<b>Mini Medal #13</b> · Quagmire Cave B1 · NE barrel",
           "floorPin": [
             "map7",
             0,
@@ -1536,7 +1441,7 @@
         },
         {
           "id": "dq1.medal.15",
-          "text": "<b>Mini Medal #15</b> · Rimuldar · Drawer inside the north house"
+          "text": "<b>Mini Medal #14</b> · Rimuldar · Drawer inside the north house"
         },
         {
           "id": "dq1.quagmire.7",
@@ -1572,7 +1477,7 @@
           "id": "dq1.quagmire.13",
           "text": "Talk to the Warlock of Doorlocks"
         },
-        "!<b>Departure audit</b> · 15 medals · 9 scrolls · 46 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 14 medals · 8 scrolls · 45 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Quagmire Cave · B1 crossing": [
@@ -1717,7 +1622,7 @@
         "Take stairs 7 in the west wing to B2. Walk to its southern end.",
         {
           "id": "dq1.medal.16",
-          "text": "<b>Mini Medal #16</b> · Cave of the Dwarves B2 · South chest in the west room",
+          "text": "<b>Mini Medal #15</b> · Cave of the Dwarves B2 · South chest in the west room",
           "floorPin": [
             "map0",
             0,
@@ -1755,7 +1660,7 @@
           "id": "dq1.dwarves.14",
           "text": "Take the <b>Wellspring Crystal</b>"
         },
-        "!<b>Departure audit</b> · 16 medals · 11 scrolls · 49 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 15 medals · 10 scrolls · 48 bestiary entries if fully cleared."
       ],
       "floors": {
         "#B1 · Red doors": [
@@ -1804,7 +1709,7 @@
           "id": "dq1.damdara.2",
           "text": "Ask the faerie here to let you sleep · Watch Gwaelin’s dream"
         },
-        "#Southwestern desert · Forest clearing",
+        "#Southwestern desert · Northern mountains",
         "Walk SE from the village and follow the shoreline south.",
         {
           "id": "dq1.spark.33",
@@ -1829,7 +1734,52 @@
             ]
           ]
         },
-        "Head SW across the sand until the forest comes into view.",
+        "#Damdara · Ruined town",
+        "Walk east along the northern edge of the desert to the ruined town. Avoid the poison crossing on the east side that leads to the armoured knight.",
+        {
+          "id": "dq1.damdara.9",
+          "text": "SW barrel · Hermes Hat"
+        },
+        {
+          "id": "dq1.medal.18",
+          "text": "<b>Mini Medal #16</b> · Damdara · SE pot by the stables"
+        },
+        {
+          "id": "dq1.damdara.10",
+          "text": "Central barrel · Ruinous Shield (cursed)"
+        },
+        "Enter the building near the centre.",
+        {
+          "id": "dq1.medal.19",
+          "text": "<b>Mini Medal #17</b> · Damdara · Pot inside the central building"
+        },
+        {
+          "id": "dq1.scroll.14",
+          "text": "Damdara · Barrel in the central building · Read the <b>Demon Demeaner Scroll</b>"
+        },
+        "Circle north outside the building.",
+        {
+          "id": "dq1.damdara.11",
+          "text": "NW pot and northern barrel · 426 G and Musk"
+        },
+        {
+          "id": "dq1.scroll.15",
+          "text": "Damdara · Search by the table and chairs north of the NE poison patch · Read the <b>Padfoot Scroll</b>"
+        },
+        {
+          "id": "dq1.kill.57",
+          "text": "Bestiary #057 · <b>Death Scorpion</b>"
+        },
+        {
+          "id": "dq1.kill.58",
+          "text": "Bestiary #058 · <b>Goodybag</b>"
+        },
+        {
+          "id": "dq1.kill.59",
+          "text": "Bestiary #059 · <b>Rottenweiler</b>"
+        },
+        "#Forest clearing SW of Damdara",
+        "Leave Damdara and head SW across the sand toward the forest.",
         {
           "id": "dq1.spark.35",
           "text": "SW desert · Chimaera Wing, Frazzled Feathers, Agility Ring",
@@ -1854,7 +1804,7 @@
         },
         {
           "id": "dq1.medal.17",
-          "text": "<b>Mini Medal #17</b> · Forest SW of Damdara · Search at the middle tree NE of the bandit",
+          "text": "<b>Mini Medal #18</b> · Forest SW of Damdara · Search at the middle tree NE of the bandit",
           "spot": "Forest clearing south of the desert"
         },
         {
@@ -1914,7 +1864,7 @@
           "id": "dq1.kill.64",
           "text": "Bestiary #064 · <b>Metal Slime</b>"
         },
-        "Enter the castle and speak to the Monarch. With 17 medals, collect all six rewards available.",
+        "Enter the castle and turn in your 18 medals. Claim the first six rewards before returning to Faerie Village.",
         {
           "id": "dq1.damdara.6",
           "text": "5 and 8 · Prayer Ring and Scholar’s Specs"
@@ -1936,51 +1886,7 @@
           "id": "dq1.damdara.8",
           "text": "Other red chest · Sage’s Elixir"
         },
-        "#Damdara · Ruined town",
-        "Head NE across the desert to the ruins on its far side. Avoid crossing the poison strip on the east side into the armoured knight’s area.",
-        {
-          "id": "dq1.damdara.9",
-          "text": "SW barrel · Hermes Hat"
-        },
-        {
-          "id": "dq1.medal.18",
-          "text": "<b>Mini Medal #18</b> · Damdara · SE pot by the stables"
-        },
-        {
-          "id": "dq1.damdara.10",
-          "text": "Central barrel · Ruinous Shield (cursed)"
-        },
-        "Enter the building near the centre.",
-        {
-          "id": "dq1.medal.19",
-          "text": "<b>Mini Medal #19</b> · Damdara · Pot inside the central building"
-        },
-        {
-          "id": "dq1.scroll.14",
-          "text": "Damdara · Barrel in the central building · Read the <b>Demon Demeaner Scroll</b>"
-        },
-        "Circle north outside the building.",
-        {
-          "id": "dq1.damdara.11",
-          "text": "NW pot and northern barrel · 426 G and Musk"
-        },
-        {
-          "id": "dq1.scroll.15",
-          "text": "Damdara · Search by the table and chairs north of the NE poison patch · Read the <b>Padfoot Scroll</b>"
-        },
-        {
-          "id": "dq1.kill.57",
-          "text": "Bestiary #057 · <b>Death Scorpion</b>"
-        },
-        {
-          "id": "dq1.kill.58",
-          "text": "Bestiary #058 · <b>Goodybag</b>"
-        },
-        {
-          "id": "dq1.kill.59",
-          "text": "Bestiary #059 · <b>Rottenweiler</b>"
-        },
-        "!<b>Departure audit</b> · 19 medals · 15 scrolls · 60 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 18 medals · 14 scrolls · 59 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Citadel of the Monarch of Medals": [
@@ -2083,24 +1989,19 @@
         },
         {
           "id": "dq1.medal.20",
-          "text": "<b>Mini Medal #20</b> · Tantegel Castle · Back garden shrine behind the blue lock"
+          "text": "<b>Mini Medal #19</b> · Tantegel Castle · Back garden shrine behind the blue lock"
         },
-        "#Blue locks · Galenholm and the Citadel",
-        "Zoom to Galenholm and return to the dock building.",
+        "#Galenholm · Dock building",
+        "Zoom to Galenholm. Unlock the building by the boat dock. Check both the red and blue locks while you’re here.",
+        {
+          "id": "dq1.red.5",
+          "text": "Dock building · Medicinal Herb, 29 G and Arriviste’s Vest"
+        },
         {
           "id": "dq1.magic.14",
           "text": "Blue lock · Cat Suit and Ring of Clarity"
         },
-        "Zoom to the Medal Citadel. Open the blue chests and speak to the Monarch.",
-        {
-          "id": "dq1.magic.15",
-          "text": "Pirate King’s Pendant and Phantom Mask"
-        },
-        {
-          "id": "dq1.magic.16",
-          "text": "20 medals · Banishing Bell"
-        },
-        "!<b>Departure audit</b> · 20 medals · 15 scrolls · 60 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 19 medals · 14 scrolls · 59 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Rimuldar and the dwarves": [
@@ -2109,9 +2010,8 @@
         "#Damdara and Faerie Village": [
           "map3"
         ],
-        "#Blue locks · Galenholm and the Citadel": [
-          "map5",
-          "map1"
+        "#Galenholm · Dock building": [
+          "map5"
         ]
       },
       "atlas": {
@@ -2132,12 +2032,6 @@
           "Town map",
           "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686?raw=1",
           "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25686-dq1-galenholm-map"
-        ],
-        "map1": [
-          "Medal Citadel",
-          "Town map",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
-          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
         ]
       }
     },
@@ -2213,7 +2107,7 @@
         "Follow the gap in the mountains inward. Enter the shrine and walk to the window at the back.",
         {
           "id": "dq1.medal.21",
-          "text": "<b>Mini Medal #21</b> · Sanctum · Search directly against the stained glass"
+          "text": "<b>Mini Medal #20</b> · Sanctum · Search directly against the stained glass"
         },
         "#Kol and Quagmire Cave · Blue door",
         "Zoom to Kol and climb down the well.",
@@ -2255,7 +2149,7 @@
         },
         {
           "id": "dq1.medal.22",
-          "text": "<b>Mini Medal #22</b> · Quagmire Cave B2 · NW chest off the northern passage",
+          "text": "<b>Mini Medal #21</b> · Quagmire Cave B2 · NW chest off the northern passage",
           "floorPin": [
             "map7",
             0,
@@ -2289,7 +2183,7 @@
           "id": "dq1.rescue.12",
           "text": "Trade the Moonbeam Dew for the Moon Sigil · 3 of 5"
         },
-        "!<b>Departure audit</b> · 22 medals · 15 scrolls · 67 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 21 medals · 14 scrolls · 66 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Cave of the Dwarves · Blue locks": [
@@ -2328,7 +2222,17 @@
       ],
       "lines": [
         "#From the Medal Citadel",
-        "Zoom to the Citadel. Walk east on the southern shore toward the gap in the mountains.",
+        "Zoom to the Medal Citadel and open both blue chests.",
+        {
+          "id": "dq1.magic.15",
+          "text": "Pirate King’s Pendant and Phantom Mask"
+        },
+        "Speak to the Monarch with 21 medals.",
+        {
+          "id": "dq1.magic.16",
+          "text": "20 medals · Banishing Bell"
+        },
+        "Leave the Citadel and walk east along the southern shore toward the gap in the mountains.",
         {
           "id": "dq1.spark.37",
           "text": "East of the castle · Iron Armour, Ring of Clarity",
@@ -2361,7 +2265,7 @@
         "Walk through the exits until Gwaelin breaks the illusion. Once your map works, start on the east side.",
         {
           "id": "dq1.medal.23",
-          "text": "<b>Mini Medal #23</b> · Weirdwood · First area · East chest",
+          "text": "<b>Mini Medal #22</b> · Weirdwood · First area · East chest",
           "floorPin": [
             "map9",
             0,
@@ -2448,14 +2352,14 @@
         "Climb down the well.",
         {
           "id": "dq1.medal.24",
-          "text": "<b>Mini Medal #24</b> · Wayfarer’s Inn · Search beside the rocks in the centre of the well"
+          "text": "<b>Mini Medal #23</b> · Wayfarer’s Inn · Search beside the rocks in the centre of the well"
         },
         "Zoom to Faerie Village.",
         {
           "id": "dq1.weirdwood.10",
           "text": "Give the Craft-Master the Undying Flame · Sun Sigil · 4 of 5"
         },
-        "!<b>Departure audit</b> · 24 medals · 16 scrolls · 74 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 23 medals · 15 scrolls · 73 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Weirdwood · First clearing": [
@@ -2463,6 +2367,9 @@
         ],
         "#Weirdwood · Second clearing": [
           "map9"
+        ],
+        "#From the Medal Citadel": [
+          "map1"
         ]
       },
       "atlas": {
@@ -2471,6 +2378,12 @@
           "All floors",
           "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25690?raw=1",
           "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25690-dq1-weirdwood-map"
+        ],
+        "map1": [
+          "Medal Citadel",
+          "Town map",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692?raw=1",
+          "https://gamefaqs.gamespot.com/switch/470858-dragon-quest-i-and-ii-hd-2d-remake/map/25692-dq1-citadel-of-the-monarch-of-medals-map"
         ]
       }
     },
@@ -2610,20 +2523,15 @@
         "Walk to the cemetery.",
         {
           "id": "dq1.medal.25",
-          "text": "<b>Mini Medal #25</b> · Cantlin · Search the rightmost gravestone"
+          "text": "<b>Mini Medal #24</b> · Cantlin · Search the rightmost gravestone"
         },
-        "#Citadel and the dwarves",
-        "Zoom to the Citadel and turn in your medals.",
-        {
-          "id": "dq1.cantlin.15",
-          "text": "25 medals · Scourge Whip"
-        },
+        "#Cave of the Dwarves · Bridge repairs",
         "Zoom to the Cave of the Dwarves. Visit the craftsman on B3.",
         {
           "id": "dq1.cantlin.16",
           "text": "Watch the bridge west of Cantlin being repaired"
         },
-        "!<b>Departure audit</b> · 25 medals · 18 scrolls · 81 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 24 medals · 17 scrolls · 80 bestiary entries if fully cleared."
       ]
     },
     {
@@ -2700,12 +2608,17 @@
         },
         {
           "id": "dq1.medal.26",
-          "text": "<b>Mini Medal #26</b> · South of Weeping Isle · Unlocked chest beside the three coloured chests",
+          "text": "<b>Mini Medal #25</b> · South of Weeping Isle · Unlocked chest beside the three coloured chests",
           "spot": "Treasure clearing south of Weeping Isle"
         },
         "!Leave the black chest until you have the Ultimate Key.",
         "#Weeping Isle · L1 entrance",
-        "Follow the valley north to the cave on the coast. Enter and follow the path NW. The numbers in the floor map pair each doorway with its destination.",
+        "Follow the valley north to the cave on the coast. Enter Weeping Isle to register it for Zoom. If it’s on your Zoom list, travel to the Citadel and speak to the Monarch. Otherwise claim the whip with the black chests after Kol.",
+        {
+          "id": "dq1.cantlin.15",
+          "text": "25 medals · Scourge Whip"
+        },
+        "Zoom back to Weeping Isle if you left. From the entrance, follow the path NW. The numbers on the floor map pair each doorway with its destination.",
         {
           "id": "dq1.weeping.2",
           "text": "At the central fork take the north branch · Hextract"
@@ -2721,7 +2634,7 @@
         "Walk up the west side, past stairs 1. Explore both branches at the top.",
         {
           "id": "dq1.medal.27",
-          "text": "<b>Mini Medal #27</b> · Weeping Isle L1 · Chest at the end of the far NW branch",
+          "text": "<b>Mini Medal #26</b> · Weeping Isle L1 · Chest at the end of the far NW branch",
           "floorPin": [
             "map8",
             0,
@@ -2777,7 +2690,7 @@
         "Follow the bend down through the SE room. Check the loop before leaving through 6.",
         {
           "id": "dq1.medal.28",
-          "text": "<b>Mini Medal #28</b> · Weeping Isle L2 · Chest in the SE loop between stairs 5 and exit 6",
+          "text": "<b>Mini Medal #27</b> · Weeping Isle L2 · Chest in the SE loop between stairs 5 and exit 6",
           "floorPin": [
             "map8",
             0,
@@ -2823,7 +2736,7 @@
           "id": "dq1.weeping.11",
           "text": "Defeat six Dragonflies and return to Cantlin"
         },
-        "!<b>Departure audit</b> · 28 medals · 19 scrolls · 91 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 27 medals · 18 scrolls · 90 bestiary entries if fully cleared."
       ],
       "floors": {
         "#Weeping Isle · L1 entrance": [
@@ -2859,7 +2772,7 @@
       ],
       "lines": [
         "#Cantlin · Cemetery",
-        "After the scenes in town, walk to the graves where you found medal 25.",
+        "After the scenes in town, return to the cemetery where you searched the rightmost gravestone.",
         {
           "id": "dq1.ultimate.1",
           "text": "Watch the cemetery scene"
@@ -2892,7 +2805,7 @@
         },
         {
           "id": "dq1.medal.29",
-          "text": "<b>Mini Medal #29</b> · Tantegel · Unlock the prison upstairs in the church and search the cell"
+          "text": "<b>Mini Medal #28</b> · Tantegel · Unlock the prison upstairs in the church and search the cell"
         },
         {
           "id": "dq1.ultimate.5",
@@ -2908,20 +2821,7 @@
           "text": "Remaining treasure · 12,000 G, Elfin Elixir and Headsman’s Axe"
         },
         "!Nose for Treasure counts remaining finds. Cast Snoop to light up their precise positions.",
-        "#Citadel, Rimuldar and Wayfarer’s Inn",
-        "Zoom to the Citadel. Open both black chests before speaking to the Monarch.",
-        {
-          "id": "dq1.medal.30",
-          "text": "<b>Mini Medal #30</b> · Medal Citadel · Left black chest"
-        },
-        {
-          "id": "dq1.ultimate.7",
-          "text": "Other chest · Demon Whip (cursed)"
-        },
-        {
-          "id": "dq1.ultimate.8",
-          "text": "30 medals · Saviour’s Staff"
-        },
+        "#Rimuldar and Wayfarer’s Inn",
         "Zoom to Rimuldar and visit the church.",
         {
           "id": "dq1.ultimate.9",
@@ -2940,18 +2840,33 @@
         },
         {
           "id": "dq1.medal.31",
-          "text": "<b>Mini Medal #31</b> · Cantlin · NE house · Black chest upstairs"
+          "text": "<b>Mini Medal #29</b> · Cantlin · NE house · Black chest upstairs"
         },
         "Zoom to the Cave of the Dwarves. If you appear on B3, use Evac and walk back in from outside.",
         {
           "id": "dq1.medal.32",
-          "text": "<b>Mini Medal #32</b> · Cave of the Dwarves B1 · Locked room immediately west of the entrance",
+          "text": "<b>Mini Medal #30</b> · Cave of the Dwarves B1 · Locked room immediately west of the entrance",
           "floorPin": [
             "map0",
             0,
             4.5,
             28
           ]
+        },
+        "#Medal Citadel · Black chests",
+        "Zoom to the Citadel. Open both black chests before speaking to the Monarch.",
+        {
+          "id": "dq1.medal.30",
+          "text": "<b>Mini Medal #31</b> · Medal Citadel · Left black chest"
+        },
+        {
+          "id": "dq1.ultimate.7",
+          "text": "Other chest · Demon Whip (cursed)"
+        },
+        "Speak to the Monarch with 31 medals. Collect the Scourge Whip too if you skipped it earlier.",
+        {
+          "id": "dq1.ultimate.8",
+          "text": "30 medals · Saviour’s Staff"
         },
         "#Weeping Isle · Return for the shield",
         "Zoom to Weeping Isle. Walk south through the mountain valley to the treasure clearing.",
@@ -2990,17 +2905,17 @@
           "id": "dq1.ultimate.18",
           "text": "Give the Stardust for the Star Sigil · 5 of 5"
         },
-        "!<b>Departure audit</b> · 32 medals · 20 scrolls · 94 bestiary entries if fully cleared."
+        "!<b>Departure audit</b> · 31 medals · 19 scrolls · 93 bestiary entries if fully cleared."
       ],
       "floors": {
-        "#Citadel, Rimuldar and Wayfarer’s Inn": [
-          "map1"
-        ],
         "#Cantlin and Cave of the Dwarves": [
           "map0"
         ],
         "#Weeping Isle · Return for the shield": [
           "map8"
+        ],
+        "#Medal Citadel · Black chests": [
+          "map1"
         ]
       },
       "atlas": {
@@ -3034,7 +2949,72 @@
       ],
       "lines": [
         "#Galenholm · Grave of Galen B1",
-        "Zoom to Galenholm and watch the scene. Return through the dock building to the tomb. On B1, use the Ultimate Key to open the door on the way to the SW stairs.",
+        "Zoom to Galenholm and watch the scene. Go through the dock building to the Grave of Galen. You can now clear the whole tomb in one visit.",
+        "!If you already collected the three northern chests on an earlier visit, go straight to the SW stairs for the last B1 pot.",
+        "From the entrance room, take the lower-right door and follow the passage to the barrel.",
+        {
+          "id": "dq1.red.6",
+          "text": "South room · Barrel · Seed of Life",
+          "floorPin": [
+            "map6",
+            0,
+            28,
+            31
+          ]
+        },
+        "Return to the entrance room and take the upper-right door. Go east past the first steps, then south. Take the second passage west.",
+        {
+          "id": "dq1.red.7",
+          "text": "East passage · Barrel · Plain Clothes",
+          "floorPin": [
+            "map6",
+            0,
+            38,
+            38
+          ]
+        },
+        "Retrace your steps north to the east–west hall. Climb the first steps east of the entrance room’s upper-right door.",
+        {
+          "id": "dq1.medal.13",
+          "text": "<b>Mini Medal #32</b> · Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
+          "floorPin": [
+            "map6",
+            0,
+            33,
+            16
+          ]
+        },
+        {
+          "id": "dq1.kill.32",
+          "text": "Bestiary #032 · <b>Vladdy</b>"
+        },
+        "From the Mini Medal pot, go back down the steps and walk west to the door above the entrance room. Stay in the hall. Go north, turn left, then take the lower-left passage into the room.",
+        {
+          "id": "dq1.red.8",
+          "text": "Two pots in the bottom-right corner · 164 G and Magic Water",
+          "floorPin": [
+            "map6",
+            0,
+            21,
+            19.5
+          ]
+        },
+        "Return to the door above the entrance room. Head east past the steps to the medal pot. Skip the next staircase and climb the one after it to reach three chests.",
+        {
+          "id": "dq1.scroll.8",
+          "text": "Grave of Galen B1 · North row of three chests · Read the <b>Whistle Scroll</b>",
+          "floorPin": [
+            "map6",
+            0,
+            28,
+            8
+          ]
+        },
+        {
+          "id": "dq1.red.9",
+          "text": "Other two chests · 284 G and cursed Cower Ring"
+        },
+        "Return to the entrance room. Head toward the SW stairs and use the Ultimate Key on the locked door.",
         {
           "id": "dq1.lyre.1",
           "text": "Last B1 treasure · Pot beyond the locked door · Medicinal Herb"
@@ -3893,13 +3873,6 @@
         ]
       },
       {
-        "id": "dq1.medals.13",
-        "name": "Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
-        "from": [
-          "dq1.medal.13"
-        ]
-      },
-      {
         "id": "dq1.medals.14",
         "name": "Quagmire Cave B1 · NE barrel",
         "from": [
@@ -3921,13 +3894,6 @@
         ]
       },
       {
-        "id": "dq1.medals.17",
-        "name": "Forest SW of Damdara · Search at the middle tree NE of the bandit",
-        "from": [
-          "dq1.medal.17"
-        ]
-      },
-      {
         "id": "dq1.medals.18",
         "name": "Damdara · SE pot by the stables",
         "from": [
@@ -3939,6 +3905,13 @@
         "name": "Damdara · Pot inside the central building",
         "from": [
           "dq1.medal.19"
+        ]
+      },
+      {
+        "id": "dq1.medals.17",
+        "name": "Forest SW of Damdara · Search at the middle tree NE of the bandit",
+        "from": [
+          "dq1.medal.17"
         ]
       },
       {
@@ -4012,13 +3985,6 @@
         ]
       },
       {
-        "id": "dq1.medals.30",
-        "name": "Medal Citadel · Left black chest",
-        "from": [
-          "dq1.medal.30"
-        ]
-      },
-      {
         "id": "dq1.medals.31",
         "name": "Cantlin · NE house · Black chest upstairs",
         "from": [
@@ -4030,6 +3996,20 @@
         "name": "Cave of the Dwarves B1 · Locked room immediately west of the entrance",
         "from": [
           "dq1.medal.32"
+        ]
+      },
+      {
+        "id": "dq1.medals.30",
+        "name": "Medal Citadel · Left black chest",
+        "from": [
+          "dq1.medal.30"
+        ]
+      },
+      {
+        "id": "dq1.medals.13",
+        "name": "Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
+        "from": [
+          "dq1.medal.13"
         ]
       },
       {
@@ -4147,14 +4127,6 @@
         ]
       },
       {
-        "id": "dq1.scrolls.8",
-        "name": "Whistle Scroll",
-        "place": "Grave of Galen B1 · North row of three chests",
-        "from": [
-          "dq1.scroll.8"
-        ]
-      },
-      {
         "id": "dq1.scrolls.9",
         "name": "Magic Barrier Scroll",
         "place": "Rimuldar · NW house",
@@ -4179,22 +4151,6 @@
         ]
       },
       {
-        "id": "dq1.scrolls.12",
-        "name": "Wild Side Scroll",
-        "place": "Medal Citadel · 10 medals",
-        "from": [
-          "dq1.scroll.12"
-        ]
-      },
-      {
-        "id": "dq1.scrolls.13",
-        "name": "Reheal Scroll",
-        "place": "Medal Citadel · Red chest",
-        "from": [
-          "dq1.scroll.13"
-        ]
-      },
-      {
         "id": "dq1.scrolls.14",
         "name": "Demon Demeaner Scroll",
         "place": "Damdara · Barrel in the central building",
@@ -4208,6 +4164,22 @@
         "place": "Damdara · Search by the table and chairs north of the NE poison patch",
         "from": [
           "dq1.scroll.15"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.12",
+        "name": "Wild Side Scroll",
+        "place": "Medal Citadel · 10 medals",
+        "from": [
+          "dq1.scroll.12"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.13",
+        "name": "Reheal Scroll",
+        "place": "Medal Citadel · Red chest",
+        "from": [
+          "dq1.scroll.13"
         ]
       },
       {
@@ -4248,6 +4220,14 @@
         "place": "Tantegel Castle · West treasury on 1F",
         "from": [
           "dq1.scroll.20"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.8",
+        "name": "Whistle Scroll",
+        "place": "Grave of Galen B1 · North row of three chests",
+        "from": [
+          "dq1.scroll.8"
         ]
       },
       {
