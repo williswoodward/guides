@@ -105,7 +105,7 @@ body:has(#floorBox[open]){overflow:hidden}
 #floorCanvas{position:relative;margin:auto;width:var(--fit)}
 #floorCanvas.enlarged{width:max(175%,800px)}
 #floorCanvas img{display:block;width:100%;height:auto}
-#floorRing{position:absolute;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;aspect-ratio:1;border:3px solid #fff258;box-shadow:0 0 0 2px #11201d,inset 0 0 0 1px #11201d,0 0 0 200vmax #0003;pointer-events:none}
+#floorRing,.extraFloorRing{position:absolute;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;aspect-ratio:1;border:3px solid #fff258;box-shadow:0 0 0 2px #11201d,inset 0 0 0 1px #11201d,0 0 0 200vmax #0003;pointer-events:none}
 #floorBox footer{display:flex;gap:12px;align-items:center;font-size:13px;flex-wrap:wrap}
 #floorBox footer a{color:inherit}#floorZoom{margin-left:auto!important}
 #floorCanvas{overflow:hidden}
@@ -264,6 +264,13 @@ function floorButton(page,keys,note,target){
    if(mark){
     floorRing.style.left=mark[2]+'%';floorRing.style.top=mark[3]+'%';
     floorRing.style.width='5%';
+    // A grouped pickup can include more than one container location.
+    for(const [x,y] of mark.slice(4).filter(Array.isArray)){
+     const ring=document.createElement('i');
+     ring.className='extraFloorRing';
+     ring.style.cssText='width:5%;left:'+x+'%;top:'+y+'%;box-shadow:0 0 0 2px #11201d,inset 0 0 0 1px #11201d';
+     floorCanvas.append(ring);
+    }
    }
    function zoom(enlarge){
     floorCanvas.classList.toggle('enlarged',enlarge);
@@ -655,7 +662,7 @@ function draw(){
  if(l.id&&!bestiaryIds.has(l.id)&&!el.classList.contains("recruit"))markGear(el.querySelector("span"),l.id,gearNotes);
  addTime(el,l.time);
  if(l.floorPin){
-  const row=document.createElement("div");row.className="mapped";row.append(el,floorButton(pages[i],[l.floorPin[0]],el.textContent,l.floorPin));group.append(row);continue
+  const row=document.createElement("div");row.className="mapped";row.append(el,floorButton(pages[i],[l.floorPin[0]],l.text.split(/<br\s*\/?>/i).map(s=>s.replace(/<[^>]+>/g,'')).join(' · '),l.floorPin));group.append(row);continue
  }
  (branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el);
  const reward=rewardGear.get(l.id);
