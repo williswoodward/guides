@@ -134,7 +134,20 @@ body:has(#floorBox[open]){overflow:hidden}
 </dialog>
 <footer><p>Route source · <a href="https://www.rpgsite.net/guide/16522-dragon-quest-iii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-friendly-monsters-step-by-step-guide">RPG Site</a> · <a href="https://www.rpgsite.net/guide/16518-dragon-quest-iii-hd-2d-rem-all-mini-medals-locations">Medals</a> · <a href="https://daynglsgameguides.com/2024/11/14/dragon-quest-iii-hd-2d-monster-list/">Bestiary</a> · <a href="https://www.rpgsite.net/guide/16519-dragon-quest-iii-hd-2d-re-all-friendly-monster-locations">Friendly monsters</a></p></footer>
 <script>
-const {pages,lists,start}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('main + button'),statusLine=q('#status');
+const {pages,lists,start,game={}}=/*GUIDE*/,q=s=>document.querySelector(s),main=q('main'),menu=q('select'),btn=q('main + button'),statusLine=q('#status');
+if(game.title){
+ document.title='Guides · '+game.title;
+ q('header small').lastChild.textContent=' / '+game.short;
+ q('nav').setAttribute('aria-label',game.title);
+ const link=q('nav a[href="#friends"]');
+ link.textContent='Scrolls';link.href='#scrolls';
+ q('#friendCount').title='Scrolls learned';
+ q('#mapSource').href=game.map;
+ const footer=q('body > footer p'); footer.replaceChildren('Sources · ');
+ for(const [name,url] of Object.entries(game.sources)){
+  const a=document.createElement('a');a.href=url;a.textContent=name;footer.append(a,' ')
+ }
+}
 const bestiaryIds=new Set(lists.bestiary.flatMap(row=>row.from));
 const beasts=lists.bestiary,byCheck=new Map();
 for(const row of beasts)for(const id of [row.id,...row.from])byCheck.set(id,row);
@@ -196,9 +209,9 @@ function updateOverall(){
 function count(){
  if(killBox.open)refreshKills();
  if(ready){
-  const medals=lists.medals.filter(collected).length, friends=lists.friends.filter(collected).length;
+  const medals=lists.medals.filter(collected).length, friends=(lists.scrolls||lists.friends).filter(collected).length;
   q('#medalCount').textContent=medals+(medals===1?' medal':' medals');
-  q('#friendCount').textContent=friends+(friends===1?' monster':' monsters');
+  q('#friendCount').textContent=lists.scrolls?friends+(friends===1?" scroll":" scrolls"):friends+(friends===1?' monster':' monsters');
  }
  updateOverall();
  scheduleButtons();
@@ -211,7 +224,7 @@ function count(){
  for(const d of main.querySelectorAll('details'))if(d.querySelector('input'))d.querySelector('summary span').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length||'';
 }
 const mapBox=q('#mapBox'),mapImage=q('#mapImage'),mapView=q('#mapView'),mapStatus=q('#mapStatus'),mapScale=q('#mapScale');
-const locationAtlas=[["Aliahan",490,620],["Promontory Passage",446,628],["Shrine of the Plains",450,559],["Dreamer’s Tower",460,610],["Reeve",452,536],["Little Shrine",526,612],["Path of Promise",537,582],["Shrine of Promise",134,263],["Romaria",154,245],["Romarian Road",140,236],["Romarian Outpost",108,204],["Khoryv",180,109],["Skyfell Tower",83,174],["Norvik",160,62],["Faerie Village",86,65],["Underground Lake",89,90],["Asham",268,291],["Nordy’s Grotto",237,312],["Desert Shrine",164,425],["Ibis",121,412],["Pyramid",108,339],["Portoga",77,272],["Olivia’s Promontory",250,217],["Baharata",326,449],["Kidnapper’s Cave",335,413],["Alltrades Abbey",352,372],["Tower of Transcendence",366,310],["Wayfarer’s Inn",429,394],["Mur",449,296],["Portoga Lighthouse",71,304],["Wayfarer’s Shrine",82,454],["Theddon",114,544],["Lanson",314,611],["Lozamii",590,690],["Edina",56,127],["Shallows Shrine",456,172],["Shrine of the Dwarf",353,147],["Merchantburg",675,221],["Persistence",607,211],["Teleportal Shrine",597,118],["Grimland",542,67],["Fifer’s Spire",576,290],["Pirates’ Den",632,591],["Jipang",436,424],["Orochi’s Lair",454,413],["Gaia’s Navel",291,609],["Shrine of the Everbird",152,694],["Wayfarer’s Chapel",678,436],["Manoza",608,434],["Manoza Cave",647,483],["Ghost Ship",177,301],["Shrine of Shackles",220,206],["Mt. Necrogond",217,405],["Maw of the Necrogond",144,510],["Necrogond Shrine",172,506],["Baramos’s Lair",148,477],["Pit of Giaga",172,475],["Castle of the Dragon Queen",295,124],["Temple of Trials",509,337],["West Tantegel Harbour",192,298],["Tantegel",293,297],["Talontear Tunnel",212,165],["Galen’s House",94,104],["Craggy Cave",212,383],["Damdara",188,538],["Cantlin",429,590],["Shrine of the Spirit",467,640],["Sanctum",587,604],["Kol",578,135],["Tower of Rubiss",471,97],["Quagmire Cave",579,294],["Rimuldar",573,445],["Rainbow Bridge",390,333],["Zoma’s Citadel",303,329]];
+const locationAtlas=game.locations||[["Aliahan",490,620],["Promontory Passage",446,628],["Shrine of the Plains",450,559],["Dreamer’s Tower",460,610],["Reeve",452,536],["Little Shrine",526,612],["Path of Promise",537,582],["Shrine of Promise",134,263],["Romaria",154,245],["Romarian Road",140,236],["Romarian Outpost",108,204],["Khoryv",180,109],["Skyfell Tower",83,174],["Norvik",160,62],["Faerie Village",86,65],["Underground Lake",89,90],["Asham",268,291],["Nordy’s Grotto",237,312],["Desert Shrine",164,425],["Ibis",121,412],["Pyramid",108,339],["Portoga",77,272],["Olivia’s Promontory",250,217],["Baharata",326,449],["Kidnapper’s Cave",335,413],["Alltrades Abbey",352,372],["Tower of Transcendence",366,310],["Wayfarer’s Inn",429,394],["Mur",449,296],["Portoga Lighthouse",71,304],["Wayfarer’s Shrine",82,454],["Theddon",114,544],["Lanson",314,611],["Lozamii",590,690],["Edina",56,127],["Shallows Shrine",456,172],["Shrine of the Dwarf",353,147],["Merchantburg",675,221],["Persistence",607,211],["Teleportal Shrine",597,118],["Grimland",542,67],["Fifer’s Spire",576,290],["Pirates’ Den",632,591],["Jipang",436,424],["Orochi’s Lair",454,413],["Gaia’s Navel",291,609],["Shrine of the Everbird",152,694],["Wayfarer’s Chapel",678,436],["Manoza",608,434],["Manoza Cave",647,483],["Ghost Ship",177,301],["Shrine of Shackles",220,206],["Mt. Necrogond",217,405],["Maw of the Necrogond",144,510],["Necrogond Shrine",172,506],["Baramos’s Lair",148,477],["Pit of Giaga",172,475],["Castle of the Dragon Queen",295,124],["Temple of Trials",509,337],["West Tantegel Harbour",192,298],["Tantegel",293,297],["Talontear Tunnel",212,165],["Galen’s House",94,104],["Craggy Cave",212,383],["Damdara",188,538],["Cantlin",429,590],["Shrine of the Spirit",467,640],["Sanctum",587,604],["Kol",578,135],["Tower of Rubiss",471,97],["Quagmire Cave",579,294],["Rimuldar",573,445],["Rainbow Bridge",390,333],["Zoma’s Citadel",303,329]];
 const sparkleURL=q('#mapSource').href;
 let points=[],wide=false,mapType='sparkle',mapWidth=1261;
 function mapButton(coords,note,kind='sparkle',caption='Map'){
@@ -309,11 +322,11 @@ function paintMap(){
 function showMap(coords,note,kind){
  mapType=kind;wide=false;
  const n=coords[0][0],place=kind==='place',secret=kind==='secret',lower=place?n>59:secret?n>80:n>=248;
- const url=place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-sparkly-spots.png':sparkleURL;
- mapWidth=place?1261*(lower?2496/2000:2999/2500):1261;
- points=kind==='sparkle'?coords:coords.map(([id,x,y])=>[id,x*1261/(lower?720:719),y*1261/(lower?720:719)]);
+ const url=game.map?(secret?game.secretMap:game.map):place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-sparkly-spots.png':sparkleURL;
+ mapWidth=game.map?1261:place?1261*(lower?2496/2000:2999/2500):1261;
+ points=game.map||kind==='sparkle'?coords:coords.map(([id,x,y])=>[id,x*1261/(lower?720:719),y*1261/(lower?720:719)]);
  q('#mapTitle').textContent=place?note:secret?'Secret spot · Map #'+n:n===null?'Unnumbered sparkle · Approximate location':(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
- q('#mapNote').textContent=place?(lower?'Alefgard':'Main world')+' · Map #'+(lower?n-59:n):note;
+ q('#mapNote').textContent=game.map?note:place?(lower?'Alefgard':'Main world')+' · Map #'+(lower?n-59:n):note;
  q('#mapSource').href=url;
  mapImage.alt=q('#mapTitle').textContent+' · Circled on the regional map';
  paintMap();
@@ -332,7 +345,7 @@ mapBox.onclick=e=>{if(e.target!==mapBox)return;const r=mapBox.getBoundingClientR
 // Equipment notes are independent of checkbox and collection IDs.
 // Upgrade markers follow the earliest pickup in the current route.
 const gearKinds={up:['↑','Upgrade'],use:['✦','Combat'],kit:['◆','Utility']};
-const gearCatalog=[
+const gearCatalog=game.gear||[
  ["Bandit Mail","up","+104 Defence for a Warrior, Merchant or Monster Wrangler. No elemental protection."],
  ["Star Circlet","kit","+71 Defence and 50% protection against spell sealing."],
  ["Epic Apron","kit","Cuts spell damage by 25%. Save four for the Temple of Trials."],
@@ -456,7 +469,7 @@ const gearEscape=s=>s.replace(/[.*+?^$()|[\]{}\\]/g,'\\$&');
 const gearMatch=new RegExp("\\b(?:"+[...gearByName.keys()].sort((a,b)=>b.length-a.length).map(gearEscape).join('|').replaceAll("'", "['’]")+")\\b",'gi');
 // Count opportunities in guide order, independently of the player's checkboxes.
 // A shop is an opportunity, not evidence of a purchase.
-const medalGear=new Map([
+const medalGear=new Map(game.rewards||[
  [2,'Thorn Whip'],[8,'Edged Boomerang'],[15,'Prayer Ring'],[20,'Strength Ring'],
  [27,'Agility Ring'],[30,'Staff of Resurrection'],[50,'Dragontail Whip'],
  [65,'Flametang Boomerang'],[70,'Mercury’s Bandana'],[75,'Scourge Whip'],
@@ -666,7 +679,7 @@ function route(){
  if(locationKey)scrolls[locationKey]=window.scrollY;
  if(mode)filters[mode]=[search.value,missing.checked];
  const requested=location.hash.slice(1),stop=oldStops.get(requested),hash=stop?.page||requested;
- mode=['bestiary','medals','friends'].includes(hash)?hash:'';
+ mode=Object.keys(lists).includes(hash)?hash:'';
  locationKey=mode||(pages.some(p=>p.slug===hash)?hash:start);
  if(!mode)lastGuide=locationKey;
  q('#back').href='#'+lastGuide;
@@ -677,10 +690,11 @@ function route(){
  q("#steps").hidden=!!mode;menu.hidden=main.hidden=btn.hidden=!!mode;
  if(mode){
  [search.value,missing.checked]=filters[mode]||['',false];
- search.placeholder=mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster, location or number';
+ search.placeholder=mode==='scrolls'?'Skill or location':mode==='friends'?'Name, species, area or time':mode==='medals'?'Location or number':'Monster, location or number';
  q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.';
  if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
+ if(mode==='scrolls')q('#info').textContent='Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
  const label=document.createElement('label');
@@ -821,7 +835,7 @@ async function sync(){
  try{
  do{
  const job=queue[0];if(job&&!statusLine.textContent)syncState('pending','Saving');
- const r=await fetch('/progress',job?{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(job)}:{});
+ const r=await fetch(game.progress||'/progress',job?{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(job)}:{});
  if(!r.ok)throw Error();
  saved=new Set(await r.json());if(job)queue.shift();
  for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
