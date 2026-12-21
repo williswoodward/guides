@@ -1,0 +1,1337 @@
+{
+  "pages": [
+    {
+      "slug": "tantegel",
+      "title": "Tantegel · Castle, town & inn",
+      "chapter": "Northern Alefgard",
+      "places": [
+        1
+      ],
+      "lines": [
+        "#Tantegel Castle · Throne room",
+        "Select Dragon Quest I. If the game detects your DQ III save, watch for the bonus chest notice.",
+        {
+          "id": "dq1.tantegel.1",
+          "text": "Finish the audience with King Lorik · 120 G and supplies"
+        },
+        "!In Helpful Settings, turn on treasure chests and secret spots. Pots, bags and hidden ground items still need a manual search. Leave coloured locks for a return visit.",
+        "#Castle · Balcony and back garden",
+        "Go south through the 2F doorway onto the balcony. Turn west toward the corner.",
+        {
+          "id": "dq1.tantegel.2",
+          "text": "Corner pot · 32 G"
+        },
+        "Follow the outside walkway around to the north side.",
+        {
+          "id": "dq1.tantegel.3",
+          "text": "North barrels · Medicinal Herb and Seed of Magic"
+        },
+        "Return through the balcony door and descend to 1F. Take the north exit into the garden.",
+        {
+          "id": "dq1.tantegel.4",
+          "text": "Shed · Barrel · Chimaera Wing"
+        },
+        {
+          "id": "dq1.tantegel.5",
+          "text": "East garden · Pots · Antidotal Herb and Seed of Luck"
+        },
+        "Follow the east wall around the outside of the castle to the stairs down.",
+        {
+          "id": "dq1.tantegel.6",
+          "text": "Basement · Barrel · 131 G"
+        },
+        "#Castle · Healing room, dining hall & bedrooms",
+        "Return to 1F. Find the mage on the SE side. He’ll restore HP and MP for free.",
+        {
+          "id": "dq1.tantegel.7",
+          "text": "Pots near the mage · 17 G, 8 G and Chimaera Wing"
+        },
+        {
+          "id": "dq1.tantegel.8",
+          "text": "South of the mage · Search the laundry by the bath · Boxer Shorts"
+        },
+        "Walk west to the dining hall.",
+        {
+          "id": "dq1.tantegel.9",
+          "text": "Dining room · Barrel · Seed of Agility"
+        },
+        {
+          "id": "dq1.tantegel.10",
+          "text": "SW of the tables · Pot · Holy Water"
+        },
+        "Take the west stairs up to the bedrooms.",
+        {
+          "id": "dq1.tantegel.11",
+          "text": "SW bedroom · Barrel · Oaken Club"
+        },
+        {
+          "id": "dq1.tantegel.12",
+          "text": "SE room · Pot · Seed of Defence"
+        },
+        "#Tantegel town · East side",
+        "Go back down and leave through the south gate. Follow the east side of town south past the church.",
+        {
+          "id": "dq1.tantegel.13",
+          "text": "Barrel by the carpenter east of the church · 16 G"
+        },
+        {
+          "id": "dq1.tantegel.14",
+          "text": "SE house · Hanging bag · Rabbit Tail"
+        },
+        {
+          "id": "dq1.tantegel.15",
+          "text": "Pot on the bare soil · Seed of Strength"
+        },
+        {
+          "id": "dq1.tantegel.16",
+          "text": "Pot at the far SE corner · Gold"
+        },
+        "#Tantegel · A Night to Remember",
+        "Find the feather icon on the town map. Walk to the item shop.",
+        {
+          "id": "dq1.tantegel.17",
+          "text": "Pot just south of the shop · Antidotal Herb"
+        },
+        "Talk to the woman near the shop. Once she follows you, walk to the bed icon and pay for a night together.",
+        {
+          "id": "dq1.tantegel.18",
+          "text": "<b>Steam · A Night to Remember</b> · Stay at the inn with her"
+        },
+        "!If your DQ III save was detected, open the bonus chest inside for the Dog Suit. Check its Defence against what you’re wearing.",
+        {
+          "id": "dq1.tantegel.19",
+          "text": "Outside the inn · Barrels · 49 G and Medicinal Herb"
+        },
+        "Walk to the crossed swords on the map.",
+        {
+          "id": "dq1.tantegel.20",
+          "text": "Search at the cross by the equipment shop · Seed of Life"
+        },
+        "!Keep your Copper Sword. You can find a free shield and a dagger on the opening route. If you need healing supplies, buy Medicinal Herbs at the feather icon.",
+        {
+          "id": "dq1.tantegel.21",
+          "text": "Save at the church"
+        }
+      ]
+    },
+    {
+      "slug": "chapel",
+      "title": "Tantegel plains & Wayfarer’s Chapel",
+      "chapter": "Northern Alefgard",
+      "places": [
+        1,
+        2
+      ],
+      "lines": [
+        "#West of Tantegel",
+        "Leave town and walk west into the trees. Look for the blue light slightly SW of the castle.",
+        {
+          "id": "dq1.spark.1",
+          "text": "Forest west of town · Medicinal Herb, Seed of Stamina",
+          "sparkles": [
+            [
+              1,
+              438,
+              518
+            ]
+          ]
+        },
+        "Turn north, keeping the mountains on your left.",
+        {
+          "id": "dq1.spark.2",
+          "text": "NW woods · Plain Clothes, Oaken Club, 18 G",
+          "sparkles": [
+            [
+              2,
+              447,
+              452
+            ]
+          ]
+        },
+        "Keep north through the gap between the two mountain ranges. Follow the road to the sparkle before the desert.",
+        {
+          "id": "dq1.spark.3",
+          "text": "Road · Chimaera Wing, 7 G, Wayfarer’s Clothes",
+          "sparkles": [
+            [
+              3,
+              440,
+              342
+            ]
+          ]
+        },
+        "#Tantegel plains · Encounters",
+        "!Use B to log kills anywhere. These checks are for completion. There’s no Steam achievement for defeating every species, so keep moving if one hasn’t appeared.",
+        {
+          "id": "dq1.kill.1",
+          "text": "Bestiary #001 · <b>Slime</b>"
+        },
+        {
+          "id": "dq1.kill.2",
+          "text": "Bestiary #002 · <b>She-Slime</b>"
+        },
+        {
+          "id": "dq1.kill.3",
+          "text": "Bestiary #003 · <b>Dracky</b>"
+        },
+        {
+          "id": "dq1.kill.4",
+          "text": "Bestiary #004 · <b>Batterfly</b>"
+        },
+        {
+          "id": "dq1.kill.5",
+          "text": "Bestiary #005 · <b>Prestidigitator</b>"
+        },
+        {
+          "id": "dq1.kill.6",
+          "text": "Bestiary #006 · <b>Ghost</b>"
+        },
+        "#Wayfarer’s Chapel · Forest and inn",
+        "Turn east from the road. Stay just north of the mountains and enter the pulsing circle in the trees directly north of Tantegel.",
+        {
+          "id": "dq1.spot.1.0",
+          "text": "Barrels · 122 G and Medicinal Herbs",
+          "spot": "Forest clearing north of Tantegel",
+          "secret": [
+            1,
+            511,
+            367
+          ]
+        },
+        {
+          "id": "dq1.spot.1.1",
+          "text": "Barrel · Seed of Strength",
+          "spot": "Forest clearing north of Tantegel"
+        },
+        "Walk NE to the small red building by the water. Enter the inn.",
+        {
+          "id": "dq1.chapel.1",
+          "text": "Pot · Musk"
+        },
+        {
+          "id": "dq1.chapel.2",
+          "text": "Wall bags · Seed of Stamina and 83 G"
+        },
+        "#Wayfarer’s Chapel · North shore",
+        "Leave the chapel and head north along the coast.",
+        {
+          "id": "dq1.spark.8",
+          "text": "North of the chapel · Leather Suit, Leather Shield",
+          "sparkles": [
+            [
+              8,
+              568,
+              260
+            ]
+          ]
+        },
+        "Walk NW toward the small round lake. Check the west bank.",
+        {
+          "id": "dq1.spark.7",
+          "text": "Lakeside · Seed of Defence, Medicinal Herb",
+          "sparkles": [
+            [
+              7,
+              502,
+              221
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hollow",
+      "title": "Erdrick’s Hollow · Both floors",
+      "chapter": "Northern Alefgard",
+      "places": [
+        3
+      ],
+      "lines": [
+        "#Desert entrance",
+        "Walk west from the lake to the woods directly above the circular patch of sand.",
+        {
+          "id": "dq1.spark.6",
+          "text": "North of the cave · Antidotal Herb ×2",
+          "sparkles": [
+            [
+              6,
+              362,
+              207
+            ]
+          ]
+        },
+        "Turn south into the sand and enter the cave. Keep an Antidotal Herb handy for poison.",
+        {
+          "id": "dq1.kill.8",
+          "text": "Bestiary #008 · <b>Bubble Slime</b>"
+        },
+        {
+          "id": "dq1.kill.9",
+          "text": "Bestiary #009 · <b>Lunatick</b>"
+        },
+        "#Erdrick’s Hollow · B1",
+        "Walk south past the other adventurers. At the bottom fork, take the SE branch.",
+        {
+          "id": "dq1.hollow.1",
+          "text": "SW part of the floor · Chest · Divine Dagger"
+        },
+        "Go NE to the priest. Turn west at his junction and follow the passage to its end.",
+        {
+          "id": "dq1.scroll.1",
+          "text": "Erdrick’s Hollow B1 · West of the priest · Read the <b>Sandstorm Scroll</b>"
+        },
+        "Return to the priest and head north. Look to the right for a barrel.",
+        {
+          "id": "dq1.hollow.2",
+          "text": "North barrel · 56 G"
+        },
+        "Head east. Take the short turn north to the chest.",
+        {
+          "id": "dq1.hollow.3",
+          "text": "NE corner · Leather Shield"
+        },
+        "Head south to the fork and turn east. Check the alcove on your left before going down.",
+        {
+          "id": "dq1.hollow.4",
+          "text": "Eastern chest · Dragon Scale"
+        },
+        "#Erdrick’s Hollow · B2",
+        "Go south past the mage and take the stairs down. Walk west and count the openings on your right. Take the second one north.",
+        {
+          "id": "dq1.hollow.5",
+          "text": "Chest · 314 G"
+        },
+        "Backtrack south past the junction to the warrior. Head west, then take the south passage into the room with the slime.",
+        {
+          "id": "dq1.hollow.6",
+          "text": "SW room · Pots · Magic Water, Medicinal Herb ×2, 103 G"
+        },
+        {
+          "id": "dq1.medal.1",
+          "text": "<b>Mini Medal #1</b> · Erdrick’s Hollow B2 · Chest in the SW room with the slime"
+        },
+        "Leave the room to the north. Check the chest on the west side of the floor.",
+        {
+          "id": "dq1.hollow.7",
+          "text": "West chest · Chimaera Wing"
+        },
+        {
+          "id": "dq1.kill.12",
+          "text": "Bestiary #012 · <b>Spirit</b>"
+        },
+        "Follow the objective marker to the gravestone. Interact again after the scene ends.",
+        {
+          "id": "dq1.hollow.8",
+          "text": "Examine Erdrick’s grave twice"
+        }
+      ]
+    },
+    {
+      "slug": "galenholm",
+      "title": "Roadside Inn & Galenholm",
+      "chapter": "Northern Alefgard",
+      "places": [
+        3,
+        4,
+        5
+      ],
+      "lines": [
+        "#Roadside Inn · South of the desert",
+        "Leave the cave and walk south to the bay. Check the shore just above the water.",
+        {
+          "id": "dq1.spark.4",
+          "text": "South of the cave · Dazzle-me-not ×2",
+          "sparkles": [
+            [
+              4,
+              370,
+              342
+            ]
+          ]
+        },
+        "Follow the shoreline NW to the foot of the mountains.",
+        {
+          "id": "dq1.spark.5",
+          "text": "SW of the cave · Antidotal Herb ×2, Seed of Agility",
+          "sparkles": [
+            [
+              5,
+              333,
+              299
+            ]
+          ]
+        },
+        "Continue SW along the coast. Stay on the north side of the water.",
+        {
+          "id": "dq1.spark.18",
+          "text": "North of the inn · 12 G, Holy Water ×2, Magic Water",
+          "sparkles": [
+            [
+              18,
+              260,
+              328
+            ]
+          ]
+        },
+        "Walk south to the narrow land crossing and enter the inn.",
+        {
+          "id": "dq1.galenholm.1",
+          "text": "NE barrels · Leather Suit, Strong Medicine"
+        },
+        {
+          "id": "dq1.medal.2",
+          "text": "<b>Mini Medal #2</b> · Roadside Inn · Bedroom drawers"
+        },
+        {
+          "id": "dq1.galenholm.2",
+          "text": "Other drawer · 182 G"
+        },
+        {
+          "id": "dq1.galenholm.3",
+          "text": "SW room · Pot · Chimaera Wing"
+        },
+        "#Western coast · Secret spot",
+        "Leave by the north side. Walk NW to the western tip of this stretch of land.",
+        {
+          "id": "dq1.spark.19",
+          "text": "Near the west coast · 44 G, Turban, 169 G",
+          "sparkles": [
+            [
+              19,
+              175,
+              351
+            ]
+          ]
+        },
+        "Walk SW to the pulsing circle at the water’s edge.",
+        {
+          "id": "dq1.spot.3.0",
+          "text": "Pots · 57 G and Antidotal Herb ×3",
+          "spot": "Coastal secret spot NW of Roadside Inn",
+          "secret": [
+            3,
+            155,
+            354
+          ]
+        },
+        {
+          "id": "dq1.medal.3",
+          "text": "<b>Mini Medal #3</b> · Pot",
+          "spot": "Coastal secret spot NW of Roadside Inn"
+        },
+        "#Galenholm · Mountain approach",
+        "Head NE to the southern face of the long mountain ridge. Follow it west toward the sea.",
+        {
+          "id": "dq1.spark.17",
+          "text": "South of the ridge · Medicinal Herb ×2, Seed of Strength",
+          "sparkles": [
+            [
+              17,
+              237,
+              240
+            ]
+          ]
+        },
+        {
+          "id": "dq1.kill.7",
+          "text": "Bestiary #007 · <b>Ratscal</b>"
+        },
+        {
+          "id": "dq1.kill.10",
+          "text": "Bestiary #010 · <b>Toxic Toad</b>"
+        },
+        {
+          "id": "dq1.kill.11",
+          "text": "Bestiary #011 · <b>Cumaulus</b>"
+        },
+        "Round the western end of the ridge. Walk east along its north side to the sparkle.",
+        {
+          "id": "dq1.spark.16",
+          "text": "North of the ridge · Bamboo Pole, Plain Clothes, Leather Hat",
+          "sparkles": [
+            [
+              16,
+              248,
+              192
+            ]
+          ]
+        },
+        "#Galenholm · Beach to western pier",
+        "Walk west to the town on the NW tip of the continent. Start at the SE beach.",
+        {
+          "id": "dq1.galenholm.4",
+          "text": "Beach pots · Seed of Wisdom, 66 G"
+        },
+        {
+          "id": "dq1.galenholm.5",
+          "text": "Inn · Cabinets · Boxer Shorts, Leather Armour"
+        },
+        {
+          "id": "dq1.galenholm.6",
+          "text": "Outside the item shop · Barrel · Pot Lid"
+        },
+        "Enter the SW house.",
+        {
+          "id": "dq1.scroll.2",
+          "text": "Galenholm · SW house · Bookshelf · Read the <b>Safe Passage Scroll</b>"
+        },
+        {
+          "id": "dq1.galenholm.7",
+          "text": "Cabinet · 122 G"
+        },
+        "Walk out onto the western pier.",
+        {
+          "id": "dq1.medal.4",
+          "text": "<b>Mini Medal #4</b> · Galenholm · Pot on the western pier"
+        },
+        "!<b>Departure audit</b> · 4 medals, 2 scrolls, 12 bestiary entries if fully cleared. The published route ends here. Overall progress counts published objectives only."
+      ]
+    }
+  ],
+  "lists": {
+    "medals": [
+      {
+        "id": "dq1.medals.1",
+        "name": "Erdrick’s Hollow B2 · Chest in the SW room with the slime",
+        "from": [
+          "dq1.medal.1"
+        ]
+      },
+      {
+        "id": "dq1.medals.2",
+        "name": "Roadside Inn · Bedroom drawers",
+        "from": [
+          "dq1.medal.2"
+        ]
+      },
+      {
+        "id": "dq1.medals.3",
+        "name": "NW of Roadside Inn · Coastal secret spot · Pot",
+        "from": [
+          "dq1.medal.3"
+        ]
+      },
+      {
+        "id": "dq1.medals.4",
+        "name": "Galenholm · Pot on the western pier",
+        "from": [
+          "dq1.medal.4"
+        ]
+      }
+    ],
+    "scrolls": [
+      {
+        "id": "dq1.scrolls.1",
+        "name": "Sandstorm Scroll",
+        "place": "Erdrick’s Hollow B1 · West of the priest",
+        "from": [
+          "dq1.scroll.1"
+        ]
+      },
+      {
+        "id": "dq1.scrolls.2",
+        "name": "Safe Passage Scroll",
+        "place": "Galenholm · SW house · Bookshelf",
+        "from": [
+          "dq1.scroll.2"
+        ]
+      }
+    ],
+    "bestiary": [
+      {
+        "id": "dq1.beast.1",
+        "name": "Slime",
+        "place": "Tantegel Region",
+        "from": [
+          "dq1.kill.1"
+        ]
+      },
+      {
+        "id": "dq1.beast.2",
+        "name": "She-Slime",
+        "place": "Tantegel Region",
+        "from": [
+          "dq1.kill.2"
+        ]
+      },
+      {
+        "id": "dq1.beast.3",
+        "name": "Dracky",
+        "place": "Tantegel Region · Erdrick’s Hollow",
+        "from": [
+          "dq1.kill.3"
+        ]
+      },
+      {
+        "id": "dq1.beast.4",
+        "name": "Batterfly",
+        "place": "Galenholm Region",
+        "from": [
+          "dq1.kill.4"
+        ]
+      },
+      {
+        "id": "dq1.beast.5",
+        "name": "Prestidigitator",
+        "place": "Tantegel Region",
+        "from": [
+          "dq1.kill.5"
+        ]
+      },
+      {
+        "id": "dq1.beast.6",
+        "name": "Ghost",
+        "place": "Tantegel Region · Erdrick’s Hollow",
+        "from": [
+          "dq1.kill.6"
+        ]
+      },
+      {
+        "id": "dq1.beast.7",
+        "name": "Ratscal",
+        "place": "Tantegel Region",
+        "from": [
+          "dq1.kill.7"
+        ]
+      },
+      {
+        "id": "dq1.beast.8",
+        "name": "Bubble Slime",
+        "place": "Tantegel Region · Erdrick’s Hollow",
+        "from": [
+          "dq1.kill.8"
+        ]
+      },
+      {
+        "id": "dq1.beast.9",
+        "name": "Lunatick",
+        "place": "Erdrick's Hollow",
+        "from": [
+          "dq1.kill.9"
+        ]
+      },
+      {
+        "id": "dq1.beast.10",
+        "name": "Toxic Toad",
+        "place": "Galenholm Region",
+        "from": [
+          "dq1.kill.10"
+        ]
+      },
+      {
+        "id": "dq1.beast.11",
+        "name": "Cumaulus",
+        "place": "Galenholm Region",
+        "from": [
+          "dq1.kill.11"
+        ]
+      },
+      {
+        "id": "dq1.beast.12",
+        "name": "Spirit",
+        "place": "Galenholm Region · Erdrick’s Hollow",
+        "from": [
+          "dq1.kill.12"
+        ]
+      },
+      {
+        "id": "dq1.beast.13",
+        "name": "Healslime",
+        "place": "Eastern Tantegel Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.14",
+        "name": "Funghoul",
+        "place": "Eastern Tantegel Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.15",
+        "name": "Putrefido",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.16",
+        "name": "Bag O' Laughs",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.17",
+        "name": "Dragonfry",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.18",
+        "name": "Scorpion",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.19",
+        "name": "Corpse Corporal",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.20",
+        "name": "Illerpillar",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.21",
+        "name": "Crabid",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.22",
+        "name": "Drackolyte",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.23",
+        "name": "Shade",
+        "place": "Craggy Cave Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.24",
+        "name": "Antgobbler",
+        "place": "Craggy Cave Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.25",
+        "name": "Betterfly",
+        "place": "Craggy Cave Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.26",
+        "name": "Legerdeman",
+        "place": "Craggy Cave Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.27",
+        "name": "Skeleton",
+        "place": "Kol Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.28",
+        "name": "Drohl Drone",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.29",
+        "name": "Fightgeist",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.30",
+        "name": "Morphean Mushroom",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.31",
+        "name": "Drackyma",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.32",
+        "name": "Vladdy",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.33",
+        "name": "Fat Rat",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.34",
+        "name": "Cannibox",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.35",
+        "name": "Bullmustiff",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.36",
+        "name": "Imp",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.37",
+        "name": "Bewarewolf",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.38",
+        "name": "Skeleton Scrapper",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.39",
+        "name": "Restless Armour",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.40",
+        "name": "Lump Wizard",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.41",
+        "name": "Skeleton Soldier",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.42",
+        "name": "Madusa",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.43",
+        "name": "Chimaera",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.44",
+        "name": "Scarewolf",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.45",
+        "name": "Iron Scorpion",
+        "place": "Rimuldar Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.46",
+        "name": "Antguzzler",
+        "place": "Cave of the Dwarves",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.47",
+        "name": "Rumble Bee",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.48",
+        "name": "Hell Niño",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.49",
+        "name": "Walking Corpse",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.50",
+        "name": "Knight Errant",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.51",
+        "name": "Dark Skeleton",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.52",
+        "name": "Mean Spirit",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.53",
+        "name": "Muddy Hand",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.54",
+        "name": "Drohl Diabolist",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.55",
+        "name": "Raving Lunatick",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.56",
+        "name": "Grillerpillar",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.57",
+        "name": "Death Scorpion",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.58",
+        "name": "Goodybag",
+        "place": "Sanctum Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.59",
+        "name": "Rottenweiler",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.60",
+        "name": "Shell Slime",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.61",
+        "name": "Hocus Chimaera",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.62",
+        "name": "Ram Raider",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.63",
+        "name": "Shadow",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.64",
+        "name": "Metal Slime",
+        "place": "Citadel of the Monarch of Medals Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.65",
+        "name": "Lump Mage",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.66",
+        "name": "Goregon",
+        "place": "Weirdwood",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.67",
+        "name": "Treeface",
+        "place": "Weirdwood",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.68",
+        "name": "Dread Admiral",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.69",
+        "name": "Cureslime",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.70",
+        "name": "Infernal Armour",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.71",
+        "name": "Deadnaut",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.72",
+        "name": "Gold Golem",
+        "place": "Damdara Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.73",
+        "name": "Rampage",
+        "place": "Weeping Isle Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.74",
+        "name": "Lump Shaman",
+        "place": "Weeping Isle Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.75",
+        "name": "Dragonfly",
+        "place": "Weeping Isle Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.76",
+        "name": "Handsome Crab",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.77",
+        "name": "Man O' War",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.78",
+        "name": "Minidemon",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.79",
+        "name": "Heyedra",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.80",
+        "name": "Vis Mager",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.81",
+        "name": "Gargoyle",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.82",
+        "name": "Mimic",
+        "place": "Weeping Isle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.83",
+        "name": "Skeleton Swordsman",
+        "place": "Grave of Galen",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.84",
+        "name": "Spitegeist",
+        "place": "Grave of Galen",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.85",
+        "name": "Ghoul",
+        "place": "Grave of Galen",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.86",
+        "name": "Silhouette",
+        "place": "Shrine of the Spirit Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.87",
+        "name": "Dragon Zombie",
+        "place": "Faerie Village",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.88",
+        "name": "Umbra",
+        "place": "Grave of Galen",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.89",
+        "name": "Skelegon",
+        "place": "Grave of Galen",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.90",
+        "name": "Freezing Fog",
+        "place": "Shrine of Rain",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.91",
+        "name": "Stone Golem",
+        "place": "Shrine of Rain",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.92",
+        "name": "Cosmic Chimaera",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.93",
+        "name": "Bloody Hand",
+        "place": "Shrine of the Spirit Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.94",
+        "name": "Troll",
+        "place": "Shrine of the Spirit Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.95",
+        "name": "Blue Dragon",
+        "place": "Shrine of the Spirit Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.96",
+        "name": "Chasmonaut",
+        "place": "Sanctum Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.97",
+        "name": "Treevil",
+        "place": "Sanctum Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.98",
+        "name": "Tearwolf",
+        "place": "Cantlin Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.99",
+        "name": "Great Troll",
+        "place": "Dragonlord's Castle Region",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.100",
+        "name": "One-Man Army",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.101",
+        "name": "Liquid Metal Slime",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.102",
+        "name": "Eyelasher",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.103",
+        "name": "Knight Abhorrent",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.104",
+        "name": "Dread Dragon",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.105",
+        "name": "Robbin' 'Ood",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.106",
+        "name": "Robbin' 'Oodlum",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.107",
+        "name": "Sorcerer",
+        "place": "Craggy Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.108",
+        "name": "Green Dragon",
+        "place": "Quagmire Cave",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.109",
+        "name": "Knight Aberrant",
+        "place": "Damdara",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.110",
+        "name": "Mirage",
+        "place": "Weirdwood",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.111",
+        "name": "Golem",
+        "place": "Cantlin",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.112",
+        "name": "Spiketail",
+        "place": "Kol",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.113",
+        "name": "Goregoyle",
+        "place": "Shrine of Rain",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.114",
+        "name": "Armageddon",
+        "place": "Shrine of the Spirit",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.115",
+        "name": "Dragonlord",
+        "place": "Dragonlord's Castle",
+        "from": []
+      },
+      {
+        "id": "dq1.beast.116",
+        "name": "Dragonlord's True Form",
+        "place": "Dragonlord's Castle",
+        "from": []
+      }
+    ]
+  },
+  "game": {
+    "title": "Dragon Quest I",
+    "short": "DQ I HD-2D",
+    "progress": "/dq1/progress",
+    "map": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq/maps/alefgard-sparkly-spots.png",
+    "secretMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq/maps/alefgard-secret-spots.png",
+    "locations": [
+      [
+        "Tantegel",
+        511,
+        500
+      ],
+      [
+        "Wayfarer’s Chapel",
+        584,
+        310
+      ],
+      [
+        "Erdrick’s Hollow",
+        383,
+        274
+      ],
+      [
+        "Roadside Inn",
+        240,
+        408
+      ],
+      [
+        "Galenholm",
+        162,
+        183
+      ]
+    ],
+    "sources": {
+      "RPG Site": "https://www.rpgsite.net/guide/18688-dragon-quest-i-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide",
+      "Maps": "https://www.realmofdarkness.net/dq/hd2d-dq-sparkly-spots/",
+      "Bestiary": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq1-monsters-by-id-number",
+      "Cave": "https://www.neoseeker.com/dragon-quest-i-hd-2d-remake/Erdrick%27s_Hollow"
+    },
+    "rewards": [],
+    "gear": [
+      [
+        "Leather Shield",
+        "up",
+        "Equip this free shield for extra Defence. The cave has a spare."
+      ],
+      [
+        "Divine Dagger",
+        "up",
+        "10 Attack versus 9 on the Copper Sword. Especially useful against undead."
+      ],
+      [
+        "Leather Armour",
+        "up",
+        "Replace your Leather Suit here. Compare Defence first if you claimed the Dog Suit."
+      ],
+      [
+        "Turban",
+        "up",
+        "Check the head slot before buying a helmet in Galenholm."
+      ],
+      [
+        "Safe Passage Scroll",
+        "kit",
+        "Read it to learn how to cross damaging terrain safely."
+      ],
+      [
+        "Sandstorm Scroll",
+        "use",
+        "Read it to learn a way to reduce enemy accuracy against physical attacks."
+      ]
+    ]
+  },
+  "start": "tantegel"
+}
