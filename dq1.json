@@ -649,20 +649,21 @@
           "text": "Bestiary #015 · <b>Putrefido</b>"
         },
         "#Forgotten Ruins · Zalen",
-        "Enter the ruins from the world map.",
+        "Enter the ruins from the south.",
+        {
+          "id": "dq1.medal.5",
+          "text": "<b>Mini Medal #5</b> · Barrel inside the ruined house on your right"
+        },
+        "Walk north to the fork. Continue north and go around the back of the ruined house on the left.",
+        {
+          "id": "dq1.ruins.2",
+          "text": "Pot under the tree behind the house · Seed of Strength"
+        },
+        "Walk east to the bard.",
         {
           "id": "dq1.ruins.1",
           "text": "Speak with Zalen · First meeting"
         },
-        {
-          "id": "dq1.medal.5",
-          "text": "<b>Mini Medal #5</b> · Forgotten Ruins · Search the containers inside the south house"
-        },
-        {
-          "id": "dq1.ruins.2",
-          "text": "NW corner · Pot · Seed of Strength"
-        },
-        "Return east toward the long diagonal ridge. Check the trees at its east end before heading farther east.",
         {
           "id": "dq1.ruins.3",
           "text": "Barrels · Thorn Whip and 308 G",
@@ -3786,7 +3787,7 @@
       },
       {
         "id": "dq1.medals.5",
-        "name": "Forgotten Ruins · Search the containers inside the south house",
+        "name": "Forgotten Ruins · Barrel in the ruined house on the right as you enter from the south",
         "from": [
           "dq1.medal.5"
         ]
