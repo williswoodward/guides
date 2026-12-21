@@ -1262,15 +1262,31 @@
           "id": "dq1.red.5",
           "text": "Dock building · Medicinal Herb, 29 G and Arriviste’s Vest"
         },
-        "Enter the Grave of Galen from town. Stay on B1 until you have the black key. Start south of the entrance, then check the two passages to the right.",
+        "Enter the Grave of Galen from town.",
+        "#Grave of Galen · B1",
+        "From the entrance room, take the lower-right door and follow the passage to the barrel.",
         {
           "id": "dq1.red.6",
-          "text": "South room · Barrel · Seed of Life"
+          "text": "South room · Barrel · Seed of Life",
+          "floorPin": [
+            "map6",
+            0,
+            28,
+            31
+          ]
         },
+        "Return to the entrance room and take the upper-right door. Go east past the first steps, then south. Take the second passage west.",
         {
           "id": "dq1.red.7",
-          "text": "East passage · Barrel · Plain Clothes"
+          "text": "East passage · Barrel · Plain Clothes",
+          "floorPin": [
+            "map6",
+            0,
+            38,
+            38
+          ]
         },
+        "Retrace your steps north to the east–west hall. Climb the first steps east of the entrance room’s upper-right door.",
         {
           "id": "dq1.medal.13",
           "text": "<b>Mini Medal #13</b> · Grave of Galen B1 · Pot at the end of the NE branch from the entrance",
@@ -1285,14 +1301,27 @@
           "id": "dq1.kill.32",
           "text": "Bestiary #032 · <b>Vladdy</b>"
         },
-        "Cross to the NW room and work east across the north side.",
+        "From the Mini Medal pot, go back down the steps and walk west to the door above the entrance room. Stay in the hall. Go north, turn left, then take the lower-left passage into the room.",
         {
           "id": "dq1.red.8",
-          "text": "NW pots · 164 G and Magic Water"
+          "text": "Two pots in the bottom-right corner · 164 G and Magic Water",
+          "floorPin": [
+            "map6",
+            0,
+            21,
+            19.5
+          ]
         },
+        "Return to the door above the entrance room. Head east past the steps to the medal pot. Skip the next staircase and climb the one after it to reach three chests.",
         {
           "id": "dq1.scroll.8",
-          "text": "Grave of Galen B1 · North row of three chests · Read the <b>Whistle Scroll</b>"
+          "text": "Grave of Galen B1 · North row of three chests · Read the <b>Whistle Scroll</b>",
+          "floorPin": [
+            "map6",
+            0,
+            28,
+            8
+          ]
         },
         {
           "id": "dq1.red.9",
@@ -1308,7 +1337,9 @@
       ],
       "floors": {
         "#Galenholm · Dock and tomb": [
-          "map5",
+          "map5"
+        ],
+        "#Grave of Galen · B1": [
           "map6"
         ]
       },
