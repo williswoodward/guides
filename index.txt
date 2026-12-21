@@ -251,8 +251,9 @@ function floorButton(page,keys,note,target){
    const key=floorSelect.value,[title,level,url,article]=page.atlas[key];
    const mark=target&&target[0]===key?target:null;
    q('#floorTitle').textContent=title+' · '+level;
-   q('#floorNote').textContent=mark?note:'';
-   q('#floorCredit').href=article;q('#floorFull').href=url;
+   q('#floorNote').textContent=mark?note:game.title?'Numbers connect matching stairs and doors. Open GameFAQs below for the treasure overlay.':'';
+   q('#floorCredit').href=article;
+   if(game.title)q('#floorCredit').textContent='GameFAQs · Treasure icons ↗';q('#floorFull').href=url;
    floorStatus.hidden=false;floorStatus.textContent='Loading floor map…';
    floorWindow.hidden=floorZoom.hidden=true;
    const img=new Image();
@@ -278,7 +279,7 @@ function floorButton(page,keys,note,target){
     floorStatus.hidden=true;floorWindow.hidden=floorZoom.hidden=false;
     zoom(false)
    };
-   img.onerror=()=>{if(!img.isConnected)return;floorWindow.hidden=floorZoom.hidden=true;floorStatus.hidden=false;floorStatus.textContent='Map unavailable here. Try the full image or Game8 guide below.'};
+   img.onerror=()=>{if(!img.isConnected)return;floorWindow.hidden=floorZoom.hidden=true;floorStatus.hidden=false;floorStatus.textContent='Map unavailable here. Try the full image or map guide below.'};
    img.src=url;
   }
   floorSelect.onchange=renderFloor;
@@ -672,6 +673,7 @@ function draw(){
 function navigate(){location.hash=menu.value}
 menu.onchange=navigate;btn.onclick=()=>{menu.selectedIndex++;navigate()};
 const oldStops=new Map(pages.flatMap(p=>Object.entries(p.aliases||{}).map(([slug,id])=>[slug,{page:p.slug,id}])));
+if(game.prizes)for(const p of pages)for(const l of p.lines)if(l.id)oldStops.set("route-"+l.id,{page:p.slug,id:l.id});
 function route(){
  closeGear();
  if(mapBox.open)mapBox.close();if(floorBox.open)floorBox.close();
@@ -695,6 +697,15 @@ function route(){
  if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  if(mode==='scrolls')q('#info').textContent='Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
+ if(mode==='medals'&&game.prizes){
+  const panel=document.createElement('details'),head=document.createElement('summary');
+  head.textContent='All 40 medals · Rewards at the Citadel';
+  panel.append(head);
+  for(const [n,item] of game.prizes){
+   const line=document.createElement('div');line.textContent=n+' · '+item;panel.append(line)
+  }
+  q('#info').append(panel)
+ }
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
  const label=document.createElement('label');
@@ -702,6 +713,12 @@ function route(){
  label.querySelector('input').id=row.id;
  label.querySelector('code').textContent='#'+String(i+1).padStart(3,'0');
  label.querySelector('.name').textContent=row.name;
+ if(game.prizes && mode!=='bestiary' && row.from.length){
+  const link=document.createElement('a');
+  link.href='#route-'+row.from[0];link.textContent='Route ↗';
+  link.setAttribute('aria-label','Jump to '+row.name);link.style.cssText='font-size:13px;white-space:nowrap;color:inherit;padding:4px';
+  label.append(link)
+ }
  if(row.place){
   const place=document.createElement('span');place.className='place';place.textContent=row.place;
   label.querySelector('.name').append(place)
@@ -716,6 +733,13 @@ function route(){
  const section=stop&&document.getElementById(stop.id)?.closest('details');
  if(section){
   section.open=true;
+ if(game.prizes){
+  main.querySelector('.jump')?.classList.remove('jump');
+  const target=document.getElementById(stop.id).closest('label');
+  target.classList.add('jump');
+  window.scrollBy(0,target.getBoundingClientRect().top-q('header').getBoundingClientRect().bottom-65);
+  return
+ }
   window.scrollBy(0,section.getBoundingClientRect().top-q('header').getBoundingClientRect().bottom-8);
  }else window.scrollTo(0,scrolls[locationKey]||0)
 }
