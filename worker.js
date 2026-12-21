@@ -1,10 +1,12 @@
+import one from './dq1.json';
 import priorRoute from './seed-ibis.json';
 const marker='migration.dq3.ibis.v1';
 import lists from './collections.json';
 import pages from './dq3.json';
 import html from './index.txt';
-const ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
-for(const row of Object.values(lists).flat())ids.add(row.id);
+const dq3Ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
+for(const row of Object.values(lists).flat())dq3Ids.add(row.id);
+const dq1Ids=new Set([...one.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(one.lists).flat().map(r=>r.id)]);
 // Older guides recorded each of the three chest encounters separately.
 const chestIds=['dq3.pyramid.4','dq3.pyramid.5','dq3.pyramid.14'];
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
@@ -26,16 +28,22 @@ small{letter-spacing:.12em;font-weight:700}h1{margin:6px 0 24px}a{display:flex;a
 a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2em}span{font-size:14px}b{font-size:24px}
 @media(prefers-color-scheme:dark){body{background:#162523;color:#e2eee6}}
 </style><main><small>GUIDES</small><h1>Game library</h1>
+<a href="/dq1" style="margin-bottom:12px"><div><strong>Dragon Quest I HD-2D Remake</strong><span>Opening walkthrough · Through Galenholm</span></div><b aria-hidden="true">→</b></a>
 <a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+  if(url.pathname==='/dq1/')return Response.redirect(url.origin+'/dq1',302);
+  if(url.pathname==='/dq1')
+   return new Response(html.replace('</title>', '</title>' + favicon).replace('/*GUIDE*/',()=>JSON.stringify(one).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
+  const isOne=url.pathname===one.game.progress;
+  const ids=isOne?dq1Ids:dq3Ids;
   if(url.pathname==='/dq3/')return Response.redirect(url.origin+'/dq3',302);
   const start=email===env.IBIS_PLAYER_EMAIL?.trim().toLowerCase()?'pyramid':'opening';
   if(url.pathname==='/dq3')
    return new Response(html.replace('</title>', '</title>' + favicon).replace('/*GUIDE*/',()=>JSON.stringify({pages,lists,start}).replaceAll('<','\\u003c')),{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
-  if(url.pathname!=='/progress')return new Response(null,{status:404});
+  if(!isOne && url.pathname!=='/progress')return new Response(null,{status:404});
   const db=env.DB;
   await db.prepare('CREATE TABLE IF NOT EXISTS progress (player TEXT, objective TEXT, PRIMARY KEY(player,objective))').run();
   // An immutable snapshot and marker in one statement prevent rechecking later edits.
-  if(start==='pyramid' && !await db.prepare('SELECT 1 FROM progress WHERE player=? AND objective=?').bind(email,marker).first()){
+  if(!isOne && start==='pyramid' && !await db.prepare('SELECT 1 FROM progress WHERE player=? AND objective=?').bind(email,marker).first()){
    await db.prepare(`INSERT OR IGNORE INTO progress(player,objective)
     SELECT ?,value FROM json_each(?) WHERE NOT EXISTS
     (SELECT 1 FROM progress WHERE player=? AND objective=?)`)
