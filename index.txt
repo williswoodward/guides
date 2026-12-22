@@ -109,9 +109,15 @@ body:has(#floorBox[open]){overflow:hidden}
 #floorBox footer{display:flex;gap:12px;align-items:center;font-size:13px;flex-wrap:wrap}
 #floorBox footer a{color:inherit}#floorZoom{margin-left:auto!important}
 #floorCanvas{overflow:hidden}
+#prizes{margin:10px 0 18px;padding:10px;border:1px solid #849d95;border-radius:8px}
+#prizes summary{display:list-item;cursor:pointer;font-weight:700}
+#prizes label{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #849d9544}
+#prizes small{margin-left:auto;letter-spacing:normal;text-align:right}
+#prizes label.ready{background:#41b69823}
+#info a{color:inherit}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
-<section hidden id="collection"><p id="info"></p><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
+<section hidden id="collection"><div id="info"></div><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
 <dialog id="killBox" aria-labelledby="killHeading">
 <div id="killTitle"><strong id="killHeading">Log a kill</strong><span id="killTotal"></span><button type="button" id="killClose">Done</button></div>
 <input id="killQuery" type="search" placeholder="Monster name or number" aria-label="Monster name or number" autocomplete="off" autofocus>
@@ -151,8 +157,27 @@ if(game.title){
 const bestiaryIds=new Set(lists.bestiary.flatMap(row=>row.from));
 const beasts=lists.bestiary,byCheck=new Map();
 for(const row of beasts)for(const id of [row.id,...row.from])byCheck.set(id,row);
-function completed(id){const row=byCheck.get(id);return row?collected(row):saved.has(id)}
+const prizes=(game.rewardStops||[]).map((stop,i)=>{
+ const [n,item]=game.prizes[i];
+ return {stop,n,item,id:'dq1.prize.'+n,scroll:stop.startsWith('dq1.scroll.')};
+});
+function claimed(p){return saved.has(p.stop)||saved.has(p.id)}
+function completed(id){
+ const group=prizes.filter(p=>p.stop===id&&!p.scroll);
+ if(group.length)return group.every(claimed);
+ const row=byCheck.get(id);return row?collected(row):saved.has(id)
+}
 function changesFor(id,done){
+ const prize=prizes.find(p=>p.id===id);
+ if(prize&&!prize.scroll){
+  const group=prizes.filter(p=>p.stop===prize.stop);
+  if(group.length===1)return [{id:prize.stop,done}];
+  if(!done&&saved.has(prize.stop))return [...group.filter(p=>p!==prize).map(p=>({id:p.id,done:true})),{id,done:false},{id:prize.stop,done:false}];
+ }
+ if(!done&&!prize){
+  const parts=prizes.filter(p=>p.stop===id&&!p.scroll&&saved.has(p.id));
+  if(parts.length)return [...parts.map(p=>({id:p.id,done:false})),{id,done:false}];
+ }
  const row=byCheck.get(id);
  if(!row)return [{id,done}];
  if(done)return [{id:row.from[0]||row.id,done:true}];
@@ -185,6 +210,17 @@ function addTime(label,time){
 function linked(row){return row.from.some(id=>saved.has(id))}
 function collected(row){return linked(row)||saved.has(row.id)}
 function totals(n,max){q('output').textContent=n+' / '+max;q('progress').max=max;q('progress').value=n}
+function refreshPrizes(total){
+ const panel=q('#prizes');if(!panel)return;
+ const next=prizes.find(p=>p.n>total&&!claimed(p)),available=prizes.filter(p=>p.n<=total&&!claimed(p)).length;
+ panel.querySelector('summary').textContent=ready?'Rewards · '+prizes.filter(claimed).length+'/'+prizes.length+' claimed · '+available+' ready'+(next?' · '+(next.n-total)+' to '+next.item:''):'Rewards · Loading…';
+ prizes.forEach((p,i)=>{
+  const line=panel.querySelectorAll('label')[i],box=line.querySelector('input');
+  box.checked=claimed(p);box.disabled=!ready||(p.scroll&&saved.has(p.stop));
+  line.classList.toggle('ready',ready&&!box.checked&&total>=p.n);
+  line.querySelector('small').textContent=!ready?'':box.checked?(box.disabled?'Read in guide':'Claimed'):total>=p.n?'Ready':(p.n-total)+' more';
+ });
+}
 function listCount(){
  let shown=0,n=0;
  const term=search.value.trim().toLowerCase().replace(/^#/,'');
@@ -196,6 +232,7 @@ function listCount(){
  el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')+' '+(row.alias||'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
  if(!el.hidden)shown++;
  });
+ if(mode==='medals'&&prizes.length)refreshPrizes(n);
  q('#empty').hidden=shown>0;totals(n,lists[mode].length)
 }
 const routeIds=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
@@ -704,14 +741,19 @@ function route(){
  if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  if(mode==='scrolls')q('#info').textContent='Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
- if(mode==='medals'&&game.prizes){
-  const panel=document.createElement('details'),head=document.createElement('summary');
-  head.textContent='All 40 medals · Rewards at the Citadel';
-  panel.append(head);
-  for(const [n,item] of game.prizes){
-   const line=document.createElement('div');line.textContent=n+' · '+item;panel.append(line)
+ if(mode==='medals'&&prizes.length){
+  const info=q('#info');
+  info.innerHTML='<p><b>Where to turn in medals</b> · On the southwest continent, follow the south coast east from the Field of Flowers to the Citadel of the Monarch of Medals. Go inside and speak to the Monarch. Your total carries over.</p><a href="#route-dq1.damdara.6">First visit after Damdara · 18 medals ↗</a>';
+  const panel=document.createElement('details');panel.id='prizes';
+  panel.innerHTML='<summary>Rewards</summary><p>Check each prize when you receive it. This also checks the matching guide objective once the whole group is claimed. Mark scrolls as read separately in the guide.</p><p>Return at 21 and 25 medals, then 31, 35, 39 and 40. The 25-medal whip can wait until 31 if you skip the extra trip.</p>';
+  for(const p of prizes){
+   const line=document.createElement('label');
+   line.innerHTML='<input type="checkbox"><span></span><small></small>';
+   line.querySelector('input').id=p.id;
+   line.querySelector('span').textContent=p.n+' · '+p.item;
+   panel.append(line);
   }
-  q('#info').append(panel)
+  info.append(panel);
  }
  const rows=q('#rows');rows.replaceChildren();
  lists[mode].forEach((row,i)=>{
@@ -876,7 +918,7 @@ async function sync(){
  }catch{syncState('error','Sync failed',queue.length?'Changes haven’t synced. Keep this page open while we retry.':'Sync unavailable. Retrying automatically…')}
  finally{busy=false}
 }
-killResults.onchange=main.onchange=q('#rows').onchange=e=>{
+q('#info').onchange=killResults.onchange=main.onchange=q('#rows').onchange=e=>{
  const b=e.target,done=b.checked;
  if(!mode&&main.contains(b)){anchor={index:objectives.findIndex(o=>o.id===b.id),y:window.scrollY};main.querySelector('.jump')?.classList.remove('jump')}
  for(const job of changesFor(b.dataset.key||b.id,done)){
