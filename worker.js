@@ -6,7 +6,7 @@ import pages from './dq3.json';
 import html from './index.txt';
 const dq3Ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
 for(const row of Object.values(lists).flat())dq3Ids.add(row.id);
-const dq1Ids=new Set([...one.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(one.lists).flat().map(r=>r.id)]);
+const dq1Ids=new Set([...one.game.prizes.map(([n])=>`dq1.prize.${n}`),...one.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(one.lists).flat().map(r=>r.id)]);
 // Older guides recorded each of the three chest encounters separately.
 const chestIds=['dq3.pyramid.4','dq3.pyramid.5','dq3.pyramid.14'];
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
