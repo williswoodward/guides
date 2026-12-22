@@ -124,6 +124,7 @@
       ],
       "lines": [
         "#West of Tantegel",
+        "!<b>When to train</b> · Level suggestions assume Dragon Quest difficulty. If you usually clear groups and have MP left to explore, keep going. If ordinary fights repeatedly force you back to the inn, check your gear, gain one level close to town and try again. A single bad fight is a poor test.",
         "Leave town and walk west into the trees. Look for the blue light slightly SW of the castle.",
         {
           "id": "dq1.spark.1",
@@ -1070,6 +1071,7 @@
       ],
       "lines": [
         "#Craggy Cave · Entrance battle",
+        "!<b>Lv 11 · Cave entrance</b> · The fight starts as you enter. If you need a level, fight outside Galenholm within a short walk of the inn. Stop once you can clear groups without healing every round.",
         "Return to Nameless Ruins. Walk NE into the gap between the two mountain ridges and follow it all the way east to the cave. Heal before entering.",
         "!<b>Robbin’ ’Ood</b> · Hit the two henchmen together with the Thorn Whip or Crackle. Once they fall, switch to your strongest single-target attack. Heal early while three enemies can act.",
         {
@@ -1361,6 +1363,7 @@
         },
         "Turn SW to the purple marsh. Use Safe Passage and enter the cave at the south end.",
         "#Quagmire Cave · B1 crossing",
+        "!<b>Lv 13–15 · Crossing to Rimuldar</b> · If the cave drains your supplies, fight just outside Kol and rest in town. Level 13 gives you Zoom. Use the Boomerang against mixed groups and switch weapons for single enemies.",
         "From the north entrance, turn right immediately. Follow the short tunnel east to its end.",
         {
           "id": "dq1.medal.14",
@@ -1609,6 +1612,7 @@
       ],
       "lines": [
         "#Rimuldar · Southern approach",
+        "!<b>Lv 16–18 · Southern peninsula</b> · Try a few fights near Rimuldar before heading south. If Scarewolves overwhelm you, open with Sandstorm and use the Staff of Sentencing as an item against the group. Stay near the inn until you can handle a pack.",
         "Leave Rimuldar and head west around the lake. Walk into the ring between the lake and the west coast.",
         {
           "id": "dq1.dwarves.1",
@@ -2008,7 +2012,7 @@
             ]
           ]
         },
-        "!Metal Slimes can appear along this beach. Log one if you catch it. There’s no need to grind here.",
+        "!<b>Optional training · Lv 18 before returning to Faerie Village</b> · Claim the rewards inside first. If you need a level, walk back and forth on the beach outside the Citadel. Metal Slimes give 1,035 EXP each. Fight the ordinary groups too and move on once comfortable.",
         {
           "id": "dq1.kill.64",
           "text": "Bestiary #064 · <b>Metal Slime</b>"
@@ -2213,6 +2217,7 @@
       ],
       "lines": [
         "#Cave of the Dwarves · Blue locks",
+        "!<b>Lv 23 · Green Dragon</b> · Aim for this by the rescue fight. Clear the blue locks first for equipment and EXP. If you still need a level, Zoom to the Medal Citadel and fight on the beach outside.",
         "Zoom to the dwarves’ settlement. Use the blue key on B3.",
         {
           "id": "dq1.rescue.1",
@@ -2442,6 +2447,7 @@
         },
         "Follow the shore east into the dark forest. Have the Princess’s Necklace and Moon Sigil with you.",
         "#Weirdwood · First clearing",
+        "!<b>Lv 26–28 · Mirages</b> · If groups wear you down, train on the beach outside the Medal Citadel before entering the woods. Try Wild Side with Swallowtail against mixed groups.",
         "Walk through the exits until Gwaelin breaks the illusion. Once your map works, start on the east side.",
         {
           "id": "dq1.medal.23",
@@ -2592,6 +2598,7 @@
       ],
       "lines": [
         "#Cantlin · Approach",
+        "!<b>Lv 27 · Cantlin</b> · If you’re clearing most packs, keep going. For EXP, Zoom to the Medal Citadel and fight along the beach. For shop money, fight outside Cantlin. Gold Golems give 1,990 G but only 62 EXP.",
         "Zoom to Wayfarer’s Inn. Head north to the strip of land on the west side of the water.",
         {
           "id": "dq1.spark.39",
@@ -2742,6 +2749,7 @@
           "text": "Climb to 2F · NE corner · Barrel by the guard · Seed of Agility"
         },
         "#Cave of the Dwarves · Bridge repairs",
+        "!<b>Before Weeping Isle · Lv 28–30</b> · Read Moreheal upstairs in the big house SW of the inn. Heal between battles. If several groups in a row still force you to spend every turn healing, gain one level on the Citadel beach and retest. Aim for 30 by the end of Weeping Isle.",
         "Zoom to the Cave of the Dwarves. Visit the craftsman on B3.",
         {
           "id": "dq1.cantlin.16",
@@ -2760,6 +2768,7 @@
       ],
       "lines": [
         "#Repaired bridge · Mountain pass",
+        "!<b>Lv 28–30 · Dragonflies</b> · Count the EXP you’ll earn exploring the cave. At 28, try Wild Side with the Scourge Whip against the group. At 30 you learn Kasizz, useful in the next boss fight too.",
         "Return to the west side of Cantlin’s region. Follow the water west to the repaired bridge. Cross it and take the north spur first.",
         {
           "id": "dq1.spark.41",
@@ -2829,7 +2838,9 @@
         },
         "!Leave the black chest until you have the Ultimate Key.",
         "#Weeping Isle · L1 entrance",
-        "Follow the valley north to the cave on the coast. Enter Weeping Isle to register it for Zoom. If it’s on your Zoom list, travel to the Citadel and speak to the Monarch. Otherwise claim the whip with the black chests after Kol.",
+        "Follow the valley north to the cave on the coast.",
+        "!<b>Optional training · Outside the cave</b> · Walk short loops in the valley outside the entrance. Metal Slimes give 1,035 EXP. If the regular packs here hit too hard, use the beach outside the Medal Citadel instead. Stop at 30 or earlier if fights are comfortable.",
+        "Enter Weeping Isle to register it for Zoom. If it’s on your Zoom list, travel to the Citadel and speak to the Monarch. Otherwise claim the whip with the black chests after Kol.",
         {
           "id": "dq1.cantlin.15",
           "text": "25 medals · Scourge Whip"
@@ -2994,6 +3005,7 @@
           "text": "Watch the cemetery scene"
         },
         "#Faerie Village and Kol",
+        "!<b>Lv 30–32 · Dragon Zombies and Spiketail</b> · Check before Zooming to Faerie Village. At 30, Wild Side followed by Kasizz hits both zombies. If you struggle, fight outside Weeping Isle for another level or two.",
         "Heal before Zooming to Faerie Village. Use Undead Undoer against the Dragon Zombies.",
         {
           "id": "dq1.ultimate.2",
@@ -3450,6 +3462,7 @@
       ],
       "lines": [
         "#Shrine of Rain · 1F and 2F",
+        "!<b>Lv 35 · Summit</b> · Let the climb supply your last few levels. If you need more, use Whistle near the entrance to the Grave of Galen and rest in Galenholm. Stop when you can win several battles between heals.",
         "Zoom to the Shrine of Rain. Approach the Sage’s usual position. Climb north and unlock the metal gate.",
         {
           "id": "dq1.tower.1",
@@ -3544,6 +3557,7 @@
       ],
       "lines": [
         "#Tantegel and Roadside Inn",
+        "!<b>Lv 35 · Knight Aberrant</b> · If you handled the tower boss, try the knight after collecting the Duplic Hat. There’s little reason to stop for levels here.",
         "Five new rings appear after summoning Rubiss. Collect the Duplic Hat before the next boss. Zoom to Tantegel and walk NW toward the mountain pass.",
         {
           "id": "dq1.rubiss.1",
@@ -3626,6 +3640,7 @@
       ],
       "lines": [
         "#Cantlin · Eastern shore",
+        "!<b>Lv 35–37 · Armageddon</b> · Try the shrine with Erdrick’s Armour first. If you struggle to reach the boss with MP left, use Whistle near the entrance and rest between short runs.",
         "Zoom to Cantlin. Leave town and walk east into the woods.",
         {
           "id": "dq1.spark.40",
@@ -3889,7 +3904,7 @@
           "text": "Bestiary #099 · <b>Great Troll</b>"
         },
         "#Dragonlord’s Castle · 1F and side stairs",
-        "!Liquid Metal Slimes appear near the entrance. If you still need levels for Gigaslash, this is a good place to train. Use Whistle for quick battles.",
+        "!<b>Lv 40 · Dragonlord and Gigaslash</b> · Explore first. If you still need levels, use Whistle on 1F near the entrance. Equip the Metal Wing Boomerang for Liquid Metal Slimes (10,505 EXP each). Level 40 unlocks Gigaslash for the achievement.",
         {
           "id": "dq1.kill.100",
           "text": "Bestiary #100 · <b>One-Man Army</b>"
@@ -5023,7 +5038,7 @@
       {
         "id": "dq1.beast.64",
         "name": "Metal Slime",
-        "place": "Citadel of the Monarch of Medals Region",
+        "place": "Beach outside the Medal Citadel · Weeping Isle region outside the cave",
         "from": [
           "dq1.kill.64"
         ]
@@ -5581,7 +5596,9 @@
       "Cave": "https://www.neoseeker.com/dragon-quest-i-hd-2d-remake/Erdrick%27s_Hollow",
       "Medals": "https://www.rpgsite.net/guide/18689-dragon-quest-i-hd-2d-remake-all-mini-medals-locations",
       "Scrolls": "https://www.rpgsite.net/guide/18769-dragon-quest-i-hd-2d-remake-all-scroll-locations",
-      "Achievements": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/achievements"
+      "Achievements": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/achievements",
+      "Boss levels": "https://gamewith.jp/dq1-2/478901",
+      "EXP and gold": "https://www.realmofdarkness.net/dq/hd2d-dq-monsters/"
     },
     "rewards": [],
     "gear": [
