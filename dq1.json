@@ -2143,18 +2143,19 @@
           "id": "dq1.magic.11",
           "text": "Castle 1F east room · Seed of Agility and Prayer Ring"
         },
-        "Walk out through the back of the castle. Unlock the shrine in the garden.",
+        "Exit the castle to the north into the Gardens. Turn east, then follow the path south past both flower beds. Continue down the narrow strip of land to the stairs at the very bottom of the map. Go downstairs and use the Magic Key on the blue door.",
         {
           "id": "dq1.magic.12",
           "text": "Speak to the Sage of the Sun · Sunstone"
         },
         {
           "id": "dq1.magic.13",
-          "text": "Shrine · Seed of Strength and Dog Suit"
+          "text": "SE corner · Pot · Seed of Strength"
         },
+        "Walk to the north wall and search both drawers.",
         {
           "id": "dq1.medal.20",
-          "text": "<b>Mini Medal #19</b> · Tantegel Castle · Back garden shrine behind the blue lock"
+          "text": "<b>Mini Medal #19</b> · North wall drawers · Mini Medal and Dog Suit"
         },
         "#Galenholm · Dock building",
         "Zoom to Galenholm. Unlock the building by the boat dock. Check both the red and blue locks while you’re here.",
@@ -4175,7 +4176,7 @@
       },
       {
         "id": "dq1.medals.20",
-        "name": "Tantegel Castle · Back garden shrine behind the blue lock",
+        "name": "Tantegel Castle Gardens · South past both flower beds, down the stairs at the tip · Blue door · North wall drawers",
         "from": [
           "dq1.medal.20"
         ]
