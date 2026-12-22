@@ -359,6 +359,7 @@
             92
           ]
         },
+        "!<b>Mini Medals</b> · Keep these until you reach the southwest coast after Damdara. Speak to the Monarch in the Citadel there. Rewards stack as your total grows. Open <a href=\"#medals\">Mini Medals</a> to track prizes.",
         "Leave the room to the north. Check the chest on the west side of the floor.",
         {
           "id": "dq1.hollow.7",
@@ -1095,6 +1096,7 @@
             21
           ]
         },
+        "!10 medals unlock Wild Side. Keep going to Damdara. You’ll collect this scroll with five other rewards on your first Citadel visit.",
         "Backtrack to the passage, continue north and turn west. Take the NW stairs (1) down, open the single chest and return by the same stairs.",
         {
           "id": "dq1.scroll.6",
@@ -1855,6 +1857,7 @@
           "id": "dq1.damdara.2",
           "text": "Ask the faerie here to let you sleep · Watch Gwaelin’s dream"
         },
+        "!<b>First medal turn-in on this route</b> · With all 15 so far, you already qualify for the Dragon Shield. Pick up three more on the way through Damdara and the forest to claim Swallowtail on the same visit.",
         "#Southwestern desert · Northern mountains",
         "Walk SE from the village and follow the shoreline south.",
         {
@@ -1992,7 +1995,7 @@
           "id": "dq1.damdara.5",
           "text": "Pick Wakerobin and Glimmer Grass · Receive the seeds"
         },
-        "#Citadel of the Monarch of Medals",
+        "#Citadel of the Monarch of Medals · First turn-in",
         "Head east along the southern shore to the castle. Check just north of it before entering.",
         {
           "id": "dq1.spark.36",
@@ -2010,7 +2013,7 @@
           "id": "dq1.kill.64",
           "text": "Bestiary #064 · <b>Metal Slime</b>"
         },
-        "Enter the castle and turn in your 18 medals. Claim the first six rewards before returning to Faerie Village.",
+        "Enter the castle and speak to the Monarch of Medals. Hand over your medals and collect every reward up to your total. With 18 medals you get all six below. Read Wild Side from Items right away.",
         {
           "id": "dq1.damdara.6",
           "text": "5 and 8 · Prayer Ring and Scholar’s Specs"
@@ -2271,6 +2274,7 @@
           "id": "dq1.medal.21",
           "text": "<b>Mini Medal #20</b> · Sanctum · Search directly against the stained glass"
         },
+        "!20 medals unlock a Banishing Bell. You’ll be back at the Citadel after the rescue, so collect it then.",
         "#Kol and Quagmire Cave · Blue door",
         "Zoom to Kol and climb down the well.",
         {
@@ -3728,6 +3732,7 @@
             673
           ]
         },
+        "!The Metal Wing Boomerang is ready. Finish Western Isle first to pick up the War Drum on the same trip.",
         {
           "id": "dq1.zalen.1",
           "text": "Other barrel and chest · Slippery Sap and 7,244 G",
@@ -5900,6 +5905,21 @@
         40,
         "Gringham Whip"
       ]
+    ],
+    "rewardStops": [
+      "dq1.damdara.6",
+      "dq1.damdara.6",
+      "dq1.scroll.12",
+      "dq1.damdara.7",
+      "dq1.damdara.7",
+      "dq1.damdara.7",
+      "dq1.magic.16",
+      "dq1.cantlin.15",
+      "dq1.ultimate.8",
+      "dq1.scroll.22",
+      "dq1.zalen.16",
+      "dq1.zalen.17",
+      "dq1.dragonlord.20"
     ]
   },
   "start": "tantegel"
