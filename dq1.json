@@ -3160,6 +3160,7 @@
           "id": "dq1.ultimate.17",
           "text": "Garish Garb and Pirate King’s Pendant"
         },
+        "!Wear both Pirate King’s Pendants for 4× the usual monster item drop rate (2.5× with one). They give no bonus EXP or gold.",
         "Zoom to Faerie Village and visit the Craft-Master.",
         {
           "id": "dq1.ultimate.18",
@@ -5710,7 +5711,7 @@
       [
         "Pirate King’s Pendant",
         "kit",
-        "Wear while hunting monster drops. Switch back to protective gear for bosses."
+        "+5 Defence. Multiplies monster item drop rates by 2.5 with one pendant or 4 with both. EXP and gold stay the same. Keep protective gear on if fights are dangerous."
       ],
       [
         "Orochi’s Sword",
