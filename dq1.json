@@ -2134,11 +2134,12 @@
           "text": "Open the blue chest · Tempest Shield"
         },
         "#Tantegel · Castle and shrine",
-        "Zoom to Tantegel. Open the upstairs blue lock in town before walking north into the castle.",
+        "Zoom to Tantegel. Find the church on the east side of town. Enter the large building immediately east of the church and climb the stairs.",
         {
           "id": "dq1.magic.10",
-          "text": "House 2F · 3,300 G"
+          "text": "2F · Open the blue chest just left of the stairs · 3,300 G"
         },
+        "Go back downstairs, leave the building and walk north into the castle. On 1F, follow the east corridor south to the blue door.",
         {
           "id": "dq1.magic.11",
           "text": "Castle 1F east room · Seed of Agility and Prayer Ring"
@@ -3038,11 +3039,12 @@
           "text": "Bestiary #112 · <b>Spiketail</b>"
         },
         "#Tantegel · Black locks",
-        "Zoom to Tantegel. Revisit the upstairs room in town, then go to the church.",
+        "Zoom to Tantegel. Enter the large building immediately east of the church and climb the stairs to 2F.",
         {
           "id": "dq1.ultimate.4",
           "text": "House 2F · Hextract ×3"
         },
+        "Go back downstairs and leave the building. Walk west to the church.",
         {
           "id": "dq1.medal.29",
           "text": "<b>Mini Medal #28</b> · Tantegel · Unlock the prison upstairs in the church and search the cell"
