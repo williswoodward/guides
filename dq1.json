@@ -2641,30 +2641,30 @@
         "#Cantlin · West side",
         {
           "id": "dq1.cantlin.2",
-          "text": "NW barrel · 31 G"
+          "text": "From the town entrance, walk west to the barrel against the building · 31 G"
         },
         {
           "id": "dq1.cantlin.3",
-          "text": "Inn chest and cabinet · Magic Water ×2 and Boxer Shorts"
+          "text": "Go south into the inn. In the NE room, open the chest and cabinet · Magic Water ×2 and Boxer Shorts"
         },
-        "Walk to the western house and go upstairs after checking the pot.",
+        "Leave the inn and enter the large building just SW of it.",
         {
           "id": "dq1.cantlin.4",
-          "text": "1F pot · Seed of Wisdom"
+          "text": "1F · Pot in the NW corner · Seed of Wisdom"
         },
         {
           "id": "dq1.cantlin.5",
-          "text": "2F · Iron Armour"
+          "text": "Go upstairs · First room · One of the two cabinets · Iron Armour"
         },
         {
           "id": "dq1.scroll.17",
-          "text": "Cantlin · West house upstairs · Read the <b>Attack Attacker Scroll</b>"
+          "text": "Other cabinet · Read the <b>Attack Attacker Scroll</b>"
         },
         {
           "id": "dq1.scroll.18",
-          "text": "Cantlin · West house upstairs · Read the <b>Moreheal Scroll</b>"
+          "text": "Enter the room to the west · Second bookshelf from the right · Read the <b>Moreheal Scroll</b>"
         },
-        "Enter the southernmost SW house.",
+        "Leave the building and enter the house in the SW corner of town.",
         {
           "id": "dq1.cantlin.6",
           "text": "Talk to the resident about the family shop in Damdara"
@@ -2674,20 +2674,16 @@
           "text": "Check the cabinets · Hardwood Headwear and Chain Mail"
         },
         "#Cantlin · Bridge and east side",
-        "Head back toward the central bridge.",
+        "Leave the house and walk around its left side. Follow the narrow gap between the house and the town wall north.",
         {
           "id": "dq1.cantlin.8",
-          "text": "Search left of the palm trees on the west path · Two-Leaf Clover"
+          "text": "Search the ground by the palms at the north end of the gap · Two-Leaf Clover"
         },
         {
           "id": "dq1.cantlin.9",
-          "text": "Pot west of the bridge · Medicinal Herb ×3"
+          "text": "Walk east to the central ponds · Pot beside the pillar at the west end of the bridge · Medicinal Herb ×3"
         },
-        "Cross east and walk down to the SE shop. Go around to its back entrance.",
-        {
-          "id": "dq1.cantlin.10",
-          "text": "Back room · Seed of Luck, Unsealant, Leather Suit and Oomph Powder"
-        },
+        "Cross the bridge and head SE to the equipment shop. Use the left door to buy gear.",
         {
           "shop": "SE shop",
           "offers": [
@@ -2699,21 +2695,29 @@
           ]
         },
         "If you skipped Dragon Mail at the Citadel, you can buy it here for 13,800 G.",
+        "Go outside and enter through the right door.",
+        {
+          "id": "dq1.cantlin.10",
+          "text": "Two pots just inside on the right · Seed of Luck and Unsealant. Both cabinets at the back · Leather Suit and Oomph Powder"
+        },
+        "Leave the shop.",
         {
           "id": "dq1.cantlin.11",
           "text": "Talk to the person in the SE corner about buried treasure"
         },
-        "Walk north up the east side.",
         {
           "id": "dq1.cantlin.12",
-          "text": "East barrel · Wayfarer’s Clothes"
+          "text": "Follow the passage north along the shop’s east wall · Barrel · Wayfarer’s Clothes"
         },
+        "Turn west into the little cemetery just north of the shop.",
         {
-          "id": "dq1.cantlin.13",
-          "text": "Pot beside the NE weapon shop · Holy Water ×2"
+          "id": "dq1.medal.25",
+          "text": "<b>Mini Medal #24</b> · Search the rightmost gravestone"
         },
+        "#Cantlin · Church and north shops",
+        "Walk north from the graves to the item shop. The equipment shop on your right sells the Fire Blade and Silver Shield.",
         {
-          "shop": "East shop",
+          "shop": "East shop opposite the item shop",
           "offers": [
             [
               "Silver Shield",
@@ -2727,14 +2731,15 @@
             ]
           ]
         },
+        "Continue north past the priest who saves your game. Stay on this level and pass the stairs on your right. Look right for another equipment shop.",
+        {
+          "id": "dq1.cantlin.13",
+          "text": "Outside the equipment shop just north of the priest · Pot · Holy Water ×2"
+        },
+        "Walk back south to the stairs beside the priest. Climb them and enter the building to the north.",
         {
           "id": "dq1.cantlin.14",
-          "text": "NE building upstairs · Barrel · Seed of Agility"
-        },
-        "Walk to the cemetery.",
-        {
-          "id": "dq1.medal.25",
-          "text": "<b>Mini Medal #24</b> · Cantlin · Search the rightmost gravestone"
+          "text": "Climb to 2F · NE corner · Barrel by the guard · Seed of Agility"
         },
         "#Cave of the Dwarves · Bridge repairs",
         "Zoom to the Cave of the Dwarves. Visit the craftsman on B3.",
@@ -2983,7 +2988,7 @@
       ],
       "lines": [
         "#Cantlin · Cemetery",
-        "After the scenes in town, return to the cemetery where you searched the rightmost gravestone.",
+        "Return to the cemetery just north of the SE equipment shop in Cantlin.",
         {
           "id": "dq1.ultimate.1",
           "text": "Watch the cemetery scene"
@@ -3075,11 +3080,12 @@
           "text": "Well · Seed of Stamina, Sage’s Elixir and cursed Mask of Implacability"
         },
         "#Cantlin and Cave of the Dwarves",
-        "Zoom to Cantlin. Stop on the bridge before going to the NE house.",
+        "Zoom to Cantlin. Walk to the bridge between the central ponds.",
         {
           "id": "dq1.ultimate.11",
           "text": "Speak with Zalen · Fourth meeting"
         },
+        "Walk east, then north past the item shop to the priest. Climb the stairs on his right and enter the building to the north.",
         {
           "id": "dq1.medal.31",
           "text": "<b>Mini Medal #29</b> · Cantlin · NE house · Black chest upstairs"
@@ -4213,7 +4219,7 @@
       },
       {
         "id": "dq1.medals.25",
-        "name": "Cantlin · Search the rightmost gravestone",
+        "name": "Cantlin · Cemetery just north of the SE equipment shop · Rightmost gravestone",
         "from": [
           "dq1.medal.25"
         ]
@@ -4455,7 +4461,7 @@
       {
         "id": "dq1.scrolls.17",
         "name": "Attack Attacker Scroll",
-        "place": "Cantlin · West house upstairs",
+        "place": "Cantlin · Large building SW of the inn · 2F · First room, cabinets",
         "from": [
           "dq1.scroll.17"
         ]
@@ -4463,7 +4469,7 @@
       {
         "id": "dq1.scrolls.18",
         "name": "Moreheal Scroll",
-        "place": "Cantlin · West house upstairs",
+        "place": "Cantlin · Large building SW of the inn · 2F · West room, second bookshelf from right",
         "from": [
           "dq1.scroll.18"
         ]
