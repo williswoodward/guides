@@ -2820,7 +2820,7 @@
           "id": "dq1.kill.75",
           "text": "Bestiary #075 · <b>Dragonfly</b>"
         },
-        "Enter the pulsing ring inside the mountain valley south of the cave.",
+        "From the woods where you picked up the Two-Leaf Clover, follow the path west to its end. Enter the pulsing ring.",
         {
           "id": "dq1.weeping.1",
           "text": "Open the red and blue chests · Strength Ring and Spiked Armour",
@@ -2838,7 +2838,7 @@
         },
         "!Leave the black chest until you have the Ultimate Key.",
         "#Weeping Isle · L1 entrance",
-        "Follow the valley north to the cave on the coast.",
+        "Leave the clearing. Follow the path east to the woods, then north through the sandy junction. Stay on the winding path to the cave on the coast.",
         "!<b>Optional training · Outside the cave</b> · Walk short loops in the valley outside the entrance. Metal Slimes give 1,035 EXP. If the regular packs here hit too hard, use the beach outside the Medal Citadel instead. Stop at 30 or earlier if fights are comfortable.",
         "Enter Weeping Isle to register it for Zoom. If it’s on your Zoom list, travel to the Citadel and speak to the Monarch. Otherwise claim the whip with the black chests after Kol.",
         {
@@ -3129,12 +3129,18 @@
           "text": "30 medals · Saviour’s Staff"
         },
         "#Weeping Isle · Return for the shield",
-        "Zoom to Weeping Isle. Walk south through the mountain valley to the treasure clearing.",
+        "Zoom to Weeping Isle. Outside the cave, follow the winding pass south to the junction in the sand. Take the south branch toward the woods where you found the Two-Leaf Clover. From the woods, follow the path west to its end. Enter the pulsing ring.",
         {
           "id": "dq1.ultimate.12",
-          "text": "Open the last black chest · Agility Ring"
+          "text": "Open the remaining black chest with the Ultimate Key · Agility Ring",
+          "secret": [
+            8,
+            716,
+            818
+          ],
+          "spot": "Four-chest clearing · Mini Medal #25 revisit"
         },
-        "Return to the cave. Follow doors 1 through 6 in order. Go left through 7 and 8 again.",
+        "Leave the clearing, Zoom back to Weeping Isle and enter the cave. Follow doors 1 through 6 in order. Go left through 7 and 8 again.",
         {
           "id": "dq1.ultimate.13",
           "text": "Black chest on the Stardust ledge · <b>Erdrick’s Shield</b>"
