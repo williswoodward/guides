@@ -557,7 +557,7 @@
           "id": "dq1.galenholm.7",
           "text": "Cabinet · 122 G"
         },
-        "Go to the crossed swords on the town map. Buy the sword first. If you have 2,380 G, pick up both pieces.",
+        "Go to the crossed swords. Buy the sword first, then the shield (2,380 G together).",
         {
           "shop": "Equipment shop",
           "offers": [
@@ -570,6 +570,11 @@
               "Bronze Shield",
               680,
               "Equip this over the Leather Shield. If gold is tight, a free Scale Shield is on the road west of Kol and a Bronze Shield is in Craggy Cave."
+            ],
+            [
+              "Chain Mail",
+              520,
+              "18 Defence, up 6 from Leather Armour. Skip if wearing the Dog Suit."
             ]
           ]
         },
@@ -765,6 +770,26 @@
           "id": "dq1.medal.6",
           "text": "<b>Mini Medal #6</b> · Kol · Climb the stairs in the shop building and search the upstairs pot"
         },
+        {
+          "shop": "Item shop · Group attacks",
+          "offers": [
+            [
+              "Spiked Steel Whip",
+              4400,
+              "40 Attack versus the Thorn Whip’s 12. Hits one group. If you can afford it, use it even on single enemies until you get something stronger."
+            ]
+          ]
+        },
+        {
+          "shop": "Item shop · Armour",
+          "offers": [
+            [
+              "Full Plate Armour",
+              3500,
+              "37 Defence. Excellent over Leather Armour, but only 4 more than the Dog Suit."
+            ]
+          ]
+        },
         "Walk NW toward the patch of purple ground.",
         {
           "id": "dq1.medal.7",
@@ -795,6 +820,11 @@
               "Fur Hood",
               510,
               "14 Defence. Gain 4 over the Hardwood Headwear west of Kol or 8 over the Turban. A free copy comes later near Rimuldar."
+            ],
+            [
+              "Iron Armour",
+              1800,
+              "30 Defence. Budget alternative to Full Plate if you still wear Leather Armour or Chain Mail. Skip with the Dog Suit."
             ]
           ]
         },
@@ -1201,7 +1231,7 @@
           "id": "dq1.kill.31",
           "text": "Bestiary #031 · <b>Drackyma</b>"
         },
-        "Heal and restore MP before approaching the story marker. Try Fizzle to block spells, then use the Iron Axe while the Sorcerer is silenced.",
+        "Heal and restore MP before approaching the story marker. Try Fizzle to block spells, then use your highest-Attack weapon while the Sorcerer is silenced.",
         {
           "id": "dq1.craggy.12",
           "text": "Defeat the Sorcerer and watch the faeries’ scene"
@@ -1484,6 +1514,42 @@
         {
           "id": "dq1.quagmire.7",
           "text": "Weapon shop · Barrel · Tangleweb"
+        },
+        "!Prioritize Magic Armour if you can afford it. If you’re still swinging the Iron Axe, the staff is a damage upgrade too. You can pick up a free Ice Shield in the next dungeon.",
+        {
+          "shop": "Weapon shop · First picks",
+          "offers": [
+            [
+              "Magic Armour",
+              7700,
+              "50 Defence and spell protection. Gain 17 over the Dog Suit or 13 over Full Plate."
+            ],
+            [
+              "Staff of Sentencing",
+              3180,
+              "36 Attack, up 7 from the Iron Axe. Use as an item for group wind damage. Keep the Spiked Steel Whip for stronger physical hits."
+            ],
+            [
+              "Iron Helmet",
+              1100,
+              "20 Defence, up 6 from the Fur Hood. A free Hermes Hat in Damdara will replace it."
+            ]
+          ]
+        },
+        {
+          "shop": "Optional · Short-term defence",
+          "offers": [
+            [
+              "Light Shield",
+              2050,
+              "32 Defence. Buy for immediate protection if you have gold to spare. The free Ice Shield has 35."
+            ],
+            [
+              "Cloak of Evasion",
+              1200,
+              "25 Defence and better dodging. Budget option in Leather Armour or Chain Mail. Skip if wearing the Dog Suit or heavier armour."
+            ]
+          ]
         },
         {
           "id": "dq1.quagmire.8",
@@ -1956,6 +2022,22 @@
         {
           "id": "dq1.damdara.7",
           "text": "12, 15 and 17 · Glombolero, Dragon Shield and Swallowtail"
+        },
+        "Find the crossed swords on the Citadel map. Prioritize the mail for the dragon fight. Keep the Dragon Shield you just earned.",
+        {
+          "shop": "Citadel equipment shop",
+          "offers": [
+            [
+              "Dragon Mail",
+              13800,
+              "80 Defence, up 30 from Magic Armour. Protects against fire spells and fire breath. Keep Magic Armour for other spellcasters."
+            ],
+            [
+              "Dragonsbane Claws",
+              18000,
+              "87 Attack versus 52 on Swallowtail. Equip for one target and switch back for groups. Also sold at Wayfarer’s Inn."
+            ]
+          ]
         },
         "Open the two red chests.",
         {
@@ -2441,6 +2523,21 @@
           "id": "dq1.weirdwood.9",
           "text": "Inn drawer · Slime Earrings"
         },
+        {
+          "shop": "Inn item shop · Ice protection",
+          "offers": [
+            [
+              "Flame Shield",
+              10600,
+              "56 Defence. Pair with Dragon Mail when you need coverage against ice as well as fire."
+            ],
+            [
+              "Flame Armour",
+              34300,
+              "94 Defence and ice protection. Expensive for 14 more Defence than Dragon Mail. Keep the mail for fire."
+            ]
+          ]
+        },
         "Climb down the well.",
         {
           "id": "dq1.medal.24",
@@ -2586,15 +2683,16 @@
           "text": "Back room · Seed of Luck, Unsealant, Leather Suit and Oomph Powder"
         },
         {
-          "shop": "Equipment shop",
+          "shop": "SE shop",
           "offers": [
             [
-              "Dragon Mail",
-              13800,
-              "Consider for breath attacks if you can afford it. Gold Golems outside town are a good source of cash."
+              "Raging Bull Helm",
+              8800,
+              "45 Defence versus the Phantom Mask’s 34. Equip for raw Defence or keep the mask for dodging."
             ]
           ]
         },
+        "If you skipped Dragon Mail at the Citadel, you can buy it here for 13,800 G.",
         {
           "id": "dq1.cantlin.11",
           "text": "Talk to the person in the SE corner about buried treasure"
@@ -2607,6 +2705,21 @@
         {
           "id": "dq1.cantlin.13",
           "text": "Pot beside the NE weapon shop · Holy Water ×2"
+        },
+        {
+          "shop": "East shop",
+          "offers": [
+            [
+              "Silver Shield",
+              13700,
+              "63 Defence. Compare with your equipped shield and keep your elemental shields for breath attacks."
+            ],
+            [
+              "Fire Blade",
+              23000,
+              "84 Attack, up 14 from Orochi’s Sword. Skip for raw damage if you have the 87 Attack Dragonsbane Claws."
+            ]
+          ]
         },
         {
           "id": "dq1.cantlin.14",
@@ -2880,6 +2993,36 @@
           "text": "Bestiary #087 · <b>Dragon Zombie</b>"
         },
         "!The dwarves’ shop is open now. Save your gold on a Mirror Shield. There’s one in a chest later.",
+        {
+          "shop": "Dwarves · First picks",
+          "offers": [
+            [
+              "Thinking Cap",
+              17700,
+              "60 Defence and 40 Wisdom. Gain 15 Defence over the Raging Bull Helm while boosting magic."
+            ],
+            [
+              "Blizzard Blade",
+              34000,
+              "101 Attack, up 14 from Dragonsbane Claws. Use as an item to hit a group with ice."
+            ]
+          ]
+        },
+        {
+          "shop": "Dwarves · Extra gold",
+          "offers": [
+            [
+              "Flametang Boomerang",
+              26000,
+              "71 Attack and hits all enemies. Upgrade from Swallowtail for clearing mixed groups before the 37-medal reward."
+            ],
+            [
+              "Bandit Mail",
+              39800,
+              "104 Defence. Choose for physical hits if flush with gold. Keep Dragon Mail and Flame Armour for elemental protection."
+            ]
+          ]
+        },
         "Heal, save and Zoom to Kol. The fight starts when you enter. Use Attack Attacker to reduce incoming physical damage and Moreheal to recover.",
         {
           "id": "dq1.ultimate.3",
@@ -5461,7 +5604,7 @@
       [
         "Dragon Mail",
         "up",
-        "Consider for breath attacks if you can afford it. Gold Golems outside town are a good source of cash."
+        "80 Defence, up 30 from Magic Armour. Protects against fire spells and fire breath. Keep Magic Armour for other spellcasters."
       ],
       [
         "Thorn Whip",
@@ -5486,7 +5629,7 @@
       [
         "Iron Axe",
         "up",
-        "A single-target upgrade over the early swords. Keep the Boomerang for groups."
+        "29 Attack, up 6 from the Steel Broadsword. Keep the Spiked Steel Whip equipped if you bought it in Kol."
       ],
       [
         "Nose for Treasure Scroll",
@@ -5511,7 +5654,7 @@
       [
         "Cloak of Evasion",
         "kit",
-        "Try this against hard physical hits for the extra chance to dodge."
+        "25 Defence and better dodging. Budget option in Leather Armour or Chain Mail. Skip if wearing the Dog Suit or heavier armour."
       ],
       [
         "Dragon Shield",
@@ -5607,6 +5750,96 @@
         "Fur Hood",
         "up",
         "14 Defence. Gain 4 over the Hardwood Headwear west of Kol or 8 over the Turban. A free copy comes later near Rimuldar."
+      ],
+      [
+        "Chain Mail",
+        "up",
+        "18 Defence, up 6 from Leather Armour. Skip if wearing the Dog Suit."
+      ],
+      [
+        "Spiked Steel Whip",
+        "use",
+        "40 Attack versus the Thorn Whip’s 12. Hits one group. If you can afford it, use it even on single enemies until you get something stronger."
+      ],
+      [
+        "Full Plate Armour",
+        "up",
+        "37 Defence. Excellent over Leather Armour, but only 4 more than the Dog Suit."
+      ],
+      [
+        "Iron Armour",
+        "up",
+        "30 Defence. Budget alternative to Full Plate if you still wear Leather Armour or Chain Mail. Skip with the Dog Suit."
+      ],
+      [
+        "Magic Armour",
+        "up",
+        "50 Defence and spell protection. Gain 17 over the Dog Suit or 13 over Full Plate."
+      ],
+      [
+        "Staff of Sentencing",
+        "use",
+        "36 Attack, up 7 from the Iron Axe. Use as an item for group wind damage. Keep the Spiked Steel Whip for stronger physical hits."
+      ],
+      [
+        "Iron Helmet",
+        "up",
+        "20 Defence, up 6 from the Fur Hood. A free Hermes Hat in Damdara will replace it."
+      ],
+      [
+        "Light Shield",
+        "up",
+        "32 Defence. Buy for immediate protection if you have gold to spare. The free Ice Shield has 35."
+      ],
+      [
+        "Dragonsbane Claws",
+        "up",
+        "87 Attack versus 52 on Swallowtail. Equip for one target and switch back for groups. Also sold at Wayfarer’s Inn."
+      ],
+      [
+        "Flame Shield",
+        "kit",
+        "56 Defence. Pair with Dragon Mail when you need coverage against ice as well as fire."
+      ],
+      [
+        "Flame Armour",
+        "kit",
+        "94 Defence and ice protection. Expensive for 14 more Defence than Dragon Mail. Keep the mail for fire."
+      ],
+      [
+        "Raging Bull Helm",
+        "up",
+        "45 Defence versus the Phantom Mask’s 34. Equip for raw Defence or keep the mask for dodging."
+      ],
+      [
+        "Silver Shield",
+        "up",
+        "63 Defence. Compare with your equipped shield and keep your elemental shields for breath attacks."
+      ],
+      [
+        "Fire Blade",
+        "use",
+        "84 Attack, up 14 from Orochi’s Sword. Skip for raw damage if you have the 87 Attack Dragonsbane Claws."
+      ],
+      [
+        "Thinking Cap",
+        "up",
+        "60 Defence and 40 Wisdom. Gain 15 Defence over the Raging Bull Helm while boosting magic."
+      ],
+      [
+        "Blizzard Blade",
+        "up",
+        "101 Attack, up 14 from Dragonsbane Claws. Use as an item to hit a group with ice."
+      ],
+      [
+        "Flametang Boomerang",
+        "use",
+        "71 Attack and hits all enemies. Upgrade from Swallowtail for clearing mixed groups before the 37-medal reward."
+      ],
+      [
+        "Bandit Mail",
+        "up",
+        "104 Defence. Choose for physical hits if flush with gold. Keep Dragon Mail and Flame Armour for elemental protection."
       ]
     ],
     "prizes": [
