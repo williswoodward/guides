@@ -339,13 +339,20 @@ function floorButton(page,keys,note,target){
 q('#floorClose').onclick=()=>floorBox.close();
 floorBox.onclick=e=>{if(e.target!==floorBox)return;const r=floorBox.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)floorBox.close()};
 floorBox.onclose=()=>{if(floorBox.open)return;floorCanvas.replaceChildren();floorSelect.onchange=floorZoom.onclick=null};
-function drawPlaces(numbers){
+function placeButton(id,inline=false){
+ const [name,x,y]=locationAtlas[id-1];
+ const pin=mapButton([[id,x,y]],name,'place',inline?'Map':name);
+ if(inline){
+  pin.title='Show '+name+' on the map';
+  pin.onclick=e=>{e.preventDefault();e.stopPropagation();closeGear();showMap([[id,x,y]],name,'place')};
+ }
+ return pin
+}
+function drawPlaces(numbers,page){
  if(!numbers?.length)return;
  const bar=document.createElement('div');bar.className='placeMaps';
- for(const id of numbers){
-  const [name,x,y]=locationAtlas[id-1];
-  bar.append(mapButton([[id,x,y]],name,'place',name))
- }
+ for(const id of numbers)bar.append(placeButton(id));
+ if(game.placeMap && page.atlas?.spark)bar.append(floorButton(page,['spark','secret','town'],page.title))
  main.append(bar)
 }
 function mappedRow(label,l){
@@ -354,7 +361,7 @@ function mappedRow(label,l){
  row.append(label,pin);return row
 }
 function cropFor(coords,wide){
- const size=game.placeMap?(wide?680:274):(wide?660:312),height=size*5/6;
+ const size=game.placeMap?(wide?680:mapType==='place'?200:274):(wide?660:312),height=size*5/6;
  const start=(axis,span)=>Math.max(0,Math.min((game.placeMap&&axis===2?1283:1261)-span,coords.reduce((s,c)=>s+c[axis],0)/coords.length-span/2));
  return {size,height,x:start(1,size),y:start(2,height)}
 }
@@ -667,7 +674,7 @@ main.addEventListener('toggle',e=>{if(!e.target.open)closeGear()},true);
 
 function draw(){
  closeGear();
- const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places);let group=main,branch,spot,floors;
+ const i=menu.selectedIndex,gearNotes=gearNotesFor(pages[i]);main.replaceChildren();drawPlaces(pages[i].places,pages[i]);let group=main,branch,spot,floors;
  for(const l of pages[i].lines){
  if(typeof l==='string'&&l.startsWith('Next · '))continue; // The navigation button already shows this title.
  if(!l.spot){branch=null;spot=null}
@@ -681,7 +688,9 @@ function draw(){
  }
  if(typeof l==='string'&&l.startsWith('#')){
  group=document.createElement('details');group.open=true;group.innerHTML='<summary><span></span>'+l.slice(1)+'</summary>';floors=pages[i].floors?.[l];
- if(floors)group.firstElementChild.append(floorButton(pages[i],floors,l.slice(1)));
+ const destination=pages[i].placePins?.[l];
+ if(destination)group.firstElementChild.append(placeButton(destination,true));
+ else if(floors)group.firstElementChild.append(floorButton(pages[i],floors,l.slice(1)));
  main.append(group);continue}
  if(l.shop){
   const offers=shopGear.get(l);
