@@ -147,7 +147,7 @@ if(game.title){
  q('nav').setAttribute('aria-label',game.title);
  const link=q('nav a[href="#friends"]');
  link.textContent='Scrolls';link.href='#scrolls';
- q('#friendCount').title='Scrolls learned';
+ q('#friendCount').title=game.scrollNote?'Scrolls found':'Scrolls learned';
  q('#mapSource').href=game.map;
  const footer=q('body > footer p'); footer.replaceChildren('Sources · ');
  for(const [name,url] of Object.entries(game.sources)){
@@ -241,7 +241,7 @@ function updateOverall(){
  let done=0;
  for(const id of routeIds)if(completed(id))done++;
  const pct=done===routeIds.size?100:Math.floor(100*done/Math.max(1,routeIds.size));
- q('#overall').textContent='Overall '+done+'/'+routeIds.size+' · '+pct+'%'; q('#overall').dataset.compact=done+'/'+routeIds.size+' · '+pct+'%';
+ q('#overall').textContent=(game.medalSchedule?'Opening ':'Overall ')+done+'/'+routeIds.size+' · '+pct+'%'; q('#overall').dataset.compact=done+'/'+routeIds.size+' · '+pct+'%';
 }
 function count(){
  if(killBox.open)refreshKills();
@@ -276,8 +276,9 @@ function mapButton(coords,note,kind='sparkle',caption='Map'){
 }
 const floorBox=q('#floorBox'),floorSelect=q('#floorSelect'),floorWindow=q('#floorWindow'),floorCanvas=q('#floorCanvas'),floorRing=q('#floorRing'),floorZoom=q('#floorZoom'),floorStatus=q('#floorStatus');
 function floorButton(page,keys,note,target){
- const pin=mapButton([],note,'floor',target?'Map':'Floor map');
- pin.setAttribute('aria-label',(target?'Show map for ':'Show floor map for ')+note);
+ const overview=game.worldOverview&&keys[0]==='spark';
+ const pin=mapButton([],note,'floor',overview?'World map':target?'Map':'Floor map');
+ pin.setAttribute('aria-label',(overview?'Show world map for ':target?'Show map for ':'Show floor map for ')+note);
  pin.onclick=e=>{
   e.preventDefault();e.stopPropagation();closeGear();
   floorSelect.replaceChildren();
@@ -288,9 +289,9 @@ function floorButton(page,keys,note,target){
    const key=floorSelect.value,[title,level,url,article]=page.atlas[key];
    const mark=target&&target[0]===key?target:null;
    q('#floorTitle').textContent=title+' · '+level;
-   q('#floorNote').textContent=mark?note:game.title?'Numbers connect matching stairs and doors. Open GameFAQs below for the treasure overlay.':'';
+   q('#floorNote').textContent=overview?'Choose a map above. Zoom in and drag or scroll to explore. The numbers belong to the map source.':mark?note:game.title?'Numbers connect matching stairs and doors. Open GameFAQs below for the treasure overlay.':'';
    q('#floorCredit').href=article;
-   if(game.title)q('#floorCredit').textContent='GameFAQs · Treasure icons ↗';q('#floorFull').href=url;
+   if(game.title)q('#floorCredit').textContent=overview?'Realm of Darkness ↗':'GameFAQs · Treasure icons ↗';q('#floorFull').href=url;
    floorStatus.hidden=false;floorStatus.textContent='Loading floor map…';
    floorWindow.hidden=floorZoom.hidden=true;
    const img=new Image();
@@ -311,7 +312,7 @@ function floorButton(page,keys,note,target){
    }
    function zoom(enlarge){
     floorCanvas.classList.toggle('enlarged',enlarge);
-    floorZoom.textContent=enlarge?'Fit floor':'Zoom in';
+    floorZoom.textContent=enlarge?(overview?'Fit map':'Fit floor'):'Zoom in';
     const x=mark?mark[2]/100:.5,y=mark?mark[3]/100:.5;
     floorWindow.scrollLeft=enlarge?floorCanvas.offsetWidth*x-floorWindow.clientWidth/2:0;
     floorWindow.scrollTop=enlarge?floorCanvas.offsetHeight*y-floorWindow.clientHeight/2:0;
@@ -740,7 +741,17 @@ function route(){
  q('#info').textContent='Guide checks count automatically. Edit those in the guide. Other checks only affect this list.';
  if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
- if(mode==='scrolls')q('#info').textContent='Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
+ if(mode==='scrolls')q('#info').textContent=game.scrollNote||'Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
+ if(mode==='medals'&&game.medalSchedule){
+  const info=q('#info');
+  info.textContent='Opening route · 7 of 80 medals covered. The first reward unlocks at 5. Wait until you get the ship at Rippleport, then sail west of Oasis to the Isle of the Monarch of Medals. Select Route to see the pickup.';
+  const panel=document.createElement('details');
+  panel.innerHTML='<summary>All 15 medal rewards</summary>';
+  for(const entry of game.medalSchedule){
+   const p=document.createElement('p');p.textContent=entry;panel.append(p)
+  }
+  info.append(panel)
+ }
  if(mode==='medals'&&prizes.length){
   const info=q('#info');
   info.innerHTML='<p><b>Where to turn in medals</b> · On the southwest continent, follow the south coast east from the Field of Flowers to the Citadel of the Monarch of Medals. Go inside and speak to the Monarch. Your total carries over.</p><a href="#route-dq1.damdara.6">First visit after Damdara · 18 medals ↗</a>';
