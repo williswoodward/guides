@@ -115,6 +115,9 @@ body:has(#floorBox[open]){overflow:hidden}
 #prizes small{margin-left:auto;letter-spacing:normal;text-align:right}
 #prizes label.ready{background:#41b69823}
 #info a{color:inherit}
+.scrollAdvice{display:block;font-size:14px;line-height:1.45;margin:4px 0 8px;padding-left:9px;border-left:3px solid #438f83}
+.scrollAdvice strong{color:#126459}
+@media(prefers-color-scheme:dark){.scrollAdvice strong{color:#8de6ce}}
 </style>
 <header><output></output><small><a href="/" aria-label="Game library">GUIDES</a> / DQ III HD-2D</small><span id="syncIcon" role="img" data-state="pending" title="Loading saves" aria-label="Loading saves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div id="status" role="alert"></div><nav aria-label="Dragon Quest III"><a id="back" href="#pyramid">Guide</a><a href="#medals">Mini Medals</a><a href="#friends">Friendly Monsters</a><a href="#bestiary">Bestiary</a></nav><div id="tools" hidden><input type="search" aria-label="Search list" placeholder="Search name or number"><label><input type="checkbox">Missing</label></div><div id="steps"><button id="prev" type="button" aria-label="Previous unchecked objective" title="Previous unchecked objective (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button><select aria-label="Location"></select><button id="next" type="button" aria-label="Next unchecked objective" title="Next unchecked objective (→)" aria-keyshortcuts="ArrowRight" disabled>→</button></div><progress></progress><div id="syncrow"><button type="button" id="logKill" title="Log a monster defeat (B)" aria-keyshortcuts="B" aria-haspopup="dialog">+ Log kill</button><span id="collectionCounts"><span id="medalCount"></span><span id="friendCount" title="Friendly monsters recruited"></span></span><span id="overall" title="Checked objectives across all published guide pages"></span></div></header>
 <section hidden id="collection"><div id="info"></div><div id="rows"></div><p id="empty" hidden>No matching entries.</p></section><main></main><button hidden></button>
@@ -233,7 +236,7 @@ function listCount(){
  box.checked=collected(row);box.disabled=!ready||(auto&&mode!=='bestiary');
  el.querySelector('em').textContent=auto?'Guide':'';
  if(box.checked)n++;
- el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')+' '+(row.alias||'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
+ el.hidden=(missing.checked&&box.checked)||!((row.name+' '+(row.place||'')+' '+(row.alias||'')+' '+(row.advice?row.advice.who+' '+row.advice.when:'')).toLowerCase().replaceAll('’',"'").includes(term.replaceAll('’',"'"))||String(i+1).padStart(3,'0').includes(term));
  if(!el.hidden)shown++;
  });
  if(mode==='medals'&&prizes.length)refreshPrizes(n);
@@ -347,6 +350,16 @@ function placeButton(id,inline=false){
   pin.onclick=e=>{e.preventDefault();e.stopPropagation();closeGear();showMap([[id,x,y]],name,'place')};
  }
  return pin
+}
+const scrollAdvice=new Map((lists.scrolls||[]).filter(r=>r.advice).flatMap(r=>r.from.map(id=>[id,r.advice])));
+function showScrollAdvice(parent,advice){
+ if(!advice)return;
+ const {who,when,why}=advice;
+ const tip=document.createElement('span'),title=document.createElement('strong');
+ tip.className='scrollAdvice';
+ title.textContent=when==='Hold'?'Hold for '+who:'Teach '+who+' · '+when;
+ tip.append(title,' — '+why);
+ parent.append(tip);
 }
 function drawPlaces(numbers,page){
  if(!numbers?.length)return;
@@ -729,6 +742,7 @@ function draw(){
   const row=document.createElement("div");row.className="mapped";row.append(el,floorButton(pages[i],[l.floorPin[0]],l.text.split(/<br\s*\/?>/i).map(s=>s.replace(/<[^>]+>/g,'')).join(' · '),l.floorPin));group.append(row);continue
  }
  (branch||group).append(l.sparkles||(l.secret&&!l.spot)?mappedRow(el,l):el);
+ showScrollAdvice(branch||group,scrollAdvice.get(l.id));
  const reward=rewardGear.get(l.id);
  if(reward){
   const note=document.createElement('p');
@@ -782,6 +796,7 @@ function route(){
    line.innerHTML='<input type="checkbox"><span></span><small></small>';
    line.querySelector('input').id=p.id;
    line.querySelector('span').textContent=p.n+' · '+p.item;
+   showScrollAdvice(line.querySelector('span'),scrollAdvice.get(p.id));
    panel.append(line);
   }
   info.append(panel);
@@ -803,6 +818,7 @@ function route(){
   const place=document.createElement('span');place.className='place';place.textContent=row.place;
   label.querySelector('.name').append(place)
  }
+ showScrollAdvice(label.querySelector(".name"),row.advice);
  addTime(label.querySelector(".place") || label.querySelector(".name"),row.time);rows.append(label)
  });
  }else{
