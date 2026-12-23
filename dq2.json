@@ -1,905 +1,555 @@
 {
-  "game": {
-    "title": "Dragon Quest II",
-    "short": "DQ II HD-2D",
-    "progress": "/dq2/progress",
-    "map": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
-    "secretMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
-    "locations": [],
-    "sources": {
-      "RPG Site": "https://www.rpgsite.net/guide/18784-dragon-quest-ii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide",
-      "Medals": "https://www.rpgsite.net/guide/18802-dragon-quest-ii-hd-2d-remake-all-mini-medals-locations",
-      "Bestiary": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq2-monsters-by-id-number",
-      "Neoseeker": "https://www.neoseeker.com/dragon-quest-ii-hd-2d-remake/Midenhall",
-      "Wellspring": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq2-wellspring-of-the-hero",
-      "Maps": "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-    },
-    "prizes": [],
-    "rewards": [],
-    "medalSchedule": [
-      "5 - Recovery Ring",
-      "15 - Frizzle Scroll",
-      "20 - Morning Star",
-      "25 - Sage's Elixir",
-      "30 - Rabbit Ears",
-      "35 - Agility Gilet",
-      "40 - Focus Pocus Scroll",
-      "45 - Swallowtail",
-      "50 - Miracle Sword",
-      "55 - Siren Sword",
-      "60 - Flametang Boomerang",
-      "65 - Sacred Armour",
-      "70 - Astraea's Abacus",
-      "75 - Gringham Whip",
-      "80 - Godbird Sceptre"
-    ],
-    "gear": [
-      [
-        "Feathered Cap",
-        "up",
-        "Check your head slot now. This costs 300 G at Cannock, so take the free one."
-      ],
-      [
-        "Copper Sword",
-        "up",
-        "First choice for solo fights if the attack preview improves. Ending a fight a turn earlier saves HP."
-      ],
-      [
-        "Leather Armour",
-        "up",
-        "Buy only if it beats your current defence after checking the inn bonus."
-      ],
-      [
-        "Leather Shield",
-        "up",
-        "Equip on the road. This saves the 120 G shop price."
-      ],
-      [
-        "Scale Shield",
-        "up",
-        "A defensive upgrade if groups are wearing you down. Compare with your free Leather Shield."
-      ],
-      [
-        "Chain Mail",
-        "up",
-        "Only worth the price if you need defence now. There is free body armour in the first cave."
-      ],
-      [
-        "Hardwood Headwear",
-        "up",
-        "Compare with the Feathered Cap. Keep the spare for your next party member."
-      ],
-      [
-        "Iron Lance",
-        "up",
-        "A strong early purchase if you can afford it after supplies. Otherwise take the free Chain Sickle on the way to the cave."
-      ],
-      [
-        "Chain Sickle",
-        "up",
-        "Equip if you are still using the Copper Sword. Compare attack first if you bought the lance."
-      ],
-      [
-        "Shell Armour",
-        "up",
-        "Check defence here. Keep your old armour to compare when your cousin joins."
-      ]
-    ],
-    "scrollNote": "Checks record scrolls found. Use a scroll from Items to teach one eligible character. Each copy is consumed.",
-    "worldOverview": true
+ "game": {
+  "title": "Dragon Quest II",
+  "short": "DQ II HD-2D",
+  "progress": "/dq2/progress",
+  "map": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
+  "secretMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
+  "locations": [],
+  "sources": {
+   "RPG Site": "https://www.rpgsite.net/guide/18784-dragon-quest-ii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide",
+   "Medals": "https://www.rpgsite.net/guide/18802-dragon-quest-ii-hd-2d-remake-all-mini-medals-locations",
+   "Bestiary": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq2-monsters-by-id-number",
+   "Neoseeker": "https://www.neoseeker.com/dragon-quest-ii-hd-2d-remake/",
+   "Wellspring": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq2-wellspring-of-the-hero",
+   "Maps": "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/",
+   "Monster locations": "https://www.realmofdarkness.net/dq/hd2d-dq2-monsters/",
+   "Scrolls": "https://www.rpgsite.net/guide/18813-dragon-quest-ii-hd-2d-remake-all-scroll-locations"
   },
-  "lists": {
-    "medals": [
-      {
-        "id": "dq2.medals.1",
-        "name": "Midenhall Castle · Church · Search directly in front of the left statue",
-        "from": [
-          "dq2.midenhall.medal1"
-        ]
-      },
-      {
-        "id": "dq2.medals.2",
-        "name": "Midenhall town · Open the chest inside the eastern construction site",
-        "from": [
-          "dq2.midenhall.medal2"
-        ]
-      },
-      {
-        "id": "dq2.medals.3",
-        "name": "West of the marsh on the Leftwyne road · Search the bag hanging from the central tree",
-        "from": [
-          "dq2.leftwyne.medal3"
-        ]
-      },
-      {
-        "id": "dq2.medals.4",
-        "name": "Leftwyne · Equipment shop 2F · Search the flowers by the SW window",
-        "from": [
-          "dq2.leftwyne.medal4"
-        ]
-      },
-      {
-        "id": "dq2.medals.5",
-        "name": "Desert SW of Cannock · Barrel left of the chest",
-        "from": [
-          "dq2.cannock.medal5"
-        ]
-      },
-      {
-        "id": "dq2.medals.6",
-        "name": "Cannock town · Enter the SE house and open the cabinet",
-        "from": [
-          "dq2.cannock.medal6"
-        ]
-      },
-      {
-        "id": "dq2.medals.7",
-        "name": "Cannock Castle · Prison · Descend the east stairs and break the pot in the prison",
-        "from": [
-          "dq2.cannock.medal7"
-        ]
-      }
-    ],
-    "scrolls": [
-      {
-        "id": "dq2.scrolls.crack",
-        "name": "Crack",
-        "place": "Cannock Castle · North bedroom cabinet · Suggested recipient: Prince of Cannock",
-        "from": [
-          "dq2.cannock.crack"
-        ]
-      }
-    ],
-    "bestiary": [
-      {
-        "id": "dq2.beast.1",
-        "name": "Slime",
-        "place": "Fields NW of Midenhall and the west road",
-        "from": [
-          "dq2.leftwyne.kill1"
-        ]
-      },
-      {
-        "id": "dq2.beast.2",
-        "name": "Stark Raven",
-        "place": "Fields NW of Midenhall and the west road",
-        "from": [
-          "dq2.leftwyne.kill2"
-        ]
-      },
-      {
-        "id": "dq2.beast.3",
-        "name": "Bunicorn",
-        "place": "Fields NW of Midenhall and the west road",
-        "from": [
-          "dq2.leftwyne.kill3"
-        ]
-      },
-      {
-        "id": "dq2.beast.4",
-        "name": "Maulusc",
-        "place": "Fields NW of Midenhall and the west road",
-        "from": [
-          "dq2.leftwyne.kill4"
-        ]
-      },
-      {
-        "id": "dq2.beast.5",
-        "name": "Iron Ant",
-        "place": "Fields around Leftwyne",
-        "from": [
-          "dq2.leftwyne.kill5"
-        ]
-      },
-      {
-        "id": "dq2.beast.6",
-        "name": "Ghost",
-        "place": "Fields around Leftwyne",
-        "from": [
-          "dq2.leftwyne.kill6"
-        ]
-      },
-      {
-        "id": "dq2.beast.7",
-        "name": "Dracky",
-        "place": "Cannock · Road and surrounding fields",
-        "from": [
-          "dq2.cannock.kill7"
-        ]
-      },
-      {
-        "id": "dq2.beast.8",
-        "name": "Ratscal",
-        "place": "Cannock · Road and surrounding fields",
-        "from": [
-          "dq2.cannock.kill8"
-        ]
-      },
-      {
-        "id": "dq2.beast.9",
-        "name": "Spirit",
-        "place": "Cannock · Road and surrounding fields",
-        "from": [
-          "dq2.cannock.kill9"
-        ]
-      },
-      {
-        "id": "dq2.beast.10",
-        "name": "Bubble Slime",
-        "place": "Outside · Road from the bridge east of Cannock to the Wellspring",
-        "from": [
-          "dq2.wellspring.kill10"
-        ]
-      },
-      {
-        "id": "dq2.beast.11",
-        "name": "Magus",
-        "place": "Outside · Road from the bridge east of Cannock to the Wellspring",
-        "from": [
-          "dq2.wellspring.kill11"
-        ]
-      },
-      {
-        "id": "dq2.beast.12",
-        "name": "Scorpion",
-        "place": "Outside · Road from the bridge east of Cannock to the Wellspring",
-        "from": [
-          "dq2.wellspring.kill12"
-        ]
-      },
-      {
-        "id": "dq2.beast.13",
-        "name": "Lunatick",
-        "place": "Inside the Wellspring of the Hero",
-        "from": [
-          "dq2.wellspring.kill13"
-        ]
-      },
-      {
-        "id": "dq2.beast.14",
-        "name": "Antnibbler",
-        "place": "Inside the Wellspring of the Hero",
-        "from": [
-          "dq2.wellspring.kill14"
-        ],
-        "alias": "Antinibbler"
-      },
-      {
-        "id": "dq2.beast.15",
-        "name": "Healslime",
-        "place": "Inside the Wellspring of the Hero",
-        "from": [
-          "dq2.wellspring.kill15"
-        ]
-      }
-    ]
-  },
-  "start": "midenhall",
-  "pages": [
-    {
-      "slug": "midenhall",
-      "title": "Midenhall · Castle, Shipwright’s Shrine and town",
-      "chapter": "The Prince of Cannock",
-      "lines": [
-        "#Midenhall Castle · 1F",
-        "!<b>Helpful Settings</b> · Turn on treasure chests and secret spots. You’ll still need to search floors, pots and furniture. Skip coloured locks for now.",
-        "From the throne, go south down the stairs. Turn right and circle behind the staircase.",
-        {
-          "id": "dq2.midenhall.tile",
-          "text": "Search the square floor tile immediately right of the pillar · Seed of Magic"
-        },
-        {
-          "id": "dq2.midenhall.east",
-          "text": "Return to the foot of the stairs. Follow the east hall to the barrel between the locked doors · Holy Water"
-        },
-        "Go west past the stairs. Enter the first room on your right.",
-        {
-          "id": "dq2.midenhall.room",
-          "text": "Back wall · Pot and adjacent cabinet · 3 G and Plain Clothes"
-        },
-        {
-          "id": "dq2.midenhall.kitchen",
-          "text": "Continue west into the kitchen · Drawers · 14 G"
-        },
-        {
-          "id": "dq2.midenhall.pot",
-          "text": "Check behind the kitchen fittings along the left wall · Pot · Seed of Luck"
-        },
-        {
-          "id": "dq2.midenhall.cap",
-          "text": "Bedroom off the kitchen · Cabinet · Feathered Cap"
-        },
-        {
-          "id": "dq2.midenhall.training",
-          "text": "Go south to the SW training room · Pot in the far right corner · Cypress Stick"
-        },
-        "From the training room walk NW, then turn east onto the grass at the church icon.",
-        {
-          "id": "dq2.midenhall.medal1",
-          "text": "<b>Mini Medal #1</b> · Search directly in front of the left statue"
-        },
-        "#Shipwright’s Shrine · West portal",
-        {
-          "id": "dq2.midenhall.portal",
-          "text": "Back on the west side of the castle · Pot just left of the glowing portal · Medicinal Herb"
-        },
-        "Step onto the portal. Follow each pier out from the middle.",
-        {
-          "id": "dq2.midenhall.west",
-          "text": "West pier · Pot · 15 G"
-        },
-        {
-          "id": "dq2.midenhall.north",
-          "text": "North pier · Barrels · Turban and Antidotal Herb ×2"
-        },
-        {
-          "id": "dq2.midenhall.deadend",
-          "text": "East pier · Barrel at the far end · Seed of Strength"
-        },
-        "#Midenhall town · Well and building sites",
-        "Warp back, return to the main staircase and walk south out of the castle. Turn west at the gate.",
-        {
-          "id": "dq2.midenhall.fence",
-          "text": "Behind the railing just west of the castle entrance · Pot · Seed of Strength"
-        },
-        {
-          "id": "dq2.midenhall.ridge",
-          "text": "Follow the grass SW to the tree above the well · Pot · Medicinal Herb"
-        },
-        {
-          "id": "dq2.midenhall.sign",
-          "text": "Back at the gate, descend the steps to the feather sign · Pot beside the item shop · 3 G"
-        },
-        {
-          "id": "dq2.midenhall.merchant",
-          "text": "Talk to the item shopkeeper to advance the story"
-        },
-        "Walk west from the shop and climb down the well.",
-        {
-          "id": "dq2.midenhall.well",
-          "text": "Right of the ladder · Barrel and cabinet · Seed of Stamina and 13 G"
-        },
-        {
-          "id": "dq2.midenhall.wellwest",
-          "text": "Walk into the SW corner · Second barrel · Holy Water"
-        },
-        {
-          "id": "dq2.midenhall.wing",
-          "text": "Climb out and go west to the town boundary · Barrel · Chimaera Wing"
-        },
-        {
-          "id": "dq2.midenhall.works",
-          "text": "At the SW construction site · Outside barrel · 6 G"
-        },
-        {
-          "id": "dq2.midenhall.pole",
-          "text": "Inside the same building · Search the floor of the west room · Bamboo Pole"
-        },
-        {
-          "id": "dq2.midenhall.eastsite",
-          "text": "Cross town to the eastern construction site · Barrel outside · Medicinal Herb"
-        },
-        {
-          "id": "dq2.midenhall.medal2",
-          "text": "<b>Mini Medal #2</b> · Open the chest inside the eastern construction site"
-        },
-        "#Midenhall · Inn and royal audience",
-        {
-          "id": "dq2.midenhall.def",
-          "text": "Follow the east edge of town all the way north · Search the NE corner · Seed of Defence"
-        },
-        {
-          "id": "dq2.midenhall.inn",
-          "text": "Go to the bed icon · Barrel outside · Antidotal Herb"
-        },
-        {
-          "id": "dq2.midenhall.inside",
-          "text": "Inside the inn · Drawer and hanging bag · 9 G and Medicinal Herb"
-        },
-        "!<b>DQ III save bonus</b> · If the game detected your save, open the bonus chest here for the Cat Suit. Check for the preorder kit too. Neither counts toward guide progress.",
-        {
-          "id": "dq2.midenhall.captain",
-          "text": "Return north into the castle and speak to the guard captain"
-        },
-        {
-          "id": "dq2.midenhall.patio",
-          "text": "Step outside the castle and turn east on the front patio · Meet the king · <b>Princess’s Pledge</b>"
-        },
-        {
-          "id": "dq2.midenhall.gold",
-          "text": "After the audience, leave the throne room · Collect 200 G from the Chancellor"
-        },
-        "Back in town, check the crossed swords sign. Save enough for a few Medicinal Herbs and an Antidotal Herb. Skip the shield here.",
-        {
-          "shop": "Equipment shop",
-          "offers": [
-            [
-              "Copper Sword",
-              180
-            ],
-            [
-              "Leather Armour",
-              180
-            ]
-          ]
-        },
-        {
-          "id": "dq2.midenhall.save",
-          "text": "Equip your best gear and save at the church before leaving town"
-        },
-        "!<b>Departure check</b> · 2 medals. The header and lists cover the four published sections only."
-      ]
-    },
-    {
-      "slug": "leftwyne",
-      "title": "West from Midenhall · Leftwyne",
-      "chapter": "The Prince of Cannock",
-      "lines": [
-        "#Midenhall · The lake and the west road",
-        "Leave town and walk NW to the first blue sparkle.",
-        "!<b>Solo fights</b> · Take normal encounters. If a pack can drop you in two rounds, heal before the next fight and stay close to Midenhall for a level. Use Log kill or B anywhere. Bestiary checks are optional for achievements.",
-        {
-          "id": "dq2.leftwyne.first",
-          "text": "Just NW of town · Seed of Luck and Medicinal Herb"
-        },
-        "Look NE for a patch of bare ground. Enter the woods along its west edge, inside the pulsing ring.",
-        {
-          "id": "dq2.leftwyne.dagger",
-          "text": "Chest · Divine Dagger · Keep for another party member",
-          "spot": "1 · Forest in the hills NW of Midenhall"
-        },
-        {
-          "id": "dq2.leftwyne.lake",
-          "text": "Walk NW to the lake. Follow the shore around to the sparkle above it · Seed of Agility and Seed of Strength"
-        },
-        "Walk south to the dirt road and follow it west to the Leftwyne sign. Look just east of the sign on the north side of the road.",
-        {
-          "id": "dq2.leftwyne.shield",
-          "text": "Behind the low hills · Leather Shield and Oaken Club"
-        },
-        {
-          "id": "dq2.leftwyne.tip",
-          "text": "Walk south across the road to the very end of the narrow peninsula · Seed of Stamina"
-        },
-        {
-          "id": "dq2.leftwyne.kill1",
-          "text": "Bestiary #001 · <b>Slime</b>"
-        },
-        {
-          "id": "dq2.leftwyne.kill2",
-          "text": "Bestiary #002 · <b>Stark Raven</b>"
-        },
-        {
-          "id": "dq2.leftwyne.kill3",
-          "text": "Bestiary #003 · <b>Bunicorn</b>"
-        },
-        {
-          "id": "dq2.leftwyne.kill4",
-          "text": "Bestiary #004 · <b>Maulusc</b>"
-        },
-        "#Leftwyne road · Poison marsh",
-        {
-          "id": "dq2.leftwyne.desert",
-          "text": "Return to the sign and follow the road west toward the desert · Medicinal Herb and Antidotal Herb"
-        },
-        "Look south for purple marshland. Stay on dry ground and follow its north edge west to the ring just beyond the marsh.",
-        {
-          "id": "dq2.leftwyne.medal3",
-          "text": "<b>Mini Medal #3</b> · Search the bag hanging from the central tree",
-          "spot": "2 · Tree west of the poison marsh"
-        },
-        {
-          "id": "dq2.leftwyne.gold",
-          "text": "From the tree walk NW to the pot · 132 G",
-          "spot": "2 · Tree west of the poison marsh"
-        },
-        {
-          "id": "dq2.leftwyne.kill5",
-          "text": "Bestiary #005 · <b>Iron Ant</b>"
-        },
-        {
-          "id": "dq2.leftwyne.kill6",
-          "text": "Bestiary #006 · <b>Ghost</b>"
-        },
-        "#Leftwyne · Inn and equipment shop",
-        "Walk NW from the clearing into Leftwyne. Follow the south wall west to the well.",
-        {
-          "id": "dq2.leftwyne.well",
-          "text": "Pot beside the well · Holy Water"
-        },
-        {
-          "id": "dq2.leftwyne.item",
-          "text": "Walk north to the feather sign · Pot left of the item shop · 3 G"
-        },
-        {
-          "id": "dq2.leftwyne.inn",
-          "text": "At the bed icon · Barrel against the inn’s south wall · 10 G"
-        },
-        {
-          "id": "dq2.leftwyne.garden",
-          "text": "Walk east into the vegetable patch · Search the pumpkins · Seed of Agility"
-        },
-        {
-          "id": "dq2.leftwyne.horse",
-          "text": "Pot beside the horse · Antidotal Herb"
-        },
-        {
-          "id": "dq2.leftwyne.bag",
-          "text": "Enter the inn · Search both bags on 1F · Medicinal Herb and 17 G"
-        },
-        {
-          "id": "dq2.leftwyne.drawer",
-          "text": "Go into the adjoining room · Drawers · Seed of Agility"
-        },
-        {
-          "id": "dq2.leftwyne.shop",
-          "text": "Walk to the crossed swords sign · Barrel outside · Seed of Luck"
-        },
-        {
-          "id": "dq2.leftwyne.barrels",
-          "text": "Inside the equipment shop · Two barrels on the right · Medicinal Herb and 7 G"
-        },
-        {
-          "id": "dq2.leftwyne.up",
-          "text": "Climb the shop stairs · Open both cabinets · Leather Hat and Plain Clothes"
-        },
-        {
-          "id": "dq2.leftwyne.medal4",
-          "text": "<b>Mini Medal #4</b> · Search the flowers by the SW window"
-        },
-        "Go back downstairs. Skip the Chain Sickle and Hardwood Headwear here. Both are free on this route. If fights feel comfortable, keep your gold.",
-        {
-          "shop": "Equipment shop",
-          "offers": [
-            [
-              "Scale Shield",
-              350
-            ],
-            [
-              "Chain Mail",
-              520
-            ]
-          ]
-        },
-        "!<b>Departure check</b> · 4 medals · 6 possible bestiary entries. Medal numbers follow this route, so the next desert medal and this shop medal are reversed in RPG Site’s list."
-      ],
-      "floors": {
-        "#Midenhall · The lake and the west road": [
-          "spark",
-          "secret",
-          "town"
-        ],
-        "#Leftwyne road · Poison marsh": [
-          "spark",
-          "secret",
-          "town"
-        ]
-      },
-      "atlas": {
-        "spark": [
-          "World map",
-          "Sparkles",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "secret": [
-          "World map",
-          "Secret spots",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "town": [
-          "World map",
-          "Towns and dungeons",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ]
-      }
-    },
-    {
-      "slug": "cannock",
-      "title": "Cannock · Desert, town and castle",
-      "chapter": "The Prince of Cannock",
-      "lines": [
-        "#Road north from Leftwyne · Desert edge",
-        {
-          "id": "dq2.cannock.wing",
-          "text": "Leave Leftwyne and head NNW along the road · Sparkle just left of the road · Chimaera Wing"
-        },
-        "Continue toward Cannock. Before entering town, turn SW into the sand and walk into the pulsing ring.",
-        {
-          "id": "dq2.cannock.head",
-          "text": "Open the central chest · Hardwood Headwear",
-          "spot": "3 · Desert SW of Cannock"
-        },
-        {
-          "id": "dq2.cannock.medal5",
-          "text": "<b>Mini Medal #5</b> · Barrel left of the chest",
-          "spot": "3 · Desert SW of Cannock"
-        },
-        {
-          "id": "dq2.cannock.woods",
-          "text": "From the ring head NW into the woods · Holy Water and 19 G"
-        },
-        "!<b>Five medals</b> · You’ve earned the Recovery Ring. Keep the medals until you have a ship. The Mini Medals tab shows all reward thresholds.",
-        {
-          "id": "dq2.cannock.kill7",
-          "text": "Bestiary #007 · <b>Dracky</b>"
-        },
-        {
-          "id": "dq2.cannock.kill8",
-          "text": "Bestiary #008 · <b>Ratscal</b>"
-        },
-        {
-          "id": "dq2.cannock.kill9",
-          "text": "Bestiary #009 · <b>Spirit</b>"
-        },
-        "#Cannock town · Shops and inn",
-        "Head east from the woods into Cannock. Start at the feather sign.",
-        {
-          "id": "dq2.cannock.shop",
-          "text": "Pot beside the item shop sign · 6 G"
-        },
-        {
-          "id": "dq2.cannock.garden",
-          "text": "Follow the shop wall east toward the garden · Pot · Bamboo Pole"
-        },
-        {
-          "id": "dq2.cannock.medal6",
-          "text": "<b>Mini Medal #6</b> · Enter the SE house and open the cabinet"
-        },
-        {
-          "id": "dq2.cannock.inn",
-          "text": "Leave the house and climb the steps to the inn · Barrel by the entrance · Pot Lid"
-        },
-        {
-          "id": "dq2.cannock.pair",
-          "text": "Round the corner to the south side of the inn · Both barrels · Seed of Defence and 17 G"
-        },
-        {
-          "id": "dq2.cannock.bag",
-          "text": "Inside · Wall bag next to the innkeeper · 15 G"
-        },
-        {
-          "id": "dq2.cannock.herb",
-          "text": "Enter the guest room · Pot · Medicinal Herb"
-        },
-        "Climb the inn stairs to the equipment shop. Budget for healing and travel first. There’s no need to grind for the lance.",
-        {
-          "shop": "Equipment shop",
-          "offers": [
-            [
-              "Iron Lance",
-              660
-            ]
-          ]
-        },
-        {
-          "id": "dq2.cannock.grate",
-          "text": "Go outside into the upper garden. Search the metal grate in the far NW corner · Tangleweb"
-        },
-        "#Cannock Castle · Prison and royal rooms",
-        "Enter the castle from the garden. Follow the east side to the stairs leading down.",
-        {
-          "id": "dq2.cannock.stairs",
-          "text": "Pot directly in front of the prison stairs · Antidotal Herb"
-        },
-        {
-          "id": "dq2.cannock.medal7",
-          "text": "<b>Mini Medal #7</b> · Descend the east stairs and break the pot in the prison"
-        },
-        {
-          "id": "dq2.cannock.prison",
-          "text": "Prison · Barrel near the pot · Holy Water"
-        },
-        "Climb back up. Follow the east hall north past the left turn to the throne. Enter the royal bedrooms at the north end.",
-        {
-          "id": "dq2.cannock.knife",
-          "text": "Search the cabinets · Bronze Knife"
-        },
-        {
-          "id": "dq2.cannock.crack",
-          "text": "Check the other cabinet · <b>Crack Scroll</b>"
-        },
-        {
-          "id": "dq2.cannock.shelf",
-          "text": "Search the bedroom bookcase · 136 G"
-        },
-        "!<b>Hold the scroll</b> · Each copy teaches one person. The Scrolls tab tracks pickups. For the achievement, each skill only needs to be learned by one character.",
-        {
-          "id": "dq2.cannock.king",
-          "text": "Return to the turn you passed. Go west to the throne and speak to the king"
-        },
-        {
-          "id": "dq2.cannock.pot",
-          "text": "Climb the stairs left of the queen · Upstairs pot · 26 G"
-        },
-        {
-          "id": "dq2.cannock.guest",
-          "text": "Leave the castle · The Princess of Cannock joins as a guest"
-        },
-        "!<b>Departure check</b> · 7 medals · 1 scroll · 9 possible bestiary entries. Matilda’s equipment and commands are locked while she’s a guest."
-      ],
-      "floors": {
-        "#Road north from Leftwyne · Desert edge": [
-          "spark",
-          "secret",
-          "town"
-        ]
-      },
-      "atlas": {
-        "spark": [
-          "World map",
-          "Sparkles",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "secret": [
-          "World map",
-          "Secret spots",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "town": [
-          "World map",
-          "Towns and dungeons",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ]
-      }
-    },
-    {
-      "slug": "wellspring",
-      "title": "Wellspring of the Hero · Recruit the Prince of Cannock",
-      "chapter": "The Prince of Cannock",
-      "lines": [
-        "#East of Cannock · Lake and bridge",
-        "Rest at Cannock’s inn. At the feather sign, top up to three Chimaera Wings and carry a few Antidotal Herbs. You’ll find a fourth wing in the cave.",
-        "Leave Cannock and walk east toward the lake. Stay on this side of the bridge.",
-        {
-          "id": "dq2.wellspring.bridge",
-          "text": "Just NE of the lake, near the bridge · Copper Sword, Musk and Medicinal Herb"
-        },
-        "Walk a little NE from the sparkle into the ring on bare ground.",
-        {
-          "id": "dq2.wellspring.middle",
-          "text": "Central barrel · 5 G",
-          "spot": "4 · Rocky clearing east of Cannock"
-        },
-        {
-          "id": "dq2.wellspring.east",
-          "text": "Barrel against the rocks to the right · Antidotal Herb",
-          "spot": "4 · Rocky clearing east of Cannock"
-        },
-        {
-          "id": "dq2.wellspring.north",
-          "text": "Barrel at the north end · Magic Water",
-          "spot": "4 · Rocky clearing east of Cannock"
-        },
-        {
-          "id": "dq2.wellspring.sw",
-          "text": "Barrel SW of the central one · Plain Clothes",
-          "spot": "4 · Rocky clearing east of Cannock"
-        },
-        "Cross the bridge and follow the path NE. Look for a pocket of open ground surrounded on three sides by mountains.",
-        {
-          "id": "dq2.wellspring.bend",
-          "text": "Inside the bend in the mountains · Antidotal Herb ×2 and Medicinal Herb"
-        },
-        "Follow the path NE past the next bridge. Stop at the ring directly south of the cave mouth.",
-        {
-          "id": "dq2.wellspring.sickle",
-          "text": "Chest in the middle · Chain Sickle",
-          "spot": "5 · Tree clearing outside the Wellspring"
-        },
-        {
-          "id": "dq2.wellspring.gold",
-          "text": "Take the right path north. Check the bag hanging from the tree on your right · 224 G",
-          "spot": "5 · Tree clearing outside the Wellspring"
-        },
-        "!<b>On the approach</b> · Prioritize Magus to cut down on Sizz casts. Cure poison after fighting Bubble Slimes.",
-        {
-          "id": "dq2.wellspring.kill10",
-          "text": "Bestiary #010 · <b>Bubble Slime</b>"
-        },
-        {
-          "id": "dq2.wellspring.kill11",
-          "text": "Bestiary #011 · <b>Magus</b>"
-        },
-        {
-          "id": "dq2.wellspring.kill12",
-          "text": "Bestiary #012 · <b>Scorpion</b>"
-        },
-        "#Wellspring of the Hero · Main junction",
-        "Walk north into the cave. After the scene follow the passage north, then east. Pass the small side path and stop at the wide junction with two exits leading down the screen.",
-        {
-          "id": "dq2.wellspring.wing",
-          "text": "Take the branch straight south to the chest · Chimaera Wing"
-        },
-        {
-          "id": "dq2.wellspring.shell",
-          "text": "Return to the junction. Take the diagonal SE branch to its end · Chest · Shell Armour"
-        },
-        "#Wellspring · B1 and the spring",
-        "Return to the wide junction. Go due east and descend the stairs.",
-        {
-          "id": "dq2.wellspring.cabinets",
-          "text": "B1 · Open the two cabinets immediately south of the stairs · Wayfarer’s Clothes and 37 G"
-        },
-        {
-          "id": "dq2.wellspring.pots",
-          "text": "From the cabinets walk NE to the pair of pots · 10 G and Seed of Wisdom"
-        },
-        "Take the stairs back up. Go west to the wide junction, then follow the north passage until it opens out at the water.",
-        {
-          "id": "dq2.wellspring.luck",
-          "text": "Turn west at the spring · Chest · Seed of Luck"
-        },
-        {
-          "id": "dq2.wellspring.kill13",
-          "text": "Bestiary #013 · <b>Lunatick</b>"
-        },
-        {
-          "id": "dq2.wellspring.kill14",
-          "text": "Bestiary #014 · <b>Antnibbler</b>"
-        },
-        {
-          "id": "dq2.wellspring.kill15",
-          "text": "Bestiary #015 · <b>Healslime</b>"
-        },
-        {
-          "id": "dq2.wellspring.keeper",
-          "text": "Return to the middle of the spring and walk north to meet the Keeper"
-        },
-        "#Midenhall, Cannock and Leftwyne · Find the prince",
-        "Use Chimaera Wings for the following trips. If you’re short, walk the road between Cannock and Leftwyne.",
-        {
-          "id": "dq2.wellspring.home",
-          "text": "Travel to Midenhall · Walk north into the castle and climb the central stairs to the throne room"
-        },
-        {
-          "id": "dq2.wellspring.cannock",
-          "text": "Travel to Cannock · Visit the king in the throne room"
-        },
-        {
-          "id": "dq2.wellspring.inn",
-          "text": "Travel to Leftwyne · After the scene enter the inn and go to the SE room · Recruit the <b>Prince of Cannock</b> · Lost &amp; Found"
-        },
-        "!<b>Caradoc · Level 4</b> · Compare your spare gear with his starting equipment. In battle choose Tactics → Follow Orders to control his healing. Keep MP for Heal.",
-        "!<b>Crack Scroll</b> · I’d use it on Caradoc now for an ice attack. Using it from Items consumes the scroll. You can save it for the Princess of Moonbrooke instead.",
-        {
-          "id": "dq2.wellspring.pass",
-          "text": "Return to Cannock with the prince and speak to the king · Matilda leaves · Receive <b>Gwaelin’s Gate Pass</b>"
-        },
-        "!<b>End of the opening route</b> · 7 medals · 1 scroll · 15 possible bestiary entries · 5 secret spots. No extra grinding needed to finish this section."
-      ],
-      "floors": {
-        "#East of Cannock · Lake and bridge": [
-          "spark",
-          "secret",
-          "town"
-        ]
-      },
-      "atlas": {
-        "spark": [
-          "World map",
-          "Sparkles",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "secret": [
-          "World map",
-          "Secret spots",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ],
-        "town": [
-          "World map",
-          "Towns and dungeons",
-          "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png",
-          "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"
-        ]
-      }
-    }
+  "prizes": [],
+  "rewards": [],
+  "medalSchedule": [
+   "5 - Recovery Ring",
+   "15 - Frizzle Scroll",
+   "20 - Morning Star",
+   "25 - Sage's Elixir",
+   "30 - Rabbit Ears",
+   "35 - Agility Gilet",
+   "40 - Focus Pocus Scroll",
+   "45 - Swallowtail",
+   "50 - Miracle Sword",
+   "55 - Siren Sword",
+   "60 - Flametang Boomerang",
+   "65 - Sacred Armour",
+   "70 - Astraea's Abacus",
+   "75 - Gringham Whip",
+   "80 - Godbird Sceptre"
+  ],
+  "gear": [
+   [ "Feathered Cap", "up", "Check your head slot now. This costs 300 G at Cannock, so take the free one."
+   ],
+   [ "Copper Sword", "up", "First choice for solo fights if the attack preview improves. Ending a fight a turn earlier saves HP."
+   ],
+   [ "Leather Armour", "up", "Buy only if it beats your current defence after checking the inn bonus."
+   ],
+   [ "Leather Shield", "up", "Equip on the road. This saves the 120 G shop price."
+   ],
+   [ "Scale Shield", "up", "A defensive upgrade if groups are wearing you down. Compare with your free Leather Shield."
+   ],
+   [ "Chain Mail", "up", "Only worth the price if you need defence now. There is free body armour in the first cave."
+   ],
+   [ "Hardwood Headwear", "up", "Compare with the Feathered Cap. Keep the spare for your next party member."
+   ],
+   [ "Iron Lance", "up", "A strong early purchase if you can afford it after supplies. Otherwise take the free Chain Sickle on the way to the cave."
+   ],
+   [ "Chain Sickle", "up", "Equip if you are still using the Copper Sword. Compare attack first if you bought the lance."
+   ],
+   [ "Shell Armour", "up", "Check defence here. Keep your old armour to compare when your cousin joins."
+   ],
+   [ "Thorn Whip", "use", "Hits a group of the same enemy. Try it on the Prince of Midenhall against packs."
+   ],
+   [ "Boomerang", "use", "Caradoc can hit every enemy, including mixed groups. Switch back to a stronger weapon against one target."
+   ],
+   [ "Necklace of Immunity", "kit", "Useful against poison from monsters. Carry Antidotal Herbs too."
+   ],
+   [ "Shell Shield", "up", "Compare on Caradoc first. His low starting HP makes extra defence especially valuable."
+   ],
+   [ "Bronze Shield", "up", "Compare on the lead prince. Pass his old shield down if it improves Caradoc’s defence."
+   ],
+   [ "Bronze Armour", "up", "Only buy for a large defence gain. You can pick up a free suit on the road to the tower."
+   ],
+   [ "Fur Hood", "up", "Check the equip preview on your less protected prince before buying."
+   ],
+   [ "Steel Broadsword", "up", "Free in the clearing. Try it on Gawain against a single tough target."
+   ],
+   [ "Holy Lance", "use", "Equip Caradoc against undead in the ruins. Keep his Boomerang for mixed groups."
+   ],
+   [ "Scholar’s Cap", "up", "Compare on Caradoc now and again on your new spellcaster."
+   ],
+   [ "Full Moon Ring", "kit", "Reduces the chance of paralysis. Give it to a healer."
+   ],
+   [ "Fizzle-retardant Blouse", "kit", "Helps a caster resist spell sealing. Check it when Peronel joins."
+   ],
+   [ "Chain Whip", "use", "Compare with the Thorn Whip against groups of identical enemies."
+   ],
+   [ "Iron Shield", "up", "Check Gawain’s shield first, then compare his old one on Caradoc."
+   ],
+   [ "Iron Armour", "up", "Buy only if it beats your best free body armour by enough to justify the cost."
+   ],
+   [ "Iron Axe", "up", "Compare single-target attack with the free sword. Skip if saving for armour."
+   ],
+   [ "Snooze Stick", "use", "Use from a character’s inventory during battle to try to put enemies to sleep."
+   ],
+   [ "Strength Ring", "up", "Use on your hardest physical hitter for extra attack."
+   ],
+   [ "Stone Hardhat", "up", "Compare with Hardwood Headwear and move the weaker helm to another eligible ally."
+   ],
+   [ "Arriviste’s Vest", "kit", "Increases gold from battles. Wear for normal travel and swap for stronger protection if needed."
+   ],
+   [ "Hypnowhip", "use", "Group damage for Peronel without spending MP. Can also dazzle enemies."
+   ],
+   [ "Agility Ring", "kit", "Give to the healer if enemies regularly act before you can heal."
+   ],
+   [ "Magical Skirt", "up", "Compare with Peronel’s current outfit before the tower fight."
+   ],
+   [ "Showy Shield", "up", "Check all eligible party members before spending on shields in Oasis."
+   ],
+   [ "Serpent Sword", "up", "Preview the gain over your Steel Broadsword. Buy after trying for the Loyalty Card."
+   ],
+   [ "Steel Shield", "up", "Compare against the free Showy Shield first."
+   ],
+   [ "Iron Helmet", "up", "Compare with your Stone Hardhat. Move the spare to a second character."
+   ],
+   [ "Cloak of Evasion", "kit", "Raises evasion. A useful defensive option for a vulnerable caster."
+   ],
+   [ "Recovery Ring", "kit", "Use for HP recovery while walking between encounters."
+   ],
+   [ "Robe of Serenity", "up", "Compare on Peronel before shopping at Rippleport."
+   ],
+   [ "Knuckledusters", "up", "Compare single-target attack on Gawain. Skip if the improvement is small."
+   ],
+   [ "Light Shield", "up", "Look for a substantial improvement on a lightly protected party member."
+   ],
+   [ "Full Plate Armour", "up", "Prioritize the front line if physical hits are forcing constant healing."
+   ]
+  ],
+  "scrollNote": "Checks record scrolls found. Use a scroll from Items to teach one eligible character. Each copy is consumed.",
+  "worldOverview": true
+ },
+ "lists": {
+  "medals": [
+   { "id": "dq2.medals.1", "name": "Midenhall Castle · Church · Search directly in front of the left statue", "from": [ "dq2.midenhall.medal1" ]},
+   { "id": "dq2.medals.2", "name": "Midenhall town · Open the chest inside the eastern construction site", "from": [ "dq2.midenhall.medal2" ]},
+   { "id": "dq2.medals.3", "name": "West of the marsh on the Leftwyne road · Search the bag hanging from the central tree", "from": [ "dq2.leftwyne.medal3" ]},
+   { "id": "dq2.medals.4", "name": "Leftwyne · Equipment shop 2F · Search the flowers by the SW window", "from": [ "dq2.leftwyne.medal4" ]},
+   { "id": "dq2.medals.5", "name": "Desert SW of Cannock · Barrel left of the chest", "from": [ "dq2.cannock.medal5" ]},
+   { "id": "dq2.medals.6", "name": "Cannock town · Enter the SE house and open the cabinet", "from": [ "dq2.cannock.medal6" ]},
+   { "id": "dq2.medals.7", "name": "Cannock Castle · Prison · Descend the east stairs and break the pot in the prison", "from": [ "dq2.cannock.medal7" ]},
+   { "id": "dq2.medals.8", "name": "SW of Gwaelin’s Gate · Walk around the same rocks to the barrel behind them", "from": [ "dq2.lake.medal8" ]},
+   { "id": "dq2.medals.9", "name": "Cave of the Lake B2 · Follow the NW branch to the pot tucked in the corner", "from": [ "dq2.lake.medal9" ]},
+   { "id": "dq2.medals.10", "name": "Gwaelin’s Gate · Underground · Continue south and search the barrels in the middle of the passage", "from": [ "dq2.moonahan.medal10" ]},
+   { "id": "dq2.medals.11", "name": "Moonahan · Walk around the church to the barrel against its rear wall", "from": [ "dq2.moonahan.medal11" ]},
+   { "id": "dq2.medals.12", "name": "Moonbrooke · North hall · Return to the junction and go north. Search dead centre of the round floor pattern", "from": [ "dq2.moonbrooke.medal12" ]},
+   { "id": "dq2.medals.13", "name": "SW of Swamp Shrine · Open the chest in the centre of the clearing", "from": [ "dq2.moonbrooke.medal13" ]},
+   { "id": "dq2.medals.14", "name": "Shipwright’s Shrine · Take the west portal and walk behind the building · Red chest", "from": [ "dq2.thief.medal14" ]},
+   { "id": "dq2.medals.15", "name": "Pillar of the Winds 2F · From the chest go west and climb the raised platform · Pot", "from": [ "dq2.winds.medal15" ]},
+   { "id": "dq2.medals.16", "name": "Pillar of the Winds 7F · Return to 6F and take the SE stairs · Barrel on the landing", "from": [ "dq2.winds.medal16" ]},
+   { "id": "dq2.medals.17", "name": "Shrine West of Moonbrooke · Pot at the first fork beyond the guards", "from": [ "dq2.oasis.medal17" ]},
+   { "id": "dq2.medals.18", "name": "Oasis · From the entrance look NW for two pointed rocks on the left · Search between them", "from": [ "dq2.oasis.medal18" ]},
+   { "id": "dq2.medals.19", "name": "Southern Dragon’s Horn 6F · Climb to the roof and search the exact centre of the floor", "from": [ "dq2.horns.medal19" ]},
+   { "id": "dq2.medals.20", "name": "Northern Dragon’s Horn 6F · Climb the west stairs to the roof. Search the middle of the floor", "from": [ "dq2.horns.medal20" ]},
+   { "id": "dq2.medals.21", "name": "Rippleport inn · Open both drawers in the only guest room · Bronze Knife and medal", "from": [ "dq2.rippleport.medal21" ]}
+  ],
+  "scrolls": [
+   { "id": "dq2.scrolls.crack", "name": "Crack", "place": "Cannock Castle · North bedroom cabinet · Suggested recipient: Prince of Cannock", "from": [ "dq2.cannock.crack" ]},
+   { "id": "dq2.scrolls.2", "name": "Propeller Blade", "place": "Road north of Moonahan · Walk south from the ring. Check the sparkle on your right against the mountains · Feathered Cap", "from": [ "dq2.moonahan.scroll2" ]},
+   { "id": "dq2.scrolls.3", "name": "Undead Undoer", "place": "Moonbrooke NE room · Take the right branch to the ghost · Chest", "from": [ "dq2.moonbrooke.scroll3" ]},
+   { "id": "dq2.scrolls.4", "name": "Frizz", "place": "Swamp Shrine · Walk north from the bag to the pot in the poison directly west of the altar", "from": [ "dq2.moonbrooke.scroll4" ]},
+   { "id": "dq2.scrolls.5", "name": "Crackle", "place": "Midenhall Castle · Prison · Barrel near the blue door", "from": [ "dq2.thief.scroll5" ]},
+   { "id": "dq2.scrolls.6", "name": "Defizzle", "place": "Moonahan · Evac and Zoom to Moonahan. Unlock the room behind the Tombola stand. Follow the tunnel to the chest on the little island", "from": [ "dq2.thief.scroll6" ]},
+   { "id": "dq2.scrolls.7", "name": "Wind Sickles", "place": "Pillar of the Winds 5F · Return to the junction. Enter the NE room · Red chest", "from": [ "dq2.winds.scroll7" ]},
+   { "id": "dq2.scrolls.8", "name": "Zin", "place": "Pillar of the Winds 7F · Take the SW stairs · Red chest", "from": [ "dq2.winds.scroll8" ]},
+   { "id": "dq2.scrolls.9", "name": "Soothing Song", "place": "Northern Dragon’s Horn 5F · Take the west stairs from 3F. Follow the stairs up to 5F and go south to the chest", "from": [ "dq2.horns.scroll9" ]},
+   { "id": "dq2.scrolls.10", "name": "Crackle", "place": "Rippleport docks · Same room · Bookcase · Teach Caradoc if Peronel learned the first copy", "from": [ "dq2.rippleport.scroll10" ]}
+  ],
+  "bestiary": [
+   { "id": "dq2.beast.1", "name": "Slime", "place": "Fields NW of Midenhall and the west road", "from": [ "dq2.leftwyne.kill1" ]},
+   { "id": "dq2.beast.2", "name": "Stark Raven", "place": "Fields NW of Midenhall and the west road", "from": [ "dq2.leftwyne.kill2" ]},
+   { "id": "dq2.beast.3", "name": "Bunicorn", "place": "Fields NW of Midenhall and the west road", "from": [ "dq2.leftwyne.kill3" ]},
+   { "id": "dq2.beast.4", "name": "Maulusc", "place": "Fields NW of Midenhall and the west road", "from": [ "dq2.leftwyne.kill4" ]},
+   { "id": "dq2.beast.5", "name": "Iron Ant", "place": "Fields around Leftwyne", "from": [ "dq2.leftwyne.kill5" ]},
+   { "id": "dq2.beast.6", "name": "Ghost", "place": "Fields around Leftwyne", "from": [ "dq2.leftwyne.kill6" ]},
+   { "id": "dq2.beast.7", "name": "Dracky", "place": "Cannock · Road and surrounding fields", "from": [ "dq2.cannock.kill7" ]},
+   { "id": "dq2.beast.8", "name": "Ratscal", "place": "Cannock · Road and surrounding fields", "from": [ "dq2.cannock.kill8" ]},
+   { "id": "dq2.beast.9", "name": "Spirit", "place": "Cannock · Road and surrounding fields", "from": [ "dq2.cannock.kill9" ]},
+   { "id": "dq2.beast.10", "name": "Bubble Slime", "place": "Outside · Road from the bridge east of Cannock to the Wellspring", "from": [ "dq2.wellspring.kill10" ]},
+   { "id": "dq2.beast.11", "name": "Magus", "place": "Outside · Road from the bridge east of Cannock to the Wellspring", "from": [ "dq2.wellspring.kill11" ]},
+   { "id": "dq2.beast.12", "name": "Scorpion", "place": "Outside · Road from the bridge east of Cannock to the Wellspring", "from": [ "dq2.wellspring.kill12" ]},
+   { "id": "dq2.beast.13", "name": "Lunatick", "place": "Inside the Wellspring of the Hero", "from": [ "dq2.wellspring.kill13" ]},
+   { "id": "dq2.beast.14", "name": "Antnibbler", "place": "Inside the Wellspring of the Hero", "from": [ "dq2.wellspring.kill14" ], "alias": "Antinibbler"},
+   { "id": "dq2.beast.15", "name": "Healslime", "place": "Inside the Wellspring of the Hero", "from": [ "dq2.wellspring.kill15" ]},
+   { "id": "dq2.beast.16", "name": "Killerpillar", "place": "Cave of the Lake area", "from": [ "dq2.lake.kill16" ]},
+   { "id": "dq2.beast.17", "name": "Shade", "place": "Cave of the Lake area, Cave of the Lake", "from": [ "dq2.lake.kill17" ]},
+   { "id": "dq2.beast.18", "name": "Army Ant", "place": "Cave of the Lake area, Cave of the Lake", "from": [ "dq2.lake.kill18" ]},
+   { "id": "dq2.beast.19", "name": "Waspion", "place": "Cave of the Lake area, Cave of the Lake", "from": [ "dq2.lake.kill19" ]},
+   { "id": "dq2.beast.20", "name": "Fightgeist", "place": "Cave of the Lake area, Cave of the Lake, Gwaelin's Gate", "from": [ "dq2.lake.kill20" ]},
+   { "id": "dq2.beast.21", "name": "Spiked Hare", "place": "Cave of the Lake, Northern Moonahan area", "from": [ "dq2.lake.kill21" ]},
+   { "id": "dq2.beast.22", "name": "Drohl Drone", "place": "Cave of the Lake, Gwaelin's Gate, Passage to Rendarak, Rendarak area", "from": [ "dq2.lake.kill22" ]},
+   { "id": "dq2.beast.23", "name": "Antgobbler", "place": "Cave of the Lake", "from": [ "dq2.lake.kill23" ]},
+   { "id": "dq2.beast.24", "name": "Fat Rat", "place": "Gwaelin's Gate, Northern Moonahan area, Moonbrooke area", "from": [ "dq2.moonahan.kill24" ]},
+   { "id": "dq2.beast.25", "name": "Cobra King", "place": "Cave of the Lake, Gwaelin's Gate, Northern Moonahan area", "from": [ "dq2.moonahan.kill25" ]},
+   { "id": "dq2.beast.26", "name": "Sentripede", "place": "Gwaelin's Gate, Northern Moonahan area", "from": [ "dq2.moonahan.kill26" ]},
+   { "id": "dq2.beast.27", "name": "Drackmage", "place": "Moonahan area, Moonbrooke area, Ocean, Slewse area, Alefgard area, Tower of the Moon", "from": [ "dq2.moonahan.kill27" ]},
+   { "id": "dq2.beast.28", "name": "Legerdeman", "place": "Moonahan area", "from": [ "dq2.moonahan.kill28" ]},
+   { "id": "dq2.beast.29", "name": "Corpse Corporal", "place": "Northern Moonahan area, Moonbrooke, Pillar of the Winds, Southern Dragon's Horn, Northern Dragon's Horn, Rippleport area", "from": [ "dq2.moonahan.kill29" ]},
+   { "id": "dq2.beast.30", "name": "Funghoul", "place": "Southern Moonahan area, Moonbrooke area", "from": [ "dq2.moonbrooke.kill30" ]},
+   { "id": "dq2.beast.31", "name": "Dragonfry", "place": "Southern Moonahan area, Moonbrooke area", "from": [ "dq2.moonbrooke.kill31" ]},
+   { "id": "dq2.beast.32", "name": "Smog", "place": "Southern Moonahan area, Moonbrooke area, Moonbrooke, Pillar of the Winds, Beran area, Slewse area, Alefgard area", "from": [ "dq2.moonbrooke.kill32" ]},
+   { "id": "dq2.beast.33", "name": "Badboon", "place": "Southern Moonahan area, Moonbrooke area", "from": [ "dq2.moonbrooke.kill33" ]},
+   { "id": "dq2.beast.34", "name": "Somnol Ant", "place": "Moonbrooke area, Pillar of the Winds area", "from": [ "dq2.moonbrooke.kill34" ]},
+   { "id": "dq2.beast.35", "name": "Cumaulus", "place": "Moonbrooke area, Moonbrooke", "from": [ "dq2.moonbrooke.kill35" ]},
+   { "id": "dq2.beast.36", "name": "Skeleton Scrapper", "place": "Moonbrooke area, Moonbrooke", "from": [ "dq2.moonbrooke.kill36" ]},
+   { "id": "dq2.beast.37", "name": "Illerpillar", "place": "Moonbrooke", "from": [ "dq2.moonbrooke.kill37" ]},
+   { "id": "dq2.beast.38", "name": "Restless Armour", "place": "Moonbrooke, Pillar of the Winds area", "from": [ "dq2.moonbrooke.kill38" ]},
+   { "id": "dq2.beast.39", "name": "Scornet", "place": "Pillar of the Winds area, Pillar of the Winds", "from": [ "dq2.winds.kill39" ]},
+   { "id": "dq2.beast.40", "name": "Bewarewolf", "place": "Pillar of the Winds area, Pillar of the Winds", "from": [ "dq2.winds.kill40" ]},
+   { "id": "dq2.beast.41", "name": "Crabid", "place": "Pillar of the Winds area", "from": [ "dq2.winds.kill41" ]},
+   { "id": "dq2.beast.42", "name": "Drackolyte", "place": "Pillar of the Winds area, Pillar of the Winds", "from": [ "dq2.winds.kill42" ]},
+   { "id": "dq2.beast.43", "name": "Raven Lunatic", "place": "Pillar of the Winds", "from": [ "dq2.winds.kill43" ]},
+   { "id": "dq2.beast.44", "name": "Dirty Rat", "place": "Pillar of the Winds, Oasis area", "from": [ "dq2.winds.kill44" ]},
+   { "id": "dq2.beast.45", "name": "Bag o' Laughs", "place": "Oasis area", "from": [ "dq2.oasis.kill45" ]},
+   { "id": "dq2.beast.46", "name": "Killipede", "place": "Oasis area", "from": [ "dq2.oasis.kill46" ]},
+   { "id": "dq2.beast.47", "name": "Mean Spirit", "place": "Oasis area", "from": [ "dq2.oasis.kill47" ]},
+   { "id": "dq2.beast.48", "name": "Chimaera", "place": "Oasis area", "from": [ "dq2.oasis.kill48" ]},
+   { "id": "dq2.beast.49", "name": "Jackanape", "place": "Oasis area", "from": [ "dq2.oasis.kill49" ]},
+   { "id": "dq2.beast.50", "name": "Mummy Boy", "place": "Oasis area, Southern Dragon's Horn area", "from": [ "dq2.oasis.kill50" ]},
+   { "id": "dq2.beast.51", "name": "Iron Scorpion", "place": "Oasis area", "from": [ "dq2.oasis.kill51" ]},
+   { "id": "dq2.beast.52", "name": "Crabber Dabber Doo", "place": "Oasis area, Southern Dragon's Horn area", "from": [ "dq2.oasis.kill52" ]},
+   { "id": "dq2.beast.53", "name": "Chewlip", "place": "Southern Dragon's Horn area, Southern Dragon's Horn", "from": [ "dq2.horns.kill53" ]},
+   { "id": "dq2.beast.54", "name": "Skeleton Soldier", "place": "Southern Dragon's Horn area, Southern Dragon's Horn, Quagmire Cave", "from": [ "dq2.horns.kill54" ]},
+   { "id": "dq2.beast.55", "name": "Mud Mannequin", "place": "Southern Dragon's Horn area, Rippleport area, Alefgard area", "from": [ "dq2.horns.kill55" ]},
+   { "id": "dq2.beast.56", "name": "Madusa", "place": "Southern Dragon's Horn, Northern Dragon's Horn", "from": [ "dq2.horns.kill56" ]},
+   { "id": "dq2.beast.57", "name": "Terrordactyl", "place": "Southern Dragon's Horn, Northern Dragon's Horn", "from": [ "dq2.horns.kill57" ]},
+   { "id": "dq2.beast.58", "name": "Vampire Cat", "place": "Southern Dragon's Horn, Northern Dragon's Horn", "from": [ "dq2.horns.kill58" ]},
+   { "id": "dq2.beast.59", "name": "Shaman", "place": "Southern Dragon's Horn, Northern Dragon's Horn", "from": [ "dq2.horns.kill59" ]},
+   { "id": "dq2.beast.60", "name": "Hawk Man", "place": "Northern Dragon's Horn, Ocean, Lighthouse", "from": [ "dq2.horns.kill60" ]},
+   { "id": "dq2.beast.61", "name": "Big Badboon", "place": "Northern Dragon's Horn, Rippleport area", "from": [ "dq2.horns.kill61" ]},
+   { "id": "dq2.beast.62", "name": "Morphean Mushroom", "place": "Rippleport area", "from": [ "dq2.rippleport.kill62" ]},
+   { "id": "dq2.beast.63", "name": "Betterfly", "place": "Rippleport area, South-Western Alefgard area, Damdara", "from": [ "dq2.rippleport.kill63" ]},
+   { "id": "dq2.beast.64", "name": "Ram Raider", "place": "Rippleport area", "from": [ "dq2.rippleport.kill64" ]},
+   { "id": "dq2.beast.65", "name": "Mummy", "place": "Rippleport area, Damdara", "from": [ "dq2.rippleport.kill65" ]},
+   { "id": "dq2.beast.66", "name": "She-Slime", "place": "Northern Alefgard area", "from": []},
+   { "id": "dq2.beast.67", "name": "Skeleton", "place": "Northern Alefgard area, Erdrick's Hollow", "from": []},
+   { "id": "dq2.beast.68", "name": "Scarewolf", "place": "Northern Alefgard area, South-Western Alefgard area, South-Eastern Alefgard area", "from": []},
+   { "id": "dq2.beast.69", "name": "Shell Slime", "place": "Northern Alefgard area", "from": []},
+   { "id": "dq2.beast.70", "name": "Hocus Chimaera", "place": "Ocean, South-Western Alefgard area, Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.71", "name": "Hell Nino", "place": "South-Western Alefgard area, Damdara, Shrine of Rain", "from": []},
+   { "id": "dq2.beast.72", "name": "Knight Errant", "place": "South-Western Alefgard area, Damdara", "from": []},
+   { "id": "dq2.beast.73", "name": "Metal Slime", "place": "Zahan area, Dirkandor area, Damdara, Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.74", "name": "Dark Skeleton", "place": "South-Eastern Alefgard area, Damdara, Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.75", "name": "Imp", "place": "South-Eastern Alefgard area", "from": []},
+   { "id": "dq2.beast.76", "name": "Hoodie", "place": "South-Eastern Alefgard area, Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.77", "name": "Prestidigitator", "place": "Erdrick's Hollow", "from": []},
+   { "id": "dq2.beast.78", "name": "Mushroom Mage", "place": "Quagmire Cave", "from": []},
+   { "id": "dq2.beast.79", "name": "Raving Lunatick", "place": "Quagmire Cave, Craggy Cave, Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.80", "name": "Drohl Diabolist", "place": "Quagmire Cave, Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.81", "name": "Drackyma", "place": "Quagmire Cave, Craggy Cave", "from": []},
+   { "id": "dq2.beast.82", "name": "Muddy Hand", "place": "Burrowell area, Beran area, Quagmire Cave", "from": []},
+   { "id": "dq2.beast.83", "name": "Catula", "place": "Craggy Cave", "from": []},
+   { "id": "dq2.beast.84", "name": "Antguzzler", "place": "Craggy Cave", "from": []},
+   { "id": "dq2.beast.85", "name": "Sorcerer", "place": "Burrowell area, Craggy Cave, Faerie Palace", "from": []},
+   { "id": "dq2.beast.86", "name": "Lethal Armour", "place": "Dragonlord's Castle, Shrine of Rain", "from": []},
+   { "id": "dq2.beast.87", "name": "Green Dragon", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.88", "name": "Spitegeist", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.89", "name": "Cannibox", "place": "Dragonlord's Castle, Lighthouse", "from": []},
+   { "id": "dq2.beast.90", "name": "Lump Wizard", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.91", "name": "Lump Mage", "place": "Shrine South of Midenhall area, Shrine of Rain", "from": []},
+   { "id": "dq2.beast.92", "name": "Stone Golem", "place": "Shrine South of Midenhall area, Shrine of Rain", "from": []},
+   { "id": "dq2.beast.93", "name": "Crone", "place": "Shrine of Revalations area", "from": []},
+   { "id": "dq2.beast.94", "name": "Heedoo Voodoo", "place": "Shrine South of Midenhall area", "from": []},
+   { "id": "dq2.beast.95", "name": "Rampage", "place": "Shrine South of Midenhall area", "from": []},
+   { "id": "dq2.beast.96", "name": "Dread Admiral", "place": "Zahan area, Burrowell area, Lighthouse", "from": []},
+   { "id": "dq2.beast.97", "name": "Deadnaut", "place": "Burrowell area, Craggy Cave, Lighthouse, Ghost Ship", "from": []},
+   { "id": "dq2.beast.98", "name": "Dragonfly", "place": "Shrine of Flames area, Lighthouse", "from": []},
+   { "id": "dq2.beast.99", "name": "Goregon", "place": "Shrine of Flames area, Lighthouse", "from": []},
+   { "id": "dq2.beast.100", "name": "Garuda", "place": "Lighthouse", "from": []},
+   { "id": "dq2.beast.101", "name": "Walking Corpse", "place": "Burrowell area, Volcanic Grotto, Ghost Ship", "from": []},
+   { "id": "dq2.beast.102", "name": "Sabrecat", "place": "Burrowell area", "from": []},
+   { "id": "dq2.beast.103", "name": "Wyrtle", "place": "Island South of Rendarak, Burrowell area", "from": []},
+   { "id": "dq2.beast.104", "name": "Treeface", "place": "Shrine North of Beran area, Yggdrasil's Arbour", "from": []},
+   { "id": "dq2.beast.105", "name": "Orc", "place": "Beran area", "from": []},
+   { "id": "dq2.beast.106", "name": "Cobra Kaiser", "place": "Shrine North of Beran area, Yggdrasil's Arbour", "from": []},
+   { "id": "dq2.beast.107", "name": "Rumble Bee", "place": "Beran area, Yggdrasil's Arbour", "from": []},
+   { "id": "dq2.beast.108", "name": "Death Scorpion", "place": "Beran area", "from": []},
+   { "id": "dq2.beast.109", "name": "Gnashturtium", "place": "Yggdrasil's Arbour", "from": []},
+   { "id": "dq2.beast.110", "name": "Miasma", "place": "Dirkandor area, Ghost Ship", "from": []},
+   { "id": "dq2.beast.111", "name": "Battering Ram", "place": "Dirkandor area", "from": []},
+   { "id": "dq2.beast.112", "name": "Whackanape", "place": "Dirkandor area", "from": []},
+   { "id": "dq2.beast.113", "name": "Cureslime", "place": "Dirkandor area", "from": []},
+   { "id": "dq2.beast.114", "name": "Magic Marionette", "place": "Dirkandor area", "from": []},
+   { "id": "dq2.beast.115", "name": "Heyedra", "place": "Faerie Palace", "from": []},
+   { "id": "dq2.beast.116", "name": "Shadow", "place": "Faerie Palace, Ghost Ship", "from": []},
+   { "id": "dq2.beast.117", "name": "Hoodlum", "place": "Faerie Palace", "from": []},
+   { "id": "dq2.beast.118", "name": "Lump Shaman", "place": "Faerie Palace", "from": []},
+   { "id": "dq2.beast.119", "name": "Skeleton Swordsman", "place": "Den of Iniquity", "from": []},
+   { "id": "dq2.beast.120", "name": "Crone Ranger", "place": "Den of Iniquity", "from": []},
+   { "id": "dq2.beast.121", "name": "Plated Goretoise", "place": "Den of Iniquity", "from": []},
+   { "id": "dq2.beast.122", "name": "Sail Serpent", "place": "Den of Iniquity", "from": []},
+   { "id": "dq2.beast.123", "name": "Vis Mager", "place": "South-Western Slewse area, Den of Iniquity", "from": []},
+   { "id": "dq2.beast.124", "name": "Infernal Armour", "place": "South-Western Slewse area, Den of Iniquity", "from": []},
+   { "id": "dq2.beast.125", "name": "Treevil", "place": "South-Western Slewse area", "from": []},
+   { "id": "dq2.beast.126", "name": "Brainy Badboon", "place": "Slewse area", "from": []},
+   { "id": "dq2.beast.127", "name": "Orc Chieftain", "place": "Slewse area", "from": []},
+   { "id": "dq2.beast.128", "name": "Toxic Zombie", "place": "Slewse area", "from": []},
+   { "id": "dq2.beast.129", "name": "Goodybag", "place": "Slewse area", "from": []},
+   { "id": "dq2.beast.130", "name": "Headhunter", "place": "Slewse area, Tower of the Moon", "from": []},
+   { "id": "dq2.beast.131", "name": "Minidemon", "place": "Slewse area, Tower of the Moon", "from": []},
+   { "id": "dq2.beast.132", "name": "Whackolyte", "place": "Slewse area, Tower of the Moon", "from": []},
+   { "id": "dq2.beast.133", "name": "Cosmic Chimaera", "place": "Tower of the Moon", "from": []},
+   { "id": "dq2.beast.134", "name": "Rockbomb", "place": "Tower of the Moon", "from": []},
+   { "id": "dq2.beast.135", "name": "Smackanape", "place": "Dirkandor area, Tower of the Moon", "from": []},
+   { "id": "dq2.beast.136", "name": "Mimic", "place": "Tower of the Moon, Volcanic Grotto, Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.137", "name": "Hunter Mech", "place": "Volcanic Grotto", "from": []},
+   { "id": "dq2.beast.138", "name": "Living Statue", "place": "Volcanic Grotto", "from": []},
+   { "id": "dq2.beast.139", "name": "Magmalice", "place": "Volcanic Grotto", "from": []},
+   { "id": "dq2.beast.140", "name": "Bloody Hand", "place": "Volcanic Grotto, Grave of Galen", "from": []},
+   { "id": "dq2.beast.141", "name": "Dancing Flame", "place": "Volcanic Grotto, Grave of Galen", "from": []},
+   { "id": "dq2.beast.142", "name": "Ghoul", "place": "Volcanic Grotto, Passage to Rendarak, Grave of Galen", "from": []},
+   { "id": "dq2.beast.143", "name": "Chasmonaut", "place": "Volcanic Grotto, Grave of Galen", "from": []},
+   { "id": "dq2.beast.144", "name": "One-Man Army", "place": "Grave of Galen", "from": []},
+   { "id": "dq2.beast.145", "name": "Voodoogooder", "place": "Slewse area, Volcanic Grotto, Grave of Galen", "from": []},
+   { "id": "dq2.beast.146", "name": "Skelegon", "place": "Grave of Galen", "from": []},
+   { "id": "dq2.beast.147", "name": "Cyclops", "place": "Passage to Rendarak area, Rendarak area", "from": []},
+   { "id": "dq2.beast.148", "name": "Orc King", "place": "Passage to Rendarak area, Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.149", "name": "Heavy Hood", "place": "Passage to Rendarak area, Rendarak area", "from": []},
+   { "id": "dq2.beast.150", "name": "Berserker", "place": "Passage to Rendarak area, Passage to Rendarak, Rendarak area", "from": []},
+   { "id": "dq2.beast.151", "name": "Troll", "place": "Passage to Rendarak area", "from": []},
+   { "id": "dq2.beast.152", "name": "Liquid Metal Slime", "place": "Eastern Slewse area, Passage to Rendarak, Citadel Tower", "from": []},
+   { "id": "dq2.beast.153", "name": "Tyrannodactyl", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.154", "name": "Tearwolf", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.155", "name": "Armful", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.156", "name": "Eyelasher", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.157", "name": "Silvapithecus", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.158", "name": "Gigantes", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.159", "name": "Killing Machine", "place": "Southern Seabed Storeroom, Western Seabed Storeroom, Rendarak area", "from": []},
+   { "id": "dq2.beast.160", "name": "Frostburn", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.161", "name": "Firn Fiend", "place": "Eastern Rendarak area", "from": []},
+   { "id": "dq2.beast.162", "name": "Freezing Fog", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.163", "name": "Archdemon", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.164", "name": "Batmandrill", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.165", "name": "Blue Dragon", "place": "Rendarak area", "from": []},
+   { "id": "dq2.beast.166", "name": "Wrecktor", "place": "Midenhall, Hall of Hargon", "from": []},
+   { "id": "dq2.beast.167", "name": "Umbra", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.168", "name": "Stone Guardian", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.169", "name": "Hargonaut", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.170", "name": "Dread Dragon", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.171", "name": "Knight Abhorrent", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.172", "name": "Dragon Zombie", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.173", "name": "Gold Golem", "place": "Island west of Moonahan", "from": []},
+   { "id": "dq2.beast.174", "name": "Geothaum", "place": "Island West of Moonahan", "from": []},
+   { "id": "dq2.beast.175", "name": "Gold Digger", "place": "Island West of Moonahan", "from": []},
+   { "id": "dq2.beast.176", "name": "Terror Troll", "place": "Island South of Midenhall, Citadel Towe", "from": []},
+   { "id": "dq2.beast.177", "name": "Grievous Bodily Arm", "place": "Island South of Midenhall, Citadel Towe", "from": []},
+   { "id": "dq2.beast.178", "name": "Ironclad Wartoise", "place": "Island South of Midenhall", "from": []},
+   { "id": "dq2.beast.179", "name": "Ashdemon", "place": "Island South of Midenhall, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.180", "name": "Archbashop", "place": "Island South of Midenhall, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.181", "name": "Overkilling Machine", "place": "Island South of Midenhall, Western Seabed Storeroom, Northern Seabed Storeroom, Citadel Tower, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.182", "name": "Pandora's Box", "place": "Ghost Ship, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.183", "name": "Phoenix", "place": "Citadel Tower, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.184", "name": "Metal Chimaera", "place": "Citadel Tower", "from": []},
+   { "id": "dq2.beast.185", "name": "Great Keeper", "place": "Citadel Tower", "from": []},
+   { "id": "dq2.beast.186", "name": "Baramonster", "place": "Citadel Tower, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.187", "name": "Golden Gloom", "place": "Cave of Confusion", "from": []},
+   { "id": "dq2.beast.188", "name": "Hardy Hand", "place": "Cave of Confusion", "from": []},
+   { "id": "dq2.beast.189", "name": "Iron Knight", "place": "Cave of Confusion", "from": []},
+   { "id": "dq2.beast.190", "name": "Steely Statue", "place": "Cave of Confusion", "from": []},
+   { "id": "dq2.beast.191", "name": "King Hydra", "place": "Cave of Confusion", "from": []},
+   { "id": "dq2.beast.192", "name": "Uberkilling Machine", "place": "Northern Seabed Storeroom, Cave of Confusion", "from": []},
+   { "id": "dq2.beast.193", "name": "Seaslime", "place": "Ocean, Zahan area", "from": []},
+   { "id": "dq2.beast.194", "name": "Man O' War", "place": "Ocean, Lighthouse", "from": []},
+   { "id": "dq2.beast.195", "name": "Merlusc", "place": "Ocean, Zahan area", "from": []},
+   { "id": "dq2.beast.196", "name": "Gargoyle", "place": "Ocean, Zahan area", "from": []},
+   { "id": "dq2.beast.197", "name": "Merman", "place": "Ocean", "from": []},
+   { "id": "dq2.beast.198", "name": "King Squid", "place": "Ocean, Deep Underwater", "from": []},
+   { "id": "dq2.beast.199", "name": "Flython", "place": "Ocean", "from": []},
+   { "id": "dq2.beast.200", "name": "Cold Boulder", "place": "Ocean", "from": []},
+   { "id": "dq2.beast.201", "name": "Handsome Crab", "place": "Ocean", "from": []},
+   { "id": "dq2.beast.202", "name": "Boat-Borer", "place": "Ocean, Sunken Ship", "from": []},
+   { "id": "dq2.beast.203", "name": "Squidzilla", "place": "Ocean, Shallow Underwater", "from": []},
+   { "id": "dq2.beast.204", "name": "Hades Condor", "place": "Ocean, South-Western Slewse area", "from": []},
+   { "id": "dq2.beast.205", "name": "Silhouette", "place": "Ocean, Slewse area", "from": []},
+   { "id": "dq2.beast.206", "name": "Mermaniac", "place": "Ocean, Shallow Underwater", "from": []},
+   { "id": "dq2.beast.207", "name": "Sea Scorpion", "place": "Ocean", "from": []},
+   { "id": "dq2.beast.208", "name": "Merking", "place": "Ocean, Deep Underwater", "from": []},
+   { "id": "dq2.beast.209", "name": "Elysium Bird", "place": "Ocean near Western Seabed Storeroom, Tower of the Moon", "from": []},
+   { "id": "dq2.beast.210", "name": "War-rus", "place": "Ocean near Western Seabed Storeroom", "from": []},
+   { "id": "dq2.beast.211", "name": "Tentacular", "place": "Ocean, Shallow Underwater, Deep Underwater", "from": []},
+   { "id": "dq2.beast.212", "name": "Cauldrone", "place": "Shallow Underwater, Mermaid's Sanctuary, Ghost Ship", "from": []},
+   { "id": "dq2.beast.213", "name": "Goocumber", "place": "Shallow Underwater, Sunken Ship, Ghost Ship", "from": []},
+   { "id": "dq2.beast.214", "name": "Neanderdrohl", "place": "Shallow Underwater, Mermaid's Sanctuary, Sunken Ship", "from": []},
+   { "id": "dq2.beast.215", "name": "Enemy Anemone", "place": "Shallow Underwater, Sunken Ship", "from": []},
+   { "id": "dq2.beast.216", "name": "Cobra Conger", "place": "Shallow Underwater", "from": []},
+   { "id": "dq2.beast.217", "name": "Woolungasaurus", "place": "Shallow Underwater", "from": []},
+   { "id": "dq2.beast.218", "name": "Jawtoise", "place": "Shallow Underwater, Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.219", "name": "Tuskateer", "place": "Shallow Underwater, Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.220", "name": "Octavian Pirate", "place": "Shallow Underwater, Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.221", "name": "Wyrtoise", "place": "Shallow Underwater", "from": []},
+   { "id": "dq2.beast.222", "name": "Deploria", "place": "Shallow Underwater, Deep Underwater", "from": []},
+   { "id": "dq2.beast.223", "name": "Terminonatator", "place": "Shallow Underwater, Deep Underwater", "from": []},
+   { "id": "dq2.beast.224", "name": "Pot Shot", "place": "Shallow Underwater, Sunken Ship", "from": []},
+   { "id": "dq2.beast.225", "name": "Shelligator", "place": "Shallow Underwate, Deep Underwaterr", "from": []},
+   { "id": "dq2.beast.226", "name": "Octavian Sentry", "place": "Shallow Underwater, Deep Underwater", "from": []},
+   { "id": "dq2.beast.227", "name": "Abra", "place": "Cave of the Lake", "from": [ "dq2.lake.kill227" ]},
+   { "id": "dq2.beast.228", "name": "Cadabra", "place": "Cave of the Lake", "from": [ "dq2.lake.kill228" ]},
+   { "id": "dq2.beast.229", "name": "Lumpfather", "place": "Pillar of the Winds", "from": [ "dq2.winds.kill229" ]},
+   { "id": "dq2.beast.230", "name": "Gremlin", "place": "Mountains North of Rippleport", "from": [ "dq2.rippleport.kill230" ]},
+   { "id": "dq2.beast.231", "name": "Twisted Sister", "place": "Mountains North of Rippleport", "from": [ "dq2.rippleport.kill231" ]},
+   { "id": "dq2.beast.232", "name": "Mummy Deerest", "place": "Mountains North of Rippleport", "from": [ "dq2.rippleport.kill232" ]},
+   { "id": "dq2.beast.233", "name": "Madder Merman", "place": "Gaggle Rock", "from": []},
+   { "id": "dq2.beast.234", "name": "Disco Demon", "place": "Shipwright's Shrine", "from": []},
+   { "id": "dq2.beast.235", "name": "Hula Ruler", "place": "Shipwright's Shrine", "from": []},
+   { "id": "dq2.beast.236", "name": "Midnight Manguini", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.237", "name": "Goyling", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.238", "name": "Scytan", "place": "Shrine of Rain", "from": []},
+   { "id": "dq2.beast.239", "name": "Winoceros", "place": "Shrine of Rain", "from": []},
+   { "id": "dq2.beast.240", "name": "Togrus Immensus", "place": "Shrine of Rain", "from": []},
+   { "id": "dq2.beast.241", "name": "Brute Bat", "place": "Beran", "from": []},
+   { "id": "dq2.beast.242", "name": "Nekomancer", "place": "Lighthouse", "from": []},
+   { "id": "dq2.beast.243", "name": "Succubeast", "place": "Burrowell", "from": []},
+   { "id": "dq2.beast.244", "name": "Striking Sabrecat", "place": "Dirkandor", "from": []},
+   { "id": "dq2.beast.245", "name": "Belial", "place": "Faerie Palace", "from": []},
+   { "id": "dq2.beast.246", "name": "Octopest", "place": "Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.247", "name": "Yellowfink", "place": "Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.248", "name": "Toadalitarian", "place": "Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.249", "name": "Woman O' War", "place": "Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.250", "name": "Venomollusc", "place": "Mermaid's Sanctuary", "from": []},
+   { "id": "dq2.beast.251", "name": "Shining Armour", "place": "Den of Iniquity, Hall of Hargon", "from": []},
+   { "id": "dq2.beast.252", "name": "Osteonaut", "place": "Den of Iniquity, Hall of Hargon", "from": []},
+   { "id": "dq2.beast.253", "name": "Mariella", "place": "Den of Iniquity", "from": []},
+   { "id": "dq2.beast.254", "name": "Wild Hog", "place": "Den of Thieves", "from": []},
+   { "id": "dq2.beast.255", "name": "Pillager", "place": "Den of Thieves", "from": []},
+   { "id": "dq2.beast.256", "name": "Surgical Spirit", "place": "Den of Thieves", "from": []},
+   { "id": "dq2.beast.257", "name": "Grimlin", "place": "Moonahan", "from": []},
+   { "id": "dq2.beast.258", "name": "Sinister Minister", "place": "Moonahan", "from": []},
+   { "id": "dq2.beast.259", "name": "Antlerkazam", "place": "Tower of the Moon", "from": []},
+   { "id": "dq2.beast.260", "name": "Lunagriff", "place": "Tower of the Moon", "from": []},
+   { "id": "dq2.beast.261", "name": "Pazuzu", "place": "Volcanic Grotto", "from": []},
+   { "id": "dq2.beast.262", "name": "King of Dirkandor", "place": "Dirkandor", "from": []},
+   { "id": "dq2.beast.263", "name": "Atlas", "place": "Shrine of Rubiss", "from": []},
+   { "id": "dq2.beast.264", "name": "Hypermalediction", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.265", "name": "Belial", "place": "Passage to Rendarak", "from": []},
+   { "id": "dq2.beast.266", "name": "Mariella", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.267", "name": "Atlas", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.268", "name": "Pazuzu", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.269", "name": "Belial", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.270", "name": "Hargon", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.271", "name": "Malroth", "place": "Hall of Hargon", "from": []},
+   { "id": "dq2.beast.272", "name": "Helliphantes", "place": "Northern Sea Lord's Lair", "from": []},
+   { "id": "dq2.beast.273", "name": "Abysmerelda", "place": "Southern Sea Lord's Lair", "from": []},
+   { "id": "dq2.beast.274", "name": "Octavian", "place": "Ghost Ship", "from": []},
+   { "id": "dq2.beast.275", "name": "Xenlon", "place": "Citadel Tower", "from": []},
+   { "id": "dq2.beast.276", "name": "Dragonlord's Great Grandson", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.277", "name": "Dragonlord's Great Grandson's True Form", "place": "Dragonlord's Castle", "from": []},
+   { "id": "dq2.beast.278", "name": "Malwrath", "place": "Hall of Hargon", "from": []}
   ]
+ },
+ "start": "midenhall",
+ "pages": [
+  {
+   "slug": "midenhall",
+   "title": "Midenhall · Castle, Shipwright’s Shrine and town",
+   "chapter": "The Prince of Cannock",
+   "lines": [ "#Midenhall Castle · 1F", "!<b>Helpful Settings</b> · Turn on treasure chests and secret spots. You’ll still need to search floors, pots and furniture. Skip coloured locks for now.", "From the throne, go south down the stairs. Turn right and circle behind the staircase.", { "id": "dq2.midenhall.tile", "text": "Search the square floor tile immediately right of the pillar · Seed of Magic" }, { "id": "dq2.midenhall.east", "text": "Return to the foot of the stairs. Follow the east hall to the barrel between the locked doors · Holy Water" }, "Go west past the stairs. Enter the first room on your right.", { "id": "dq2.midenhall.room", "text": "Back wall · Pot and adjacent cabinet · 3 G and Plain Clothes" }, { "id": "dq2.midenhall.kitchen", "text": "Continue west into the kitchen · Drawers · 14 G" }, { "id": "dq2.midenhall.pot", "text": "Check behind the kitchen fittings along the left wall · Pot · Seed of Luck" }, { "id": "dq2.midenhall.cap", "text": "Bedroom off the kitchen · Cabinet · Feathered Cap" }, { "id": "dq2.midenhall.training", "text": "Go south to the SW training room · Pot in the far right corner · Cypress Stick" }, "From the training room walk NW, then turn east onto the grass at the church icon.", { "id": "dq2.midenhall.medal1", "text": "<b>Mini Medal #1</b> · Search directly in front of the left statue" }, "#Shipwright’s Shrine · West portal", { "id": "dq2.midenhall.portal", "text": "Back on the west side of the castle · Pot just left of the glowing portal · Medicinal Herb" }, "Step onto the portal. Follow each pier out from the middle.", { "id": "dq2.midenhall.west", "text": "West pier · Pot · 15 G" }, { "id": "dq2.midenhall.north", "text": "North pier · Barrels · Turban and Antidotal Herb ×2" }, { "id": "dq2.midenhall.deadend", "text": "East pier · Barrel at the far end · Seed of Strength" }, "#Midenhall town · Well and building sites", "Warp back, return to the main staircase and walk south out of the castle. Turn west at the gate.", { "id": "dq2.midenhall.fence", "text": "Behind the railing just west of the castle entrance · Pot · Seed of Strength" }, { "id": "dq2.midenhall.ridge", "text": "Follow the grass SW to the tree above the well · Pot · Medicinal Herb" }, { "id": "dq2.midenhall.sign", "text": "Back at the gate, descend the steps to the feather sign · Pot beside the item shop · 3 G" }, { "id": "dq2.midenhall.merchant", "text": "Talk to the item shopkeeper to advance the story" }, "Walk west from the shop and climb down the well.", { "id": "dq2.midenhall.well", "text": "Right of the ladder · Barrel and cabinet · Seed of Stamina and 13 G" }, { "id": "dq2.midenhall.wellwest", "text": "Walk into the SW corner · Second barrel · Holy Water" }, { "id": "dq2.midenhall.wing", "text": "Climb out and go west to the town boundary · Barrel · Chimaera Wing" }, { "id": "dq2.midenhall.works", "text": "At the SW construction site · Outside barrel · 6 G" }, { "id": "dq2.midenhall.pole", "text": "Inside the same building · Search the floor of the west room · Bamboo Pole" }, { "id": "dq2.midenhall.eastsite", "text": "Cross town to the eastern construction site · Barrel outside · Medicinal Herb" }, { "id": "dq2.midenhall.medal2", "text": "<b>Mini Medal #2</b> · Open the chest inside the eastern construction site" }, "#Midenhall · Inn and royal audience", { "id": "dq2.midenhall.def", "text": "Follow the east edge of town all the way north · Search the NE corner · Seed of Defence" }, { "id": "dq2.midenhall.inn", "text": "Go to the bed icon · Barrel outside · Antidotal Herb" }, { "id": "dq2.midenhall.inside", "text": "Inside the inn · Drawer and hanging bag · 9 G and Medicinal Herb" }, "!<b>DQ III save bonus</b> · If the game detected your save, open the bonus chest here for the Cat Suit. Check for the preorder kit too. Neither counts toward guide progress.", { "id": "dq2.midenhall.captain", "text": "Return north into the castle and speak to the guard captain" }, { "id": "dq2.midenhall.patio", "text": "Step outside the castle and turn east on the front patio · Meet the king · <b>Princess’s Pledge</b>" }, { "id": "dq2.midenhall.gold", "text": "After the audience, leave the throne room · Collect 200 G from the Chancellor" }, "Back in town, check the crossed swords sign. Save enough for a few Medicinal Herbs and an Antidotal Herb. Skip the shield here.", { "shop": "Equipment shop", "offers": [ [ "Copper Sword", 180 ], [ "Leather Armour", 180 ] ] }, { "id": "dq2.midenhall.save", "text": "Equip your best gear and save at the church before leaving town" }, "!<b>Departure check</b> · 2 medals. The header and lists cover the published route. The Bestiary covers the whole game."
+   ]
+  },
+  {
+   "slug": "leftwyne",
+   "title": "West from Midenhall · Leftwyne",
+   "chapter": "The Prince of Cannock",
+   "lines": [ "#Midenhall · The lake and the west road", "Leave town and walk NW to the first blue sparkle.", "!<b>Solo fights</b> · Take normal encounters. If a pack can drop you in two rounds, heal before the next fight and stay close to Midenhall for a level. Use Log kill or B anywhere. Bestiary checks are optional for achievements.", { "id": "dq2.leftwyne.first", "text": "Just NW of town · Seed of Luck and Medicinal Herb" }, "Look NE for a patch of bare ground. Enter the woods along its west edge, inside the pulsing ring.", { "id": "dq2.leftwyne.dagger", "text": "Chest · Divine Dagger · Keep for another party member", "spot": "1 · Forest in the hills NW of Midenhall" }, { "id": "dq2.leftwyne.lake", "text": "Walk NW to the lake. Follow the shore around to the sparkle above it · Seed of Agility and Seed of Strength" }, "Walk south to the dirt road and follow it west to the Leftwyne sign. Look just east of the sign on the north side of the road.", { "id": "dq2.leftwyne.shield", "text": "Behind the low hills · Leather Shield and Oaken Club" }, { "id": "dq2.leftwyne.tip", "text": "Walk south across the road to the very end of the narrow peninsula · Seed of Stamina" }, { "id": "dq2.leftwyne.kill1", "text": "Bestiary #001 · <b>Slime</b>" }, { "id": "dq2.leftwyne.kill2", "text": "Bestiary #002 · <b>Stark Raven</b>" }, { "id": "dq2.leftwyne.kill3", "text": "Bestiary #003 · <b>Bunicorn</b>" }, { "id": "dq2.leftwyne.kill4", "text": "Bestiary #004 · <b>Maulusc</b>" }, "#Leftwyne road · Poison marsh", { "id": "dq2.leftwyne.desert", "text": "Return to the sign and follow the road west toward the desert · Medicinal Herb and Antidotal Herb" }, "Look south for purple marshland. Stay on dry ground and follow its north edge west to the ring just beyond the marsh.", { "id": "dq2.leftwyne.medal3", "text": "<b>Mini Medal #3</b> · Search the bag hanging from the central tree", "spot": "2 · Tree west of the poison marsh" }, { "id": "dq2.leftwyne.gold", "text": "From the tree walk NW to the pot · 132 G", "spot": "2 · Tree west of the poison marsh" }, { "id": "dq2.leftwyne.kill5", "text": "Bestiary #005 · <b>Iron Ant</b>" }, { "id": "dq2.leftwyne.kill6", "text": "Bestiary #006 · <b>Ghost</b>" }, "#Leftwyne · Inn and equipment shop", "Walk NW from the clearing into Leftwyne. Follow the south wall west to the well.", { "id": "dq2.leftwyne.well", "text": "Pot beside the well · Holy Water" }, { "id": "dq2.leftwyne.item", "text": "Walk north to the feather sign · Pot left of the item shop · 3 G" }, { "id": "dq2.leftwyne.inn", "text": "At the bed icon · Barrel against the inn’s south wall · 10 G" }, { "id": "dq2.leftwyne.garden", "text": "Walk east into the vegetable patch · Search the pumpkins · Seed of Agility" }, { "id": "dq2.leftwyne.horse", "text": "Pot beside the horse · Antidotal Herb" }, { "id": "dq2.leftwyne.bag", "text": "Enter the inn · Search both bags on 1F · Medicinal Herb and 17 G" }, { "id": "dq2.leftwyne.drawer", "text": "Go into the adjoining room · Drawers · Seed of Agility" }, { "id": "dq2.leftwyne.shop", "text": "Walk to the crossed swords sign · Barrel outside · Seed of Luck" }, { "id": "dq2.leftwyne.barrels", "text": "Inside the equipment shop · Two barrels on the right · Medicinal Herb and 7 G" }, { "id": "dq2.leftwyne.up", "text": "Climb the shop stairs · Open both cabinets · Leather Hat and Plain Clothes" }, { "id": "dq2.leftwyne.medal4", "text": "<b>Mini Medal #4</b> · Search the flowers by the SW window" }, "Go back downstairs. Skip the Chain Sickle and Hardwood Headwear here. Both are free on this route. If fights feel comfortable, keep your gold.", { "shop": "Equipment shop", "offers": [ [ "Scale Shield", 350 ], [ "Chain Mail", 520 ] ] }, "!<b>Departure check</b> · 4 medals · 6 possible bestiary entries. Medal numbers follow this route, so the next desert medal and this shop medal are reversed in RPG Site’s list."
+   ],
+   "floors": { "#Midenhall · The lake and the west road": [ "spark", "secret", "town" ], "#Leftwyne road · Poison marsh": [ "spark", "secret", "town" ]},
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]}
+  },
+  {
+   "slug": "cannock",
+   "title": "Cannock · Desert, town and castle",
+   "chapter": "The Prince of Cannock",
+   "lines": [ "#Road north from Leftwyne · Desert edge", { "id": "dq2.cannock.wing", "text": "Leave Leftwyne and head NNW along the road · Sparkle just left of the road · Chimaera Wing" }, "Continue toward Cannock. Before entering town, turn SW into the sand and walk into the pulsing ring.", { "id": "dq2.cannock.head", "text": "Open the central chest · Hardwood Headwear", "spot": "3 · Desert SW of Cannock" }, { "id": "dq2.cannock.medal5", "text": "<b>Mini Medal #5</b> · Barrel left of the chest", "spot": "3 · Desert SW of Cannock" }, { "id": "dq2.cannock.woods", "text": "From the ring head NW into the woods · Holy Water and 19 G" }, "!<b>Five medals</b> · You’ve earned the Recovery Ring. Keep the medals until you have a ship. The Mini Medals tab shows all reward thresholds.", { "id": "dq2.cannock.kill7", "text": "Bestiary #007 · <b>Dracky</b>" }, { "id": "dq2.cannock.kill8", "text": "Bestiary #008 · <b>Ratscal</b>" }, { "id": "dq2.cannock.kill9", "text": "Bestiary #009 · <b>Spirit</b>" }, "#Cannock town · Shops and inn", "Head east from the woods into Cannock. Start at the feather sign.", { "id": "dq2.cannock.shop", "text": "Pot beside the item shop sign · 6 G" }, { "id": "dq2.cannock.garden", "text": "Follow the shop wall east toward the garden · Pot · Bamboo Pole" }, { "id": "dq2.cannock.medal6", "text": "<b>Mini Medal #6</b> · Enter the SE house and open the cabinet" }, { "id": "dq2.cannock.inn", "text": "Leave the house and climb the steps to the inn · Barrel by the entrance · Pot Lid" }, { "id": "dq2.cannock.pair", "text": "Round the corner to the south side of the inn · Both barrels · Seed of Defence and 17 G" }, { "id": "dq2.cannock.bag", "text": "Inside · Wall bag next to the innkeeper · 15 G" }, { "id": "dq2.cannock.herb", "text": "Enter the guest room · Pot · Medicinal Herb" }, "Climb the inn stairs to the equipment shop. Budget for healing and travel first. There’s no need to grind for the lance.", { "shop": "Equipment shop", "offers": [ [ "Iron Lance", 660 ] ] }, { "id": "dq2.cannock.grate", "text": "Go outside into the upper garden. Search the metal grate in the far NW corner · Tangleweb" }, "#Cannock Castle · Prison and royal rooms", "Enter the castle from the garden. Follow the east side to the stairs leading down.", { "id": "dq2.cannock.stairs", "text": "Pot directly in front of the prison stairs · Antidotal Herb" }, { "id": "dq2.cannock.medal7", "text": "<b>Mini Medal #7</b> · Descend the east stairs and break the pot in the prison" }, { "id": "dq2.cannock.prison", "text": "Prison · Barrel near the pot · Holy Water" }, "Climb back up. Follow the east hall north past the left turn to the throne. Enter the royal bedrooms at the north end.", { "id": "dq2.cannock.knife", "text": "Search the cabinets · Bronze Knife" }, { "id": "dq2.cannock.crack", "text": "Check the other cabinet · <b>Crack Scroll</b>" }, { "id": "dq2.cannock.shelf", "text": "Search the bedroom bookcase · 136 G" }, "!<b>Hold the scroll</b> · Each copy teaches one person. The Scrolls tab tracks pickups. For the achievement, each skill only needs to be learned by one character.", { "id": "dq2.cannock.king", "text": "Return to the turn you passed. Go west to the throne and speak to the king" }, { "id": "dq2.cannock.pot", "text": "Climb the stairs left of the queen · Upstairs pot · 26 G" }, { "id": "dq2.cannock.guest", "text": "Leave the castle · The Princess of Cannock joins as a guest" }, "!<b>Departure check</b> · 7 medals · 1 scroll · 9 possible bestiary entries. Matilda’s equipment and commands are locked while she’s a guest."
+   ],
+   "floors": { "#Road north from Leftwyne · Desert edge": [ "spark", "secret", "town" ]},
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]}
+  },
+  {
+   "slug": "wellspring",
+   "title": "Wellspring of the Hero · Recruit the Prince of Cannock",
+   "chapter": "The Prince of Cannock",
+   "lines": [ "#East of Cannock · Lake and bridge", "Rest at Cannock’s inn. At the feather sign, top up to three Chimaera Wings and carry a few Antidotal Herbs. You’ll find a fourth wing in the cave.", "Leave Cannock and walk east toward the lake. Stay on this side of the bridge.", { "id": "dq2.wellspring.bridge", "text": "Just NE of the lake, near the bridge · Copper Sword, Musk and Medicinal Herb" }, "Walk a little NE from the sparkle into the ring on bare ground.", { "id": "dq2.wellspring.middle", "text": "Central barrel · 5 G", "spot": "4 · Rocky clearing east of Cannock" }, { "id": "dq2.wellspring.east", "text": "Barrel against the rocks to the right · Antidotal Herb", "spot": "4 · Rocky clearing east of Cannock" }, { "id": "dq2.wellspring.north", "text": "Barrel at the north end · Magic Water", "spot": "4 · Rocky clearing east of Cannock" }, { "id": "dq2.wellspring.sw", "text": "Barrel SW of the central one · Plain Clothes", "spot": "4 · Rocky clearing east of Cannock" }, "Cross the bridge and follow the path NE. Look for a pocket of open ground surrounded on three sides by mountains.", { "id": "dq2.wellspring.bend", "text": "Inside the bend in the mountains · Antidotal Herb ×2 and Medicinal Herb" }, "Follow the path NE past the next bridge. Stop at the ring directly south of the cave mouth.", { "id": "dq2.wellspring.sickle", "text": "Chest in the middle · Chain Sickle", "spot": "5 · Tree clearing outside the Wellspring" }, { "id": "dq2.wellspring.gold", "text": "Take the right path north. Check the bag hanging from the tree on your right · 224 G", "spot": "5 · Tree clearing outside the Wellspring" }, "!<b>On the approach</b> · Prioritize Magus to cut down on Sizz casts. Cure poison after fighting Bubble Slimes.", { "id": "dq2.wellspring.kill10", "text": "Bestiary #010 · <b>Bubble Slime</b>" }, { "id": "dq2.wellspring.kill11", "text": "Bestiary #011 · <b>Magus</b>" }, { "id": "dq2.wellspring.kill12", "text": "Bestiary #012 · <b>Scorpion</b>" }, "#Wellspring of the Hero · Main junction", "Walk north into the cave. After the scene follow the passage north, then east. Pass the small side path and stop at the wide junction with two exits leading down the screen.", { "id": "dq2.wellspring.wing", "text": "Take the branch straight south to the chest · Chimaera Wing" }, { "id": "dq2.wellspring.shell", "text": "Return to the junction. Take the diagonal SE branch to its end · Chest · Shell Armour" }, "#Wellspring · B1 and the spring", "Return to the wide junction. Go due east and descend the stairs.", { "id": "dq2.wellspring.cabinets", "text": "B1 · Open the two cabinets immediately south of the stairs · Wayfarer’s Clothes and 37 G" }, { "id": "dq2.wellspring.pots", "text": "From the cabinets walk NE to the pair of pots · 10 G and Seed of Wisdom" }, "Take the stairs back up. Go west to the wide junction, then follow the north passage until it opens out at the water.", { "id": "dq2.wellspring.luck", "text": "Turn west at the spring · Chest · Seed of Luck" }, { "id": "dq2.wellspring.kill13", "text": "Bestiary #013 · <b>Lunatick</b>" }, { "id": "dq2.wellspring.kill14", "text": "Bestiary #014 · <b>Antnibbler</b>" }, { "id": "dq2.wellspring.kill15", "text": "Bestiary #015 · <b>Healslime</b>" }, { "id": "dq2.wellspring.keeper", "text": "Return to the middle of the spring and walk north to meet the Keeper" }, "#Midenhall, Cannock and Leftwyne · Find the prince", "Use Chimaera Wings for the following trips. If you’re short, walk the road between Cannock and Leftwyne.", { "id": "dq2.wellspring.home", "text": "Travel to Midenhall · Walk north into the castle and climb the central stairs to the throne room" }, { "id": "dq2.wellspring.cannock", "text": "Travel to Cannock · Visit the king in the throne room" }, { "id": "dq2.wellspring.inn", "text": "Travel to Leftwyne · After the scene enter the inn and go to the SE room · Recruit the <b>Prince of Cannock</b> · Lost &amp; Found" }, "!<b>Caradoc · Level 4</b> · Compare your spare gear with his starting equipment. In battle choose Tactics → Follow Orders to control his healing. Keep MP for Heal.", "!<b>Crack Scroll</b> · I’d use it on Caradoc now for an ice attack. Using it from Items consumes the scroll. You can save it for the Princess of Moonbrooke instead.", { "id": "dq2.wellspring.pass", "text": "Return to Cannock with the prince and speak to the king · Matilda leaves · Receive <b>Gwaelin’s Gate Pass</b>" }, "!<b>Departure check</b> · 7 medals · 1 scroll · 15 possible bestiary entries · 5 secret spots."
+   ],
+   "floors": { "#East of Cannock · Lake and bridge": [ "spark", "secret", "town" ]},
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]}
+  },
+  {
+   "chapter": "The three kingdoms",
+   "slug": "lake",
+   "title": "Gwaelin’s Gate and Cave of the Lake",
+   "lines": [ "#Cannock to Gwaelin’s Gate", "Leave Cannock and follow the road west. Bring healing herbs on both princes and at least one Chimaera Wing. Put Caradoc on Follow Orders.", { "id": "dq2.lake.1", "text": "Show the pass to the guards at Gwaelin’s Gate" }, { "id": "dq2.lake.2", "text": "Walk south to the portal. At the Shrine of Flames search directly in front of the middle portal · Seed of Life" }, "Take the portal back. Leave the gate on the west side and walk to the small patch of sand in the bare ground.", { "id": "dq2.lake.3", "text": "Desert sparkle · Wizard’s Staff" }, "!<b>New enemies</b> · Keep Caradoc topped up. Shades can knock him out in one hit. Run from a bad group if necessary. Don’t linger here for the Bestiary.", "Go west through the woods with the mountain ridge on your left. As soon as the ridge ends, turn south into the ring on bare ground.", { "id": "dq2.lake.4", "text": "Search the weeds against the south face of the central rocks · Slime Earrings", "spot": "6 · Rocks SW of Gwaelin’s Gate" }, { "id": "dq2.lake.medal8", "text": "<b>Mini Medal #8</b> · Walk around the same rocks to the barrel behind them", "spot": "6 · Rocks SW of Gwaelin’s Gate" }, "#Dreamer’s Lake · Forest pass", { "id": "dq2.lake.5", "text": "Walk NW to the building on the lakeshore. Enter Dreamer’s Lake to register it, then leave" }, { "id": "dq2.lake.6", "text": "Go north from the building to the sparkle just NE of the lake · Strong Medicine" }, { "id": "dq2.lake.7", "text": "Follow the narrow strip of forest NE between the mountains · Antidotal Herb, Dazzle-me-not and Thorn Whip" }, { "id": "dq2.lake.8", "text": "Continue to the end and enter the ring by the warrior · Discovery only", "spot": "7 · Forest at the end of the NE pass" }, { "id": "dq2.lake.kill16", "text": "Bestiary #016 · <b>Killerpillar</b>" }, { "id": "dq2.lake.kill17", "text": "Bestiary #017 · <b>Shade</b>" }, { "id": "dq2.lake.kill18", "text": "Bestiary #018 · <b>Army Ant</b>" }, { "id": "dq2.lake.kill19", "text": "Bestiary #019 · <b>Waspion</b>" }, { "id": "dq2.lake.kill20", "text": "Bestiary #020 · <b>Fightgeist</b>" }, "#Cave of the Lake · B1", "Retrace the forest pass SW. Turn west toward the island in the lake and enter the cave. Use the fallen guards as your starting point.", { "id": "dq2.lake.9", "text": "Take the short SW spur from the guards · Chest · 42 G" }, { "id": "dq2.lake.10", "text": "Go back to the guards, head west and enter the first north alcove · Search the puddle on the right · Seed of Magic" }, { "id": "dq2.lake.11", "text": "Continue west into the next north alcove · Chest · Chimaera Wing" }, { "id": "dq2.lake.12", "text": "Go south to the fork. Take the SE arm · Chest · Feathered Cap" }, { "id": "dq2.lake.13", "text": "Look for the small pond west of that chest · Break both barrels beside it · 10 G and Boomerang" }, "!<b>Groups</b> · Give Caradoc the Boomerang to hit the whole enemy side. Keep a strong single-target weapon for tough enemies.", { "id": "dq2.lake.kill21", "text": "Bestiary #021 · <b>Spiked Hare</b>" }, { "id": "dq2.lake.kill22", "text": "Bestiary #022 · <b>Drohl Drone</b>" }, { "id": "dq2.lake.kill23", "text": "Bestiary #023 · <b>Antgobbler</b>" }, "#Cave of the Lake · B2", "Back at the fork, go west and descend. Stop at the first split.", { "id": "dq2.lake.medal9", "text": "<b>Mini Medal #9</b> · Follow the NW branch to the pot tucked in the corner" }, { "id": "dq2.lake.14", "text": "Return to the split, take the SE path and open the chest · Chain Sickle" }, "Walk south until you see a green pad on the left. Step on it to refill HP and MP. If Caradoc struggles to survive two hits, fight near this pad for a level.", { "id": "dq2.lake.15", "text": "Continue south and turn left at the fork · Chest · Magic Water" }, { "id": "dq2.lake.16", "text": "Cross straight east from the chest · Pot against the right wall · 29 G" }, { "id": "dq2.lake.17", "text": "Back at the fork go south, then west at the bottom. Follow the long tunnel to both chests · Strong Medicine ×2 and Dragon Scale" }, "#Cave of the Lake · NE chamber", "Retrace the tunnel east. Heal before following the east path up to the objective marker.", "!<b>Abra and Cadabra</b> · Focus both princes on the pink bug first. Try Flying Knee and Flame Slash if learned. Cadabra casts Sizz on both of you and can heal. Keep enough HP to survive a group hit, then finish him with single-target attacks.", { "id": "dq2.lake.18", "text": "Defeat both enemies and take the <b>Bottomless Pot</b>. The two red chests require a key." }, { "id": "dq2.lake.kill227", "text": "Bestiary #227 · <b>Abra</b>" }, { "id": "dq2.lake.kill228", "text": "Bestiary #228 · <b>Cadabra</b>" }, "!<b>Departure check</b> · 9 medals · 1 scrolls · 25 bestiary entries on the route. Keep the pot for the gate guards."
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#Cannock to Gwaelin’s Gate": [ "spark", "secret", "town" ], "#Dreamer’s Lake · Forest pass": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "The three kingdoms",
+   "slug": "moonahan",
+   "title": "Gwaelin’s Gate · Underground passage to Moonahan",
+   "lines": [ "#Gwaelin’s Gate · Underground passage", "Use a Chimaera Wing to return to Gwaelin’s Gate and approach the guards.", { "id": "dq2.moonahan.1", "text": "After the scene check the barrel in the NE corner · 62 G" }, { "id": "dq2.moonahan.2", "text": "Go down into the passage. Head south and enter the first room on the left · Necklace of Immunity" }, { "id": "dq2.moonahan.medal10", "text": "<b>Mini Medal #10</b> · Continue south and search the barrels in the middle of the passage" }, { "id": "dq2.moonahan.3", "text": "At the fork turn left. Check the pot along the SW passage · 50 G" }, { "id": "dq2.moonahan.4", "text": "Follow that passage outside to the island · Barrel on your left · Shell Shield" }, { "id": "dq2.moonahan.5", "text": "Pot opposite the barrel · Seed of Defence" }, { "id": "dq2.moonahan.kill24", "text": "Bestiary #024 · <b>Fat Rat</b>" }, { "id": "dq2.moonahan.kill25", "text": "Bestiary #025 · <b>Cobra King</b>" }, { "id": "dq2.moonahan.kill26", "text": "Bestiary #026 · <b>Sentripede</b>" }, "#South exit · Road to Moonahan", "Re-enter the tunnel. Back at the fork take the east branch all the way out. Walk south down the narrow strip of land.", { "id": "dq2.moonahan.6", "text": "Just before the ground turns bare · Wayfarer’s Clothes and Tombola Ticket ×2" }, "Walk SW from the sparkle to the ring.", { "id": "dq2.moonahan.7", "text": "Search behind the middle rocks · Seed of Magic", "spot": "8 · Rocks on the narrow strip south of the gate" }, { "id": "dq2.moonahan.8", "text": "Check the barrels SE of the rocks · Tombola Ticket ×2", "spot": "8 · Rocks on the narrow strip south of the gate" }, { "id": "dq2.moonahan.scroll2", "text": "Walk south from the ring. Check the sparkle on your right against the mountains · Feathered Cap · <b>Propeller Blade Scroll</b>", "spot": "8 · Rocks on the narrow strip south of the gate" }, { "id": "dq2.moonahan.kill27", "text": "Bestiary #027 · <b>Drackmage</b>" }, { "id": "dq2.moonahan.kill28", "text": "Bestiary #028 · <b>Legerdeman</b>" }, { "id": "dq2.moonahan.kill29", "text": "Bestiary #029 · <b>Corpse Corporal</b>" }, "#Moonahan · Inn, shops and church", "Continue south at the sign and enter Moonahan. Start at the bed icon.", { "id": "dq2.moonahan.9", "text": "Outside the inn · Front barrel · 18 G" }, { "id": "dq2.moonahan.10", "text": "Circle behind the inn · Pot against the back wall · Torc of Truth" }, { "id": "dq2.moonahan.11", "text": "Inside the inn · Hanging bags · 49 G and Tombola Ticket" }, { "id": "dq2.moonahan.12", "text": "Go to the combined shop · Pot outside its west wall · Medicinal Herb" }, { "id": "dq2.moonahan.13", "text": "Inside the shop · Barrel · Tombola Ticket" }, { "shop": "Equipment shop", "offers": [ [ "Bronze Shield", 680 ], [ "Bronze Armour", 840 ], [ "Fur Hood", 510 ] ] }, "!<b>Save 1,500 G</b> · Skip the Steel Broadsword. A free copy is on the road to Moonbrooke.", { "id": "dq2.moonahan.14", "text": "Walk to the church · Check the bushes just right of its entrance · Hidden pot · 38 G" }, { "id": "dq2.moonahan.15", "text": "Inside the church · Pot · Divine Dagger" }, { "id": "dq2.moonahan.medal11", "text": "<b>Mini Medal #11</b> · Walk around the church to the barrel against its rear wall" }, { "id": "dq2.moonahan.16", "text": "Find the central flowerbed and search the chair just SW of it · Tombola Ticket" }, { "id": "dq2.moonahan.17", "text": "At the Tombola stand · Barrel on its left · Seed of Wisdom" }, "!<b>Optional raffle</b> · Save at the church first. Edged Boomerang is excellent for groups. Golden Claws hit hard but increase encounters. No need to reload for a prize.", { "id": "dq2.moonahan.18", "text": "Talk to the Moonbrooke soldier in the NW part of town" }, "!<b>Departure check</b> · 11 medals · 2 scrolls · 31 bestiary entries on the route. "
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#South exit · Road to Moonahan": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "The three kingdoms",
+   "slug": "moonbrooke",
+   "title": "Moonbrooke · The ruins, Swamp Shrine and the princess",
+   "lines": [ "#South bridge from Moonahan", "Rest in Moonahan and buy a Chimaera Wing if you have none. Leave by the south side and cross the bridge directly south of town. Turn SW, then follow the foot of the mountains west.", { "id": "dq2.moonbrooke.1", "text": "Enter the ring where the mountains end · Discovery only", "spot": "10 · Clearing at the end of the ridge" }, { "id": "dq2.moonbrooke.2", "text": "Walk NW from the ring to the forest sparkle · Dazzle-me-not ×2 and Antidotal Herb ×2", "spot": "10 · Clearing at the end of the ridge" }, { "id": "dq2.moonbrooke.3", "text": "Continue SW through the trees · Leather Armour and Hardwood Headwear", "spot": "10 · Clearing at the end of the ridge" }, { "id": "dq2.moonbrooke.4", "text": "Go west along the ridge. Round its NW end and walk north to the tip of the land · Seed of Luck, Tangleweb and Seed of Stamina", "spot": "10 · Clearing at the end of the ridge" }, "Head south through the gap between the two ridges. Enter the ring at the edge of the woods.", { "id": "dq2.moonbrooke.5", "text": "Walk right from the chest to the eastern rock. Search just north of it · Steel Broadsword", "spot": "11 · Clearing with a locked chest west of Moonbrooke" }, { "id": "dq2.moonbrooke.6", "text": "Move NE toward the east exit. Search below the tall grass in the shadow of the trees · 316 G", "spot": "11 · Clearing with a locked chest west of Moonbrooke" }, { "id": "dq2.moonbrooke.kill30", "text": "Bestiary #030 · <b>Funghoul</b>" }, { "id": "dq2.moonbrooke.kill31", "text": "Bestiary #031 · <b>Dragonfry</b>" }, { "id": "dq2.moonbrooke.kill32", "text": "Bestiary #032 · <b>Smog</b>" }, { "id": "dq2.moonbrooke.kill33", "text": "Bestiary #033 · <b>Badboon</b>" }, { "id": "dq2.moonbrooke.kill34", "text": "Bestiary #034 · <b>Somnol Ant</b>" }, { "id": "dq2.moonbrooke.kill35", "text": "Bestiary #035 · <b>Cumaulus</b>" }, { "id": "dq2.moonbrooke.kill36", "text": "Bestiary #036 · <b>Skeleton Scrapper</b>" }, "#Moonbrooke · SE fountain and outer corridor", "Walk east to the ruined castle. Approach from the south and enter at the SE fountain plaza. If you enter by the ghosts on the west side, step outside and follow the wall south, then east.", "!<b>Poison</b> · Heal before crossing purple ground. Walk straight to each pickup and back to dry stone. If HP gets low, heal before moving again.", { "id": "dq2.moonbrooke.7", "text": "From the fountain go NW past the broken table · Pot against the wall · Holy Water ×2" }, { "id": "dq2.moonbrooke.8", "text": "Just north of the pot · Barrel behind the burnt tree · Antidotal Herb ×2" }, { "id": "dq2.moonbrooke.9", "text": "Return to the fountain. Cross west to the tree in the poison · Pot at its base · Medicinal Herb" }, { "id": "dq2.moonbrooke.10", "text": "Barrel just NW of the tree · 169 G" }, { "id": "dq2.moonbrooke.11", "text": "Back at the plaza go north into the castle, then west to the courtyard wall. Follow it south and look in the alcove on your right as you face the map (east) · Pot · Unsealant ×2" }, "#Moonbrooke · North rooms", "Head back north along the outer corridor. Turn west at the top. At the junction with the north hallway keep going west a few steps.", { "id": "dq2.moonbrooke.12", "text": "Pot against the north wall just past the turn · Seed of Luck" }, { "id": "dq2.moonbrooke.medal12", "text": "<b>Mini Medal #12</b> · Return to the junction and go north. Search dead centre of the round floor pattern" }, { "id": "dq2.moonbrooke.scroll3", "text": "Take the right branch to the ghost · Chest · <b>Undead Undoer Scroll</b>" }, { "id": "dq2.moonbrooke.13", "text": "Go back across the circle and follow the left branch to the other ghost · Cabinets on the north wall · Holy Lance and Scholar’s Cap" }, { "id": "dq2.moonbrooke.kill37", "text": "Bestiary #037 · <b>Illerpillar</b>" }, { "id": "dq2.moonbrooke.kill38", "text": "Bestiary #038 · <b>Restless Armour</b>" }, "#Moonbrooke · West wall, courtyard and B1", { "id": "dq2.moonbrooke.14", "text": "Go out the left side of the bedroom. Follow the dry path south · Pot behind the ghost on your right · 26 G" }, { "id": "dq2.moonbrooke.15", "text": "At the opening back into the castle, go straight south into the SW poison pool · Search the bare patch between dead trees · Seed of Magic" }, { "id": "dq2.moonbrooke.16", "text": "Return to the opening. Go east past the junction to the pot in purple ground · Dazzle-me-not ×2" }, { "id": "dq2.moonbrooke.17", "text": "Walk north into the inner courtyard and listen to the voice" }, { "id": "dq2.moonbrooke.18", "text": "Go east to the broad stairs. Descend to B1 · Pot against the north wall · Magic Water ×2" }, { "id": "dq2.moonbrooke.19", "text": "Rightmost chest · Full Moon Ring" }, { "id": "dq2.moonbrooke.20", "text": "Two barrels against the east wall · Fizzle-retardant Blouse and 58 G" }, "#East from Moonbrooke · Swamp Shrine", "Climb out and leave through the SE plaza. Follow the grass east from the ruins.", { "id": "dq2.moonbrooke.21", "text": "Open plain · Scale Shield and Iron Lance" }, { "id": "dq2.moonbrooke.22", "text": "Continue east into the trees. When the sparkle appears across the water to the north, follow the bank to the bridge and cross onto the island · Medicinal Herb ×2 and Seed of Defence" }, "Cross the bridge east. At the shrine turn SW into the trees before going inside.", { "id": "dq2.moonbrooke.medal13", "text": "<b>Mini Medal #13</b> · Open the chest in the centre of the clearing", "spot": "12 · Forest clearing SW of Swamp Shrine" }, "#Swamp Shrine · Altar", "Walk back north to the shrine. Use the central altar as your reference point.", { "id": "dq2.moonbrooke.23", "text": "Bag hanging from the tree SW of the altar · 490 G" }, { "id": "dq2.moonbrooke.scroll4", "text": "Walk north from the bag to the pot in the poison directly west of the altar · <b>Frizz Scroll</b>" }, { "id": "dq2.moonbrooke.24", "text": "Cross to the east side of the altar · Search the middle of the purple pool · Seed of Life" }, { "id": "dq2.moonbrooke.25", "text": "Examine the centre of the altar · <b>Ra’s Mirror</b>" }, "#Moonahan · The princess", { "id": "dq2.moonbrooke.26", "text": "Use a Chimaera Wing to return to Moonahan. Go to the dog just west of the church and use Ra’s Mirror" }, { "id": "dq2.moonbrooke.27", "text": "At night leave the inn and walk north, then west to Caradoc · Finish the scene to recruit <b>Peronel</b>" }, "!<b>Party setup</b> · Set Peronel to Follow Orders. Try Nose for Treasure before leaving a room, Evac to exit a dungeon and Zoom to revisit towns. Give your new caster the Full Moon Ring if paralysis is interrupting heals.", "!<b>Departure check</b> · 13 medals · 4 scrolls · 40 bestiary entries on the route. Secret spot 9 is on the east road. We’ll pass it with three party members."
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#South bridge from Moonahan": [ "spark", "secret", "town" ], "#East from Moonbrooke · Swamp Shrine": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "The three kingdoms",
+   "slug": "thief",
+   "title": "Deserted Village, the royal marks and the Thief’s Key",
+   "lines": [ "#East bridge from Moonahan · Deserted Village", "Leave Moonahan and follow the river east. Cross the bridge east of town and keep walking east to the ring.", { "id": "dq2.thief.1", "text": "Bag hanging from the centre tree · 307 G", "spot": "9 · Tree north of the Deserted Village" }, { "id": "dq2.thief.2", "text": "Barrels NW of the tree · Holy Water ×3 and Dazzle-me-not ×2", "spot": "9 · Tree north of the Deserted Village" }, { "id": "dq2.thief.3", "text": "Return west to the bridge. Stay on its east bank and go south behind the rock · Holy Water, Poison Moth Knife and Tombola Ticket ×3", "spot": "9 · Tree north of the Deserted Village" }, "Continue south into the Deserted Village. Go north from the entrance to the fork.", { "id": "dq2.thief.4", "text": "Left branch · Barrel by the locked building · Seed of Strength" }, { "id": "dq2.thief.5", "text": "At the two houses NW of the fork check the left wall of the right-hand house · Barrel · Leather Cape" }, { "id": "dq2.thief.6", "text": "Return to the fork and take the right branch · Pot outside the NE house · Chain Whip" }, "#The western shrine and the royal marks", "Zoom to Moonbrooke. Head west to the clearing with the red chest. Cross the bridge west of the clearing heading south. Before entering the shrine, turn east.", { "id": "dq2.thief.7", "text": "Small wood beside the shrine · Medicinal Herb ×2 and Seed of Agility" }, { "id": "dq2.thief.8", "text": "Continue east across the bridge below the mountains · Chimaera Wing and Sparring Suit" }, { "id": "dq2.thief.9", "text": "Cross back west and enter the shrine with Peronel for the optional scene · Search the pots · Tombola Ticket and Pointy Hat" }, { "id": "dq2.thief.10", "text": "Zoom to Midenhall and visit the throne room · <b>Mark of Midenhall</b>" }, "!<b>New stock</b> · Check the shop when you come out. Keep your free Steel Broadsword if the attack gain is small. Put spare armour on Caradoc before spending gold.", { "shop": "Equipment shop", "offers": [ [ "Iron Shield", 900 ], [ "Iron Armour", 1800 ], [ "Iron Axe", 2200 ] ] }, { "id": "dq2.thief.11", "text": "Zoom to Cannock. Speak to the king · <b>Mark of Cannock</b>" }, { "id": "dq2.thief.12", "text": "Zoom to Moonbrooke and enter the ruins. After the first scene, go to the throne for the second · <b>Thief’s Key</b>" }, "#Red locks · Moonbrooke and the west clearing", { "id": "dq2.thief.13", "text": "Take the broad stairs east of the inner courtyard to B1. Open the red chest · Snooze Stick" }, { "id": "dq2.thief.14", "text": "Leave west and revisit the clearing by the bridge where you found the sword · Red chest · Stone Hardhat" }, "#Red locks · Midenhall and Shipwright’s Shrine", { "id": "dq2.thief.15", "text": "Zoom to Midenhall. From the castle’s central staircase head east and unlock the red door beside the blue one. Take the stairs down to the prison" }, { "id": "dq2.thief.scroll5", "text": "Barrel near the blue door · <b>Crackle Scroll</b>" }, "!<b>Teach Peronel Crackle</b> · It gives her ice damage against a group. There’s another copy for Caradoc.", { "id": "dq2.thief.16", "text": "Return to 1F. Cross to the room SE of the church on the west side · Red chest · Strength Ring" }, { "id": "dq2.thief.medal14", "text": "<b>Mini Medal #14</b> · Take the west portal and walk behind the building · Red chest" }, "#Red locks · Leftwyne, Cave of the Lake and Moonahan", { "id": "dq2.thief.17", "text": "Zoom to Leftwyne · Inn, first room · Red chest · Arriviste’s Vest" }, "Zoom to Cave of the Lake. On B1 follow the west passage past the two north alcoves. Turn south, then west at the fork to descend. On B2 go SE and south past the healing pad. Follow the lower passage east and up to the NE chamber.", { "id": "dq2.thief.18", "text": "Open both red chests on the pedestals where you fought Abra and Cadabra · Hypnowhip and Sage’s Elixir" }, { "id": "dq2.thief.scroll6", "text": "Evac and Zoom to Moonahan. Unlock the room behind the Tombola stand. Follow the tunnel to the chest on the little island · <b>Defizzle Scroll</b>" }, "!<b>Departure check</b> · 14 medals · 6 scrolls · 40 bestiary entries on the route. "
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#East bridge from Moonahan · Deserted Village": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "Across the strait",
+   "slug": "winds",
+   "title": "Pillar of the Winds · Both climbs and the Windbraker",
+   "lines": [ "#Moonahan to the east coast", "Rest at Moonahan. Leave east toward the Deserted Village bridge. This time stay on the near bank and turn north. Cross the next bridge, then walk north to the tip.", { "id": "dq2.winds.1", "text": "Far NE end of the coast · Wizard’s Staff, Silk Robe and 323 G" }, "Head south along the beach. This is a long walk down the coast. When the beach curves west, enter the ring.", { "id": "dq2.winds.2", "text": "Chest in the middle · 544 G", "spot": "13 · East coast clearing at the bend" }, { "id": "dq2.winds.3", "text": "Pot left of the chest · Strong Medicine", "spot": "13 · East coast clearing at the bend" }, { "id": "dq2.winds.4", "text": "Pot in the NE corner · Moonwort Bulb ×3", "spot": "13 · East coast clearing at the bend" }, "Continue west until you see a bridge to the south. Turn south and cross east. Follow the path over a second bridge.", { "id": "dq2.winds.5", "text": "Turn west on this island · Dazzle-me-not ×2, Medicinal Herb ×3 and Strong Medicine" }, { "id": "dq2.winds.6", "text": "Go east across the bridge, then south across another. Follow either west path toward the tower · Wood just south of the tower · Chain Sickle and Bronze Armour" }, { "id": "dq2.winds.kill39", "text": "Bestiary #039 · <b>Scornet</b>" }, { "id": "dq2.winds.kill40", "text": "Bestiary #040 · <b>Bewarewolf</b>" }, { "id": "dq2.winds.kill41", "text": "Bestiary #041 · <b>Crabid</b>" }, { "id": "dq2.winds.kill42", "text": "Bestiary #042 · <b>Drackolyte</b>" }, "#Pillar of the Winds · 1F from the south", "Enter from the south. Take the first left and climb onto the raised floor.", { "id": "dq2.winds.7", "text": "Barrels against the west wall · Seed of Magic and Holy Water" }, { "id": "dq2.winds.8", "text": "Return to the main path and walk north to the centre. Take the west hall as it curls north and east · Search the right diamond tile · Ruby Wristband" }, { "id": "dq2.winds.9", "text": "Back at the centre go north, then east · Open both chests · Cower Ring and 192 G" }, "#2F and 3F · SW staircase", "Return to the centre and take the SW stairs up. On 2F walk east to the wall and turn north.", { "id": "dq2.winds.10", "text": "2F · Chest in the NE room · Thorn Whip" }, { "id": "dq2.winds.medal15", "text": "<b>Mini Medal #15</b> · From the chest go west and climb the raised platform · Pot" }, { "id": "dq2.winds.11", "text": "Back at the middle take the SW stairs to 3F. Walk east to the end, then north · Three pots · Magic Water ×2, Chimaera Wing and Seed of Wisdom" }, { "id": "dq2.winds.kill43", "text": "Bestiary #043 · <b>Raven Lunatic</b>" }, { "id": "dq2.winds.kill44", "text": "Bestiary #044 · <b>Dirty Rat</b>" }, "#4F and 5F · Inner rooms", { "id": "dq2.winds.12", "text": "Go back toward the middle of 3F and take the NE stairs up · 4F SW room · Chest · Magical Skirt" }, { "id": "dq2.winds.13", "text": "From the middle walk north to the last patterned floor tile · Search it · Seed of Magic" }, { "id": "dq2.winds.14", "text": "Return to the middle, go east and turn north · Check just left of the SW torch in the NE room · Tombola Ticket ×3" }, { "id": "dq2.winds.15", "text": "Take the middle stairs to 5F. Go north to the junction, east and then south · Chest · 792 G" }, { "id": "dq2.winds.scroll7", "text": "Return to the junction. Enter the NE room · Red chest · <b>Wind Sickles Scroll</b>" }, "#6F inner spiral and 7F · Two landings", "Climb the middle spiral stairs to 6F. Each of the two staircases on the south side leads to a separate landing.", { "id": "dq2.winds.scroll8", "text": "Take the SW stairs · Red chest · <b>Zin Scroll</b>" }, { "id": "dq2.winds.medal16", "text": "<b>Mini Medal #16</b> · Return to 6F and take the SE stairs · Barrel on the landing" }, "#East entrance · Outer path from 1F to 6F", "Zoom to the tower entrance. Walk around to the east side and enter there. Take the stairs north of you. On 2F follow the outer passage west to the stairs.", { "id": "dq2.winds.16", "text": "3F · Go south through the red door and open the red chest · Agility Ring" }, "Go SW and climb to 4F. Walk east past the middle staircase and take the far eastern stairs. On 5F go north and climb to 6F.", { "id": "dq2.winds.17", "text": "6F · Two pots by the pillar just NW of the stairs · Strong Medicine and Dazzle-me-not" }, { "id": "dq2.winds.18", "text": "Follow the inner wall SW to the barrels at the south end · Tangleweb and 58 G" }, "#5F · Lumpfather and the way down", "Retrace the last two staircases to 4F. Walk west to the middle stairs. Climb to 5F and stop before approaching the monster NW of you.", "!<b>Level 16 benchmark</b> · Heal fully. Lumpfather acts twice and Swoosh can hit everyone. If he slows the party, heal early. Try Sap or Helm Splitter, Caradoc’s Zap and Peronel’s Crackle. Have one caster heal when needed.", { "id": "dq2.winds.19", "text": "Approach NW and defeat Lumpfather" }, { "id": "dq2.winds.kill229", "text": "Bestiary #229 · <b>Lumpfather</b>" }, { "id": "dq2.winds.20", "text": "After the scene take the north stairs down twice · 3F chest · Top Hat" }, { "id": "dq2.winds.21", "text": "Descend once more to 2F and collect the <b>Windbraker</b>" }, "!<b>Departure check</b> · 16 medals · 8 scrolls · 47 bestiary entries on the route. "
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#Moonahan to the east coast": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "Across the strait",
+   "slug": "oasis",
+   "title": "Shrine West of Moonbrooke and Oasis",
+   "lines": [ "#Shrine West of Moonbrooke · West passage", "Zoom to Shrine West of Moonbrooke. Approach the guards with the Windbraker. Go through and walk west.", { "id": "dq2.oasis.medal17", "text": "<b>Mini Medal #17</b> · Pot at the first fork beyond the guards" }, { "id": "dq2.oasis.1", "text": "Keep heading west. Turn north at the next opening · Chest · Magic Water" }, "#The desert road to Oasis", "Go west through the passage and save before going outside. Check the forest on this eastern edge of the new region before following the road west to the sign.", { "id": "dq2.oasis.2", "text": "East woods · Moonwort Bulb, Medicinal Herb ×2 and Chimaera Wing" }, "At the sign pointing west to Oasis, look for the nearby ring on the desert side.", { "id": "dq2.oasis.3", "text": "Two barrels in the middle · 413 G and Seed of Defence", "spot": "14 · Rocky clearing east of Oasis" }, { "id": "dq2.oasis.4", "text": "Walk to the SW rocks and search a few steps left of them · Showy Shield", "spot": "14 · Rocky clearing east of Oasis" }, { "id": "dq2.oasis.5", "text": "Go west into the sand · Turban, 266 G and Silk Apron", "spot": "14 · Rocky clearing east of Oasis" }, "!<b>Mean Spirits</b> · Watch Peronel’s HP. Focus on these first if she can’t survive two hits. Keep a healing item on Gawain so he can help.", { "id": "dq2.oasis.kill45", "text": "Bestiary #045 · <b>Bag o' Laughs</b>" }, { "id": "dq2.oasis.kill46", "text": "Bestiary #046 · <b>Killipede</b>" }, { "id": "dq2.oasis.kill47", "text": "Bestiary #047 · <b>Mean Spirit</b>" }, { "id": "dq2.oasis.kill48", "text": "Bestiary #048 · <b>Chimaera</b>" }, { "id": "dq2.oasis.kill49", "text": "Bestiary #049 · <b>Jackanape</b>" }, { "id": "dq2.oasis.kill50", "text": "Bestiary #050 · <b>Mummy Boy</b>" }, { "id": "dq2.oasis.kill51", "text": "Bestiary #051 · <b>Iron Scorpion</b>" }, { "id": "dq2.oasis.kill52", "text": "Bestiary #052 · <b>Crabber Dabber Doo</b>" }, "#Oasis · Inn and Tombola", "Keep going west to the settlement around the pool.", { "id": "dq2.oasis.medal18", "text": "<b>Mini Medal #18</b> · From the entrance look NW for two pointed rocks on the left · Search between them" }, { "id": "dq2.oasis.6", "text": "Follow the shore north to the pot at the back of the pool · Seed of Life" }, { "id": "dq2.oasis.7", "text": "Walk to the NE inn · Barrel outside · Tombola Ticket" }, { "id": "dq2.oasis.8", "text": "Inside the inn on the right · Red chest · 960 G" }, "!<b>Before shopping</b> · Try the Tombola counter with spare tickets. The Loyalty Card gives 20% off shop purchases. Save before playing if you want to retry. Prices below are before discounts.", { "shop": "Equipment shop", "offers": [ [ "Serpent Sword", 2700 ], [ "Steel Shield", 1800 ], [ "Iron Helmet", 1100 ], [ "Cloak of Evasion", 1200 ] ] }, "!<b>Departure check</b> · 18 medals · 8 scrolls · 55 bestiary entries on the route. Rest here if needed."
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#The desert road to Oasis": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "Across the strait",
+   "slug": "horns",
+   "title": "Dragon’s Horn · South and north towers",
+   "lines": [ "#Oasis to the south tower", { "id": "dq2.horns.1", "text": "Leave Oasis and walk WNW toward the coast · Rapier, Holy Water ×2 and Tombola Ticket ×3" }, { "id": "dq2.horns.2", "text": "Turn north out of the desert · First forest · Unsealant ×2 and Seed of Luck" }, { "id": "dq2.horns.3", "text": "Keep going north to the river. Turn east into the trees just beyond the tower · Seed of Strength, Musk and Boomerang" }, { "id": "dq2.horns.kill53", "text": "Bestiary #053 · <b>Chewlip</b>" }, { "id": "dq2.horns.kill54", "text": "Bestiary #054 · <b>Skeleton Soldier</b>" }, { "id": "dq2.horns.kill55", "text": "Bestiary #055 · <b>Mud Mannequin</b>" }, "#Southern Dragon’s Horn · 1F and 2F", "Walk west to the tower. Keep away from the open central shaft on every floor.", { "id": "dq2.horns.4", "text": "1F · Go north to the pots just right of centre · Medicinal Herb and 26 G" }, { "id": "dq2.horns.5", "text": "Circle to the east staircase. Walk south past it to the chest · Dragon Scale" }, { "id": "dq2.horns.6", "text": "Climb to 2F · Check immediately beside the arrival stairs on the east side · Barrel · Seed of Luck" }, { "id": "dq2.horns.7", "text": "Follow the rim counterclockwise to the SW side · Barrel · Coagulant" }, { "id": "dq2.horns.8", "text": "Continue beyond the next stairs to the barrel · 372 G" }, "#South tower · 3F and 4F", { "id": "dq2.horns.9", "text": "Take those stairs up. Go clockwise past the northbound bridge · Two pots to the SW · Slime Earrings and Tombola Ticket" }, { "id": "dq2.horns.10", "text": "Return to the bridge, cross north and turn left · Chest · 1,440 G" }, { "id": "dq2.horns.11", "text": "Take the east stairs to 4F. Turn left to the wall and walk south · Pots beside the opening · Strong Medicine and Seed of Agility" }, { "id": "dq2.horns.12", "text": "Follow the rim to the fork and take the lower path SW · Chest · Recovery Ring" }, { "id": "dq2.horns.kill56", "text": "Bestiary #056 · <b>Madusa</b>" }, { "id": "dq2.horns.kill57", "text": "Bestiary #057 · <b>Terrordactyl</b>" }, { "id": "dq2.horns.kill58", "text": "Bestiary #058 · <b>Vampire Cat</b>" }, { "id": "dq2.horns.kill59", "text": "Bestiary #059 · <b>Shaman</b>" }, "#South tower · 5F and 6F", { "id": "dq2.horns.13", "text": "Take the west stairs up to 5F. Walk south to the end of the wall · Pot · Moonwort Bulb" }, { "id": "dq2.horns.14", "text": "Circle clockwise. At the east fork go right to the SE chest · Black Pyjamas" }, { "id": "dq2.horns.15", "text": "Back at the fork follow the other path to the west stairs. Take the branch north just before them · Barrel below the steps · Seed of Strength" }, { "id": "dq2.horns.16", "text": "Walk NE from the barrel · Pot · 44 G" }, { "id": "dq2.horns.medal19", "text": "<b>Mini Medal #19</b> · Climb to the roof and search the exact centre of the floor" }, { "id": "dq2.horns.17", "text": "Walk to the north edge at the marker and cross the strait with the Windbraker" }, "#Northern Dragon’s Horn · 1F to 4F", "On the world map, enter the tower on this side of the water. Start at ground level.", { "id": "dq2.horns.18", "text": "Take the SW stairs, turn right and open the chest · Ten Ton Toupee" }, { "id": "dq2.horns.19", "text": "Return to 1F. Take the east stairs to 2F · Pots along the north wall · Seed of Stamina and 182 G" }, { "id": "dq2.horns.20", "text": "Take the west stairs on 2F. Keep climbing to 4F and walk south · Chest · Robe of Serenity" }, "#North tower · 3F and two climbs to 5F", "Go back down twice to 2F. Take the middle stairs to 3F. Turn right and head north.", { "id": "dq2.horns.21", "text": "North side · Pick up the sparkle · <b>Celestial Skein</b>" }, { "id": "dq2.horns.22", "text": "Follow the wall west · Two barrels · Seed of Strength and Strength Ring" }, { "id": "dq2.horns.scroll9", "text": "Take the west stairs from 3F. Follow the stairs up to 5F and go south to the chest · <b>Soothing Song Scroll</b>" }, { "id": "dq2.horns.23", "text": "Descend twice to 3F. Take the middle stairs to 4F and continue up to 5F · Circle behind the arrival stairs to the SE pots · Black Bandana and Full Moon Ring" }, { "id": "dq2.horns.kill60", "text": "Bestiary #060 · <b>Hawk Man</b>" }, { "id": "dq2.horns.kill61", "text": "Bestiary #061 · <b>Big Badboon</b>" }, { "id": "dq2.horns.medal20", "text": "<b>Mini Medal #20</b> · Climb the west stairs to the roof. Search the middle of the floor" }, "!<b>Departure check</b> · 20 medals · 9 scrolls · 64 bestiary entries on the route. "
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#Oasis to the south tower": [ "spark", "secret", "town" ]}
+  },
+  {
+   "chapter": "Across the strait",
+   "slug": "rippleport",
+   "title": "Rippleport · Mountain rescue and the ship",
+   "lines": [ "#North tower to the desert", { "id": "dq2.rippleport.1", "text": "Evac from the north tower and go straight north into the forest · Moonwort Bulb ×2, Dazzle-me-not and Seed of Wisdom" }, "Turn NW into the ring on bare ground.", { "id": "dq2.rippleport.2", "text": "Central pot · Seed of Defence", "spot": "15 · Rocks NW of the north tower" }, { "id": "dq2.rippleport.3", "text": "Barrel SE of the pot · Seed of Stamina", "spot": "15 · Rocks NW of the north tower" }, { "id": "dq2.rippleport.4", "text": "Walk SW from the middle rocks and look behind the big rock · Pot · 1,388 G", "spot": "15 · Rocks NW of the north tower" }, { "id": "dq2.rippleport.5", "text": "Leave east and turn north through the ravine. Cross into the middle of the sand · Steel Broadsword and Shell Shield", "spot": "15 · Rocks NW of the north tower" }, "#Shrine North of Rippleport", "Head south through the trees along the mountain to the shrine.", { "id": "dq2.rippleport.6", "text": "Main room · Central barrel · Strong Medicine" }, { "id": "dq2.rippleport.7", "text": "Search the yellow flowers right of the NW rock · Seed of Life" }, { "id": "dq2.rippleport.8", "text": "Descend the middle stairs · West barrel and east barrel · Boxer Shorts and 198 G" }, { "id": "dq2.rippleport.9", "text": "Walk south to the mage · Bag on the upper left wall · Magic Water ×3" }, { "id": "dq2.rippleport.10", "text": "Leave south toward the coast · Bare ground NW of the port · Scale Shield and Leather Cape" }, { "id": "dq2.rippleport.kill62", "text": "Bestiary #062 · <b>Morphean Mushroom</b>" }, { "id": "dq2.rippleport.kill63", "text": "Bestiary #063 · <b>Betterfly</b>" }, { "id": "dq2.rippleport.kill64", "text": "Bestiary #064 · <b>Ram Raider</b>" }, { "id": "dq2.rippleport.kill65", "text": "Bestiary #065 · <b>Mummy</b>" }, "#Rippleport · West shops to the inn", "Continue SE past the mountain entrance to Rippleport. Start at the well in the SW corner.", { "id": "dq2.rippleport.11", "text": "Pot beside the well · Holy Water" }, { "id": "dq2.rippleport.12", "text": "Inside the west item shop, go behind the counter area · Hanging bag and pot · 410 G and Oomph Powder" }, { "id": "dq2.rippleport.13", "text": "Go north to the equipment shop. Search the left edge of the purple puddle beside it · Banishing Bell" }, { "id": "dq2.rippleport.14", "text": "Cross the puddle to the NW pot · Seed of Strength" }, { "shop": "Equipment shop", "offers": [ [ "Knuckledusters", 3300 ], [ "Light Shield", 2050 ], [ "Full Plate Armour", 3500 ] ] }, { "id": "dq2.rippleport.15", "text": "Church · Check the pot inside · Necklace of Immunity" }, { "id": "dq2.rippleport.16", "text": "Inn entrance · Barrel outside · 20 G" }, { "id": "dq2.rippleport.medal21", "text": "<b>Mini Medal #21</b> · Open both drawers in the only guest room · Bronze Knife and medal" }, { "id": "dq2.rippleport.17", "text": "At the eastern item stall · Barrel on its right · Medicinal Herb" }, "#Rippleport · Docks", { "id": "dq2.rippleport.18", "text": "Head to the NE corner for the scene. Enter the port building to the north" }, { "id": "dq2.rippleport.19", "text": "Walk north onto the pier · Barrels on your right · Sparring Suit and 39 G" }, { "id": "dq2.rippleport.20", "text": "Continue right along the pier to the pot · Strong Medicine" }, { "id": "dq2.rippleport.21", "text": "Return to the port entrance, go east and enter the house at the end · Cabinet · Tombola Ticket" }, { "id": "dq2.rippleport.scroll10", "text": "Same room · Bookcase · Teach Caradoc if Peronel learned the first copy · <b>Crackle Scroll</b>" }, "#Mountains North of Rippleport · Rescue", "Rest and save in town. Leave NW and enter the mountains you passed. Walk north to the fork below the crowd.", { "id": "dq2.rippleport.22", "text": "Left branch · Pot · Moonwort Bulb" }, { "id": "dq2.rippleport.23", "text": "Right branch · Barrel · Seed of Strength" }, "!<b>Before approaching</b> · Have everyone target the same Gremlin so Twisted Sister can’t undo the damage. Try Flying Knee. Kill the second Gremlin, then Mummy Deerest, then Twisted Sister. Try Cattle Prod if learned.", { "id": "dq2.rippleport.24", "text": "Approach the group at the summit and win the fight" }, { "id": "dq2.rippleport.kill230", "text": "Bestiary #230 · <b>Gremlin</b>" }, { "id": "dq2.rippleport.kill231", "text": "Bestiary #231 · <b>Twisted Sister</b>" }, { "id": "dq2.rippleport.kill232", "text": "Bestiary #232 · <b>Mummy Deerest</b>" }, "#Rippleport · Take command", { "id": "dq2.rippleport.25", "text": "Return to Rippleport and follow the town marker to report the rescue" }, { "id": "dq2.rippleport.26", "text": "Talk to the innkeeper and stay overnight" }, { "id": "dq2.rippleport.27", "text": "Go north into the docks and finish the handover · <b>Receive your ship</b>" }, "!<b>Departure check</b> · 21 medals · 10 scrolls · 71 bestiary entries on the route. "
+   ],
+   "atlas": { "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ], "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/" ]},
+   "floors": { "#North tower to the desert": [ "spark", "secret", "town" ]}
+  }
+ ]
 }
