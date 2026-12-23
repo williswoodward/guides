@@ -3647,7 +3647,7 @@
         18
       ],
       "lines": [
-        "#Cantlin · Eastern shore",
+        "#Cantlin · Eastern woods",
         "!<b>Lv 35–37 · Armageddon</b> · Try the shrine with Erdrick’s Armour first. If you struggle to reach the boss with MP left, use Whistle near the entrance and rest between short runs.",
         "Zoom to Cantlin. Leave town and walk east into the woods.",
         {
@@ -3661,23 +3661,25 @@
             ]
           ]
         },
-        "Turn NE toward the narrow strip of land beside the sea.",
+        "#Wayfarer’s Inn · Southern coast",
+        "The mountains block the coast from here. Zoom to Wayfarer’s Inn. Walk SW to the sea, then follow the shoreline south and around the bend to the east.",
+        "Cast Safe Passage before stepping onto the purple swamp. Keep the sea on your right and follow the coast east through the swamp.",
         {
-          "id": "dq1.spark.45",
-          "text": "North end of the east coast · Prayer Ring, Anti-Freeze Earrings",
+          "id": "dq1.spark.44",
+          "text": "Sparkle in the marsh along the south shore · Hextract, Seed of Strength, Dieamend",
           "sparkles": [
             [
-              45,
-              846,
-              935
+              44,
+              819,
+              1110
             ]
           ]
         },
-        "Follow the beach south to the ring east of the mountain ridge.",
+        "From the sparkle, go NE through the hills to the east coast. Enter the pulsing ring near the water.",
         {
           "id": "dq1.spirit.1",
           "text": "Barrel · Twitching Powder",
-          "spot": "Sea-facing clearing NE of the shrine",
+          "spot": "Clearing on the east coast",
           "secret": [
             9,
             858,
@@ -3686,18 +3688,18 @@
         },
         {
           "id": "dq1.spirit.2",
-          "text": "Search just north of the SW boulder and check the barrels · 8,803 G",
-          "spot": "Sea-facing clearing NE of the shrine"
+          "text": "Search just behind the large boulder SW of the central barrel · 8,803 G",
+          "spot": "Clearing on the east coast"
         },
-        "Continue south. Cast Safe Passage before crossing the purple ground. Stop at the south shore below the shrine.",
+        "Leave the clearing and follow the coast north, keeping the sea on your right, until you reach a small patch of trees.",
         {
-          "id": "dq1.spark.44",
-          "text": "Southern marsh · Hextract, Seed of Strength, Dieamend",
+          "id": "dq1.spark.45",
+          "text": "Small forest at the north end of the coastal path · Prayer Ring, Anti-Freeze Earrings",
           "sparkles": [
             [
-              44,
-              819,
-              1110
+              45,
+              846,
+              935
             ]
           ]
         },
@@ -3714,7 +3716,7 @@
           "text": "Bestiary #095 · <b>Blue Dragon</b>"
         },
         "#Shrine of the Spirit · Armageddon",
-        "Walk north into the shrine. Check the rubble on the left near the entrance before going farther.",
+        "Retrace the coastal path south past the clearing. Head SW through the hills to the marsh. Cast Safe Passage again before crossing the poison. From the southern sparkle, walk north into the shrine. Check the rubble on the left near the entrance.",
         {
           "id": "dq1.medal.36",
           "text": "<b>Mini Medal #36</b> · Shrine of the Spirit 1F · Search the rubble NW of the entrance"
