@@ -3526,7 +3526,7 @@
         "Return to the intersection. Heal before going north. Bring an Unsealant in case Goregoyle seals your spells. Use Magic Barrier against Kaswoosh and Miracle Slash if you cannot cast Heal.",
         {
           "id": "dq1.tower.9",
-          "text": "Defeat Goregoyle and finish the Rubiss scenes"
+          "text": "Defeat Goregoyle. When the two faeries appear, enter the church at the summit to summon Rubiss."
         },
         {
           "id": "dq1.kill.113",
@@ -3553,7 +3553,7 @@
     },
     {
       "slug": "rubiss",
-      "title": "Rubiss’s secret spots & Erdrick’s armour",
+      "title": "Tantegel, Roadside Inn, Damdara & Rimuldar",
       "chapter": "The Rainbow Drop",
       "places": [
         1,
@@ -3563,9 +3563,8 @@
         13
       ],
       "lines": [
-        "#Tantegel and Roadside Inn",
-        "!<b>Lv 35 · Knight Aberrant</b> · If you handled the tower boss, try the knight after collecting the Duplic Hat. There’s little reason to stop for levels here.",
-        "Five new rings appear after summoning Rubiss. Collect the Duplic Hat before the next boss. Zoom to Tantegel and walk NW toward the mountain pass.",
+        "#Tantegel · Forest clearing",
+        "Zoom to Tantegel. On the world map, walk west and slightly north from town. Look in the forest for a pulsing ring and step inside.",
         {
           "id": "dq1.rubiss.1",
           "text": "Chest · Dieamend",
@@ -3576,10 +3575,11 @@
             465
           ]
         },
-        "Zoom to Roadside Inn. Leave by the south exit and follow the coast SE toward the mountains.",
+        "#Roadside Inn · Mountain clearing",
+        "Zoom to the Roadside Inn. Leave through the south exit. Walk a short distance SE to the hills and step into the pulsing ring.",
         {
           "id": "dq1.rubiss.2",
-          "text": "Cast Snoop by the SW tree near the south exit · Duplic Hat",
+          "text": "Inside the clearing, walk to the south exit. Cast Snoop and search by the tree just left of the exit · Duplic Hat",
           "spot": "Mountain clearing SE of Roadside Inn",
           "secret": [
             12,
@@ -3592,9 +3592,10 @@
           "text": "Black chest · Mirror Shield",
           "spot": "Mountain clearing SE of Roadside Inn"
         },
-        "#Damdara · Knight Aberrant",
-        "Zoom to Damdara. Equip the Duplic Hat, heal and save. Go east from the central building, cast Safe Passage and cross the poison toward the knight.",
-        "!Use Wild Side and your strongest single-target spell. If HP is falling faster than you can attack, use Miracle Slash to heal while dealing damage.",
+        "#Damdara · East side of the ruins",
+        "Zoom to Damdara. Walk east from the central building to the purple swamp. Stop at the edge and look across for the armoured knight.",
+        "!<b>Knight Aberrant · Lv 35 suggested</b> · Equip the Duplic Hat, heal and save. In battle, use Wild Side and your strongest single-target spell. Use Miracle Slash to recover HP while attacking.",
+        "Cast Safe Passage, cross the purple swamp and approach the knight.",
         {
           "id": "dq1.rubiss.4",
           "text": "Defeat the Knight Aberrant · Search the treasure beyond him for <b>Erdrick’s Armour</b>"
