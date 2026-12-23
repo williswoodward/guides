@@ -3958,30 +3958,38 @@
           "text": "West side of the hall · Cast Snoop and search the sunlit patch of floor south of the throne · Frazzled Feathers"
         },
         "#Dragonlord’s Castle · B2 and B3",
-        "Walk north to the throne surrounded by electrified tiles. After the scene, examine the back of the throne and take the hidden stairs toward B2.",
+        "Walk north to the throne surrounded by electrified tiles. After the scene, examine the back of the throne and descend to B1.",
+        "On B1, walk south out of the tunnel. Take the long tunnel to the SW. At the fork near the bottom of the map, go south down to B2.",
+        "On B2, walk north from the stairs into the first open room. Go straight north through it and open the <b>Ruinous Shield</b> chest.",
+        "Return to the open room and take the west tunnel. Follow it north. At the first fork, keep north past the east turn. Follow the passage around to the fork in the NE corner.",
         {
           "id": "dq1.dragonlord.6",
-          "text": "West and east chests · Ruinous Shield and Hapless Helm · Both cursed"
+          "text": "Right branch · Open the Hapless Helm chest. Check this off once you have both the helm and the Ruinous Shield. Both are cursed."
         },
+        "Backtrack to the NE fork. Take the other branch south until the tunnel opens into a room with several exits. Turn west here.",
         {
           "id": "dq1.dragonlord.7",
-          "text": "South chest · Mimic"
+          "text": "West passage from the open room · Chest · Mimic"
         },
-        "Descend to B3 and start in the SW.",
+        "Return to that room. Take the south passage to the stairs and descend to B3.",
+        "#Dragonlord’s Castle · B3",
+        "At the first fork, go west.",
         {
           "id": "dq1.dragonlord.8",
-          "text": "SW pair · 502 G and Medicinal Herb"
+          "text": "West branch · Two chests at the end · 502 G and Medicinal Herb"
         },
-        {
-          "id": "dq1.dragonlord.9",
-          "text": "West chest · Mimic"
-        },
+        "Return to the fork and go east. In the NE room, take the stairs on the north side down to B4.",
         {
           "id": "dq1.dragonlord.10",
-          "text": "Take the NE stairs down to the isolated chest · Hate Mail (cursed)"
+          "text": "B4 · Chest east of the stairs · Hate Mail (cursed)"
+        },
+        "Climb back to B3. Follow the passage west to the NW stairs. Stay on B3 and turn south there.",
+        {
+          "id": "dq1.dragonlord.9",
+          "text": "B3 · Chest south of the NW stairs · Mimic"
         },
         "#Dragonlord’s Castle · B4 and B5",
-        "Return to B3 and take the other way down to the main part of B4.",
+        "Walk north to the NW stairs and descend to B4.",
         {
           "id": "dq1.dragonlord.11",
           "text": "NW chest · Mimic"
