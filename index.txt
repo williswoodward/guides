@@ -157,7 +157,10 @@ if(game.title){
 const bestiaryIds=new Set(lists.bestiary.flatMap(row=>row.from));
 const beasts=lists.bestiary,byCheck=new Map();
 for(const row of beasts)for(const id of [row.id,...row.from])byCheck.set(id,row);
-const prizes=(game.rewardStops||[]).map((stop,i)=>{
+const prizes=game.medalSchedule?game.medalSchedule.map(entry=>{
+ const [threshold,item]=entry.split(' - '),n=Number(threshold),id='dq2.prize.'+n;
+ return {n,item,id,stop:id,scroll:false}
+}):(game.rewardStops||[]).map((stop,i)=>{
  const [n,item]=game.prizes[i];
  return {stop,n,item,id:'dq1.prize.'+n,scroll:stop.startsWith('dq1.scroll.')};
 });
@@ -170,6 +173,7 @@ function completed(id){
 function changesFor(id,done){
  const prize=prizes.find(p=>p.id===id);
  if(prize&&!prize.scroll){
+  if(prize.id===prize.stop)return [{id,done}];
   const group=prizes.filter(p=>p.stop===prize.stop);
   if(group.length===1)return [{id:prize.stop,done}];
   if(!done&&saved.has(prize.stop))return [...group.filter(p=>p!==prize).map(p=>({id:p.id,done:true})),{id,done:false},{id:prize.stop,done:false}];
@@ -241,7 +245,7 @@ function updateOverall(){
  let done=0;
  for(const id of routeIds)if(completed(id))done++;
  const pct=done===routeIds.size?100:Math.floor(100*done/Math.max(1,routeIds.size));
- q('#overall').textContent=(game.medalSchedule?'Opening ':'Overall ')+done+'/'+routeIds.size+' · '+pct+'%'; q('#overall').dataset.compact=done+'/'+routeIds.size+' · '+pct+'%';
+ q('#overall').textContent='Overall '+done+'/'+routeIds.size+' · '+pct+'%'; q('#overall').dataset.compact=done+'/'+routeIds.size+' · '+pct+'%';
 }
 function count(){
  if(killBox.open)refreshKills();
@@ -742,21 +746,15 @@ function route(){
  if(mode==='bestiary')q('#info').textContent='Search by monster, number or location. Select Missing to see what you still need in that area. Log kill (B) works on any page.';
  if(mode==='friends')q('#info').textContent='121 recruits in route order. Names depend on recruitment order, so match by species and location. ★ Secret spot. Use Animal Instinct to check timing. A Monster Wrangler helps you approach. Manual checks only affect this list.';
  if(mode==='scrolls')q('#info').textContent=game.scrollNote||'Use each scroll from Items to learn its skill. Checks in the walkthrough count here automatically.';
- if(mode==='medals'&&game.medalSchedule){
-  const info=q('#info');
-  info.textContent='Opening route · 7 of 80 medals covered. The first reward unlocks at 5. Wait until you get the ship at Rippleport, then sail west of Oasis to the Isle of the Monarch of Medals. Select Route to see the pickup.';
-  const panel=document.createElement('details');
-  panel.innerHTML='<summary>All 15 medal rewards</summary>';
-  for(const entry of game.medalSchedule){
-   const p=document.createElement('p');p.textContent=entry;panel.append(p)
-  }
-  info.append(panel)
- }
  if(mode==='medals'&&prizes.length){
   const info=q('#info');
   info.innerHTML='<p><b>Where to turn in medals</b> · On the southwest continent, follow the south coast east from the Field of Flowers to the Citadel of the Monarch of Medals. Go inside and speak to the Monarch. Your total carries over.</p><a href="#route-dq1.damdara.6">First visit after Damdara · 18 medals ↗</a>';
   const panel=document.createElement('details');panel.id='prizes';
   panel.innerHTML='<summary>Rewards</summary><p>Check each prize when you receive it. This also checks the matching guide objective once the whole group is claimed. Mark scrolls as read separately in the guide.</p><p>Return at 21 and 25 medals, then 31, 35, 39 and 40. The 25-medal whip can wait until 31 if you skip the extra trip.</p>';
+  if(game.medalSchedule){
+   info.textContent='After getting the ship at Rippleport, sail to the Isle of the Monarch of Medals west of Oasis. Speak to the Monarch inside the main building. Your total carries over. Route links jump to the pickup.';
+   panel.innerHTML='<summary>Rewards</summary><p>Check each reward when you collect it. Scrolls count when received.</p>';
+  }
   for(const p of prizes){
    const line=document.createElement('label');
    line.innerHTML='<input type="checkbox"><span></span><small></small>';
