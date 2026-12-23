@@ -8,7 +8,7 @@ import html from './index.txt';
 const dq3Ids=new Set(pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)));
 for(const row of Object.values(lists).flat())dq3Ids.add(row.id);
 const dq1Ids=new Set([...one.game.prizes.map(([n])=>`dq1.prize.${n}`),...one.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(one.lists).flat().map(r=>r.id)]);
-const dq2Ids=new Set([...two.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(two.lists).flat().map(r=>r.id)]);
+const dq2Ids=new Set([...two.game.medalSchedule.map(entry=>'dq2.prize.'+parseInt(entry,10)),...two.pages.flatMap(p=>p.lines.map(l=>l.id).filter(Boolean)),...Object.values(two.lists).flat().map(r=>r.id)]);
 // Older guides recorded each of the three chest encounters separately.
 const chestIds=['dq3.pyramid.4','dq3.pyramid.5','dq3.pyramid.14'];
 const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'};
@@ -31,7 +31,7 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
 @media(prefers-color-scheme:dark){body{background:#162523;color:#e2eee6}}
 </style><main><small>GUIDES</small><h1>Game library</h1>
 <a href="/dq1" style="margin-bottom:12px"><div><strong>Dragon Quest I HD-2D Remake</strong><span>Tantegel to the Dragonlord · 40 Mini Medals</span></div><b aria-hidden="true">→</b></a>
-<a href="/dq2" style="margin-bottom:12px"><div><strong>Dragon Quest II HD-2D Remake</strong><span>Opening route · Midenhall to Gwaelin’s Gate Pass</span></div><b aria-hidden="true">→</b></a>
+<a href="/dq2" style="margin-bottom:12px"><div><strong>Dragon Quest II HD-2D Remake</strong><span>${two.pages.length} sections · ${two.lists.medals.length} Mini Medals · Bestiary</span></div><b aria-hidden="true">→</b></a>
 <a href="/dq3"><div><strong>Dragon Quest III HD-2D Remake</strong><span>Open walkthrough</span></div><b aria-hidden="true">→</b></a></main></html>`,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}});
   if(url.pathname==='/dq1/')return Response.redirect(url.origin+'/dq1',302);
   if(url.pathname==='/dq1')
