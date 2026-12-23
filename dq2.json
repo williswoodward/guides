@@ -285,7 +285,8 @@
    "Wellspring": "https://gamefaqs.gamespot.com/pc/470902-dragon-quest-i-and-ii-hd-2d-remake/faqs/82279/dq2-wellspring-of-the-hero",
    "Maps": "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/",
    "Monster locations": "https://www.realmofdarkness.net/dq/hd2d-dq2-monsters/",
-   "Scrolls": "https://www.rpgsite.net/guide/18813-dragon-quest-ii-hd-2d-remake-all-scroll-locations"
+   "Scrolls": "https://www.rpgsite.net/guide/18813-dragon-quest-ii-hd-2d-remake-all-scroll-locations",
+   "Scroll choices": "https://www.gamerguides.com/dragon-quest-i-and-ii-hd-2d-remake/guide/trophies-and-achievements/dragon-quest-ii-trophies-and-achievements/master-of-arts-scroll-allocation-guide"
   },
   "prizes": [],
   "rewards": [],
@@ -733,7 +734,7 @@
     "Check the defence gain on whoever missed out on the Metal Slime Helm."
    ]
   ],
-  "scrollNote": "Checks record scrolls found. Use a scroll from Items to teach one eligible character. Each copy is consumed.",
+  "scrollNote": "Checks track pickups. Use a scroll from Items to teach one character. Search by recipient or “Hold”. Gawain is Midenhall’s prince, Caradoc is Cannock’s prince, Peronel is Moonbrooke’s princess and Matilda is Cannock’s princess.",
   "worldOverview": true,
   "placeMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png",
   "placeWidth": 1968
@@ -1145,242 +1146,282 @@
    {
     "id": "dq2.scrolls.crack",
     "name": "Crack",
-    "place": "Cannock Castle · North bedroom cabinet · Suggested recipient: Prince of Cannock",
-    "from": [ "dq2.cannock.crack"]
+    "place": "Cannock Castle · North bedroom cabinet",
+    "from": [ "dq2.cannock.crack"],
+    "advice": { "who": "Caradoc", "when": "Hold", "why": "Save this one copy until the Prince of Cannock joins. He can use cheap ice damage right away. Give Peronel the first Crackle instead."}
    },
    {
     "id": "dq2.scrolls.2",
     "name": "Propeller Blade",
     "place": "Road north of Moonahan · Walk south from the ring. Check the sparkle on your right against the mountains · Feathered Cap",
-    "from": [ "dq2.moonahan.scroll2"]
+    "from": [ "dq2.moonahan.scroll2"],
+    "advice": { "who": "Gawain", "when": "Only user", "why": "Give the Prince of Midenhall a wind attack for single targets."}
    },
    {
     "id": "dq2.scrolls.3",
     "name": "Undead Undoer",
     "place": "Moonbrooke NE room · Take the right branch to the ghost · Chest",
-    "from": [ "dq2.moonbrooke.scroll3"]
+    "from": [ "dq2.moonbrooke.scroll3"],
+    "advice": { "who": "Gawain", "when": "One copy", "why": "His physical damage makes him the better undead hunter. Only he gets the enhanced version."}
    },
    {
     "id": "dq2.scrolls.4",
     "name": "Frizz",
     "place": "Swamp Shrine · Walk north from the bag to the pot in the poison directly west of the altar",
-    "from": [ "dq2.moonbrooke.scroll4"]
+    "from": [ "dq2.moonbrooke.scroll4"],
+    "advice": { "who": "Peronel", "when": "Hold", "why": "Save it for the Princess of Moonbrooke. She’s the only reader and can use it for cheap fire damage."}
    },
    {
     "id": "dq2.scrolls.5",
     "name": "Crackle",
     "place": "Midenhall Castle · Prison · Barrel near the blue door",
-    "from": [ "dq2.thief.scroll5"]
+    "from": [ "dq2.thief.scroll5"],
+    "advice": { "who": "Peronel", "when": "First copy", "why": "Give her group ice damage for the tower. Caradoc can keep healing or use Zap."}
    },
    {
     "id": "dq2.scrolls.6",
     "name": "Defizzle",
     "place": "Moonahan · Evac and Zoom to Moonahan. Unlock the room behind the Tombola stand. Follow the tunnel to the chest on the little island",
-    "from": [ "dq2.thief.scroll6"]
+    "from": [ "dq2.thief.scroll6"],
+    "advice": { "who": "Peronel", "when": "Only user", "why": "Give her a way to restore a spell-sealed ally’s casting."}
    },
    {
     "id": "dq2.scrolls.7",
     "name": "Wind Sickles",
     "place": "Pillar of the Winds 5F · Return to the junction. Enter the NE room · Red chest",
-    "from": [ "dq2.winds.scroll7"]
+    "from": [ "dq2.winds.scroll7"],
+    "advice": { "who": "Caradoc", "when": "One copy", "why": "Use it now for wind damage while his spells are sealed. Matilda has other multi-hit attacks."}
    },
    {
     "id": "dq2.scrolls.8",
     "name": "Zin",
     "place": "Pillar of the Winds 7F · Take the SW stairs · Red chest",
-    "from": [ "dq2.winds.scroll8"]
+    "from": [ "dq2.winds.scroll8"],
+    "advice": { "who": "Caradoc", "when": "Only user", "why": "Emergency revival. It can fail, and a revived ally needs healing immediately."}
    },
    {
     "id": "dq2.scrolls.9",
     "name": "Soothing Song",
     "place": "Northern Dragon’s Horn 5F · Take the west stairs from 3F. Follow the stairs up to 5F and go south to the chest",
-    "from": [ "dq2.horns.scroll9"]
+    "from": [ "dq2.horns.scroll9"],
+    "advice": { "who": "Peronel", "when": "Only user", "why": "Use it to heal the party between enemy group attacks."}
    },
    {
     "id": "dq2.scrolls.10",
     "name": "Crackle",
-    "place": "Rippleport docks · Same room · Bookcase · Teach Caradoc if Peronel learned the first copy",
-    "from": [ "dq2.rippleport.scroll10"]
+    "place": "Rippleport docks · Same room · Bookcase",
+    "from": [ "dq2.rippleport.scroll10"],
+    "advice": { "who": "Caradoc", "when": "Second copy", "why": "If Caradoc read the first one, give this to Peronel. Both can now hit groups with ice."}
    },
    {
     "id": "dq2.scrolls.11",
     "name": "Frizzle",
     "place": "Isle of the Monarch of Medals · 15 medals",
-    "from": [ "dq2.prize.15"]
+    "from": [ "dq2.prize.15"],
+    "advice": { "who": "Peronel", "when": "Only user", "why": "A stronger single-target fire spell for enemies that resist ice."}
    },
    {
     "id": "dq2.scrolls.12",
     "name": "Buff",
     "place": "Erdrick’s Hollow · Lower floor · Continue to the monument room · First of the two chests",
-    "from": [ "dq2.galenholm.scroll12"]
+    "from": [ "dq2.galenholm.scroll12"],
+    "advice": { "who": "Matilda", "when": "Hold", "why": "Save until she joins permanently. Caradoc learns Buff naturally. A second caster can protect a vulnerable ally while he heals."}
    },
    {
     "id": "dq2.scrolls.13",
     "name": "Kaclang",
     "place": "Erdrick’s Hollow · Lower floor · Open the other chest",
-    "from": [ "dq2.galenholm.scroll13"]
+    "from": [ "dq2.galenholm.scroll13"],
+    "advice": { "who": "Caradoc", "when": "One copy", "why": "Give him the emergency defence spell. It protects everyone but prevents the party from acting for several turns."}
    },
    {
     "id": "dq2.scrolls.14",
     "name": "Bang",
     "place": "Tantegel · North house 2F · Climb the stairs inside this house · Bookcase",
-    "from": [ "dq2.tantegel.scroll14"]
+    "from": [ "dq2.tantegel.scroll14"],
+    "advice": { "who": "Matilda", "when": "Hold", "why": "She’s the only scroll reader. Peronel learns Bang naturally. Save it until Matilda joins permanently."}
    },
    {
     "id": "dq2.scrolls.15",
     "name": "Puff-Puff",
     "place": "Kol inn · Leave the baths to the right and check the pot in the inn",
-    "from": [ "dq2.kol.scroll15"]
+    "from": [ "dq2.kol.scroll15"],
+    "advice": { "who": "Gawain", "when": "First copy", "why": "Give the next copy to Peronel. For Master of Arts, each needs their own version of both Puff-Puff and Power Puff-Puff."}
    },
    {
     "id": "dq2.scrolls.16",
     "name": "Sap",
     "place": "Rimuldar NW house · Enter the house from the outer path · West wall barrel",
-    "from": [ "dq2.kol.scroll16"]
+    "from": [ "dq2.kol.scroll16"],
+    "advice": { "who": "Matilda", "when": "Hold", "why": "Save for her permanent recruitment. She can lower a boss’s defence while Gawain attacks."}
    },
    {
     "id": "dq2.scrolls.17",
     "name": "Assassin’s Stab",
     "place": "Dragonlord’s Castle B6 · Back at the first junction take the westernmost path north into the NW room · Chest",
-    "from": [ "dq2.dragonlord.scroll17"]
+    "from": [ "dq2.dragonlord.scroll17"],
+    "advice": { "who": "Caradoc", "when": "One copy", "why": "Use it now for a chance at an instant kill against susceptible enemies. No need to wait for Matilda."}
    },
    {
     "id": "dq2.scrolls.18",
     "name": "Kasap",
     "place": "Dragonlord’s Castle B6 · Open the other chest in the same room",
-    "from": [ "dq2.dragonlord.scroll18"]
+    "from": [ "dq2.dragonlord.scroll18"],
+    "advice": { "who": "Matilda", "when": "Hold", "why": "Save it for her. Lowering a whole group’s defence sets up your physical attackers."}
    },
    {
     "id": "dq2.scrolls.19",
     "name": "Kabuff",
     "place": "Shrine of Rain 3F · Climb to 3F and walk to the far west room · Chest",
-    "from": [ "dq2.rain.scroll19"]
+    "from": [ "dq2.rain.scroll19"],
+    "advice": { "who": "Matilda", "when": "Hold", "why": "Once she joins, she can raise party defence while Caradoc handles healing."}
    },
    {
     "id": "dq2.scrolls.20",
     "name": "Reheal",
     "place": "Shrine of Rain 5F · Return to the southern junction. Go north and follow the chapel’s left side · Chest",
-    "from": [ "dq2.rain.scroll20"]
+    "from": [ "dq2.rain.scroll20"],
+    "advice": { "who": "Peronel", "when": "One copy", "why": "She gets the enhanced version. Matilda learns the basic spell naturally."}
    },
    {
     "id": "dq2.scrolls.21",
     "name": "Demon Demeaner",
     "place": "Damdara · From the intact house go east through the ruins to the locked chest · Barrel next to it",
-    "from": [ "dq2.damdara.scroll21"]
+    "from": [ "dq2.damdara.scroll21"],
+    "advice": { "who": "Gawain", "when": "One copy", "why": "Your main physical attacker also gets the exclusive enhanced version against demons."}
    },
    {
     "id": "dq2.scrolls.22",
     "name": "Multislice",
     "place": "Lighthouse 5F · Take the stairs by the box and turn west · Chest",
-    "from": [ "dq2.lighthouse.scroll22"]
+    "from": [ "dq2.lighthouse.scroll22"],
+    "advice": { "who": "Caradoc", "when": "Only user", "why": "Use it for physical damage against mixed enemy groups."}
    },
    {
     "id": "dq2.scrolls.23",
     "name": "Bazoom",
     "place": "Island east of Beran · Sail east to the separate island SE of Beran and land · Central sparkle · Wizard’s Staff and Fizzle-retardant Blouse",
-    "from": [ "dq2.burrowell.scroll23"]
+    "from": [ "dq2.burrowell.scroll23"],
+    "advice": { "who": "Peronel", "when": "First copy", "why": "Use this copy now to remove dangerous enemies. Save the next copy for Matilda."}
    },
    {
     "id": "dq2.scrolls.24",
     "name": "Focus Pocus",
     "place": "Isle of the Monarch of Medals · 40 medals",
-    "from": [ "dq2.prize.40"]
+    "from": [ "dq2.prize.40"],
+    "advice": { "who": "Gawain", "when": "First copy", "why": "Give your main attacker the first copy to recover MP each turn. Give the next one to Caradoc."}
    },
    {
     "id": "dq2.scrolls.25",
     "name": "Boom",
     "place": "Burrowell NW house · Go downstairs and walk west past the equipment shop. Enter the next house · Bookcase in the back left corner",
-    "from": [ "dq2.sun.scroll25"]
+    "from": [ "dq2.sun.scroll25"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Peronel learns this naturally. Now either can hit all enemies with explosive magic."}
    },
    {
     "id": "dq2.scrolls.26",
     "name": "Service Call",
     "place": "Dirkandor rear passage · NW corner · Search both bookcases",
-    "from": [ "dq2.dirkandor.scroll26"]
+    "from": [ "dq2.dirkandor.scroll26"],
+    "advice": { "who": "Matilda", "when": "One copy", "why": "Let her cover the MP cost between fights. The visitor is random, so keep emergency supplies."}
    },
    {
     "id": "dq2.scrolls.27",
     "name": "Muster Strength",
     "place": "Dirkandor rear passage · Second bookcase in the same corner",
-    "from": [ "dq2.dirkandor.scroll27"]
+    "from": [ "dq2.dirkandor.scroll27"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Charge up before a strong physical attack when you have a free turn."}
    },
    {
     "id": "dq2.scrolls.28",
     "name": "Miracle Slash",
     "place": "Faerie Palace 1F west · Return downstairs. Go west past the stairs, follow the path north and turn right through two rooms · Red chest",
-    "from": [ "dq2.faerie.scroll28"]
+    "from": [ "dq2.faerie.scroll28"],
+    "advice": { "who": "Gawain", "when": "Only user", "why": "Recover HP while attacking so a healer can spend a turn elsewhere."}
    },
    {
     "id": "dq2.scrolls.29",
     "name": "Insulatle",
-    "place": "Faerie Palace 1F west · Second red chest · Teach Matilda before the throne room",
-    "from": [ "dq2.faerie.scroll29"]
+    "place": "Faerie Palace 1F west · Second red chest",
+    "from": [ "dq2.faerie.scroll29"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Teach it before entering the throne room. Use it early against breath attacks."}
    },
    {
     "id": "dq2.scrolls.30",
     "name": "Hawkeye Claw",
     "place": "Midenhall Castle 1F · East vault · Scroll chest",
-    "from": [ "dq2.blue.scroll30"]
+    "from": [ "dq2.blue.scroll30"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "A reliable physical attack when she’s dazzled or an enemy keeps dodging."}
    },
    {
     "id": "dq2.scrolls.31",
     "name": "Bounce",
     "place": "Moonbrooke B1 · Open the blue chest downstairs",
-    "from": [ "dq2.blue.scroll31"]
+    "from": [ "dq2.blue.scroll31"],
+    "advice": { "who": "Peronel", "when": "Only user", "why": "Reflect incoming spells. Watch out for friendly healing spells bouncing back too."}
    },
    {
     "id": "dq2.scrolls.32",
     "name": "Dragon Slash",
     "place": "Quagmire Cave B2 · Open the red chest on the left branch",
-    "from": [ "dq2.blue-alf.scroll32"]
+    "from": [ "dq2.blue-alf.scroll32"],
+    "advice": { "who": "Caradoc", "when": "Only user", "why": "Give him a physical option against dragons while saving your stronger spells."}
    },
    {
     "id": "dq2.scrolls.33",
     "name": "Snub",
     "place": "Rimuldar inn · Search inside the locked room",
-    "from": [ "dq2.blue-alf.scroll33"]
+    "from": [ "dq2.blue-alf.scroll33"],
+    "advice": { "who": "Peronel", "when": "Only user", "why": "Shield one ally from enemy spells. Protect the healer if enemy casters keep targeting them."}
    },
    {
     "id": "dq2.scrolls.34",
     "name": "Lightning",
     "place": "Manor of the Monarch of Medals · Second blue chest",
-    "from": [ "dq2.inner.scroll34"]
+    "from": [ "dq2.inner.scroll34"],
+    "advice": { "who": "Matilda", "when": "First copy", "why": "Give her lightning coverage while Peronel handles healing. There’s another copy for Peronel."}
    },
    {
     "id": "dq2.scrolls.35",
     "name": "Steal Sickle",
     "place": "Den of Thieves · Follow the west wall north to the corner chest",
-    "from": [ "dq2.water.scroll35"]
+    "from": [ "dq2.water.scroll35"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Use on an enemy carrying an item you want before finishing it off."}
    },
    {
     "id": "dq2.scrolls.36",
     "name": "Padfoot",
     "place": "Den of Thieves · Search the barrel farthest east",
-    "from": [ "dq2.water.scroll36"]
+    "from": [ "dq2.water.scroll36"],
+    "advice": { "who": "Gawain", "when": "One copy", "why": "Have him reduce encounters on return trips and save your casters’ MP for combat."}
    },
    {
     "id": "dq2.scrolls.37",
     "name": "Snoop",
     "place": "Forest clearing west of Slewse · Search the bag hanging from the eastern tree",
-    "from": [ "dq2.slewse.scroll37"]
+    "from": [ "dq2.slewse.scroll37"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Teach immediately. Cast it in rooms to reveal hidden pickups."}
    },
    {
     "id": "dq2.scrolls.38",
     "name": "Egg On",
     "place": "Slewse · Unlock the blue door and read the bookshelf on the north wall",
-    "from": [ "dq2.slewse.scroll38"]
+    "from": [ "dq2.slewse.scroll38"],
+    "advice": { "who": "Matilda", "when": "Only user", "why": "Have her boost Gawain before his strongest attack."}
    },
    {
     "id": "dq2.scrolls.39",
     "name": "Lightning",
     "place": "Eastern ocean · Surface sparkle between the three islands · Also Noble Garb and 416 G",
-    "from": [ "dq2.shallows.scroll39"]
+    "from": [ "dq2.shallows.scroll39"],
+    "advice": { "who": "Peronel", "when": "Second copy", "why": "If Peronel read the first one, give this copy to Matilda instead."}
    },
    {
     "id": "dq2.scrolls.40",
     "name": "Kacrack",
     "place": "Den of Iniquity B1 west · Open the chest in the north room at the east end of the corridor",
-    "from": [ "dq2.iniquity.scroll40"]
+    "from": [ "dq2.iniquity.scroll40"],
+    "advice": { "who": "Peronel", "when": "One copy", "why": "Give your offensive caster ice damage against all enemies. Caradoc stays free to heal."}
    }
   ],
   "bestiary": [
@@ -3219,7 +3260,6 @@
     { "id": "dq2.cannock.knife", "text": "Search the cabinets · Bronze Knife"},
     { "id": "dq2.cannock.crack", "text": "Check the other cabinet · <b>Crack Scroll</b>"},
     { "id": "dq2.cannock.shelf", "text": "Search the bedroom bookcase · 136 G"},
-    "!<b>Hold the scroll</b> · Each copy teaches one person. The Scrolls tab tracks pickups. For the achievement, each skill only needs to be learned by one character.",
     { "id": "dq2.cannock.king", "text": "Return to the turn you passed. Go west to the throne and speak to the king"},
     { "id": "dq2.cannock.pot", "text": "Climb the stairs left of the queen · Upstairs pot · 26 G"},
     { "id": "dq2.cannock.guest", "text": "Leave the castle · The Princess of Cannock joins as a guest"},
@@ -3360,7 +3400,7 @@
     { "id": "dq2.lake.18", "text": "Defeat both enemies and take the <b>Bottomless Pot</b>. The two red chests require a key."},
     { "id": "dq2.lake.kill227", "text": "Bestiary #227 · <b>Abra</b>"},
     { "id": "dq2.lake.kill228", "text": "Bestiary #228 · <b>Cadabra</b>"},
-    "!<b>Departure check</b> · 9 medals · 1 scrolls · 25 bestiary entries on the route. Keep the pot for the gate guards."
+    "!<b>Departure check</b> · 9 medals · 1 scroll · 25 bestiary entries on the route. Keep the pot for the gate guards."
    ],
    "atlas": {
     "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
@@ -3506,6 +3546,7 @@
     "#Moonahan · The princess",
     { "id": "dq2.moonbrooke.26", "text": "Use a Chimaera Wing to return to Moonahan. Go to the dog just west of the church and use Ra’s Mirror"},
     { "id": "dq2.moonbrooke.27", "text": "At night leave the inn and walk north, then west to Caradoc · Finish the scene to recruit <b>Peronel</b>"},
+    "!<b>Saved scroll · Peronel</b> · Use the Frizz Scroll from the Swamp Shrine now.",
     "!<b>Party setup</b> · Set Peronel to Follow Orders. Try Nose for Treasure before leaving a room, Evac to exit a dungeon and Zoom to revisit towns. Give your new caster the Full Moon Ring if paralysis is interrupting heals.",
     "!<b>Departure check</b> · 13 medals · 4 scrolls · 40 bestiary entries on the route. Secret spot 9 is on the east road. We’ll pass it with three party members."
    ],
@@ -3562,7 +3603,6 @@
     "#Red locks · Midenhall and Shipwright’s Shrine",
     { "id": "dq2.thief.15", "text": "Zoom to Midenhall. From the castle’s central staircase head east and unlock the red door beside the blue one. Take the stairs down to the prison"},
     { "id": "dq2.thief.scroll5", "text": "Barrel near the blue door · <b>Crackle Scroll</b>"},
-    "!<b>Teach Peronel Crackle</b> · It gives her ice damage against a group. There’s another copy for Caradoc.",
     { "id": "dq2.thief.16", "text": "Return to 1F. Cross to the room SE of the church on the west side · Red chest · Strength Ring"},
     { "id": "dq2.thief.medal14", "text": "<b>Mini Medal #14</b> · Take the west portal and walk behind the building · Red chest"},
     "#Red locks · Leftwyne, Cave of the Lake and Moonahan",
@@ -3833,7 +3873,7 @@
     { "id": "dq2.rippleport.19", "text": "Walk north onto the pier · Barrels on your right · Sparring Suit and 39 G"},
     { "id": "dq2.rippleport.20", "text": "Continue right along the pier to the pot · Strong Medicine"},
     { "id": "dq2.rippleport.21", "text": "Return to the port entrance, go east and enter the house at the end · Cabinet · Tombola Ticket"},
-    { "id": "dq2.rippleport.scroll10", "text": "Same room · Bookcase · Teach Caradoc if Peronel learned the first copy · <b>Crackle Scroll</b>"},
+    { "id": "dq2.rippleport.scroll10", "text": "Same room · Bookcase · <b>Crackle Scroll</b>"},
     "#Mountains North of Rippleport · Rescue",
     "Rest and save in town. Leave NW and enter the mountains you passed. Walk north to the fork below the crowd.",
     { "id": "dq2.rippleport.22", "text": "Left branch · Pot · Moonwort Bulb"},
@@ -4558,6 +4598,7 @@
     { "id": "dq2.arbour.12", "text": "Back up one junction. Take the west path to the tree · Obtain the <b>Yggdrasil Leaf</b> and return to Beran"},
     "#Beran · Four party members",
     { "id": "dq2.arbour.13", "text": "After the scenes speak to the Aged Priest again · <b>Priest’s Missive</b> and Matilda joins permanently"},
+    "!<b>Saved scrolls · Matilda</b> · Teach her Buff, Bang, Sap, Kasap and Kabuff now. All five scrolls are hers alone.",
     { "id": "dq2.arbour.14", "text": "Reequip Caradoc and Matilda. Set Matilda to Follow Orders and redistribute healing items"},
     { "id": "dq2.arbour.15", "text": "Zoom to Cannock and visit the king with both siblings for the optional scene"},
     "!<b>Departure check</b> · 42 medals · 23 scrolls · 122 bestiary entries on the route. "
@@ -4832,7 +4873,7 @@
     { "id": "dq2.faerie.4", "text": "Return to the centre and climb the left stairs. Follow the SW side to the pair of benches · Search the gap for a seed"},
     { "id": "dq2.faerie.5", "text": "Continue south · Chest · Faerie Foil"},
     { "id": "dq2.faerie.scroll28", "text": "Return downstairs. Go west past the stairs, follow the path north and turn right through two rooms · Red chest · <b>Miracle Slash Scroll</b>"},
-    { "id": "dq2.faerie.scroll29", "text": "Second red chest · Teach Matilda before the throne room · <b>Insulatle Scroll</b>"},
+    { "id": "dq2.faerie.scroll29", "text": "Second red chest · <b>Insulatle Scroll</b>"},
     "#Faerie Palace · Right stairs to 3F",
     { "id": "dq2.faerie.6", "text": "Return to the outer passage and follow it around to the east junction. Enter the room on the left and climb. Walk all the way north · Search the purple flowers · Special Medicine"},
     { "id": "dq2.faerie.medal46", "text": "<b>Mini Medal #46</b> · Return to the stairs on 2F. Enter the room west of them and go south to climb again. At the far NW tip of 3F search by the brown grass between the trees"},
@@ -5023,7 +5064,7 @@
    "title": "Galenholm to Rimuldar · Blue locks and Quagmire Cave",
    "lines": [
     "#Galenholm and the Shrine of Rain",
-    "!<b>Lv 32–34</b> · Take the cave fights if anyone is catching up. Otherwise use Padfoot to speed up the return trips.",
+    "!<b>Lv 32–34</b> · Take the cave fights if anyone is catching up. Otherwise skip extra encounters on the return trips.",
     "Zoom to Galenholm. Start at the inn, then go to the port.",
     { "id": "dq2.blue-alf.1", "text": "Inn · Blue chest · Rabbit Ears"},
     { "id": "dq2.blue-alf.2", "text": "Port · Open the western room and check the dresser and room contents · Cat Suit and Tombola Ticket ×7"},
@@ -5224,7 +5265,6 @@
     "Stay on foot. Continue east through the forest past the lake. Enter the clearing at the far eastern edge of the trees.",
     { "id": "dq2.slewse.8", "text": "Two pots in the middle · Seed of Wisdom and Seed of Strength", "spot": "33 · Forest clearing east of the lake", "secret": [ 33, 442, 726 ]},
     { "id": "dq2.slewse.scroll37", "text": "Search the bag hanging from the eastern tree · <b>Snoop Scroll</b>", "spot": "33 · Forest clearing east of the lake"},
-    "!<b>Teach Snoop to Matilda now.</b> Cast it inside rooms to make hidden treasure sparkle. It’s especially useful when you know a room still has loot but can’t see a container.",
     "#Regional encounters",
     "!Toxic Zombie can call Voodoogooder. You’ll have more chances later if it doesn’t appear.",
     { "id": "dq2.slewse.kill123", "text": "Bestiary #123 · <b>Vis Mager</b>"},
