@@ -3908,7 +3908,7 @@
         "Continue north up the western approach. Save outside the castle.",
         {
           "id": "dq1.kill.98",
-          "text": "Bestiary #098 · <b>Tearwolf</b>"
+          "text": "Bestiary #098 · <b>Tearwolf</b> · On the island or inside the castle on 1F"
         },
         {
           "id": "dq1.kill.99",
@@ -5321,7 +5321,7 @@
       {
         "id": "dq1.beast.98",
         "name": "Tearwolf",
-        "place": "Cantlin Region",
+        "place": "Dragonlord’s Castle · On the island across the rainbow bridge or inside on 1F. Use Whistle near the entrance.",
         "from": [
           "dq1.kill.98"
         ]
