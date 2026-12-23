@@ -1875,7 +1875,16 @@
             ]
           ]
         },
-        "Turn SW to the desert. Search along the south edge of the northern mountains.",
+        "Return to Faerie Village. Walk SW to the bridge and cross it. Stay near the far end of the bridge for these two encounters before moving on to the desert.",
+        {
+          "id": "dq1.kill.47",
+          "text": "Bestiary #047 · <b>Rumble Bee</b>"
+        },
+        {
+          "id": "dq1.kill.48",
+          "text": "Bestiary #048 · <b>Hell Niño</b>"
+        },
+        "Follow the mountains west through the forest. Search along the south edge of the range.",
         {
           "id": "dq1.spark.34",
           "text": "Under the mountains west of centre · Dazzle-Me-Not ×2, Strong Medicine, Seed of Strength",
@@ -1964,14 +1973,6 @@
           "id": "dq1.damdara.4",
           "text": "Search by the right tree NE of the soldier · Stealth Suit",
           "spot": "Forest clearing south of the desert"
-        },
-        {
-          "id": "dq1.kill.47",
-          "text": "Bestiary #047 · <b>Rumble Bee</b>"
-        },
-        {
-          "id": "dq1.kill.48",
-          "text": "Bestiary #048 · <b>Hell Niño</b>"
         },
         {
           "id": "dq1.kill.49",
@@ -4912,7 +4913,7 @@
       {
         "id": "dq1.beast.47",
         "name": "Rumble Bee",
-        "place": "Damdara Region",
+        "place": "Northern Damdara · Zoom to Faerie Village, walk SW across the bridge and fight just beyond it. Rumble Bees can flee.",
         "from": [
           "dq1.kill.47"
         ]
@@ -4920,7 +4921,7 @@
       {
         "id": "dq1.beast.48",
         "name": "Hell Niño",
-        "place": "Damdara Region",
+        "place": "Northern Damdara · Across the bridge SW of Faerie Village, also around Damdara town.",
         "from": [
           "dq1.kill.48"
         ]
