@@ -5,7 +5,278 @@
   "progress": "/dq2/progress",
   "map": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png",
   "secretMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png",
-  "locations": [],
+  "locations": [
+   [
+    "Midenhall",
+    650,
+    255
+   ],
+   [
+    "Leftwyne",
+    530,
+    236
+   ],
+   [
+    "Cannock",
+    503,
+    149
+   ],
+   [
+    "Wellspring of the Hero",
+    665,
+    112
+   ],
+   [
+    "Gwaelin’s Gate",
+    446,
+    151
+   ],
+   [
+    "Dreamer’s Lake",
+    343,
+    155
+   ],
+   [
+    "Cave of the Lake",
+    313,
+    120
+   ],
+   [
+    "Gwaelin’s Gate Island",
+    448,
+    174
+   ],
+   [
+    "Gwaelin’s Gate Lair",
+    433,
+    165
+   ],
+   [
+    "Moonahan",
+    395,
+    319
+   ],
+   [
+    "Deserted Village",
+    455,
+    343
+   ],
+   [
+    "Moonbrooke",
+    334,
+    393
+   ],
+   [
+    "Swamp Shrine",
+    463,
+    389
+   ],
+   [
+    "Shrine West of Moonbrooke",
+    268,
+    418
+   ],
+   [
+    "Pillar of the Winds",
+    432,
+    437
+   ],
+   [
+    "Oasis",
+    137,
+    398
+   ],
+   [
+    "South Dragon’s Horn",
+    87,
+    294
+   ],
+   [
+    "North Dragon’s Horn",
+    92,
+    268
+   ],
+   [
+    "Rippleport",
+    131,
+    241
+   ],
+   [
+    "Mountains North of Rippleport",
+    121,
+    222
+   ],
+   [
+    "Shrine North of Rippleport",
+    66,
+    207
+   ],
+   [
+    "Tantegel",
+    209,
+    212
+   ],
+   [
+    "Erdrick’s Hollow",
+    206,
+    174
+   ],
+   [
+    "Galenholm",
+    137,
+    163
+   ],
+   [
+    "Kol",
+    290,
+    165
+   ],
+   [
+    "Quagmire Cave",
+    273,
+    226
+   ],
+   [
+    "Rimuldar",
+    272,
+    250
+   ],
+   [
+    "Sanctum",
+    263,
+    315
+   ],
+   [
+    "Rainbow Bridge",
+    249,
+    213
+   ],
+   [
+    "Dragonlord’s Castle",
+    215,
+    232
+   ],
+   [
+    "Shrine of Rain",
+    244,
+    150
+   ],
+   [
+    "Craggy Cave",
+    183,
+    232
+   ],
+   [
+    "Damdara",
+    175,
+    267
+   ],
+   [
+    "Cantlin",
+    217,
+    301
+   ],
+   [
+    "Shrine of the Spirit",
+    219,
+    319
+   ],
+   [
+    "Lighthouse",
+    231,
+    376
+   ],
+   [
+    "Isle of the Monarch of Medals",
+    88,
+    366
+   ],
+   [
+    "Beran",
+    152,
+    619
+   ],
+   [
+    "Yggdrasil’s Arbour",
+    570,
+    700
+   ],
+   [
+    "Shrine North of Beran",
+    124,
+    523
+   ],
+   [
+    "Shrine of Revelations",
+    689,
+    146
+   ],
+   [
+    "Zahan",
+    719,
+    731
+   ],
+   [
+    "Gaggle Rock",
+    174,
+    706
+   ],
+   [
+    "Shipwright’s Shrine",
+    704,
+    738
+   ],
+   [
+    "Burrowell",
+    464,
+    669
+   ],
+   [
+    "Shrine of Flames",
+    626,
+    683
+   ],
+   [
+    "Shrine South of Midenhall",
+    677,
+    380
+   ],
+   [
+    "Dirkandor",
+    651,
+    475
+   ],
+   [
+    "Faerie Palace",
+    342,
+    134
+   ],
+   [
+    "Mersea",
+    132,
+    694
+   ],
+   [
+    "Mermaids’ Sanctuary",
+    303,
+    653
+   ],
+   [
+    "Den of Iniquity",
+    200,
+    335
+   ],
+   [
+    "Ghost Ship",
+    74,
+    443
+   ],
+   [
+    "Slewse",
+    244,
+    450
+   ]
+  ],
   "sources": {
    "RPG Site": "https://www.rpgsite.net/guide/18784-dragon-quest-ii-hd-2d-remake-walkthrough-where-to-go-all-mini-medals-secret-spots-step-by-step-guide",
    "Medals": "https://www.rpgsite.net/guide/18802-dragon-quest-ii-hd-2d-remake-all-mini-medals-locations",
@@ -463,7 +734,9 @@
    ]
   ],
   "scrollNote": "Checks record scrolls found. Use a scroll from Items to teach one eligible character. Each copy is consumed.",
-  "worldOverview": true
+  "worldOverview": true,
+  "placeMap": "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png",
+  "placeWidth": 1968
  },
  "lists": {
   "medals": [
@@ -2834,6 +3107,10 @@
     { "shop": "Equipment shop", "offers": [ [ "Copper Sword", 180 ], [ "Leather Armour", 180 ] ]},
     { "id": "dq2.midenhall.save", "text": "Equip your best gear and save at the church before leaving town"},
     "!<b>Departure check</b> · 2 medals. The header and lists cover the published route. The Bestiary covers the whole game."
+   ],
+   "places": [
+    1,
+    44
    ]
   },
   {
@@ -2844,21 +3121,21 @@
     "#Midenhall · The lake and the west road",
     "Leave town and walk NW to the first blue sparkle.",
     "!<b>Solo fights</b> · Take normal encounters. If a pack can drop you in two rounds, heal before the next fight and stay close to Midenhall for a level. Use Log kill or B anywhere. Bestiary checks are optional for achievements.",
-    { "id": "dq2.leftwyne.first", "text": "Just NW of town · Seed of Luck and Medicinal Herb"},
+    { "id": "dq2.leftwyne.first", "text": "Just NW of town · Seed of Luck and Medicinal Herb", "sparkles": [ [ "1", 995, 378 ] ]},
     "Look NE for a patch of bare ground. Enter the woods along its west edge, inside the pulsing ring.",
-    { "id": "dq2.leftwyne.dagger", "text": "Chest · Divine Dagger · Keep for another party member", "spot": "1 · Forest in the hills NW of Midenhall"},
-    { "id": "dq2.leftwyne.lake", "text": "Walk NW to the lake. Follow the shore around to the sparkle above it · Seed of Agility and Seed of Strength"},
+    { "id": "dq2.leftwyne.dagger", "text": "Chest · Divine Dagger · Keep for another party member", "spot": "1 · Forest in the hills NW of Midenhall", "secret": [ 1, 928, 309 ]},
+    { "id": "dq2.leftwyne.lake", "text": "Walk NW to the lake. Follow the shore around to the sparkle above it · Seed of Agility and Seed of Strength", "sparkles": [ [ "3", 960, 269 ] ]},
     "Walk south to the dirt road and follow it west to the Leftwyne sign. Look just east of the sign on the north side of the road.",
-    { "id": "dq2.leftwyne.shield", "text": "Behind the low hills · Leather Shield and Oaken Club"},
-    { "id": "dq2.leftwyne.tip", "text": "Walk south across the road to the very end of the narrow peninsula · Seed of Stamina"},
+    { "id": "dq2.leftwyne.shield", "text": "Behind the low hills · Leather Shield and Oaken Club", "sparkles": [ [ "2", 963, 356 ] ]},
+    { "id": "dq2.leftwyne.tip", "text": "Walk south across the road to the very end of the narrow peninsula · Seed of Stamina", "sparkles": [ [ "4", 931, 406 ] ]},
     { "id": "dq2.leftwyne.kill1", "text": "Bestiary #001 · <b>Slime</b>"},
     { "id": "dq2.leftwyne.kill2", "text": "Bestiary #002 · <b>Stark Raven</b>"},
     { "id": "dq2.leftwyne.kill3", "text": "Bestiary #003 · <b>Bunicorn</b>"},
     { "id": "dq2.leftwyne.kill4", "text": "Bestiary #004 · <b>Maulusc</b>"},
     "#Leftwyne road · Poison marsh",
-    { "id": "dq2.leftwyne.desert", "text": "Return to the sign and follow the road west toward the desert · Medicinal Herb and Antidotal Herb"},
+    { "id": "dq2.leftwyne.desert", "text": "Return to the sign and follow the road west toward the desert · Medicinal Herb and Antidotal Herb", "sparkles": [ [ "5", 895, 374 ] ]},
     "Look south for purple marshland. Stay on dry ground and follow its north edge west to the ring just beyond the marsh.",
-    { "id": "dq2.leftwyne.medal3", "text": "<b>Mini Medal #3</b> · Search the bag hanging from the central tree", "spot": "2 · Tree west of the poison marsh"},
+    { "id": "dq2.leftwyne.medal3", "text": "<b>Mini Medal #3</b> · Search the bag hanging from the central tree", "spot": "2 · Tree west of the poison marsh", "secret": [ 2, 855, 385 ]},
     { "id": "dq2.leftwyne.gold", "text": "From the tree walk NW to the pot · 132 G", "spot": "2 · Tree west of the poison marsh"},
     { "id": "dq2.leftwyne.kill5", "text": "Bestiary #005 · <b>Iron Ant</b>"},
     { "id": "dq2.leftwyne.kill6", "text": "Bestiary #006 · <b>Ghost</b>"},
@@ -2887,7 +3164,11 @@
     "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"]
-   }
+   },
+   "places": [
+    1,
+    2
+   ]
   },
   {
    "slug": "cannock",
@@ -2895,11 +3176,11 @@
    "chapter": "The Prince of Cannock",
    "lines": [
     "#Road north from Leftwyne · Desert edge",
-    { "id": "dq2.cannock.wing", "text": "Leave Leftwyne and head NNW along the road · Sparkle just left of the road · Chimaera Wing"},
+    { "id": "dq2.cannock.wing", "text": "Leave Leftwyne and head NNW along the road · Sparkle just left of the road · Chimaera Wing", "sparkles": [ [ "6", 814, 303 ] ]},
     "Continue toward Cannock. Before entering town, turn SW into the sand and walk into the pulsing ring.",
-    { "id": "dq2.cannock.head", "text": "Open the central chest · Hardwood Headwear", "spot": "3 · Desert SW of Cannock"},
+    { "id": "dq2.cannock.head", "text": "Open the central chest · Hardwood Headwear", "spot": "3 · Desert SW of Cannock", "secret": [ 3, 758, 279 ]},
     { "id": "dq2.cannock.medal5", "text": "<b>Mini Medal #5</b> · Barrel left of the chest", "spot": "3 · Desert SW of Cannock"},
-    { "id": "dq2.cannock.woods", "text": "From the ring head NW into the woods · Holy Water and 19 G"},
+    { "id": "dq2.cannock.woods", "text": "From the ring head NW into the woods · Holy Water and 19 G", "sparkles": [ [ "8", 742, 233 ] ]},
     "!<b>Five medals</b> · You’ve earned the Recovery Ring. Keep the medals until you have a ship. The Mini Medals tab shows all reward thresholds.",
     { "id": "dq2.cannock.kill7", "text": "Bestiary #007 · <b>Dracky</b>"},
     { "id": "dq2.cannock.kill8", "text": "Bestiary #008 · <b>Ratscal</b>"},
@@ -2938,7 +3219,11 @@
     "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"]
-   }
+   },
+   "places": [
+    2,
+    3
+   ]
   },
   {
    "slug": "wellspring",
@@ -2948,16 +3233,16 @@
     "#East of Cannock · Lake and bridge",
     "Rest at Cannock’s inn. At the feather sign, top up to three Chimaera Wings and carry a few Antidotal Herbs. You’ll find a fourth wing in the cave.",
     "Leave Cannock and walk east toward the lake. Stay on this side of the bridge.",
-    { "id": "dq2.wellspring.bridge", "text": "Just NE of the lake, near the bridge · Copper Sword, Musk and Medicinal Herb"},
+    { "id": "dq2.wellspring.bridge", "text": "Just NE of the lake, near the bridge · Copper Sword, Musk and Medicinal Herb", "sparkles": [ [ "7", 874, 258 ] ]},
     "Walk a little NE from the sparkle into the ring on bare ground.",
-    { "id": "dq2.wellspring.middle", "text": "Central barrel · 5 G", "spot": "4 · Rocky clearing east of Cannock"},
+    { "id": "dq2.wellspring.middle", "text": "Central barrel · 5 G", "spot": "4 · Rocky clearing east of Cannock", "secret": [ 4, 895, 226 ]},
     { "id": "dq2.wellspring.east", "text": "Barrel against the rocks to the right · Antidotal Herb", "spot": "4 · Rocky clearing east of Cannock"},
     { "id": "dq2.wellspring.north", "text": "Barrel at the north end · Magic Water", "spot": "4 · Rocky clearing east of Cannock"},
     { "id": "dq2.wellspring.sw", "text": "Barrel SW of the central one · Plain Clothes", "spot": "4 · Rocky clearing east of Cannock"},
     "Cross the bridge and follow the path NE. Look for a pocket of open ground surrounded on three sides by mountains.",
-    { "id": "dq2.wellspring.bend", "text": "Inside the bend in the mountains · Antidotal Herb ×2 and Medicinal Herb"},
+    { "id": "dq2.wellspring.bend", "text": "Inside the bend in the mountains · Antidotal Herb ×2 and Medicinal Herb", "sparkles": [ [ "9", 960, 179 ] ]},
     "Follow the path NE past the next bridge. Stop at the ring directly south of the cave mouth.",
-    { "id": "dq2.wellspring.sickle", "text": "Chest in the middle · Chain Sickle", "spot": "5 · Tree clearing outside the Wellspring"},
+    { "id": "dq2.wellspring.sickle", "text": "Chest in the middle · Chain Sickle", "spot": "5 · Tree clearing outside the Wellspring", "secret": [ 5, 1042, 199 ]},
     { "id": "dq2.wellspring.gold", "text": "Take the right path north. Check the bag hanging from the tree on your right · 224 G", "spot": "5 · Tree clearing outside the Wellspring"},
     "!<b>On the approach</b> · Prioritize Magus to cut down on Sizz casts. Cure poison after fighting Bubble Slimes.",
     { "id": "dq2.wellspring.kill10", "text": "Bestiary #010 · <b>Bubble Slime</b>"},
@@ -2994,7 +3279,11 @@
     "spark": [ "World map", "Sparkles", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-sparkly-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "secret": [ "World map", "Secret spots", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld-secret-spots.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"],
     "town": [ "World map", "Towns and dungeons", "https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq2/maps/overworld.png", "https://www.realmofdarkness.net/dq/hd2d-dq2-maps/"]
-   }
+   },
+   "places": [
+    3,
+    4
+   ]
   },
   {
    "chapter": "The three kingdoms",
@@ -3006,16 +3295,16 @@
     { "id": "dq2.lake.1", "text": "Show the pass to the guards at Gwaelin’s Gate"},
     { "id": "dq2.lake.2", "text": "Walk south to the portal. At the Shrine of Flames search directly in front of the middle portal · Seed of Life"},
     "Take the portal back. Leave the gate on the west side and walk to the small patch of sand in the bare ground.",
-    { "id": "dq2.lake.3", "text": "Desert sparkle · Wizard’s Staff"},
+    { "id": "dq2.lake.3", "text": "Desert sparkle · Wizard’s Staff", "sparkles": [ [ "10", 626, 261 ] ]},
     "!<b>New enemies</b> · Keep Caradoc topped up. Shades can knock him out in one hit. Run from a bad group if necessary. Don’t linger here for the Bestiary.",
     "Go west through the woods with the mountain ridge on your left. As soon as the ridge ends, turn south into the ring on bare ground.",
-    { "id": "dq2.lake.4", "text": "Search the weeds against the south face of the central rocks · Slime Earrings", "spot": "6 · Rocks SW of Gwaelin’s Gate"},
+    { "id": "dq2.lake.4", "text": "Search the weeds against the south face of the central rocks · Slime Earrings", "spot": "6 · Rocks SW of Gwaelin’s Gate", "secret": [ 6, 573, 292 ]},
     { "id": "dq2.lake.medal8", "text": "<b>Mini Medal #8</b> · Walk around the same rocks to the barrel behind them", "spot": "6 · Rocks SW of Gwaelin’s Gate"},
     "#Dreamer’s Lake · Forest pass",
     { "id": "dq2.lake.5", "text": "Walk NW to the building on the lakeshore. Enter Dreamer’s Lake to register it, then leave"},
-    { "id": "dq2.lake.6", "text": "Go north from the building to the sparkle just NE of the lake · Strong Medicine"},
-    { "id": "dq2.lake.7", "text": "Follow the narrow strip of forest NE between the mountains · Antidotal Herb, Dazzle-me-not and Thorn Whip"},
-    { "id": "dq2.lake.8", "text": "Continue to the end and enter the ring by the warrior · Discovery only", "spot": "7 · Forest at the end of the NE pass"},
+    { "id": "dq2.lake.6", "text": "Go north from the building to the sparkle just NE of the lake · Strong Medicine", "sparkles": [ [ "11", 559, 215 ] ]},
+    { "id": "dq2.lake.7", "text": "Follow the narrow strip of forest NE between the mountains · Antidotal Herb, Dazzle-me-not and Thorn Whip", "sparkles": [ [ "12", 594, 195 ] ]},
+    { "id": "dq2.lake.8", "text": "Continue to the end and enter the ring by the warrior · Discovery only", "spot": "7 · Forest at the end of the NE pass", "secret": [ 7, 658, 181 ]},
     { "id": "dq2.lake.kill16", "text": "Bestiary #016 · <b>Killerpillar</b>"},
     { "id": "dq2.lake.kill17", "text": "Bestiary #017 · <b>Shade</b>"},
     { "id": "dq2.lake.kill18", "text": "Bestiary #018 · <b>Army Ant</b>"},
@@ -3056,7 +3345,12 @@
    "floors": {
     "#Cannock to Gwaelin’s Gate": [ "spark", "secret", "town"],
     "#Dreamer’s Lake · Forest pass": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "chapter": "The three kingdoms",
@@ -3076,11 +3370,11 @@
     { "id": "dq2.moonahan.kill26", "text": "Bestiary #026 · <b>Sentripede</b>"},
     "#South exit · Road to Moonahan",
     "Re-enter the tunnel. Back at the fork take the east branch all the way out. Walk south down the narrow strip of land.",
-    { "id": "dq2.moonahan.6", "text": "Just before the ground turns bare · Wayfarer’s Clothes and Tombola Ticket ×2"},
+    { "id": "dq2.moonahan.6", "text": "Just before the ground turns bare · Wayfarer’s Clothes and Tombola Ticket ×2", "sparkles": [ [ "13", 676, 368 ] ]},
     "Walk SW from the sparkle to the ring.",
-    { "id": "dq2.moonahan.7", "text": "Search behind the middle rocks · Seed of Magic", "spot": "8 · Rocks on the narrow strip south of the gate"},
+    { "id": "dq2.moonahan.7", "text": "Search behind the middle rocks · Seed of Magic", "spot": "8 · Rocks on the narrow strip south of the gate", "secret": [ 8, 657, 391 ]},
     { "id": "dq2.moonahan.8", "text": "Check the barrels SE of the rocks · Tombola Ticket ×2", "spot": "8 · Rocks on the narrow strip south of the gate"},
-    { "id": "dq2.moonahan.scroll2", "text": "Walk south from the ring. Check the sparkle on your right against the mountains · Feathered Cap · <b>Propeller Blade Scroll</b>", "spot": "8 · Rocks on the narrow strip south of the gate"},
+    { "id": "dq2.moonahan.scroll2", "text": "Walk south from the ring. Check the sparkle on your right against the mountains · Feathered Cap · <b>Propeller Blade Scroll</b>", "sparkles": [ [ "14", 663, 440 ] ]},
     { "id": "dq2.moonahan.kill27", "text": "Bestiary #027 · <b>Drackmage</b>"},
     { "id": "dq2.moonahan.kill28", "text": "Bestiary #028 · <b>Legerdeman</b>"},
     { "id": "dq2.moonahan.kill29", "text": "Bestiary #029 · <b>Corpse Corporal</b>"},
@@ -3109,7 +3403,11 @@
    },
    "floors": {
     "#South exit · Road to Moonahan": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    5,
+    10
+   ]
   },
   {
    "chapter": "The three kingdoms",
@@ -3118,12 +3416,12 @@
    "lines": [
     "#South bridge from Moonahan",
     "Rest in Moonahan and buy a Chimaera Wing if you have none. Leave by the south side and cross the bridge directly south of town. Turn SW, then follow the foot of the mountains west.",
-    { "id": "dq2.moonbrooke.1", "text": "Enter the ring where the mountains end · Discovery only", "spot": "10 · Clearing at the end of the ridge"},
-    { "id": "dq2.moonbrooke.2", "text": "Walk NW from the ring to the forest sparkle · Dazzle-me-not ×2 and Antidotal Herb ×2", "spot": "10 · Clearing at the end of the ridge"},
-    { "id": "dq2.moonbrooke.3", "text": "Continue SW through the trees · Leather Armour and Hardwood Headwear", "spot": "10 · Clearing at the end of the ridge"},
-    { "id": "dq2.moonbrooke.4", "text": "Go west along the ridge. Round its NW end and walk north to the tip of the land · Seed of Luck, Tangleweb and Seed of Stamina", "spot": "10 · Clearing at the end of the ridge"},
+    { "id": "dq2.moonbrooke.1", "text": "Enter the ring where the mountains end · Discovery only", "spot": "10 · Clearing at the end of the ridge", "secret": [ 10, 605, 589 ]},
+    { "id": "dq2.moonbrooke.2", "text": "Walk NW from the ring to the forest sparkle · Dazzle-me-not ×2 and Antidotal Herb ×2", "sparkles": [ [ "17", 592, 544 ] ]},
+    { "id": "dq2.moonbrooke.3", "text": "Continue SW through the trees · Leather Armour and Hardwood Headwear", "sparkles": [ [ "18", 572, 584 ] ]},
+    { "id": "dq2.moonbrooke.4", "text": "Go west along the ridge. Round its NW end and walk north to the tip of the land · Seed of Luck, Tangleweb and Seed of Stamina", "sparkles": [ [ "19", 467, 521 ] ]},
     "Head south through the gap between the two ridges. Enter the ring at the edge of the woods.",
-    { "id": "dq2.moonbrooke.5", "text": "Walk right from the chest to the eastern rock. Search just north of it · Steel Broadsword", "spot": "11 · Clearing with a locked chest west of Moonbrooke"},
+    { "id": "dq2.moonbrooke.5", "text": "Walk right from the chest to the eastern rock. Search just north of it · Steel Broadsword", "spot": "11 · Clearing with a locked chest west of Moonbrooke", "secret": [ 11, 466, 629 ]},
     { "id": "dq2.moonbrooke.6", "text": "Move NE toward the east exit. Search below the tall grass in the shadow of the trees · 316 G", "spot": "11 · Clearing with a locked chest west of Moonbrooke"},
     { "id": "dq2.moonbrooke.kill30", "text": "Bestiary #030 · <b>Funghoul</b>"},
     { "id": "dq2.moonbrooke.kill31", "text": "Bestiary #031 · <b>Dragonfry</b>"},
@@ -3158,10 +3456,10 @@
     { "id": "dq2.moonbrooke.20", "text": "Two barrels against the east wall · Fizzle-retardant Blouse and 58 G"},
     "#East from Moonbrooke · Swamp Shrine",
     "Climb out and leave through the SE plaza. Follow the grass east from the ruins.",
-    { "id": "dq2.moonbrooke.21", "text": "Open plain · Scale Shield and Iron Lance"},
-    { "id": "dq2.moonbrooke.22", "text": "Continue east into the trees. When the sparkle appears across the water to the north, follow the bank to the bridge and cross onto the island · Medicinal Herb ×2 and Seed of Defence"},
+    { "id": "dq2.moonbrooke.21", "text": "Open plain · Scale Shield and Iron Lance", "sparkles": [ [ "20", 607, 645 ] ]},
+    { "id": "dq2.moonbrooke.22", "text": "Continue east into the trees. When the sparkle appears across the water to the north, follow the bank to the bridge and cross onto the island · Medicinal Herb ×2 and Seed of Defence", "sparkles": [ [ "23", 668, 610 ] ]},
     "Cross the bridge east. At the shrine turn SW into the trees before going inside.",
-    { "id": "dq2.moonbrooke.medal13", "text": "<b>Mini Medal #13</b> · Open the chest in the centre of the clearing", "spot": "12 · Forest clearing SW of Swamp Shrine"},
+    { "id": "dq2.moonbrooke.medal13", "text": "<b>Mini Medal #13</b> · Open the chest in the centre of the clearing", "spot": "12 · Forest clearing SW of Swamp Shrine", "secret": [ 12, 708, 662 ]},
     "#Swamp Shrine · Altar",
     "Walk back north to the shrine. Use the central altar as your reference point.",
     { "id": "dq2.moonbrooke.23", "text": "Bag hanging from the tree SW of the altar · 490 G"},
@@ -3182,7 +3480,12 @@
    "floors": {
     "#South bridge from Moonahan": [ "spark", "secret", "town"],
     "#East from Moonbrooke · Swamp Shrine": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    10,
+    12,
+    13
+   ]
   },
   {
    "chapter": "The three kingdoms",
@@ -3191,17 +3494,17 @@
    "lines": [
     "#East bridge from Moonahan · Deserted Village",
     "Leave Moonahan and follow the river east. Cross the bridge east of town and keep walking east to the ring.",
-    { "id": "dq2.thief.1", "text": "Bag hanging from the centre tree · 307 G", "spot": "9 · Tree north of the Deserted Village"},
+    { "id": "dq2.thief.1", "text": "Bag hanging from the centre tree · 307 G", "spot": "9 · Tree north of the Deserted Village", "secret": [ 9, 728, 499 ]},
     { "id": "dq2.thief.2", "text": "Barrels NW of the tree · Holy Water ×3 and Dazzle-me-not ×2", "spot": "9 · Tree north of the Deserted Village"},
-    { "id": "dq2.thief.3", "text": "Return west to the bridge. Stay on its east bank and go south behind the rock · Holy Water, Poison Moth Knife and Tombola Ticket ×3", "spot": "9 · Tree north of the Deserted Village"},
+    { "id": "dq2.thief.3", "text": "Return west to the bridge. Stay on its east bank and go south behind the rock · Holy Water, Poison Moth Knife and Tombola Ticket ×3", "sparkles": [ [ "16", 698, 522 ] ]},
     "Continue south into the Deserted Village. Go north from the entrance to the fork.",
     { "id": "dq2.thief.4", "text": "Left branch · Barrel by the locked building · Seed of Strength"},
     { "id": "dq2.thief.5", "text": "At the two houses NW of the fork check the left wall of the right-hand house · Barrel · Leather Cape"},
     { "id": "dq2.thief.6", "text": "Return to the fork and take the right branch · Pot outside the NE house · Chain Whip"},
     "#The western shrine and the royal marks",
     "Zoom to Moonbrooke. Head west to the clearing with the red chest. Cross the bridge west of the clearing heading south. Before entering the shrine, turn east.",
-    { "id": "dq2.thief.7", "text": "Small wood beside the shrine · Medicinal Herb ×2 and Seed of Agility"},
-    { "id": "dq2.thief.8", "text": "Continue east across the bridge below the mountains · Chimaera Wing and Sparring Suit"},
+    { "id": "dq2.thief.7", "text": "Small wood beside the shrine · Medicinal Herb ×2 and Seed of Agility", "sparkles": [ [ "22", 452, 662 ] ]},
+    { "id": "dq2.thief.8", "text": "Continue east across the bridge below the mountains · Chimaera Wing and Sparring Suit", "sparkles": [ [ "21", 519, 668 ] ]},
     { "id": "dq2.thief.9", "text": "Cross back west and enter the shrine with Peronel for the optional scene · Search the pots · Tombola Ticket and Pointy Hat"},
     { "id": "dq2.thief.10", "text": "Zoom to Midenhall and visit the throne room · <b>Mark of Midenhall</b>"},
     "!<b>New stock</b> · Check the shop when you come out. Keep your free Steel Broadsword if the attack gain is small. Put spare armour on Caradoc before spending gold.",
@@ -3210,7 +3513,7 @@
     { "id": "dq2.thief.12", "text": "Zoom to Moonbrooke and enter the ruins. After the first scene, go to the throne for the second · <b>Thief’s Key</b>"},
     "#Red locks · Moonbrooke and the west clearing",
     { "id": "dq2.thief.13", "text": "Take the broad stairs east of the inner courtyard to B1. Open the red chest · Snooze Stick"},
-    { "id": "dq2.thief.14", "text": "Leave west and revisit the clearing by the bridge where you found the sword · Red chest · Stone Hardhat"},
+    { "id": "dq2.thief.14", "text": "Leave west and revisit the clearing by the bridge where you found the sword · Red chest · Stone Hardhat", "secret": [ 11, 466, 629 ]},
     "#Red locks · Midenhall and Shipwright’s Shrine",
     { "id": "dq2.thief.15", "text": "Zoom to Midenhall. From the castle’s central staircase head east and unlock the red door beside the blue one. Take the stairs down to the prison"},
     { "id": "dq2.thief.scroll5", "text": "Barrel near the blue door · <b>Crackle Scroll</b>"},
@@ -3231,7 +3534,11 @@
    },
    "floors": {
     "#East bridge from Moonahan · Deserted Village": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    11,
+    14
+   ]
   },
   {
    "chapter": "Across the strait",
@@ -3240,14 +3547,14 @@
    "lines": [
     "#Moonahan to the east coast",
     "Rest at Moonahan. Leave east toward the Deserted Village bridge. This time stay on the near bank and turn north. Cross the next bridge, then walk north to the tip.",
-    { "id": "dq2.winds.1", "text": "Far NE end of the coast · Wizard’s Staff, Silk Robe and 323 G"},
+    { "id": "dq2.winds.1", "text": "Far NE end of the coast · Wizard’s Staff, Silk Robe and 323 G", "sparkles": [ [ "24", 715, 372 ] ]},
     "Head south along the beach. This is a long walk down the coast. When the beach curves west, enter the ring.",
-    { "id": "dq2.winds.2", "text": "Chest in the middle · 544 G", "spot": "13 · East coast clearing at the bend"},
+    { "id": "dq2.winds.2", "text": "Chest in the middle · 544 G", "spot": "13 · East coast clearing at the bend", "secret": [ 13, 771, 561 ]},
     { "id": "dq2.winds.3", "text": "Pot left of the chest · Strong Medicine", "spot": "13 · East coast clearing at the bend"},
     { "id": "dq2.winds.4", "text": "Pot in the NE corner · Moonwort Bulb ×3", "spot": "13 · East coast clearing at the bend"},
     "Continue west until you see a bridge to the south. Turn south and cross east. Follow the path over a second bridge.",
-    { "id": "dq2.winds.5", "text": "Turn west on this island · Dazzle-me-not ×2, Medicinal Herb ×3 and Strong Medicine"},
-    { "id": "dq2.winds.6", "text": "Go east across the bridge, then south across another. Follow either west path toward the tower · Wood just south of the tower · Chain Sickle and Bronze Armour"},
+    { "id": "dq2.winds.5", "text": "Turn west on this island · Dazzle-me-not ×2, Medicinal Herb ×3 and Strong Medicine", "sparkles": [ [ "25", 743, 652 ] ]},
+    { "id": "dq2.winds.6", "text": "Go east across the bridge, then south across another. Follow either west path toward the tower · Wood just south of the tower · Chain Sickle and Bronze Armour", "sparkles": [ [ "26", 672, 716 ] ]},
     { "id": "dq2.winds.kill39", "text": "Bestiary #039 · <b>Scornet</b>"},
     { "id": "dq2.winds.kill40", "text": "Bestiary #040 · <b>Bewarewolf</b>"},
     { "id": "dq2.winds.kill41", "text": "Bestiary #041 · <b>Crabid</b>"},
@@ -3296,7 +3603,11 @@
    },
    "floors": {
     "#Moonahan to the east coast": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    10,
+    15
+   ]
   },
   {
    "chapter": "Across the strait",
@@ -3309,11 +3620,11 @@
     { "id": "dq2.oasis.1", "text": "Keep heading west. Turn north at the next opening · Chest · Magic Water"},
     "#The desert road to Oasis",
     "Go west through the passage and save before going outside. Check the forest on this eastern edge of the new region before following the road west to the sign.",
-    { "id": "dq2.oasis.2", "text": "East woods · Moonwort Bulb, Medicinal Herb ×2 and Chimaera Wing"},
+    { "id": "dq2.oasis.2", "text": "East woods · Moonwort Bulb, Medicinal Herb ×2 and Chimaera Wing", "sparkles": [ [ "27", 345, 652 ] ]},
     "At the sign pointing west to Oasis, look for the nearby ring on the desert side.",
-    { "id": "dq2.oasis.3", "text": "Two barrels in the middle · 413 G and Seed of Defence", "spot": "14 · Rocky clearing east of Oasis"},
+    { "id": "dq2.oasis.3", "text": "Two barrels in the middle · 413 G and Seed of Defence", "spot": "14 · Rocky clearing east of Oasis", "secret": [ 14, 293, 607 ]},
     { "id": "dq2.oasis.4", "text": "Walk to the SW rocks and search a few steps left of them · Showy Shield", "spot": "14 · Rocky clearing east of Oasis"},
-    { "id": "dq2.oasis.5", "text": "Go west into the sand · Turban, 266 G and Silk Apron", "spot": "14 · Rocky clearing east of Oasis"},
+    { "id": "dq2.oasis.5", "text": "Go west into the sand · Turban, 266 G and Silk Apron", "sparkles": [ [ "28", 249, 626 ] ]},
     "!<b>Mean Spirits</b> · Watch Peronel’s HP. Focus on these first if she can’t survive two hits. Keep a healing item on Gawain so he can help.",
     { "id": "dq2.oasis.kill45", "text": "Bestiary #045 · <b>Bag o' Laughs</b>"},
     { "id": "dq2.oasis.kill46", "text": "Bestiary #046 · <b>Killipede</b>"},
@@ -3340,7 +3651,11 @@
    },
    "floors": {
     "#The desert road to Oasis": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    14,
+    16
+   ]
   },
   {
    "chapter": "Across the strait",
@@ -3348,9 +3663,9 @@
    "title": "Dragon’s Horn · South and north towers",
    "lines": [
     "#Oasis to the south tower",
-    { "id": "dq2.horns.1", "text": "Leave Oasis and walk WNW toward the coast · Rapier, Holy Water ×2 and Tombola Ticket ×3"},
-    { "id": "dq2.horns.2", "text": "Turn north out of the desert · First forest · Unsealant ×2 and Seed of Luck"},
-    { "id": "dq2.horns.3", "text": "Keep going north to the river. Turn east into the trees just beyond the tower · Seed of Strength, Musk and Boomerang"},
+    { "id": "dq2.horns.1", "text": "Leave Oasis and walk WNW toward the coast · Rapier, Holy Water ×2 and Tombola Ticket ×3", "sparkles": [ [ "29", 175, 625 ] ]},
+    { "id": "dq2.horns.2", "text": "Turn north out of the desert · First forest · Unsealant ×2 and Seed of Luck", "sparkles": [ [ "30", 188, 552 ] ]},
+    { "id": "dq2.horns.3", "text": "Keep going north to the river. Turn east into the trees just beyond the tower · Seed of Strength, Musk and Boomerang", "sparkles": [ [ "31", 162, 447 ] ]},
     { "id": "dq2.horns.kill53", "text": "Bestiary #053 · <b>Chewlip</b>"},
     { "id": "dq2.horns.kill54", "text": "Bestiary #054 · <b>Skeleton Soldier</b>"},
     { "id": "dq2.horns.kill55", "text": "Bestiary #055 · <b>Mud Mannequin</b>"},
@@ -3400,7 +3715,12 @@
    },
    "floors": {
     "#Oasis to the south tower": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    16,
+    17,
+    18
+   ]
   },
   {
    "chapter": "Across the strait",
@@ -3408,19 +3728,19 @@
    "title": "Rippleport · Mountain rescue and the ship",
    "lines": [
     "#North tower to the desert",
-    { "id": "dq2.rippleport.1", "text": "Evac from the north tower and go straight north into the forest · Moonwort Bulb ×2, Dazzle-me-not and Seed of Wisdom"},
+    { "id": "dq2.rippleport.1", "text": "Evac from the north tower and go straight north into the forest · Moonwort Bulb ×2, Dazzle-me-not and Seed of Wisdom", "sparkles": [ [ "32", 149, 395 ] ]},
     "Turn NW into the ring on bare ground.",
-    { "id": "dq2.rippleport.2", "text": "Central pot · Seed of Defence", "spot": "15 · Rocks NW of the north tower"},
+    { "id": "dq2.rippleport.2", "text": "Central pot · Seed of Defence", "spot": "15 · Rocks NW of the north tower", "secret": [ 15, 110, 356 ]},
     { "id": "dq2.rippleport.3", "text": "Barrel SE of the pot · Seed of Stamina", "spot": "15 · Rocks NW of the north tower"},
     { "id": "dq2.rippleport.4", "text": "Walk SW from the middle rocks and look behind the big rock · Pot · 1,388 G", "spot": "15 · Rocks NW of the north tower"},
-    { "id": "dq2.rippleport.5", "text": "Leave east and turn north through the ravine. Cross into the middle of the sand · Steel Broadsword and Shell Shield", "spot": "15 · Rocks NW of the north tower"},
+    { "id": "dq2.rippleport.5", "text": "Leave east and turn north through the ravine. Cross into the middle of the sand · Steel Broadsword and Shell Shield", "sparkles": [ [ "34", 103, 289 ] ]},
     "#Shrine North of Rippleport",
     "Head south through the trees along the mountain to the shrine.",
     { "id": "dq2.rippleport.6", "text": "Main room · Central barrel · Strong Medicine"},
     { "id": "dq2.rippleport.7", "text": "Search the yellow flowers right of the NW rock · Seed of Life"},
     { "id": "dq2.rippleport.8", "text": "Descend the middle stairs · West barrel and east barrel · Boxer Shorts and 198 G"},
     { "id": "dq2.rippleport.9", "text": "Walk south to the mage · Bag on the upper left wall · Magic Water ×3"},
-    { "id": "dq2.rippleport.10", "text": "Leave south toward the coast · Bare ground NW of the port · Scale Shield and Leather Cape"},
+    { "id": "dq2.rippleport.10", "text": "Leave south toward the coast · Bare ground NW of the port · Scale Shield and Leather Cape", "sparkles": [ [ "33", 164, 337 ] ]},
     { "id": "dq2.rippleport.kill62", "text": "Bestiary #062 · <b>Morphean Mushroom</b>"},
     { "id": "dq2.rippleport.kill63", "text": "Bestiary #063 · <b>Betterfly</b>"},
     { "id": "dq2.rippleport.kill64", "text": "Bestiary #064 · <b>Ram Raider</b>"},
@@ -3464,7 +3784,12 @@
    },
    "floors": {
     "#North tower to the desert": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    21,
+    19,
+    20
+   ]
   },
   {
    "chapter": "First voyages",
@@ -3473,14 +3798,14 @@
    "lines": [
     "#South along the coast · Dragon’s Horn",
     "Start at Rippleport’s docks. Sail south hugging the coast toward the two tall towers across the strait. Look for the ring in the water SW of town, near the towers.",
-    { "id": "dq2.monarch.medal22", "text": "<b>Mini Medal #22</b> · Break the centre pot", "spot": "16 · Sea rocks near Dragon’s Horn"},
+    { "id": "dq2.monarch.medal22", "text": "<b>Mini Medal #22</b> · Break the centre pot", "spot": "16 · Sea rocks near Dragon’s Horn", "secret": [ 16, 169, 463 ]},
     { "id": "dq2.monarch.1", "text": "Find the man in white and search the ground SW of him · Pink Pearl", "spot": "16 · Sea rocks near Dragon’s Horn"},
     { "id": "dq2.monarch.kill70", "text": "Bestiary #070 · <b>Hocus Chimaera</b>"},
     { "id": "dq2.monarch.kill193", "text": "Bestiary #193 · <b>Seaslime</b>"},
     { "id": "dq2.monarch.kill194", "text": "Bestiary #194 · <b>Man O' War</b>"},
     { "id": "dq2.monarch.kill195", "text": "Bestiary #195 · <b>Merlusc</b>"},
     "Follow the western coastline south past the towers. Check just offshore SW of the southern tower before following the sand down the coast.",
-    { "id": "dq2.monarch.2", "text": "Sparkle at sea SW of Dragon’s Horn · Plain Clothes ×2, Turban and Bronze Knife"},
+    { "id": "dq2.monarch.2", "text": "Sparkle at sea SW of Dragon’s Horn · Plain Clothes ×2, Turban and Bronze Knife", "sparkles": [ [ "46", 115, 490 ] ]},
     "Stay near the coast. Level with Oasis, look just west of the desert for a small island with a palace. Approach its south dock. If sea encounters are overwhelming, Zoom back to Rippleport and return after Alefgard.",
     "#Isle of the Monarch of Medals · Five hidden medals",
     { "id": "dq2.monarch.medal23", "text": "<b>Mini Medal #23</b> · From the south dock follow the NE path to its end. Search directly in front of the statue"},
@@ -3507,7 +3832,11 @@
    },
    "floors": {
     "#South along the coast · Dragon’s Horn": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    19,
+    37
+   ]
   },
   {
    "chapter": "First voyages",
@@ -3516,13 +3845,13 @@
    "lines": [
     "#Between the towers and Moonbrooke",
     "Zoom to Rippleport and board. Follow the coast south to the towers again. This time go through the strait into the bay east of them. Sail SE between the desert on the south shore and the northern coast.",
-    { "id": "dq2.sanctum.1", "text": "In open water NE of Oasis · Silk Apron, Slime Earrings and Silver Platter"},
+    { "id": "dq2.sanctum.1", "text": "In open water NE of Oasis · Silk Apron, Slime Earrings and Silver Platter", "sparkles": [ [ "45", 270, 555 ] ]},
     { "id": "dq2.sanctum.2", "text": "Sail east toward the island tower directly west of Moonbrooke. Enter the Lighthouse to register Zoom, then leave. Its story event needs another item."},
     "From the Lighthouse sail NE to the nearby shore. Land at the Sanctum.",
     { "id": "dq2.sanctum.medal28", "text": "<b>Mini Medal #28</b> · Search immediately left of the fountain"},
     { "id": "dq2.sanctum.3", "text": "Return to the ship and follow the coast west to the Shrine of the Spirit · Search behind the throne · Magic Water"},
     { "id": "dq2.sanctum.4", "text": "Check the ground SW of the throne · Full Moon Ring"},
-    { "id": "dq2.sanctum.5", "text": "Walk outside and check the sparkle immediately east of the shrine · Medicinal Herb, Moonwort Bulb and Seed of Luck"},
+    { "id": "dq2.sanctum.5", "text": "Walk outside and check the sparkle immediately east of the shrine · Medicinal Herb, Moonwort Bulb and Seed of Luck", "sparkles": [ [ "44", 363, 498 ] ]},
     "!<b>Departure check</b> · 28 medals · 11 scrolls · 75 bestiary entries on the route. "
    ],
    "atlas": {
@@ -3532,7 +3861,12 @@
    },
    "floors": {
     "#Between the towers and Moonbrooke": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    36,
+    28,
+    35
+   ]
   },
   {
    "chapter": "First voyages",
@@ -3541,7 +3875,7 @@
    "lines": [
     "#Rippleport to Galenholm",
     "Zoom to Rippleport. Sail out east and angle NE toward the continent above the port. Check the water just off its western side.",
-    { "id": "dq2.galenholm.1", "text": "Sea sparkle east of Rippleport · Holy Water ×2, 82 G and Gold Mail"},
+    { "id": "dq2.galenholm.1", "text": "Sea sparkle east of Rippleport · Holy Water ×2, 82 G and Gold Mail", "sparkles": [ [ "35", 232, 347 ] ]},
     "Follow the coast north to Galenholm, the port at the NW corner of Alefgard. Dock and go into town. Leave the Grave of Galen until you can unlock the black doors.",
     "#Galenholm · Docks and town",
     { "id": "dq2.galenholm.2", "text": "From town enter the northern port building. Go left · Barrel along the west path · Strong Medicine"},
@@ -3555,15 +3889,15 @@
     { "id": "dq2.galenholm.9", "text": "Inn · Barrel outside and cabinets inside · Holy Water, Wayfarer’s Clothes and Shell Armour"},
     "#North shore · Forest across the channel",
     "Board at Galenholm. Sail east along the north coast of Alefgard. Keep the coast on your right. Watch for a tower on that shore and another landmass opposite it to the north.",
-    { "id": "dq2.galenholm.10", "text": "Channel NW of the tower · 278 G, Seed of Luck and Gold Circlet"},
+    { "id": "dq2.galenholm.10", "text": "Channel NW of the tower · 278 G, Seed of Luck and Gold Circlet", "sparkles": [ [ "36", 362, 225 ] ]},
     "Land on the north side of the channel. Walk into the woods on the west side of this landmass, west of the mountains around Cave of the Lake.",
-    { "id": "dq2.galenholm.medal30", "text": "<b>Mini Medal #30</b> · Check the pair of pots by the east entrance · Medal and 219 G", "spot": "17 · Forest across the channel from Alefgard"},
+    { "id": "dq2.galenholm.medal30", "text": "<b>Mini Medal #30</b> · Check the pair of pots by the east entrance · Medal and 219 G", "spot": "17 · Forest across the channel from Alefgard", "secret": [ 18, 361, 180 ]},
     "#Galenholm to the hollow",
     "Zoom back to Galenholm. Leave town on foot and follow the cliff south to the first ring SE of town.",
-    { "id": "dq2.galenholm.11", "text": "Enter the clearing by the cliff · Discovery only", "spot": "18 · Clearing SE of Galenholm"},
-    { "id": "dq2.galenholm.12", "text": "Walk east from the clearing toward Tantegel · Moonwort Bulb and Antidotal Herb ×2", "spot": "18 · Clearing SE of Galenholm"},
+    { "id": "dq2.galenholm.11", "text": "Enter the clearing by the cliff · Discovery only", "spot": "18 · Clearing SE of Galenholm", "secret": [ 17, 228, 301 ]},
+    { "id": "dq2.galenholm.12", "text": "Walk east from the clearing toward Tantegel · Moonwort Bulb and Antidotal Herb ×2", "sparkles": [ [ "37", 287, 308 ] ]},
     "At the fork follow the SE road toward Tantegel. From the area directly north of town locate the cave entrance. Walk past it to the trees on the north side.",
-    { "id": "dq2.galenholm.13", "text": "Forest north of the cave · Medicinal Herb ×2, Dazzle-me-not and Seed of Agility"},
+    { "id": "dq2.galenholm.13", "text": "Forest north of the cave · Medicinal Herb ×2, Dazzle-me-not and Seed of Agility", "sparkles": [ [ "38", 315, 247 ] ]},
     { "id": "dq2.galenholm.kill66", "text": "Bestiary #066 · <b>She-Slime</b>"},
     { "id": "dq2.galenholm.kill67", "text": "Bestiary #067 · <b>Skeleton</b>"},
     { "id": "dq2.galenholm.kill68", "text": "Bestiary #068 · <b>Scarewolf</b>"},
@@ -3589,7 +3923,11 @@
     "#Rippleport to Galenholm": [ "spark", "secret", "town"],
     "#North shore · Forest across the channel": [ "spark", "secret", "town"],
     "#Galenholm to the hollow": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    24,
+    23
+   ]
   },
   {
    "chapter": "First voyages",
@@ -3630,6 +3968,9 @@
     { "id": "dq2.tantegel.23", "text": "North end of the balcony · Pot · Holy Water"},
     { "id": "dq2.tantegel.24", "text": "NW corner of the balcony · Barrels · Seed of Luck and Strong Medicine"},
     "!<b>Departure check</b> · 32 medals · 14 scrolls · 80 bestiary entries on the route. "
+   ],
+   "places": [
+    22
    ]
   },
   {
@@ -3639,7 +3980,7 @@
    "lines": [
     "#Tantegel to Kol",
     "Leave Tantegel on foot. Follow the northern shore east toward the tower you saw across the channel. Enter the Shrine of Rain to register it for Zoom. Continue east along the coast to the hot spring village at the far NE end of Alefgard.",
-    { "id": "dq2.kol.1", "text": "Go past the village to the trees east of Kol · Unsealant ×2, Seed of Defence and Seed of Stamina"},
+    { "id": "dq2.kol.1", "text": "Go past the village to the trees east of Kol · Unsealant ×2, Seed of Defence and Seed of Stamina", "sparkles": [ [ "39", 480, 261 ] ]},
     "#Kol · Hot spring and well",
     { "id": "dq2.kol.2", "text": "Enter Kol. Start at the weapon shop · Outside pot · Antidotal Herb"},
     { "id": "dq2.kol.3", "text": "Inside the shop · Barrel in the lower left and pot along the right wall · 92 G and Medicinal Herb"},
@@ -3651,8 +3992,8 @@
     { "id": "dq2.kol.medal33", "text": "<b>Mini Medal #33</b> · Climb down the village well and search the ground on its east side"},
     "#Kol to Quagmire Cave",
     "Walk south from Kol into the sand and enter the pulsing ring.",
-    { "id": "dq2.kol.8", "text": "Search the clearing and check Nose for Treasure before leaving · Garish Garb, 339 G and Tangleweb", "spot": "19 · Desert clearing south of Kol"},
-    { "id": "dq2.kol.9", "text": "Follow the coast south to the cave entrance by the purple marsh · Sparkle in the marsh · Musk, Coagulant and Magic Water", "spot": "19 · Desert clearing south of Kol"},
+    { "id": "dq2.kol.8", "text": "Search the clearing and check Nose for Treasure before leaving · Garish Garb, 339 G and Tangleweb", "spot": "19 · Desert clearing south of Kol", "secret": [ 19, 435, 302 ]},
+    { "id": "dq2.kol.9", "text": "Follow the coast south to the cave entrance by the purple marsh · Sparkle in the marsh · Musk, Coagulant and Magic Water", "sparkles": [ [ "40", 403, 331 ] ]},
     "#Quagmire Cave · North to south",
     { "id": "dq2.kol.10", "text": "From the north entrance follow the passage all the way right · NE chest · 510 G"},
     { "id": "dq2.kol.11", "text": "Return west along the top. Take the small passage down into the room to the left · Barrel · Plain Clothes"},
@@ -3664,7 +4005,7 @@
     { "id": "dq2.kol.kill80", "text": "Bestiary #080 · <b>Drohl Diabolist</b>"},
     { "id": "dq2.kol.kill81", "text": "Bestiary #081 · <b>Drackyma</b>"},
     "#Rimuldar · Inside the moat",
-    { "id": "dq2.kol.14", "text": "Outside, go south along the west side of the mountains · Forest west of town · 6 G, Antidotal Herb and Tombola Ticket ×3"},
+    { "id": "dq2.kol.14", "text": "Outside, go south along the west side of the mountains · Forest west of town · 6 G, Antidotal Herb and Tombola Ticket ×3", "sparkles": [ [ "41", 396, 395 ] ]},
     { "id": "dq2.kol.kill74", "text": "Bestiary #074 · <b>Dark Skeleton</b>"},
     { "id": "dq2.kol.kill75", "text": "Bestiary #075 · <b>Imp</b>"},
     { "id": "dq2.kol.kill76", "text": "Bestiary #076 · <b>Hoodie</b>"},
@@ -3695,7 +4036,12 @@
    "floors": {
     "#Tantegel to Kol": [ "spark", "secret", "town"],
     "#Kol to Quagmire Cave": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    25,
+    26,
+    27
+   ]
   },
   {
    "chapter": "Alefgard",
@@ -3755,7 +4101,11 @@
    },
    "floors": {
     "#From Rimuldar to the Rainbow Bridge": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    29,
+    30
+   ]
   },
   {
    "chapter": "Alefgard",
@@ -3793,6 +4143,9 @@
     { "id": "dq2.rain.kill240", "text": "Bestiary #240 · <b>Togrus Immensus</b>"},
     { "id": "dq2.rain.11", "text": "Search right behind the statue of Rubiss · Holy Talisman"},
     "!<b>Departure check</b> · 36 medals · 20 scrolls · 99 bestiary entries on the route. "
+   ],
+   "places": [
+    31
    ]
   },
   {
@@ -3803,7 +4156,7 @@
     "#South from Galenholm",
     "Zoom to Galenholm. Walk south with the western sea on your right. Follow the land south past the mountains to the open ground west of Damdara.",
     "!<b>Craggy Cave</b> · Leave the cave SW of Tantegel for the Magic Key circuit. The two accessible seed pots are on the same trip as the locked treasure.",
-    { "id": "dq2.damdara.1", "text": "Sparkle on the approach from the west · Chimaera Wing, Tangleweb and 37 G"},
+    { "id": "dq2.damdara.1", "text": "Sparkle on the approach from the west · Chimaera Wing, Tangleweb and 37 G", "sparkles": [ [ "42", 236, 419 ] ]},
     { "id": "dq2.damdara.kill71", "text": "Bestiary #071 · <b>Hell Nino</b>"},
     { "id": "dq2.damdara.kill72", "text": "Bestiary #072 · <b>Knight Errant</b>"},
     "#Damdara · Search the ruins",
@@ -3820,11 +4173,11 @@
     { "id": "dq2.damdara.kill73", "text": "Bestiary #073 · <b>Metal Slime</b>"},
     "#Palm clearing and southern woods",
     "Leave Damdara SE and enter the ring around a palm tree.",
-    { "id": "dq2.damdara.medal37", "text": "<b>Mini Medal #37</b> · Search a few steps west of the central palm", "spot": "20 · Palm clearing SE of Damdara"},
+    { "id": "dq2.damdara.medal37", "text": "<b>Mini Medal #37</b> · Search a few steps west of the central palm", "spot": "20 · Palm clearing SE of Damdara", "secret": [ 20, 302, 443 ]},
     { "id": "dq2.damdara.9", "text": "From the palm move a few steps east and a little north · Dieamend", "spot": "20 · Palm clearing SE of Damdara"},
     { "id": "dq2.damdara.10", "text": "Search between the two boulders in the NE · 1,753 G", "spot": "20 · Palm clearing SE of Damdara"},
     { "id": "dq2.damdara.11", "text": "Stand just below the northern rock and plants · Recovery Ring", "spot": "20 · Palm clearing SE of Damdara"},
-    { "id": "dq2.damdara.12", "text": "Follow the south side of the mountains below Damdara into the trees · Antidotal Herb, Strong Medicine and Seed of Stamina", "spot": "20 · Palm clearing SE of Damdara"},
+    { "id": "dq2.damdara.12", "text": "Follow the south side of the mountains below Damdara into the trees · Antidotal Herb, Strong Medicine and Seed of Stamina", "sparkles": [ [ "43", 265, 462 ] ]},
     "#Cantlin · West side and bank",
     "Follow the road east toward the walled town. Start on the NW side of Cantlin at the bank.",
     { "id": "dq2.damdara.13", "text": "NW corner outside · Barrel · Medicinal Herb"},
@@ -3852,7 +4205,11 @@
    "floors": {
     "#South from Galenholm": [ "spark", "secret", "town"],
     "#Palm clearing and southern woods": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    33,
+    34
+   ]
   },
   {
    "chapter": "Alefgard",
@@ -3915,6 +4272,9 @@
     { "id": "dq2.lighthouse.29", "text": "Defeat the group and finish the scene · <b>Star Sigil</b>"},
     { "id": "dq2.lighthouse.kill242", "text": "Bestiary #242 · <b>Nekomancer</b>"},
     "!<b>Departure check</b> · 39 medals · 22 scrolls · 108 bestiary entries on the route. "
+   ],
+   "places": [
+    36
    ]
   },
   {
@@ -3927,8 +4287,8 @@
     { "id": "dq2.prize.30", "text": "30 medals · Rabbit Ears"},
     { "id": "dq2.prize.35", "text": "35 medals · Agility Gilet"},
     "Board at the southern dock. Sail SW into open water on the far western side of the world map. Your destination is the large continent in the bottom left. Stay off the mountains north of it.",
-    { "id": "dq2.beran.3", "text": "Sea SW of the medal island · 106 G, Leather Cape and Ruby Wristband"},
-    { "id": "dq2.beran.4", "text": "Follow the new continent’s west coast south · Offshore sparkle west of the landmass · 136 G, Black Pyjamas and 209 G"},
+    { "id": "dq2.beran.3", "text": "Sea SW of the medal island · 106 G, Leather Cape and Ruby Wristband", "sparkles": [ [ "47", 86, 695 ] ]},
+    { "id": "dq2.beran.4", "text": "Follow the new continent’s west coast south · Offshore sparkle west of the landmass · 136 G, Black Pyjamas and 209 G", "sparkles": [ [ "48", 130, 1032 ] ]},
     "!<b>Cold Boulders</b> · Protect against ice magic. Escape if several enemies can cast before you can heal. You don’t need every Bestiary entry to continue.",
     { "id": "dq2.beran.kill198", "text": "Bestiary #198 · <b>King Squid</b>"},
     { "id": "dq2.beran.kill200", "text": "Bestiary #200 · <b>Cold Boulder</b>"},
@@ -3950,7 +4310,7 @@
     { "id": "dq2.beran.15", "text": "Cabinet alongside the shelf · Pointy Hat"},
     "#Shrine North of Beran",
     "Leave town on foot and head north toward the lake. Stay on the southern side of the mountain barrier.",
-    { "id": "dq2.beran.16", "text": "West bank of the lake · Bronze Shield, Rapier and Full Moon Ring"},
+    { "id": "dq2.beran.16", "text": "West bank of the lake · Bronze Shield, Rapier and Full Moon Ring", "sparkles": [ [ "50", 196, 911 ] ]},
     "Enter the shrine from the south. Walk left off the central path before climbing to the building.",
     { "id": "dq2.beran.17", "text": "Look in the yellow flowers directly south of the building’s west entrance · 2,300 G"},
     { "id": "dq2.beran.18", "text": "West roadside monument · Search its base · Dieamend"},
@@ -3971,7 +4331,12 @@
    "floors": {
     "#Monarch’s Isle to Beran": [ "spark", "secret", "town"],
     "#Shrine North of Beran": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    37,
+    38,
+    40
+   ]
   },
   {
    "chapter": "The fourth heir",
@@ -3980,24 +4345,24 @@
    "lines": [
     "#Beran · Southern cape and eastern water",
     "Zoom to Beran, leave town and walk south to the last patch of trees before the tip.",
-    { "id": "dq2.burrowell.1", "text": "Forest at the southern tip · Seed of Luck, Moonwort Bulb and Seed of Strength"},
+    { "id": "dq2.burrowell.1", "text": "Forest at the southern tip · Seed of Luck, Moonwort Bulb and Seed of Strength", "sparkles": [ [ "49", 268, 1048 ] ]},
     "Walk north along the east coast to the ring.",
-    { "id": "dq2.burrowell.3", "text": "Enter the ring · Discovery only", "spot": "27 · East coast clearing on Beran’s continent"},
+    { "id": "dq2.burrowell.3", "text": "Enter the ring · Discovery only", "spot": "27 · East coast clearing on Beran’s continent", "secret": [ 22, 328, 918 ]},
     "Zoom back to Beran for the ship. Sail down the west side, round the southern tip and follow the east coast. Check the ring in the sea SE of the mainland.",
-    { "id": "dq2.burrowell.4", "text": "Centre barrel · 626 G", "spot": "26 · Sea rocks off the SE coast"},
+    { "id": "dq2.burrowell.4", "text": "Centre barrel · 626 G", "spot": "26 · Sea rocks off the SE coast", "secret": [ 21, 228, 1083 ]},
     { "id": "dq2.burrowell.5", "text": "Barrel to the south · Seed of Agility", "spot": "26 · Sea rocks off the SE coast"},
     { "id": "dq2.burrowell.6", "text": "Barrel on the NW side · Leather Dress", "spot": "26 · Sea rocks off the SE coast"},
-    { "id": "dq2.burrowell.7", "text": "Check the water off the east coast of Beran’s continent · Holy Water ×2, Magic Water and Angel Bell", "spot": "26 · Sea rocks off the SE coast"},
-    { "id": "dq2.burrowell.scroll23", "text": "Sail east to the separate island SE of Beran and land · Central sparkle · Wizard’s Staff and Fizzle-retardant Blouse · <b>Bazoom Scroll</b>", "spot": "26 · Sea rocks off the SE coast"},
+    { "id": "dq2.burrowell.7", "text": "Check the water off the east coast of Beran’s continent · Holy Water ×2, Magic Water and Angel Bell", "sparkles": [ [ null, 301, 945 ] ]},
+    { "id": "dq2.burrowell.scroll23", "text": "Sail east to the separate island SE of Beran and land · Central sparkle · Wizard’s Staff and Fizzle-retardant Blouse · <b>Bazoom Scroll</b>", "sparkles": [ [ "51", 412, 1069 ] ]},
     "#Southern continent · Burrowell",
     "Continue east across the southern ocean toward the land at the bottom centre of the map. If you lose your bearings, Zoom to the Pillar of the Winds and follow the coast south by ship to the peninsula.",
-    { "id": "dq2.burrowell.8", "text": "Open water a little west of the world map’s south midpoint · Sparring Suit and Strength Ring"},
+    { "id": "dq2.burrowell.8", "text": "Open water a little west of the world map’s south midpoint · Sparring Suit and Strength Ring", "sparkles": [ [ "52", 560, 1128 ] ]},
     "Land on the NW desert side of the southern landmass. Look for the ring in the sand.",
-    { "id": "dq2.burrowell.medal41", "text": "<b>Mini Medal #41</b> · Pot in the middle", "spot": "29 · Desert NW of Burrowell"},
+    { "id": "dq2.burrowell.medal41", "text": "<b>Mini Medal #41</b> · Pot in the middle", "spot": "29 · Desert NW of Burrowell", "secret": [ 27, 701, 1009 ]},
     { "id": "dq2.burrowell.9", "text": "Barrel NE of the pot · Seed of Stamina", "spot": "29 · Desert NW of Burrowell"},
-    { "id": "dq2.burrowell.10", "text": "Walk toward the western bridge · Trees south of the bridge near the tip · Medicinal Herb ×3 and Seed of Agility", "spot": "29 · Desert NW of Burrowell"},
-    { "id": "dq2.burrowell.11", "text": "Follow the road east into Burrowell. Watch the arrival scene and register the town for Zoom", "spot": "29 · Desert NW of Burrowell"},
-    { "id": "dq2.burrowell.12", "text": "Leave town. Follow the land SE to the last trees by the mountains · Antidotal Herb, Unsealant and Seed of Strength", "spot": "29 · Desert NW of Burrowell"},
+    { "id": "dq2.burrowell.10", "text": "Walk toward the western bridge · Trees south of the bridge near the tip · Medicinal Herb ×3 and Seed of Agility", "sparkles": [ [ "60", 691, 1070 ] ]},
+    { "id": "dq2.burrowell.11", "text": "Follow the road east into Burrowell. Watch the arrival scene and register the town for Zoom"},
+    { "id": "dq2.burrowell.12", "text": "Leave town. Follow the land SE to the last trees by the mountains · Antidotal Herb, Unsealant and Seed of Strength", "sparkles": [ [ "59", 808, 1093 ] ]},
     { "id": "dq2.burrowell.kill82", "text": "Bestiary #082 · <b>Muddy Hand</b>"},
     { "id": "dq2.burrowell.kill85", "text": "Bestiary #085 · <b>Sorcerer</b>"},
     { "id": "dq2.burrowell.kill101", "text": "Bestiary #101 · <b>Walking Corpse</b>"},
@@ -4016,7 +4381,12 @@
    "floors": {
     "#Beran · Southern cape and eastern water": [ "spark", "secret", "town"],
     "#Southern continent · Burrowell": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    38,
+    45,
+    39
+   ]
   },
   {
    "chapter": "The fourth heir",
@@ -4052,6 +4422,10 @@
     { "id": "dq2.arbour.14", "text": "Reequip Caradoc and Matilda. Set Matilda to Follow Orders and redistribute healing items"},
     { "id": "dq2.arbour.15", "text": "Zoom to Cannock and visit the king with both siblings for the optional scene"},
     "!<b>Departure check</b> · 42 medals · 23 scrolls · 122 bestiary entries on the route. "
+   ],
+   "places": [
+    38,
+    39
    ]
   },
   {
@@ -4061,25 +4435,25 @@
    "lines": [
     "#Galenholm to the far NE islands",
     "With four characters, Zoom to Galenholm and board. Sail east past the Shrine of Rain channel where you got the Gold Circlet. Round the north side of the forest where you found the two pots opposite the tower.",
-    { "id": "dq2.revelations.1", "text": "Where the mountains divide the coast NW of Cave of the Lake · Musk ×2, Coagulant ×2 and Rabbit Tail"},
-    { "id": "dq2.revelations.2", "text": "Continue east past the cave’s longitude to the offshore ring · Discovery only", "spot": "22 · Sea rocks NE of Cave of the Lake"},
-    { "id": "dq2.revelations.3", "text": "Follow the coast east and land on the isolated beach north of the Wellspring of the Hero · Seed of Strength, Antidotal Herb ×2 and Seed of Agility", "spot": "22 · Sea rocks NE of Cave of the Lake"},
+    { "id": "dq2.revelations.1", "text": "Where the mountains divide the coast NW of Cave of the Lake · Musk ×2, Coagulant ×2 and Rabbit Tail", "sparkles": [ [ "53", 451, 157 ] ]},
+    { "id": "dq2.revelations.2", "text": "Continue east past the cave’s longitude to the offshore ring · Discovery only", "spot": "22 · Sea rocks NE of Cave of the Lake", "secret": [ 23, 522, 144 ]},
+    { "id": "dq2.revelations.3", "text": "Follow the coast east and land on the isolated beach north of the Wellspring of the Hero · Seed of Strength, Antidotal Herb ×2 and Seed of Agility", "sparkles": [ [ "54", 1079, 167 ] ]},
     "Continue around the NE end of the continent. Look for a lake edged with purple ground behind the mountains. Land on its north side.",
-    { "id": "dq2.revelations.4", "text": "Above the poison-ringed lake · Antidotal Herb, Dazzle-me-not and Ruinous Shield · Cursed"},
+    { "id": "dq2.revelations.4", "text": "Above the poison-ringed lake · Antidotal Herb, Dazzle-me-not and Ruinous Shield · Cursed", "sparkles": [ [ "57", 1005, 249 ] ]},
     { "id": "dq2.revelations.5", "text": "Board and sail to the small shrine island in the bay east of the lake · Follow the outside path north to the slime · Two pots · Seed of Agility and Seed of Stamina"},
-    { "id": "dq2.revelations.6", "text": "Sail a short way NE from the shrine · Centre barrel · Sage’s Elixir", "spot": "23 · Offshore ring NE of the Shrine of Revelations"},
-    { "id": "dq2.revelations.7", "text": "Continue NE to the easternmost of the tiny islands. Land for Oaken Club, Stone Hardhat and Unsealant ×2", "spot": "23 · Offshore ring NE of the Shrine of Revelations"},
-    { "id": "dq2.revelations.8", "text": "On the way back check the water between the islands and the shrine · Magic Water, Silk Robe and Scholar’s Cap", "spot": "23 · Offshore ring NE of the Shrine of Revelations"},
+    { "id": "dq2.revelations.6", "text": "Sail a short way NE from the shrine · Centre barrel · Sage’s Elixir", "spot": "23 · Offshore ring NE of the Shrine of Revelations", "secret": [ 24, 1097, 211 ]},
+    { "id": "dq2.revelations.7", "text": "Continue NE to the easternmost of the tiny islands. Land for Oaken Club, Stone Hardhat and Unsealant ×2", "sparkles": [ [ "55", 1172, 155 ] ]},
+    { "id": "dq2.revelations.8", "text": "On the way back check the water between the islands and the shrine · Magic Water, Silk Robe and Scholar’s Cap", "sparkles": [ [ "56", 1164, 200 ] ]},
     { "id": "dq2.revelations.kill196", "text": "Bestiary #196 · <b>Gargoyle</b>"},
     { "id": "dq2.revelations.kill197", "text": "Bestiary #197 · <b>Merman</b>"},
     "#East coast · Island south of Midenhall",
     "Sail south along the mainland’s east coast. When level with the mountains just NE of Midenhall, land on the isolated strip between the ridge and the sea.",
-    { "id": "dq2.revelations.9", "text": "Coastal sparkle · Medicinal Herb and Special Medicine"},
+    { "id": "dq2.revelations.9", "text": "Coastal sparkle · Medicinal Herb and Special Medicine", "sparkles": [ [ "58", 1089, 371 ] ]},
     "Continue south to the large island directly below Midenhall. Land on its NE tip. If sea enemies are too strong, flee and move along the shore on foot.",
-    { "id": "dq2.revelations.medal43", "text": "<b>Mini Medal #43</b> · Check both pots in the centre · Medal and Tombola Ticket ×6", "spot": "24 · Clearing at the island’s NE tip"},
-    { "id": "dq2.revelations.10", "text": "Walk west across the northern hills · NW coast · Chimaera Wing, Angel Bell and Seed of Life", "spot": "24 · Clearing at the island’s NE tip"},
-    { "id": "dq2.revelations.11", "text": "Follow the west coast south · SW corner · Unsealant ×2, Seed of Defence and Dieamend", "spot": "24 · Clearing at the island’s NE tip"},
-    { "id": "dq2.revelations.12", "text": "Walk east along the southern edge · Rocks in the SE · Wayfarer’s Clothes, 254 G and Seed of Agility", "spot": "24 · Clearing at the island’s NE tip"},
+    { "id": "dq2.revelations.medal43", "text": "<b>Mini Medal #43</b> · Check both pots in the centre · Medal and Tombola Ticket ×6", "spot": "24 · Clearing at the island’s NE tip", "secret": [ 28, 1071, 487 ]},
+    { "id": "dq2.revelations.10", "text": "Walk west across the northern hills · NW coast · Chimaera Wing, Angel Bell and Seed of Life", "sparkles": [ [ "67", 1032, 475 ] ]},
+    { "id": "dq2.revelations.11", "text": "Follow the west coast south · SW corner · Unsealant ×2, Seed of Defence and Dieamend", "sparkles": [ [ "68", 992, 528 ] ]},
+    { "id": "dq2.revelations.12", "text": "Walk east along the southern edge · Rocks in the SE · Wayfarer’s Clothes, 254 G and Seed of Agility", "sparkles": [ [ "69", 1065, 533 ] ]},
     { "id": "dq2.revelations.kill94", "text": "Bestiary #094 · <b>Heedoo Voodoo</b>"},
     { "id": "dq2.revelations.kill95", "text": "Bestiary #095 · <b>Rampage</b>"},
     "#Shrine South of Midenhall · Portal",
@@ -4087,7 +4461,7 @@
     { "id": "dq2.revelations.14", "text": "Barrel by the portal · Leather Armour"},
     { "id": "dq2.revelations.15", "text": "Use the portal to Shrine North of Rippleport · Break both pots in this landing area · Tombola Ticket ×6 and Seed of Strength"},
     "Take the portal back and leave the shrine. Board on the south coast and sail SW. Look just west of the small patch of land with purple swamp for a ring on the water.",
-    { "id": "dq2.revelations.16", "text": "Stand at the southern rowboat and search immediately east of it · Seed of Luck", "spot": "25 · Sea rocks SW of Shrine South of Midenhall"},
+    { "id": "dq2.revelations.16", "text": "Stand at the southern rowboat and search immediately east of it · Seed of Luck", "spot": "25 · Sea rocks SW of Shrine South of Midenhall", "secret": [ 29, 1047, 640 ]},
     { "id": "dq2.revelations.17", "text": "Walk straight north from that boat toward the rocks · Search the ground below the western rocks · Magic Water", "spot": "25 · Sea rocks SW of Shrine South of Midenhall"},
     { "id": "dq2.revelations.18", "text": "Search NW of the central rocks · Coral Hairpin", "spot": "25 · Sea rocks SW of Shrine South of Midenhall"},
     { "id": "dq2.revelations.medal44", "text": "<b>Mini Medal #44</b> · Search next to the rock in the NE corner", "spot": "25 · Sea rocks SW of Shrine South of Midenhall"},
@@ -4102,7 +4476,11 @@
    "floors": {
     "#Galenholm to the far NE islands": [ "spark", "secret", "town"],
     "#East coast · Island south of Midenhall": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    41,
+    47
+   ]
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4152,7 +4530,12 @@
    "floors": {
     "#Shipwright’s Shrine to Zahan": [ "spark", "secret", "town"],
     "#Gaggle Rock · South of Beran": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    42,
+    43,
+    44
+   ]
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4196,7 +4579,11 @@
    },
    "floors": {
     "#Shrine of Flames · From Gwaelin’s Gate": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    45,
+    46
+   ]
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4210,9 +4597,9 @@
     { "id": "dq2.dirkandor.1", "text": "Follow the passage back SE · Corner pot · Tombola Ticket ×2"},
     "#Dirkandor · Outside the east gate",
     "Exit east and walk out onto the island. Stay on foot.",
-    { "id": "dq2.dirkandor.2", "text": "Just east of town · Iron Lance and Bronze Armour"},
-    { "id": "dq2.dirkandor.3", "text": "Follow the coast SE into the ring · Discovery only", "spot": "31 · Clearing SE of Dirkandor"},
-    { "id": "dq2.dirkandor.4", "text": "Continue into the lower half of the island. Follow the south side west · Seed of Wisdom and Seed of Luck", "spot": "31 · Clearing SE of Dirkandor"},
+    { "id": "dq2.dirkandor.2", "text": "Just east of town · Iron Lance and Bronze Armour", "sparkles": [ [ "71", 1061, 765 ] ]},
+    { "id": "dq2.dirkandor.3", "text": "Follow the coast SE into the ring · Discovery only", "spot": "31 · Clearing SE of Dirkandor", "secret": [ 30, 1064, 797 ]},
+    { "id": "dq2.dirkandor.4", "text": "Continue into the lower half of the island. Follow the south side west · Seed of Wisdom and Seed of Luck", "sparkles": [ [ "70", 992, 807 ] ]},
     { "id": "dq2.dirkandor.kill110", "text": "Bestiary #110 · <b>Miasma</b>"},
     { "id": "dq2.dirkandor.kill111", "text": "Bestiary #111 · <b>Battering Ram</b>"},
     { "id": "dq2.dirkandor.kill112", "text": "Bestiary #112 · <b>Whackanape</b>"},
@@ -4251,7 +4638,10 @@
    },
    "floors": {
     "#Dirkandor · Outside the east gate": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    48
+   ]
   },
   {
    "chapter": "Under the sea",
@@ -4282,6 +4672,10 @@
     { "id": "dq2.faerie.kill245", "text": "Bestiary #245 · <b>Belial</b>"},
     { "id": "dq2.faerie.8", "text": "Walk behind the throne · Search the ground · Seed of Agility"},
     "!<b>Departure check</b> · 46 medals · 29 scrolls · 144 bestiary entries on the route. "
+   ],
+   "places": [
+    6,
+    49
    ]
   },
   {
@@ -4345,6 +4739,11 @@
     { "id": "dq2.mersea.30", "text": "Back in Mersea walk north to Royal Square · Receive the <b>Magic Key</b>"},
     { "id": "dq2.mersea.31", "text": "After the return to the palace walk toward the exit to hear the request for seven living memories"},
     "!<b>Departure check</b> · 47 medals · 29 scrolls · 155 bestiary entries on the route. "
+   ],
+   "places": [
+    43,
+    50,
+    51
    ]
   },
   {
@@ -4380,6 +4779,11 @@
     { "id": "dq2.blue.scroll31", "text": "Open the blue chest downstairs · <b>Bounce Scroll</b>"},
     { "id": "dq2.blue.12", "text": "Zoom to Oasis · Inside the inn open the blue chest · Meteorite Bracer"},
     "!<b>Departure check</b> · 47 medals · 31 scrolls · 156 bestiary entries on the route. "
+   ],
+   "places": [
+    49,
+    3,
+    1
    ]
   },
   {
@@ -4391,9 +4795,9 @@
     "Zoom to Burrowell. Walk to the eastern house and open the blue door.",
     { "id": "dq2.blue-sea.1", "text": "Search the room · Tombola Ticket ×2"},
     "Board the ship. Sail SE from Burrowell to the ring of rocks.",
-    { "id": "dq2.blue-sea.2", "text": "Blue chest · Pirate King’s Pendant", "spot": "28 · Rock ring SE of Burrowell"},
+    { "id": "dq2.blue-sea.2", "text": "Blue chest · Pirate King’s Pendant", "spot": "28 · Rock ring SE of Burrowell", "secret": [ 26, 769, 1127 ]},
     "Zoom back to Burrowell. Sail NE to the island north of the Yggdrasil tree and land.",
-    { "id": "dq2.blue-sea.3", "text": "Blue chest · Rabbit Suit", "spot": "30 · Island NE of Burrowell"},
+    { "id": "dq2.blue-sea.3", "text": "Blue chest · Rabbit Suit", "spot": "30 · Island NE of Burrowell", "secret": [ 25, 873, 1074 ]},
     "#Zahan and Beran",
     { "id": "dq2.blue-sea.4", "text": "Zoom to Zahan · Go into the northern building and unlock the blue room · Subtle Shuttle"},
     { "id": "dq2.blue-sea.5", "text": "Zoom to Beran · At the inn enter the SE room behind the blue door and check its NE corner · Tombola Ticket ×7"},
@@ -4413,7 +4817,12 @@
    },
    "floors": {
     "#Burrowell and the two islands": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    45,
+    42,
+    48
+   ]
   },
   {
    "chapter": "The Magic Key",
@@ -4450,6 +4859,13 @@
     "Zoom to Rimuldar and enter the inn. Unlock the blue room.",
     { "id": "dq2.blue-alf.scroll33", "text": "Search inside the locked room · <b>Snub Scroll</b>"},
     "!<b>Departure check</b> · 48 medals · 33 scrolls · 156 bestiary entries on the route. "
+   ],
+   "places": [
+    24,
+    22,
+    25,
+    26,
+    27
    ]
   },
   {
@@ -4481,7 +4897,13 @@
    },
    "floors": {
     "#Craggy Cave · SW of Tantegel": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    30,
+    32,
+    33,
+    34
+   ]
   },
   {
    "chapter": "The Magic Key",
@@ -4490,15 +4912,15 @@
    "lines": [
     "#Moonahan · West coast",
     "Zoom to Moonahan and board the ship. Follow the coastline west and turn south with it.",
-    { "id": "dq2.inner.1", "text": "Coastal sparkle · Black Bandana, Boomerang and 122 G"},
+    { "id": "dq2.inner.1", "text": "Coastal sparkle · Black Bandana, Boomerang and 122 G", "sparkles": [ [ "61", 582, 507 ] ]},
     "Sail west to the tiny island and land.",
-    { "id": "dq2.inner.2", "text": "Red chest · 1,400 G", "spot": "21 · Island west of Moonahan"},
+    { "id": "dq2.inner.2", "text": "Red chest · 1,400 G", "spot": "21 · Island west of Moonahan", "secret": [ 31, 535, 505 ]},
     { "id": "dq2.inner.medal50", "text": "<b>Mini Medal #50</b> · Blue chest beside the red one", "spot": "21 · Island west of Moonahan"},
     "#Rimuldar to Gwaelin’s Gate Pass",
     "Sail NW toward Rimuldar. Look for the small island SE of the town.",
-    { "id": "dq2.inner.3", "text": "Island sparkle · 9 G"},
-    { "id": "dq2.inner.4", "text": "Keep going NW toward the coast · Rapier, Feathered Cap and Light Shield"},
-    { "id": "dq2.inner.5", "text": "Turn NE into the pocket of water between Dreamer’s Lake and Gwaelin’s Gate Pass, SW of the pass · Ten Ton Toupee, Seed of Stamina and Seed of Defence"},
+    { "id": "dq2.inner.3", "text": "Island sparkle · 9 G", "sparkles": [ [ "76", 494, 447 ] ]},
+    { "id": "dq2.inner.4", "text": "Keep going NW toward the coast · Rapier, Feathered Cap and Light Shield", "sparkles": [ [ "62", 471, 419 ] ]},
+    { "id": "dq2.inner.5", "text": "Turn NE into the pocket of water between Dreamer’s Lake and Gwaelin’s Gate Pass, SW of the pass · Ten Ton Toupee, Seed of Stamina and Seed of Defence", "sparkles": [ [ "63", 609, 319 ] ]},
     "#Isle of the Monarch of Medals",
     "Zoom to the island. Open the two blue chests in the manor, then speak to the Monarch.",
     { "id": "dq2.inner.6", "text": "Tombola Ticket ×10"},
@@ -4514,7 +4936,11 @@
    "floors": {
     "#Moonahan · West coast": [ "spark", "secret", "town"],
     "#Rimuldar to Gwaelin’s Gate Pass": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    10,
+    37
+   ]
   },
   {
    "chapter": "The Water Sigil",
@@ -4549,6 +4975,11 @@
     { "id": "dq2.water.7", "text": "Talk to the Mermaid Queen to mark the next destination"},
     "!<b>Optional Tombola</b> · The stall is open. First and second prizes are Mercury’s Rapier and Dragontail Whip. Spend the tickets you’ve collected before buying any from the item shop.",
     "!<b>Departure check</b> · 50 medals · 36 scrolls · 163 bestiary entries on the route. Four sigils acquired."
+   ],
+   "places": [
+    11,
+    10,
+    50
    ]
   },
   {
@@ -4559,21 +4990,21 @@
     "#North of Beran · Eastern river",
     "Zoom to Beran and board the ship. Sail north across the open sea to the mountainous coast. Look for two river mouths on the south side of that landmass. Start at the eastern one.",
     "!<b>Optional early visit</b> · Save before landing. The enemies here are tougher than those around Moonahan. If a single group is draining your supplies, use Padfoot and skip the hunts.",
-    { "id": "dq2.slewse.1", "text": "Land on the west bank at the river mouth · Forest by the mountain · Dazzle-me-not and Antidotal Herb"},
+    { "id": "dq2.slewse.1", "text": "Land on the west bank at the river mouth · Forest by the mountain · Dazzle-me-not and Antidotal Herb", "sparkles": [ [ "83", 398, 879 ] ]},
     "Board again and sail upriver past the bridge. Land on the west bank by the desert and enter the clearing in the hills.",
-    { "id": "dq2.slewse.2", "text": "SE barrel · Wayfarer’s Clothes", "spot": "32 · Desert clearing west of Slewse"},
+    { "id": "dq2.slewse.2", "text": "SE barrel · Wayfarer’s Clothes", "spot": "32 · Desert clearing west of Slewse", "secret": [ 32, 331, 750 ]},
     { "id": "dq2.slewse.medal51", "text": "<b>Mini Medal #51</b> · NE barrel in the same clearing", "spot": "32 · Desert clearing west of Slewse"},
-    { "id": "dq2.slewse.3", "text": "On foot go north through the gap between the mountains · West edge of the forest · Seed of Luck, Antidotal Herb ×2 and Seed of Stamina", "spot": "32 · Desert clearing west of Slewse"},
+    { "id": "dq2.slewse.3", "text": "On foot go north through the gap between the mountains · West edge of the forest · Seed of Luck, Antidotal Herb ×2 and Seed of Stamina", "sparkles": [ [ "88", 343, 699 ] ]},
     "#Western river · Around the mountains",
     "Return to the ship. Sail back out to sea and follow the coast west to the tiny offshore island.",
-    { "id": "dq2.slewse.4", "text": "Land on the small island · Chimaera Wing, Musk and Seed of Defence"},
+    { "id": "dq2.slewse.4", "text": "Land on the small island · Chimaera Wing, Musk and Seed of Defence", "sparkles": [ [ "82", 290, 844 ] ]},
     "Sail north into the western river.",
-    { "id": "dq2.slewse.5", "text": "Land west of the bridge and check the hills · Strong Medicine ×2 and Seed of Agility"},
+    { "id": "dq2.slewse.5", "text": "Land west of the bridge and check the hills · Strong Medicine ×2 and Seed of Agility", "sparkles": [ [ "84", 362, 841 ] ]},
     "Reboard and sail as far north as the river allows. Land on the left bank. Go NW past the poison swamp to get around the mountains.",
-    { "id": "dq2.slewse.6", "text": "West edge of the northern hills · Stone Hardhat, Scale Shield and Chain Sickle"},
-    { "id": "dq2.slewse.7", "text": "Follow the hills east to the narrow strip beyond the M-shaped river · Magic Water ×2 and Wizard’s Robe"},
+    { "id": "dq2.slewse.6", "text": "West edge of the northern hills · Stone Hardhat, Scale Shield and Chain Sickle", "sparkles": [ [ "87", 222, 699 ] ]},
+    { "id": "dq2.slewse.7", "text": "Follow the hills east to the narrow strip beyond the M-shaped river · Magic Water ×2 and Wizard’s Robe", "sparkles": [ [ "86", 285, 703 ] ]},
     "Stay on foot. Continue east through the forest past the lake. Enter the clearing at the far eastern edge of the trees.",
-    { "id": "dq2.slewse.8", "text": "Two pots in the middle · Seed of Wisdom and Seed of Strength", "spot": "33 · Forest clearing east of the lake"},
+    { "id": "dq2.slewse.8", "text": "Two pots in the middle · Seed of Wisdom and Seed of Strength", "spot": "33 · Forest clearing east of the lake", "secret": [ 33, 442, 726 ]},
     { "id": "dq2.slewse.scroll37", "text": "Search the bag hanging from the eastern tree · <b>Snoop Scroll</b>", "spot": "33 · Forest clearing east of the lake"},
     "!<b>Teach Snoop to Matilda now.</b> Cast it inside rooms to make hidden treasure sparkle. It’s especially useful when you know a room still has loot but can’t see a container.",
     "#Regional encounters",
@@ -4611,7 +5042,11 @@
    "floors": {
     "#North of Beran · Eastern river": [ "spark", "secret", "town"],
     "#Western river · Around the mountains": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    38,
+    54
+   ]
   },
   {
    "chapter": "Slewse and the Soul Sigil",
@@ -4620,13 +5055,13 @@
    "lines": [
     "#Midenhall to the Pillar of Winds",
     "Zoom to Midenhall and board the ship. Stay on the surface. Follow the west coast into the inlet.",
-    { "id": "dq2.shallows.1", "text": "Water west of Midenhall · Silk Apron and Silver Tiara"},
-    { "id": "dq2.shallows.2", "text": "Follow the coast to the isolated beach west of Leftwyne · Land for Wayfarer’s Clothes, Rapier and Tombola Ticket ×6"},
+    { "id": "dq2.shallows.1", "text": "Water west of Midenhall · Silk Apron and Silver Tiara", "sparkles": [ [ "65", 934, 385 ] ]},
+    { "id": "dq2.shallows.2", "text": "Follow the coast to the isolated beach west of Leftwyne · Land for Wayfarer’s Clothes, Rapier and Tombola Ticket ×6", "sparkles": [ [ "64", 767, 360 ] ]},
     "!<b>Save aboard ship.</b> The beach SE of the Pillar of Winds has much stronger enemies. Grab the sparkle and get back aboard. Leave the local hunts for later.",
-    { "id": "dq2.shallows.3", "text": "Beach SE of the tower · Dazzle-me-not, Seed of Wisdom and Seed of Defence"},
+    { "id": "dq2.shallows.3", "text": "Beach SE of the tower · Dazzle-me-not, Seed of Wisdom and Seed of Defence", "sparkles": [ [ "90", 782, 752 ] ]},
     "#Burrowell and Yggdrasil’s Arbour",
     "Zoom to Burrowell and board again. On the world map find the circular island north of the crossing between Burrowell and Yggdrasil’s Arbour. Sail toward the middle of the triangle formed by those three landmarks.",
-    { "id": "dq2.shallows.scroll39", "text": "Surface sparkle between the three islands · Also Noble Garb and 416 G · <b>Lightning Scroll</b>"},
+    { "id": "dq2.shallows.scroll39", "text": "Surface sparkle between the three islands · Also Noble Garb and 416 G · <b>Lightning Scroll</b>", "sparkles": [ [ null, 833, 1023 ] ]},
     { "id": "dq2.shallows.kill201", "text": "Bestiary #201 · <b>Handsome Crab</b>"},
     { "id": "dq2.shallows.kill202", "text": "Bestiary #202 · <b>Boat-Borer</b>"},
     { "id": "dq2.shallows.kill203", "text": "Bestiary #203 · <b>Squidzilla</b>"},
@@ -4634,22 +5069,22 @@
     { "id": "dq2.shallows.kill207", "text": "Bestiary #207 · <b>Sea Scorpion</b>"},
     "#Shallow water · Northern coast",
     "Zoom to the Shrine of Revelations. Board the ship, sail SE and use Lorelei’s Harp to dive. Stay in the shallows. If you see a moving purple ship, entering it adds a Zoom stop. Leave before fighting its boss.",
-    { "id": "dq2.shallows.4", "text": "Seabed SE of the shrine · Hermes’ Hat and Gustarang"},
+    { "id": "dq2.shallows.4", "text": "Seabed SE of the shrine · Hermes’ Hat and Gustarang", "sparkles": [ [ "80U", 1164, 347 ] ]},
     "For each new Zoom stop, surface first. Board again and dive off the indicated coast.",
-    { "id": "dq2.shallows.5", "text": "Shrine South of Midenhall · Dive east of the shrine · Angel Bell ×2, Magic Water and Oomph Powder"},
-    { "id": "dq2.shallows.6", "text": "Cave of the Lake · Dive NE of the cave · Wizard’s Staff and Phial of Water ×3"},
-    { "id": "dq2.shallows.7", "text": "Galenholm · Dive NW of the port · 881 G, Noble Garb and 1,267 G"},
+    { "id": "dq2.shallows.5", "text": "Shrine South of Midenhall · Dive east of the shrine · Angel Bell ×2, Magic Water and Oomph Powder", "sparkles": [ [ "81U", 1164, 610 ] ]},
+    { "id": "dq2.shallows.6", "text": "Cave of the Lake · Dive NE of the cave · Wizard’s Staff and Phial of Water ×3", "sparkles": [ [ "79U", 577, 122 ] ]},
+    { "id": "dq2.shallows.7", "text": "Galenholm · Dive NW of the port · 881 G, Noble Garb and 1,267 G", "sparkles": [ [ "78U", 107, 198 ] ]},
     "#Mersea to the medal island",
-    { "id": "dq2.shallows.8", "text": "Mersea · Dive SE of town · Plain Clothes, Bronze Knife and Dragon Scale"},
-    { "id": "dq2.shallows.9", "text": "Mermaids’ Sanctuary · Dive NW of the entrance · 248 G, Silver Platter and Pink Pearl"},
-    { "id": "dq2.shallows.10", "text": "Faerie Palace · Dive just SW of the palace · Dragon Scale, Dragon Shield and Dieamend"},
+    { "id": "dq2.shallows.8", "text": "Mersea · Dive SE of town · Plain Clothes, Bronze Knife and Dragon Scale", "sparkles": [ [ "72U", 235, 1166 ] ]},
+    { "id": "dq2.shallows.9", "text": "Mermaids’ Sanctuary · Dive NW of the entrance · 248 G, Silver Platter and Pink Pearl", "sparkles": [ [ "73U", 408, 980 ] ]},
+    { "id": "dq2.shallows.10", "text": "Faerie Palace · Dive just SW of the palace · Dragon Scale, Dragon Shield and Dieamend", "sparkles": [ [ "77U", 514, 325 ] ]},
     "Zoom to the Isle of the Monarch of Medals and dive on the west side.",
-    { "id": "dq2.shallows.11", "text": "West of the island · Holy Water ×3, Divine Dagger and Dieamend"},
-    { "id": "dq2.shallows.12", "text": "Follow the coast south and round the SW corner · Examine the living memory south of the island"},
+    { "id": "dq2.shallows.11", "text": "West of the island · Holy Water ×3, Divine Dagger and Dieamend", "sparkles": [ [ "74U", 84, 580 ] ]},
+    { "id": "dq2.shallows.12", "text": "Follow the coast south and round the SW corner · Examine the living memory south of the island", "sparkles": [ [ "M1", 121, 641 ] ]},
     "#Lighthouse · North shore",
     "Zoom to the Lighthouse. Sail NE and dive.",
-    { "id": "dq2.shallows.13", "text": "NE of the tower · Examine the second living memory"},
-    { "id": "dq2.shallows.14", "text": "Head west until directly north of the tower · Chain Whip, Choker and Feathered Cap"},
+    { "id": "dq2.shallows.13", "text": "NE of the tower · Examine the second living memory", "sparkles": [ [ "M2", 413, 585 ] ]},
+    { "id": "dq2.shallows.14", "text": "Head west until directly north of the tower · Chain Whip, Choker and Feathered Cap", "sparkles": [ [ "75U", 350, 530 ] ]},
     "!<b>Underwater hunts</b> · Leave any blanks for later crossings. Deeper water and the far eastern seabed can wait.",
     { "id": "dq2.shallows.kill215", "text": "Bestiary #215 · <b>Enemy Anemone</b>"},
     { "id": "dq2.shallows.kill216", "text": "Bestiary #216 · <b>Cobra Conger</b>"},
@@ -4671,7 +5106,12 @@
     "#Shallow water · Northern coast": [ "spark", "secret", "town"],
     "#Mersea to the medal island": [ "spark", "secret", "town"],
     "#Lighthouse · North shore": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    41,
+    47,
+    36
+   ]
   },
   {
    "chapter": "Slewse and the Soul Sigil",
@@ -4736,7 +5176,13 @@
    },
    "floors": {
     "#Lighthouse to the underwater entrance": [ "spark", "secret", "town"]
-   }
+   },
+   "places": [
+    36,
+    52,
+    49,
+    51
+   ]
   }
  ]
 }
