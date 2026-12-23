@@ -354,8 +354,8 @@ function mappedRow(label,l){
  row.append(label,pin);return row
 }
 function cropFor(coords,wide){
- const size=wide?660:312,height=size*5/6;
- const start=(axis,span)=>Math.max(0,Math.min(1261-span,coords.reduce((s,c)=>s+c[axis],0)/coords.length-span/2));
+ const size=game.placeMap?(wide?680:274):(wide?660:312),height=size*5/6;
+ const start=(axis,span)=>Math.max(0,Math.min((game.placeMap&&axis===2?1283:1261)-span,coords.reduce((s,c)=>s+c[axis],0)/coords.length-span/2));
  return {size,height,x:start(1,size),y:start(2,height)}
 }
 function paintMap(){
@@ -365,6 +365,13 @@ function paintMap(){
  for(const [,cx,cy] of points){
   const ring=document.createElement('i');
   ring.style.cssText='left:'+100*(cx-x)/size+'%;top:'+100*(cy-y)/height+'%;width:'+(mapType==='place'?6200:4800)/size+'%;height:'+(mapType==='place'?6200:3500)/height+'%';
+  if(game.placeMap){
+   const approx=points[0][0]===null||/^M/.test(points[0][0]);
+   const w=approx?78:mapType==='place'?47:38;
+   ring.style.width=w*100/size+'%';
+   ring.style.height=(approx?w:mapType==='place'?w:32)*100/height+'%';
+   if(approx)ring.style.borderStyle='dashed'
+  }
   mapView.append(ring)
  }
  mapScale.textContent=wide?'Zoom in':'Zoom out'
@@ -372,11 +379,17 @@ function paintMap(){
 function showMap(coords,note,kind){
  mapType=kind;wide=false;
  const n=coords[0][0],place=kind==='place',secret=kind==='secret',lower=place?n>59:secret?n>80:n>=248;
- const url=game.map?(secret?game.secretMap:game.map):place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-sparkly-spots.png':sparkleURL;
- mapWidth=game.map?1261:place?1261*(lower?2496/2000:2999/2500):1261;
+ const url=place&&game.placeMap?game.placeMap:game.map?(secret?game.secretMap:game.map):place?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-2.png'):secret?(lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-secret-spots.png':'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/overworld-secret-spots.png'):lower?'https://www.realmofdarkness.net/dq/wp-content/img/hd2d/dq3/maps/alefgard-sparkly-spots.png':sparkleURL;
+ mapWidth=place&&game.placeMap?game.placeWidth:game.map?1261:place?1261*(lower?2496/2000:2999/2500):1261;
  points=game.map||kind==='sparkle'?coords:coords.map(([id,x,y])=>[id,x*1261/(lower?720:719),y*1261/(lower?720:719)]);
  q('#mapTitle').textContent=place?note:secret?'Secret spot · Map #'+n:n===null?'Unnumbered sparkle · Approximate location':(points.length>1?'Sparkles ':'Sparkle ')+points.map(p=>'#'+p[0]).join(', ');
  q('#mapNote').textContent=game.map?note:place?(lower?'Alefgard':'Main world')+' · Map #'+(lower?n-59:n):note;
+ if(game.placeMap){
+  const memory=n==='M1'||n==='M2';
+  const title=place?note:secret?'Secret spot · Map #'+n:memory?'Living memory · Approximate area':n===null?'Sparkle · Approximate area':(/U$/.test(n)?'Underwater sparkle':'Sparkle')+' · Map #'+n;
+  q('#mapTitle').textContent=title;
+  q('#mapNote').textContent=place?'World map · #'+n:secret?note.replace(/^\d+ · /,''):note;
+ }
  q('#mapSource').href=url;
  mapImage.alt=q('#mapTitle').textContent+' · Circled on the regional map';
  paintMap();
