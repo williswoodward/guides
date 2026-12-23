@@ -3601,6 +3601,7 @@
           "id": "dq1.rubiss.4",
           "text": "Defeat the Knight Aberrant · Ogre Shield · Search the treasure beyond him for <b>Erdrick’s Armour</b>"
         },
+        "!Equip <b>Erdrick’s Armour</b> now. You can walk back across the swamp safely. While wearing it, you can skip Safe Passage on poison swamps and electrified tiles.",
         {
           "id": "dq1.kill.109",
           "text": "Bestiary #109 · <b>Knight Aberrant</b>"
@@ -3664,7 +3665,7 @@
         },
         "#Wayfarer’s Inn · Southern coast",
         "The mountains block the coast from here. Zoom to Wayfarer’s Inn. Walk SW to the sea, then follow the shoreline south and around the bend to the east.",
-        "Cast Safe Passage before stepping onto the purple swamp. Keep the sea on your right and follow the coast east through the swamp.",
+        "Keep the sea on your right and follow the coast east through the purple swamp. Cast Safe Passage only if you’ve switched out of Erdrick’s Armour.",
         {
           "id": "dq1.spark.44",
           "text": "Sparkle in the marsh along the south shore · Hextract, Seed of Strength, Dieamend",
@@ -3717,7 +3718,7 @@
           "text": "Bestiary #095 · <b>Blue Dragon</b>"
         },
         "#Shrine of the Spirit · Armageddon",
-        "Retrace the coastal path south past the clearing. Head SW through the hills to the marsh. Cast Safe Passage again before crossing the poison. From the southern sparkle, walk north into the shrine. Check the rubble on the left near the entrance.",
+        "Retrace the coastal path south past the clearing. Head SW through the hills to the marsh. From the southern sparkle, walk north into the shrine. Check the rubble on the left near the entrance.",
         {
           "id": "dq1.medal.36",
           "text": "<b>Mini Medal #36</b> · Shrine of the Spirit 1F · Search the rubble NW of the entrance"
@@ -3958,7 +3959,7 @@
           "text": "West side of the hall · Cast Snoop and search the sunlit patch of floor south of the throne · Frazzled Feathers"
         },
         "#Dragonlord’s Castle · B2 and B3",
-        "Walk north to the throne surrounded by electrified tiles. After the scene, examine the back of the throne and descend to B1.",
+        "If you switched to Spiked Armour, put Erdrick’s Armour back on or cast Safe Passage. Walk north across the electrified tiles to the throne. After the scene, examine the back of the throne and descend to B1.",
         "On B1, walk south out of the tunnel. Take the long tunnel to the SW. At the fork near the bottom of the map, go south down to B2.",
         "On B2, walk north from the stairs into the first open room. Go straight north through it and open the <b>Ruinous Shield</b> chest.",
         "Return to the open room and take the west tunnel. Follow it north. At the first fork, keep north past the east turn. Follow the passage around to the fork in the NE corner.",
@@ -5776,7 +5777,7 @@
       [
         "Erdrick’s Armour",
         "up",
-        "Equip all four pieces at once for Erdrick’s Legacy."
+        "Prevents damage from poison swamps and electrified tiles. Restores HP as you walk. The armour alone gives these effects. Equip all four pieces together for Erdrick’s Legacy."
       ],
       [
         "Erdrick’s Shield",
