@@ -3111,7 +3111,12 @@
    "places": [
     1,
     44
-   ]
+   ],
+   "placePins": {
+    "#Midenhall Castle · 1F": 1,
+    "#Shipwright’s Shrine · West portal": 44,
+    "#Midenhall town · Well and building sites": 1
+   }
   },
   {
    "slug": "leftwyne",
@@ -3168,7 +3173,12 @@
    "places": [
     1,
     2
-   ]
+   ],
+   "placePins": {
+    "#Midenhall · The lake and the west road": 1,
+    "#Leftwyne road · Poison marsh": 2,
+    "#Leftwyne · Inn and equipment shop": 2
+   }
   },
   {
    "slug": "cannock",
@@ -3223,7 +3233,11 @@
    "places": [
     2,
     3
-   ]
+   ],
+   "placePins": {
+    "#Road north from Leftwyne · Desert edge": 3,
+    "#Cannock town · Shops and inn": 3
+   }
   },
   {
    "slug": "wellspring",
@@ -3283,7 +3297,11 @@
    "places": [
     3,
     4
-   ]
+   ],
+   "placePins": {
+    "#East of Cannock · Lake and bridge": 4,
+    "#Wellspring of the Hero · Main junction": 4
+   }
   },
   {
    "chapter": "The three kingdoms",
@@ -3350,7 +3368,12 @@
     5,
     6,
     7
-   ]
+   ],
+   "placePins": {
+    "#Cannock to Gwaelin’s Gate": 5,
+    "#Dreamer’s Lake · Forest pass": 6,
+    "#Cave of the Lake · B1": 7
+   }
   },
   {
    "chapter": "The three kingdoms",
@@ -3407,7 +3430,12 @@
    "places": [
     5,
     10
-   ]
+   ],
+   "placePins": {
+    "#Gwaelin’s Gate · Underground passage": 5,
+    "#South exit · Road to Moonahan": 10,
+    "#Moonahan · Inn, shops and church": 10
+   }
   },
   {
    "chapter": "The three kingdoms",
@@ -3485,7 +3513,14 @@
     10,
     12,
     13
-   ]
+   ],
+   "placePins": {
+    "#South bridge from Moonahan": 12,
+    "#Moonbrooke · SE fountain and outer corridor": 12,
+    "#East from Moonbrooke · Swamp Shrine": 13,
+    "#Swamp Shrine · Altar": 13,
+    "#Moonahan · The princess": 10
+   }
   },
   {
    "chapter": "The three kingdoms",
@@ -3538,7 +3573,14 @@
    "places": [
     11,
     14
-   ]
+   ],
+   "placePins": {
+    "#East bridge from Moonahan · Deserted Village": 11,
+    "#The western shrine and the royal marks": 14,
+    "#Red locks · Moonbrooke and the west clearing": 12,
+    "#Red locks · Midenhall and Shipwright’s Shrine": 1,
+    "#Red locks · Leftwyne, Cave of the Lake and Moonahan": 2
+   }
   },
   {
    "chapter": "Across the strait",
@@ -3607,7 +3649,11 @@
    "places": [
     10,
     15
-   ]
+   ],
+   "placePins": {
+    "#Moonahan to the east coast": 15,
+    "#Pillar of the Winds · 1F from the south": 15
+   }
   },
   {
    "chapter": "Across the strait",
@@ -3655,7 +3701,12 @@
    "places": [
     14,
     16
-   ]
+   ],
+   "placePins": {
+    "#Shrine West of Moonbrooke · West passage": 14,
+    "#The desert road to Oasis": 16,
+    "#Oasis · Inn and Tombola": 16
+   }
   },
   {
    "chapter": "Across the strait",
@@ -3720,7 +3771,12 @@
     16,
     17,
     18
-   ]
+   ],
+   "placePins": {
+    "#Oasis to the south tower": 17,
+    "#Southern Dragon’s Horn · 1F and 2F": 17,
+    "#Northern Dragon’s Horn · 1F to 4F": 18
+   }
   },
   {
    "chapter": "Across the strait",
@@ -3789,7 +3845,13 @@
     21,
     19,
     20
-   ]
+   ],
+   "placePins": {
+    "#North tower to the desert": 21,
+    "#Shrine North of Rippleport": 21,
+    "#Rippleport · West shops to the inn": 19,
+    "#Mountains North of Rippleport · Rescue": 20
+   }
   },
   {
    "chapter": "First voyages",
@@ -3836,7 +3898,11 @@
    "places": [
     19,
     37
-   ]
+   ],
+   "placePins": {
+    "#South along the coast · Dragon’s Horn": 17,
+    "#Isle of the Monarch of Medals · Five hidden medals": 37
+   }
   },
   {
    "chapter": "First voyages",
@@ -3866,7 +3932,10 @@
     36,
     28,
     35
-   ]
+   ],
+   "placePins": {
+    "#Between the towers and Moonbrooke": 36
+   }
   },
   {
    "chapter": "First voyages",
@@ -3927,7 +3996,14 @@
    "places": [
     24,
     23
-   ]
+   ],
+   "placePins": {
+    "#Rippleport to Galenholm": 24,
+    "#Galenholm · Docks and town": 24,
+    "#North shore · Forest across the channel": 31,
+    "#Galenholm to the hollow": 23,
+    "#Erdrick’s Hollow · Entrance floor": 23
+   }
   },
   {
    "chapter": "First voyages",
@@ -3971,7 +4047,10 @@
    ],
    "places": [
     22
-   ]
+   ],
+   "placePins": {
+    "#Tantegel · Shops, inn and church": 22
+   }
   },
   {
    "chapter": "Alefgard",
@@ -4041,7 +4120,14 @@
     25,
     26,
     27
-   ]
+   ],
+   "placePins": {
+    "#Tantegel to Kol": 25,
+    "#Kol · Hot spring and well": 25,
+    "#Kol to Quagmire Cave": 26,
+    "#Quagmire Cave · North to south": 26,
+    "#Rimuldar · Inside the moat": 27
+   }
   },
   {
    "chapter": "Alefgard",
@@ -4105,7 +4191,11 @@
    "places": [
     29,
     30
-   ]
+   ],
+   "placePins": {
+    "#From Rimuldar to the Rainbow Bridge": 29,
+    "#1F · East stairs and west tiles": 30
+   }
   },
   {
    "chapter": "Alefgard",
@@ -4146,7 +4236,10 @@
    ],
    "places": [
     31
-   ]
+   ],
+   "placePins": {
+    "#Shrine of Rain · 1F": 31
+   }
   },
   {
    "chapter": "Alefgard",
@@ -4209,7 +4302,13 @@
    "places": [
     33,
     34
-   ]
+   ],
+   "placePins": {
+    "#South from Galenholm": 33,
+    "#Damdara · Search the ruins": 33,
+    "#Palm clearing and southern woods": 34,
+    "#Cantlin · West side and bank": 34
+   }
   },
   {
    "chapter": "Alefgard",
@@ -4275,7 +4374,10 @@
    ],
    "places": [
     36
-   ]
+   ],
+   "placePins": {
+    "#1F · Outer corridors": 36
+   }
   },
   {
    "chapter": "The fourth heir",
@@ -4336,7 +4438,12 @@
     37,
     38,
     40
-   ]
+   ],
+   "placePins": {
+    "#Monarch’s Isle to Beran": 38,
+    "#Beran · Southern dock and shops": 38,
+    "#Shrine North of Beran": 40
+   }
   },
   {
    "chapter": "The fourth heir",
@@ -4386,7 +4493,12 @@
     38,
     45,
     39
-   ]
+   ],
+   "placePins": {
+    "#Beran · Southern cape and eastern water": 38,
+    "#Southern continent · Burrowell": 45,
+    "#Yggdrasil’s Arbour · Register the island": 39
+   }
   },
   {
    "chapter": "The fourth heir",
@@ -4426,7 +4538,13 @@
    "places": [
     38,
     39
-   ]
+   ],
+   "placePins": {
+    "#Beran · Southern dock": 38,
+    "#Cannock Castle and Beran inn": 3,
+    "#Yggdrasil’s Arbour · First clearing": 39,
+    "#Beran · Four party members": 38
+   }
   },
   {
    "chapter": "The fourth heir",
@@ -4480,7 +4598,12 @@
    "places": [
     41,
     47
-   ]
+   ],
+   "placePins": {
+    "#Galenholm to the far NE islands": 41,
+    "#East coast · Island south of Midenhall": 47,
+    "#Shrine South of Midenhall · Portal": 47
+   }
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4535,7 +4658,13 @@
     42,
     43,
     44
-   ]
+   ],
+   "placePins": {
+    "#Shipwright’s Shrine to Zahan": 42,
+    "#Monarch’s Isle · 45 medals": 37,
+    "#Gaggle Rock · South of Beran": 43,
+    "#Shipwright’s Shrine · Return to the mermaids": 44
+   }
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4583,7 +4712,11 @@
    "places": [
     45,
     46
-   ]
+   ],
+   "placePins": {
+    "#Burrowell · Surface and upper shops": 45,
+    "#Shrine of Flames · From Gwaelin’s Gate": 46
+   }
   },
   {
    "chapter": "The Sun and Moon Sigils",
@@ -4641,7 +4774,12 @@
    },
    "places": [
     48
-   ]
+   ],
+   "placePins": {
+    "#Shrine of Flames to Dirkandor · Rear passage": 48,
+    "#Dirkandor · Outside the east gate": 48,
+    "#Shrine of Rain and Gaggle Rock": 31
+   }
   },
   {
    "chapter": "Under the sea",
@@ -4676,7 +4814,11 @@
    "places": [
     6,
     49
-   ]
+   ],
+   "placePins": {
+    "#Dreamer’s Lake · Stone pier": 6,
+    "#Faerie Palace · 1F and the left stairs": 49
+   }
   },
   {
    "chapter": "Under the sea",
@@ -4744,7 +4886,12 @@
     43,
     50,
     51
-   ]
+   ],
+   "placePins": {
+    "#Gaggle Rock to Mersea": 50,
+    "#Mersea · Royal Square": 50,
+    "#Mermaid’s Sanctuary · 1F and western descent": 51
+   }
   },
   {
    "chapter": "The Magic Key",
@@ -4784,7 +4931,13 @@
     49,
     3,
     1
-   ]
+   ],
+   "placePins": {
+    "#Faerie Palace": 49,
+    "#Cannock Castle": 3,
+    "#Midenhall Castle · East vault": 1,
+    "#Moonbrooke and Oasis": 12
+   }
   },
   {
    "chapter": "The Magic Key",
@@ -4822,7 +4975,12 @@
     45,
     42,
     48
-   ]
+   ],
+   "placePins": {
+    "#Burrowell and the two islands": 45,
+    "#Zahan and Beran": 42,
+    "#Shrine shortcuts and Dirkandor": 48
+   }
   },
   {
    "chapter": "The Magic Key",
@@ -4866,7 +5024,13 @@
     25,
     26,
     27
-   ]
+   ],
+   "placePins": {
+    "#Galenholm and the Shrine of Rain": 24,
+    "#Tantegel town and castle": 22,
+    "#Kol and Quagmire Cave": 26,
+    "#Rimuldar": 27
+   }
   },
   {
    "chapter": "The Magic Key",
@@ -4903,7 +5067,12 @@
     32,
     33,
     34
-   ]
+   ],
+   "placePins": {
+    "#Dragonlord’s Castle · Two B2 branches": 30,
+    "#Craggy Cave · SW of Tantegel": 32,
+    "#Damdara and Cantlin": 33
+   }
   },
   {
    "chapter": "The Magic Key",
@@ -4940,7 +5109,12 @@
    "places": [
     10,
     37
-   ]
+   ],
+   "placePins": {
+    "#Moonahan · West coast": 10,
+    "#Rimuldar to Gwaelin’s Gate Pass": 5,
+    "#Isle of the Monarch of Medals": 37
+   }
   },
   {
    "chapter": "The Water Sigil",
@@ -4980,7 +5154,12 @@
     11,
     10,
     50
-   ]
+   ],
+   "placePins": {
+    "#Deserted Village · West house": 11,
+    "#Moonahan · Underground hideout": 10,
+    "#Mersea · Royal Square": 50
+   }
   },
   {
    "chapter": "Slewse and the Soul Sigil",
@@ -5046,7 +5225,12 @@
    "places": [
     38,
     54
-   ]
+   ],
+   "placePins": {
+    "#North of Beran · Eastern river": 54,
+    "#Western river · Around the mountains": 54,
+    "#Slewse · Chapel and fountain": 54
+   }
   },
   {
    "chapter": "Slewse and the Soul Sigil",
@@ -5111,7 +5295,14 @@
     41,
     47,
     36
-   ]
+   ],
+   "placePins": {
+    "#Midenhall to the Pillar of Winds": 15,
+    "#Burrowell and Yggdrasil’s Arbour": 39,
+    "#Shallow water · Northern coast": 41,
+    "#Mersea to the medal island": 37,
+    "#Lighthouse · North shore": 36
+   }
   },
   {
    "chapter": "Slewse and the Soul Sigil",
@@ -5182,7 +5373,11 @@
     52,
     49,
     51
-   ]
+   ],
+   "placePins": {
+    "#Lighthouse to the underwater entrance": 52,
+    "#Faerie Palace and Mermaids’ Sanctuary": 49
+   }
   }
  ]
 }
