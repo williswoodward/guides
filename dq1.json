@@ -4031,12 +4031,13 @@
           "id": "dq1.dragonlord.18",
           "text": "Medicinal Herb, Waistband and Seed of Magic"
         },
+        "!<b>Stop before approaching the throne.</b> From the treasure room, head south toward the glowing warp tile. Activate it before walking toward the Dragonlord.",
         {
           "id": "dq1.dragonlord.19",
-          "text": "Watch the B6 scene and activate the warp back to the entrance"
+          "text": "Step onto the glowing floor in SE B6 and choose Yes. Take the portal back to 1F to unlock the shortcut."
         },
         "#Medal Citadel · Achievement check",
-        "Take the shortcut out and Zoom to the Citadel.",
+        "Leave the castle from 1F and Zoom to the Medal Citadel.",
         {
           "id": "dq1.dragonlord.20",
           "text": "40 medals · Collect the Gringham Whip · Medal Maniac"
@@ -4061,7 +4062,8 @@
           "id": "dq1.dragonlord.24",
           "text": "Accept the Dragonlord’s offer first · Dealing with the Devil"
         },
-        "You wake up in Rimuldar. Return to the castle and use the shortcut again. Refuse the offer this time.",
+        "In Rimuldar, check that Erdrick’s Sword is equipped. Zoom back to the castle and use the 1F portal to return to B6. Approach the throne and refuse the offer both times.",
+        "!<b>Portal inactive?</b> Use a save from B6 if you have one. Otherwise take the stairs behind the 1F throne. On B3 take the NW stairs, then on B4 take the far NE stairs. Skip the treasure detours. On B5 head for the SE stairs to B6.",
         "!<b>First form</b> · Keep MP for the second fight. Use Wild Side and attack with Erdrick’s Sword. Use Meditation between hits if you need to conserve MP.",
         {
           "id": "dq1.dragonlord.25",
