@@ -3952,13 +3952,13 @@
           "id": "dq1.dragonlord.4",
           "text": "Search the central spur from the left · Seed of Wisdom"
         },
-        "Return upstairs and enter the throne room.",
+        "Return to 1F. At the hallway fork, go south, follow the bend and walk north into the open central hall. Stop before the electrified tiles.",
         {
           "id": "dq1.dragonlord.5",
-          "text": "Inspect the cracked floor left of the throne · Frazzled Feathers"
+          "text": "West side of the hall · Cast Snoop and search the sunlit patch of floor south of the throne · Frazzled Feathers"
         },
         "#Dragonlord’s Castle · B2 and B3",
-        "Stand behind the throne and examine it. Follow the passage down to B2.",
+        "Walk north to the throne surrounded by electrified tiles. After the scene, examine the back of the throne and take the hidden stairs toward B2.",
         {
           "id": "dq1.dragonlord.6",
           "text": "West and east chests · Ruinous Shield and Hapless Helm · Both cursed"
