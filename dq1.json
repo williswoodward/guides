@@ -3598,7 +3598,7 @@
         "Cast Safe Passage, cross the purple swamp and approach the knight.",
         {
           "id": "dq1.rubiss.4",
-          "text": "Defeat the Knight Aberrant · Search the treasure beyond him for <b>Erdrick’s Armour</b>"
+          "text": "Defeat the Knight Aberrant · Ogre Shield · Search the treasure beyond him for <b>Erdrick’s Armour</b>"
         },
         {
           "id": "dq1.kill.109",
@@ -3624,7 +3624,7 @@
         "!<b>Departure audit</b> · 35 medals · 22 scrolls · 103 bestiary entries if fully cleared."
       ],
       "floors": {
-        "#Damdara · Knight Aberrant": [
+        "#Damdara · East side of the ruins": [
           "map3"
         ]
       },
@@ -5884,6 +5884,11 @@
         "Faerie Foil",
         "up",
         "58 Attack. Equip for single targets (+22 over the Staff of Sentencing or +18 over the Spiked Steel Whip). Keep it after upgrading. Use it as an item in battle to cast Buff on yourself."
+      ],
+      [
+        "Ogre Shield",
+        "kit",
+        "97 Defence, the highest of any shield. Swap it in for physical attacks only. Erdrick’s Shield gives 12 less Defence but cuts elemental spells and breath damage by 25%."
       ]
     ],
     "prizes": [
