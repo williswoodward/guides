@@ -950,20 +950,39 @@ function syncState(state,label,warning=''){
  icon.querySelector('path').setAttribute('d',state==='error'?'M12 7v6m0 3v.1':state==='pending'?'M12 7v5l3 2':'M7.5 12l3 3 6-6');
  statusLine.textContent=warning;q('#killError').textContent=warning;
 }
+let needsRead=true,retryTimer,away=document.hidden;
 async function sync(){
- if(busy)return;busy=true;
+ if(busy)return;
+ clearTimeout(retryTimer);
+ busy=true;
  try{
- do{
- const job=queue[0];if(job&&!statusLine.textContent)syncState('pending','Saving');
- const r=await fetch(game.progress||'/progress',job?{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(job)}:{});
- if(!r.ok)throw Error();
- saved=new Set(await r.json());if(job)queue.shift();
- for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
- ready=true;count()
- }while(queue.length);
- syncState('ok','Synced');
- }catch{syncState('error','Sync failed',queue.length?'Changes haven’t synced. Keep this page open while we retry.':'Sync unavailable. Retrying automatically…')}
- finally{busy=false}
+  while(queue.length||needsRead){
+   const job=queue[0],url=game.progress||'/progress';
+   if(job){
+    if(!statusLine.textContent)syncState('pending','Saving');
+    const r=await fetch(url,{method:'PUT',headers:{'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(job)});
+    // A login redirect can return HTML with status 200. Never drop that edit.
+    if(r.status!==204 && (!r.ok||!Array.isArray(await r.json())))throw Error();
+    queue.shift();
+   }else{
+    needsRead=false;
+    try{
+     const r=await fetch(url);
+     if(!r.ok)throw Error();
+     const ids=await r.json();
+     if(!Array.isArray(ids))throw Error();
+     saved=new Set(ids);
+     // Keep edits made while this read was in flight.
+     for(const j of queue)j.done?saved.add(j.id):saved.delete(j.id);
+     ready=true;count();
+    }catch(err){needsRead=true;throw err}
+   }
+  }
+  syncState('ok','Synced');
+ }catch{
+  syncState('error','Sync failed',queue.length?'Changes haven’t synced. Keep this page open while we retry.':'Sync unavailable. Retrying automatically…');
+  retryTimer=setTimeout(sync,20000);
+ }finally{busy=false}
 }
 q('#info').onchange=killResults.onchange=main.onchange=q('#rows').onchange=e=>{
  const b=e.target,done=b.checked;
@@ -974,5 +993,19 @@ q('#info').onchange=killResults.onchange=main.onchange=q('#rows').onchange=e=>{
  count();sync()
 };
 onbeforeunload=e=>{if(queue.length){e.preventDefault();e.returnValue=true}};
-route();sync();onfocus=sync;setInterval(()=>{if(!document.hidden||queue.length)sync()},20000)
+function resumeGuide(){
+ if(document.hidden||!away)return;
+ away=false;
+ needsRead=true;
+ sync();
+}
+window.addEventListener('blur',()=>{away=true});
+window.addEventListener('focus',resumeGuide);
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden)away=true;
+ else resumeGuide();
+});
+window.addEventListener('pageshow',e=>{if(e.persisted)resumeGuide()});
+window.addEventListener('online',()=>{if(queue.length||needsRead)sync()});
+route();sync();
 </script></html>

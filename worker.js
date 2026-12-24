@@ -64,7 +64,16 @@ a:hover,a:focus-visible{background:#15947415}strong{display:block;font-size:1.2e
     await db.prepare('DELETE FROM progress WHERE player=? AND objective IN (?,?,?)').bind(email,...chestIds).run();
    }else await db.prepare(done?'INSERT OR IGNORE INTO progress VALUES (?,?)':'DELETE FROM progress WHERE player=? AND objective=?').bind(email,id).run();
   }else if(req.method!=='GET')return new Response(null,{status:405});
-  const rows=await db.prepare('SELECT objective FROM progress WHERE player=?').bind(email).all();
+  // Older open tabs still expect a full array after a save.
+  if(req.method==='PUT' && req.headers.get('Prefer')==='return=minimal')
+   return new Response(null,{status:204,headers});
+  // Bound both columns of the existing primary key. DQ III also has legacy IDs.
+  const rows=isTwo||isOne
+   ? await db.prepare('SELECT objective FROM progress WHERE player=? AND objective>=? AND objective<?')
+      .bind(email,isTwo?'dq2.':'dq1.',isTwo?'dq2/':'dq1/').all()
+   : await db.prepare(`SELECT objective FROM progress WHERE player=? AND objective<'dq1.'
+      UNION ALL SELECT objective FROM progress WHERE player=? AND objective>='dq1/' AND objective<'dq2.'
+      UNION ALL SELECT objective FROM progress WHERE player=? AND objective>='dq2/'`).bind(email,email,email).all();
   return Response.json([...new Set(rows.results.map(r=>chestIds.includes(r.objective)?chestIds[0]:r.objective).filter(id=>ids.has(id)))],{headers});
  }
 };
