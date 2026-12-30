@@ -1274,7 +1274,7 @@
     "name": "Kabuff",
     "place": "Shrine of Rain 3F · Climb to 3F and walk to the far west room · Chest",
     "from": [ "dq2.rain.scroll19"],
-    "advice": { "who": "Matilda", "when": "Hold", "why": "Once she joins, she can raise party defence while Caradoc handles healing."}
+    "advice": { "who": "Matilda", "when": "Hold", "why": "Caradoc learns Kabuff naturally at Lv 18. Once Matilda joins, she can cast it while he heals."}
    },
    {
     "id": "dq2.scrolls.20",
@@ -4283,8 +4283,8 @@
     { "id": "dq2.rain.kill91", "text": "Bestiary #091 · <b>Lump Mage</b>"},
     { "id": "dq2.rain.kill92", "text": "Bestiary #092 · <b>Stone Golem</b>"},
     "#4F · Two Winoceroses",
-    "Return to the east stairs. Teach Kabuff to an eligible caster and heal before climbing.",
-    "!<b>Winoceros pair</b> · Open with Kabuff. Try Swoosh against the group and Cattle Prod on one target. Heal after a critical hit even with defence up.",
+    "Return to the east stairs. Heal before climbing. Save the Kabuff Scroll for Matilda. Caradoc learns Kabuff naturally at Lv 18.",
+    "!<b>Winoceros pair</b> · Have Caradoc open with Kabuff, then heal as needed. Use Peronel’s Swoosh against both and focus Gawain’s Cattle Prod on one. Heal after a critical hit even with defence up.",
     { "id": "dq2.rain.6", "text": "Climb to 4F and beat the pair"},
     { "id": "dq2.rain.kill239", "text": "Bestiary #239 · <b>Winoceros</b>"},
     { "id": "dq2.rain.7", "text": "Go west · Pots under the stairs · Strong Medicine ×3 and Magic Water ×2"},
@@ -4293,7 +4293,7 @@
     { "id": "dq2.rain.8", "text": "Continue south into the SW room · Search the middle of the patterned floor · Robe of Serenity"},
     { "id": "dq2.rain.9", "text": "Go east through the junction and turn north into the east room · Chest against its west side · Dream Blade"},
     { "id": "dq2.rain.scroll20", "text": "Return to the southern junction. Go north and follow the chapel’s left side · Chest · <b>Reheal Scroll</b>"},
-    "!<b>Togrus Immensus</b> · Cast Kabuff, lower his attack with Attack Attacker if available and use Helm Splitter to reduce defence. Keep everyone healthy enough for a group hit.",
+    "!<b>Togrus Immensus</b> · Have Caradoc cast Kabuff. Lower his attack with Attack Attacker if available and use Helm Splitter to reduce defence. Keep everyone healthy enough for a group hit.",
     { "id": "dq2.rain.10", "text": "Approach the summit marker and win the fight · Finish the scenes for the <b>Echo Flute</b>"},
     { "id": "dq2.rain.kill240", "text": "Bestiary #240 · <b>Togrus Immensus</b>"},
     { "id": "dq2.rain.11", "text": "Search right behind the statue of Rubiss · Holy Talisman"},
@@ -4601,7 +4601,7 @@
     { "id": "dq2.arbour.12", "text": "Back up one junction. Take the west path to the tree · Obtain the <b>Yggdrasil Leaf</b> and return to Beran"},
     "#Beran · Four party members",
     { "id": "dq2.arbour.13", "text": "After the scenes speak to the Aged Priest again · <b>Priest’s Missive</b> and Matilda joins permanently"},
-    "!<b>Saved scrolls · Matilda</b> · Teach her Buff, Bang, Sap, Kasap and Kabuff now. All five scrolls are hers alone.",
+    "!<b>Saved scrolls · Matilda</b> · Teach her Buff, Bang, Sap, Kasap and Kabuff now. Caradoc already knows Kabuff, so either of them can cover party defence.",
     { "id": "dq2.arbour.14", "text": "Reequip Caradoc and Matilda. Set Matilda to Follow Orders and redistribute healing items"},
     { "id": "dq2.arbour.15", "text": "Zoom to Cannock and visit the king with both siblings for the optional scene"},
     "!<b>Departure check</b> · 42 medals · 23 scrolls · 122 bestiary entries on the route. "
