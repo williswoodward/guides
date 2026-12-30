@@ -1162,7 +1162,7 @@
     "name": "Undead Undoer",
     "place": "Moonbrooke NE room · Take the right branch to the ghost · Chest",
     "from": [ "dq2.moonbrooke.scroll3"],
-    "advice": { "who": "Gawain", "when": "One copy", "why": "His physical damage makes him the better undead hunter. Only he gets the enhanced version."}
+    "advice": { "who": "Gawain", "when": "One copy", "why": "Use it against undead now. Later, the Soul Sigil lets Gawain turn it into Pearly Gates, which hits all enemies and is especially strong against undead."}
    },
    {
     "id": "dq2.scrolls.4",
@@ -1281,14 +1281,14 @@
     "name": "Reheal",
     "place": "Shrine of Rain 5F · Return to the southern junction. Go north and follow the chapel’s left side · Chest",
     "from": [ "dq2.rain.scroll20"],
-    "advice": { "who": "Peronel", "when": "One copy", "why": "She gets the enhanced version. Matilda learns the basic spell naturally."}
+    "advice": { "who": "Peronel", "when": "One copy", "why": "Matilda learns Reheal naturally. Later, the Soul Sigil lets Peronel turn Reheal into Remidheal for stronger HP regeneration."}
    },
    {
     "id": "dq2.scrolls.21",
     "name": "Demon Demeaner",
     "place": "Damdara · From the intact house go east through the ruins to the locked chest · Barrel next to it",
     "from": [ "dq2.damdara.scroll21"],
-    "advice": { "who": "Gawain", "when": "One copy", "why": "Your main physical attacker also gets the exclusive enhanced version against demons."}
+    "advice": { "who": "Gawain", "when": "One copy", "why": "Use Demon Demeaner against demons now. Later, the Soul Sigil lets Gawain turn it into Quadraslash, which hits all enemies."}
    },
    {
     "id": "dq2.scrolls.22",
@@ -5441,7 +5441,12 @@
     "!<b>Mariella · Around Lv 35</b> · Keep Magic Barrier up and put your strongest physical attacks into Mariella even when she calls help. Use group damage to thin the reinforcements. Watch for Bounce before targeting her with spells.",
     { "id": "dq2.iniquity.18", "text": "Defeat Mariella · <b>Soul Sigil</b>"},
     { "id": "dq2.iniquity.kill253", "text": "Bestiary #253 · <b>Mariella</b>"},
-    "!<b>All five sigils</b> · The Soul Sigil raises maximum HP. Below half HP, hold the enhancement button shown in the battle menu to see stronger options and their MP costs.",
+    "!<b>All five sigils</b> · The Soul Sigil raises maximum HP. At 50% HP or less, highlight an eligible spell or ability and hold the button shown in the battle menu to see its souped-up form and MP cost. Confirm while holding it.",
+    "!<b>Above half HP</b> · Each character has two ways to unlock these options. The first effect enables attacks, the second enables support skills.",
+    "Gawain · Focus Pocus for attacks like Demon Demeaner → Quadraslash. Two stages of increased defence for support.",
+    "Caradoc · Dodgy Dance for attacks. Reheal for support.",
+    "Peronel · Wild Side for attacks. Snap, Crackle, Poof for support like Reheal → Remidheal.",
+    "Matilda · Dodgy Dance for attacks. Absorb Magic for support.",
     "#Faerie Palace and Mermaids’ Sanctuary",
     { "id": "dq2.iniquity.19", "text": "Zoom to Faerie Palace and talk to the Dream-Whisperer · Spirit Bracer and Sage’s Elixir ×2"},
     { "id": "dq2.iniquity.20", "text": "Zoom to Mermaids’ Sanctuary and descend to B3 · Walk to the cleared SE corner and search the bare earth · Psyche Swiper"},
