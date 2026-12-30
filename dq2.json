@@ -3104,7 +3104,7 @@
    "chapter": "The Prince of Cannock",
    "lines": [
     "#Midenhall Castle · 1F",
-    "!<b>Lv 1</b> · On Dragon Quest difficulty, compare the suggested levels with the Prince of Midenhall’s level. Take normal fights as you explore. If you’re below the range but winning comfortably, keep going.",
+    "!<b>Lv 1 on entry</b> · On Dragon Quest difficulty, compare the Prince of Midenhall’s level with the range as you arrive. Boss levels are estimates for the fight itself. If you’re winning comfortably, keep going even below the range.",
     "!<b>Helpful Settings</b> · Turn on treasure chests and secret spots. You’ll still need to search floors, pots and furniture. Skip coloured locks for now.",
     "From the throne, go south down the stairs. Turn right and circle behind the staircase.",
     { "id": "dq2.midenhall.tile", "text": "Search the square floor tile immediately right of the pillar · Seed of Magic"},
@@ -3166,7 +3166,7 @@
    "chapter": "The Prince of Cannock",
    "lines": [
     "#Midenhall · The lake and the west road",
-    "!<b>Lv 2–3</b> · Take the fights along the road. If ordinary packs repeatedly leave you one hit from defeat, stay near Midenhall’s inn for one level, then try again.",
+    "!<b>Lv 2–3 on entry</b> · Take the fights along the road. If ordinary packs repeatedly leave you one hit from defeat, stay near Midenhall’s inn for one level, then try again.",
     "Leave town and walk NW to the first blue sparkle.",
     "!<b>Bestiary</b> · Use Log kill or B anywhere. Bestiary checks are optional for achievements.",
     { "id": "dq2.leftwyne.first", "text": "Just NW of town · Seed of Luck and Medicinal Herb", "sparkles": [ [ "1", 995, 378 ] ]},
@@ -3229,7 +3229,7 @@
    "chapter": "The Prince of Cannock",
    "lines": [
     "#Road north from Leftwyne · Desert edge",
-    "!<b>Lv 3–5</b> · If you can get from Leftwyne to the desert on a few heals, keep going. If you’re burning through herbs, fight just outside Leftwyne until your next level and rest at the inn.",
+    "!<b>Lv 3–5 on entry</b> · If you can get from Leftwyne to the desert on a few heals, keep going. If you’re burning through herbs, fight just outside Leftwyne until your next level and rest at the inn.",
     { "id": "dq2.cannock.wing", "text": "Leave Leftwyne and head NNW along the road · Sparkle just left of the road · Chimaera Wing", "sparkles": [ [ "6", 814, 303 ] ]},
     "Continue toward Cannock. Before entering town, turn SW into the sand and walk into the pulsing ring.",
     { "id": "dq2.cannock.head", "text": "Open the central chest · Hardwood Headwear", "spot": "3 · Desert SW of Cannock", "secret": [ 3, 758, 279 ]},
@@ -3288,7 +3288,7 @@
    "chapter": "The Prince of Cannock",
    "lines": [
     "#East of Cannock · Lake and bridge",
-    "!<b>Lv 4–6</b> · Rest in Cannock before leaving. If you’re handling the road comfortably, go straight in. If you need to heal after every hit, take a few fights near Cannock first.",
+    "!<b>Lv 4–6 on entry</b> · Rest in Cannock before leaving. If you’re handling the road comfortably, go straight in. If you need to heal after every hit, take a few fights near Cannock first.",
     "Rest at Cannock’s inn. At the feather sign, top up to three Chimaera Wings and carry a few Antidotal Herbs. You’ll find a fourth wing in the cave.",
     "Leave Cannock and walk east toward the lake. Stay on this side of the bridge.",
     { "id": "dq2.wellspring.bridge", "text": "Just NE of the lake, near the bridge · Copper Sword, Musk and Medicinal Herb", "sparkles": [ [ "7", 874, 258 ] ]},
@@ -3353,7 +3353,7 @@
    "title": "Gwaelin’s Gate and Cave of the Lake",
    "lines": [
     "#Cannock to Gwaelin’s Gate",
-    "!<b>Lv 6–8 · Approach</b> · The road and cave will give both princes experience. Don’t wait for Caradoc to match your level. If he’s taking heavy hits, equip your spare armour before leaving.",
+    "!<b>Lv 6–8 on entry</b> · The road and cave will give both princes experience. Don’t wait for Caradoc to match your level. If he’s taking heavy hits, equip your spare armour before leaving.",
     "Leave Cannock and follow the road west. Bring healing herbs on both princes and at least one Chimaera Wing. Put Caradoc on Follow Orders.",
     { "id": "dq2.lake.1", "text": "Show the pass to the guards at Gwaelin’s Gate"},
     { "id": "dq2.lake.2", "text": "Walk south to the portal. At the Shrine of Flames search directly in front of the middle portal · Seed of Life"},
@@ -3428,7 +3428,7 @@
    "title": "Gwaelin’s Gate · Underground passage to Moonahan",
    "lines": [
     "#Gwaelin’s Gate · Underground passage",
-    "!<b>Lv 8–10</b> · If you won the cave fight, carry on. Heal both princes before the tunnel and take the encounters on the way south.",
+    "!<b>Lv 8–10 on entry</b> · If you won the cave fight, carry on. Heal both princes before the tunnel and take the encounters on the way south.",
     "Use a Chimaera Wing to return to Gwaelin’s Gate and approach the guards.",
     { "id": "dq2.moonahan.1", "text": "After the scene check the barrel in the NE corner · 62 G"},
     { "id": "dq2.moonahan.2", "text": "Go down into the passage. Head south and enter the first room on the left · Necklace of Immunity"},
@@ -3491,7 +3491,7 @@
    "title": "Moonbrooke · The ruins, Swamp Shrine and the princess",
    "lines": [
     "#South bridge from Moonahan",
-    "!<b>Lv 9–11</b> · Explore the ruins first. If you’re repeatedly running out of MP on the way there, fight near Moonahan for one level and rest at the inn.",
+    "!<b>Lv 9–11 on entry</b> · Explore the ruins first. If you’re repeatedly running out of MP on the way there, fight near Moonahan for one level and rest at the inn.",
     "Rest in Moonahan and buy a Chimaera Wing if you have none. Leave by the south side and cross the bridge directly south of town. Turn SW, then follow the foot of the mountains west.",
     { "id": "dq2.moonbrooke.1", "text": "Enter the ring where the mountains end · Discovery only", "spot": "10 · Clearing at the end of the ridge", "secret": [ 10, 605, 589 ]},
     { "id": "dq2.moonbrooke.2", "text": "Walk NW from the ring to the forest sparkle · Dazzle-me-not ×2 and Antidotal Herb ×2", "sparkles": [ [ "17", 592, 544 ] ]},
@@ -3578,7 +3578,7 @@
    "title": "Deserted Village, the royal marks and the Thief’s Key",
    "lines": [
     "#East bridge from Moonahan · Deserted Village",
-    "!<b>Lv 11–13</b> · Give your new caster spare protection. The red-key circuit gives the party time to catch up. Skip extra fights if everyone survives a full enemy turn.",
+    "!<b>Lv 10–12 on entry</b> · Give your new caster spare protection. The red-key circuit gives the party time to catch up. Skip extra fights if everyone survives a full enemy turn.",
     "Leave Moonahan and follow the river east. Cross the bridge east of town and keep walking east to the ring.",
     { "id": "dq2.thief.1", "text": "Bag hanging from the centre tree · 307 G", "spot": "9 · Tree north of the Deserted Village", "secret": [ 9, 728, 499 ]},
     { "id": "dq2.thief.2", "text": "Barrels NW of the tree · Holy Water ×3 and Dazzle-me-not ×2", "spot": "9 · Tree north of the Deserted Village"},
@@ -3640,7 +3640,7 @@
    "title": "Pillar of the Winds · Both climbs and the Windbraker",
    "lines": [
     "#Moonahan to the east coast",
-    "!<b>Lv 13–15</b> · Take the regular fights on both climbs. If the first floor is already draining your MP, clear a few groups near the entrance and rest in Moonahan. Reassess after one level.",
+    "!<b>Lv 12–14 on entry</b> · Take the regular fights on both climbs. If the first floor is already draining your MP, clear a few groups near the entrance and rest in Moonahan. Reassess after one level.",
     "Rest at Moonahan. Leave east toward the Deserted Village bridge. This time stay on the near bank and turn north. Cross the next bridge, then walk north to the tip.",
     { "id": "dq2.winds.1", "text": "Far NE end of the coast · Wizard’s Staff, Silk Robe and 323 G", "sparkles": [ [ "24", 715, 372 ] ]},
     "Head south along the beach. This is a long walk down the coast. When the beach curves west, enter the ring.",
@@ -3684,7 +3684,7 @@
     { "id": "dq2.winds.18", "text": "Follow the inner wall SW to the barrels at the south end · Tangleweb and 58 G"},
     "#5F · Lumpfather and the way down",
     "Retrace the last two staircases to 4F. Walk west to the middle stairs. Climb to 5F and stop before approaching the monster NW of you.",
-    "!<b>Lv 16 · Lumpfather</b> · Heal fully. Lumpfather acts twice and Swoosh can hit everyone. If he slows the party, heal early. Try Sap or Helm Splitter, Caradoc’s Zap and Peronel’s Crackle. Have one caster heal when needed.",
+    "!<b>Lumpfather · Around Lv 15</b> · Heal fully. Lumpfather acts twice and Swoosh can hit everyone. If he slows the party, heal early. Try Sap or Helm Splitter, Caradoc’s Zap and Peronel’s Crackle. Have one caster heal when needed.",
     { "id": "dq2.winds.19", "text": "Approach NW and defeat Lumpfather"},
     { "id": "dq2.winds.kill229", "text": "Bestiary #229 · <b>Lumpfather</b>"},
     { "id": "dq2.winds.20", "text": "After the scene take the north stairs down twice · 3F chest · Top Hat"},
@@ -3714,7 +3714,7 @@
    "title": "Shrine West of Moonbrooke and Oasis",
    "lines": [
     "#Shrine West of Moonbrooke · West passage",
-    "!<b>Lv 15–17</b> · If the party handled the tower, move on. Take the desert fights as they come and save MP for healing.",
+    "!<b>Lv 14–16 on entry</b> · If the party handled the tower, move on. Take the desert fights as they come and save MP for healing.",
     "Zoom to Shrine West of Moonbrooke. Approach the guards with the Windbraker. Go through and walk west.",
     { "id": "dq2.oasis.medal17", "text": "<b>Mini Medal #17</b> · Pot at the first fork beyond the guards"},
     { "id": "dq2.oasis.1", "text": "Keep heading west. Turn north at the next opening · Chest · Magic Water"},
@@ -3768,7 +3768,7 @@
    "title": "Dragon’s Horn · South and north towers",
    "lines": [
     "#Oasis to the south tower",
-    "!<b>Lv 16–18</b> · You’ll fight on both climbs. If you need to retreat repeatedly, do one short loop on the south tower’s lower floors, rest in Oasis and return.",
+    "!<b>Lv 15–17 on entry</b> · You’ll fight on both climbs. If you need to retreat repeatedly, do one short loop on the south tower’s lower floors, rest in Oasis and return.",
     { "id": "dq2.horns.1", "text": "Leave Oasis and walk WNW toward the coast · Rapier, Holy Water ×2 and Tombola Ticket ×3", "sparkles": [ [ "29", 175, 625 ] ]},
     { "id": "dq2.horns.2", "text": "Turn north out of the desert · First forest · Unsealant ×2 and Seed of Luck", "sparkles": [ [ "30", 188, 552 ] ]},
     { "id": "dq2.horns.3", "text": "Keep going north to the river. Turn east into the trees just beyond the tower · Seed of Strength, Musk and Boomerang", "sparkles": [ [ "31", 162, 447 ] ]},
@@ -3839,7 +3839,7 @@
    "title": "Rippleport · Mountain rescue and the ship",
    "lines": [
     "#North tower to the desert",
-    "!<b>Lv 17–19</b> · Finish the town pickups and check equipment before deciding to train. If the mountain fights are draining you, fight just outside Rippleport for one level and rest.",
+    "!<b>Lv 16–18 on entry</b> · Finish the town pickups and check equipment before deciding to train. If the mountain fights are draining you, fight just outside Rippleport for one level and rest.",
     { "id": "dq2.rippleport.1", "text": "Evac from the north tower and go straight north into the forest · Moonwort Bulb ×2, Dazzle-me-not and Seed of Wisdom", "sparkles": [ [ "32", 149, 395 ] ]},
     "Turn NW into the ring on bare ground.",
     { "id": "dq2.rippleport.2", "text": "Central pot · Seed of Defence", "spot": "15 · Rocks NW of the north tower", "secret": [ 15, 110, 356 ]},
@@ -3878,7 +3878,7 @@
     "Rest and save in town. Leave NW and enter the mountains you passed. Walk north to the fork below the crowd.",
     { "id": "dq2.rippleport.22", "text": "Left branch · Pot · Moonwort Bulb"},
     { "id": "dq2.rippleport.23", "text": "Right branch · Barrel · Seed of Strength"},
-    "!<b>Lv 18 · Summit</b> · Have everyone target the same Gremlin so Twisted Sister can’t undo the damage. Try Flying Knee. Kill the second Gremlin, then Mummy Deerest, then Twisted Sister. Try Cattle Prod if learned.",
+    "!<b>Summit · Around Lv 18</b> · Have everyone target the same Gremlin so Twisted Sister can’t undo the damage. Try Flying Knee. Kill the second Gremlin, then Mummy Deerest, then Twisted Sister. Try Cattle Prod if learned.",
     { "id": "dq2.rippleport.24", "text": "Approach the group at the summit and win the fight"},
     { "id": "dq2.rippleport.kill230", "text": "Bestiary #230 · <b>Gremlin</b>"},
     { "id": "dq2.rippleport.kill231", "text": "Bestiary #231 · <b>Twisted Sister</b>"},
@@ -3915,7 +3915,7 @@
    "title": "Rippleport to the Isle of the Monarch of Medals",
    "lines": [
     "#South along the coast · Dragon’s Horn",
-    "!<b>Lv 18–20</b> · Sea encounters vary sharply. Stay near the planned coast and flee dangerous groups. One bad encounter offshore is no reason to stop for levels.",
+    "!<b>Lv 17–19 on entry</b> · Sea encounters vary sharply. Stay near the planned coast and flee dangerous groups. One bad encounter offshore is no reason to stop for levels.",
     "Start at Rippleport’s docks. Sail south hugging the coast toward the two tall towers across the strait. Look for the ring in the water SW of town, near the towers.",
     { "id": "dq2.monarch.medal22", "text": "<b>Mini Medal #22</b> · Break the centre pot", "spot": "16 · Sea rocks near Dragon’s Horn", "secret": [ 16, 169, 463 ]},
     { "id": "dq2.monarch.1", "text": "Find the man in white and search the ground SW of him · Pink Pearl", "spot": "16 · Sea rocks near Dragon’s Horn"},
@@ -3967,7 +3967,7 @@
    "title": "Inner sea · Lighthouse, Sanctum and Shrine of the Spirit",
    "lines": [
     "#Between the towers and Moonbrooke",
-    "!<b>Lv 18–20</b> · This is a short voyage. Keep your healing MP for the crossing and leave tough sea groups alone.",
+    "!<b>Lv 17–19 on entry</b> · This is a short voyage. Keep your healing MP for the crossing and leave tough sea groups alone.",
     "Zoom to Rippleport and board. Follow the coast south to the towers again. This time go through the strait into the bay east of them. Sail SE between the desert on the south shore and the northern coast.",
     { "id": "dq2.sanctum.1", "text": "In open water NE of Oasis · Silk Apron, Slime Earrings and Silver Platter", "sparkles": [ [ "45", 270, 555 ] ]},
     { "id": "dq2.sanctum.2", "text": "Sail east toward the island tower directly west of Moonbrooke. Enter the Lighthouse to register Zoom, then leave. Its story event needs another item."},
@@ -4001,7 +4001,7 @@
    "title": "Galenholm · Northern Alefgard and Erdrick’s Hollow",
    "lines": [
     "#Rippleport to Galenholm",
-    "!<b>Lv 18–19</b> · The shore and the hollow should give enough experience. If you need several heals after each pack, stay close to Galenholm’s inn for one level.",
+    "!<b>Lv 18–19 on entry</b> · The shore and the hollow should give enough experience. If you need several heals after each pack, stay close to Galenholm’s inn for one level.",
     "Zoom to Rippleport. Sail out east and angle NE toward the continent above the port. Check the water just off its western side.",
     { "id": "dq2.galenholm.1", "text": "Sea sparkle east of Rippleport · Holy Water ×2, 82 G and Gold Mail", "sparkles": [ [ "35", 232, 347 ] ]},
     "Follow the coast north to Galenholm, the port at the NW corner of Alefgard. Dock and go into town. Leave the Grave of Galen until you can unlock the black doors.",
@@ -4070,7 +4070,7 @@
    "title": "Tantegel · Town, castle and the Rainbow Drop",
    "lines": [
     "#Tantegel · Shops, inn and church",
-    "!<b>Lv 18–19</b> · This is a good time to compare armour. If the hollow was manageable, continue without training.",
+    "!<b>Lv 18–19 on entry</b> · This is a good time to compare armour. If the hollow was manageable, continue without training.",
     "Evac from the hollow and walk south into Tantegel. Start at the crossed swords sign.",
     { "id": "dq2.tantegel.1", "text": "Pot beside the weapon shop · Chimaera Wing"},
     { "shop": "Equipment shop", "offers": [ [ "Iron Mask", 3600 ], [ "Steel Helmet", 2200 ], [ "Warrior’s Armour", 4100 ] ]},
@@ -4118,7 +4118,7 @@
    "title": "Kol, Quagmire Cave and Rimuldar",
    "lines": [
     "#Tantegel to Kol",
-    "!<b>Lv 18–20</b> · Take the cave fights on the way to Rimuldar. If your healer runs dry before you reach the far exit, rest in Kol and try one more pass.",
+    "!<b>Lv 18–20 on entry</b> · Take the cave fights on the way to Rimuldar. If your healer runs dry before you reach the far exit, rest in Kol and try one more pass.",
     "Leave Tantegel on foot. Follow the northern shore east toward the tower you saw across the channel. Enter the Shrine of Rain to register it for Zoom. Continue east along the coast to the hot spring village at the far NE end of Alefgard.",
     { "id": "dq2.kol.1", "text": "Go past the village to the trees east of Kol · Unsealant ×2, Seed of Defence and Seed of Stamina", "sparkles": [ [ "39", 480, 261 ] ]},
     "#Kol · Hot spring and well",
@@ -4268,7 +4268,7 @@
    "title": "Shrine of Rain · The faeries and Echo Flute",
    "lines": [
     "#Shrine of Rain · 1F",
-    "!<b>Lv 20–21</b> · If the castle went smoothly, try the shrine now. If you can’t recover between hits, do the western Alefgard pickups next and return rested.",
+    "!<b>Lv 20–21 on entry</b> · If you left Dragonlord’s Castle at 20–21, go straight in rested. Aim for about 21 during the shrine fights. If you can’t heal fast enough, try the next section’s Damdara loop and return.",
     "Zoom to the Shrine of Rain NE of Tantegel. Bring the Faded Blade. Go north to the scene and enter the tower.",
     { "id": "dq2.rain.1", "text": "At the four-way crossing go west · Two pots · 54 G and Seed of Defence"},
     { "id": "dq2.rain.2", "text": "Cross to the east arm · Chest · Rousing Ring"},
@@ -4312,7 +4312,7 @@
    "title": "Western Alefgard · Damdara and Cantlin",
    "lines": [
     "#South from Galenholm",
-    "!<b>Lv 20–22</b> · If you’re catching up for the shrine, take the fights in the ruins. If you’re already comfortable, just collect the treasure.",
+    "!<b>Lv 20–22 on entry</b> · Take the normal fights through the ruins. If the shrine went smoothly, skip the extra Metal Slime hunt.",
     "Zoom to Galenholm. Walk south with the western sea on your right. Follow the land south past the mountains to the open ground west of Damdara.",
     "!<b>Craggy Cave</b> · Leave the cave SW of Tantegel for the Magic Key circuit. The two accessible seed pots are on the same trip as the locked treasure.",
     { "id": "dq2.damdara.1", "text": "Sparkle on the approach from the west · Chimaera Wing, Tangleweb and 37 G", "sparkles": [ [ "42", 236, 419 ] ]},
@@ -4382,7 +4382,7 @@
    "title": "Lighthouse · All four staircases and the Star Sigil",
    "lines": [
     "#1F · Outer corridors",
-    "!<b>Lv 25–28</b> · Use the separate climbs to gain experience. Rest between climbs if needed. If ordinary groups are still overwhelming, try a short Metal Slime hunt in Damdara.",
+    "!<b>Lv 21–23 on entry</b> · Start the climbs now. Take the ordinary fights on the way up and rest between climbs. If groups keep forcing you out, try one level in Damdara’s ruins before returning.",
     "Zoom to the Lighthouse registered on the first voyage. If you missed it, sail SE from Rippleport into the bay between the two towers and Moonbrooke. Land at the island tower west of Moonbrooke. Bring Magic Water and the Echo Flute.",
     "Each climb starts from the central room on 1F. Use Holy Protection if the regular encounters are draining MP.",
     { "id": "dq2.lighthouse.1", "text": "From the entrance go east and then north. At the first junction turn west and follow the passage south · Chest · Cower Ring"},
@@ -4434,7 +4434,7 @@
     { "id": "dq2.lighthouse.28", "text": "Take the eastern of the two stairs down · Barrels · Dazzle-me-not ×2 and 169 G"},
     "#Lighthouse · Guardian’s pursuit",
     "Go back up and take the other staircase. Follow the passage until you see the group ahead. Heal and equip the Holy Talisman on a reviver.",
-    "!<b>Nekomancer and four Gremlins</b> · Use fire protection and guard against instant death. Hit the group with Multislice and Crackle. Have Gawain finish one Gremlin at a time with Flying Knee. Once the adds are gone, switch Caradoc to Zap or Zapple and keep Peronel ready to heal.",
+    "!<b>Nekomancer and four Gremlins · Around Lv 24</b> · Use fire protection and guard against instant death. Hit the group with Multislice and Crackle. Have Gawain finish one Gremlin at a time with Flying Knee. Once the adds are gone, switch Caradoc to Zap or Zapple and keep Peronel ready to heal.",
     { "id": "dq2.lighthouse.29", "text": "Defeat the group and finish the scene · <b>Star Sigil</b>"},
     { "id": "dq2.lighthouse.kill242", "text": "Bestiary #242 · <b>Nekomancer</b>"},
     "!<b>Departure check</b> · 39 medals · 22 scrolls · 108 bestiary entries on the route. "
@@ -4452,7 +4452,7 @@
    "title": "Beran · Western sea, port and northern shrine",
    "lines": [
     "#Monarch’s Isle to Beran",
-    "!<b>Lv 26–28</b> · If you handled the Lighthouse, sail on. Flee dangerous sea packs. Check your sleep protection before spending time on levels.",
+    "!<b>Lv 23–25 on entry</b> · If you cleared the Lighthouse, sail on at your current level. Avoid costly sea fights and check sleep protection in town.",
     "Zoom to the Isle of the Monarch of Medals. Go inside and talk to the Monarch. At 39 medals you’re one short of the next scroll. If you prefer a single stop, wait until the return after Yggdrasil.",
     { "id": "dq2.prize.30", "text": "30 medals · Rabbit Ears"},
     { "id": "dq2.prize.35", "text": "35 medals · Agility Gilet"},
@@ -4519,7 +4519,7 @@
    "title": "Beran to Burrowell · Southern islands and the Arbour landing",
    "lines": [
     "#Beran · Southern cape and eastern water",
-    "!<b>Lv 27–29</b> · Register the travel stops while you have three characters. Flee hard ocean groups to conserve MP.",
+    "!<b>Lv 23–25 on entry</b> · This is a travel section. No level gain is expected. Register the stops and conserve MP on the water.",
     "Zoom to Beran, leave town and walk south to the last patch of trees before the tip.",
     { "id": "dq2.burrowell.1", "text": "Forest at the southern tip · Seed of Luck, Moonwort Bulb and Seed of Strength", "sparkles": [ [ "49", 268, 1048 ] ]},
     "Walk north along the east coast to the ring.",
@@ -4575,9 +4575,9 @@
    "title": "Beran and Yggdrasil’s Arbour · Recruit Matilda",
    "lines": [
     "#Beran · Southern dock",
-    "!<b>Lv 27–29</b> · Rest and check status protection first. If the party shrinks, use the travel stops you registered and avoid training shorthanded.",
+    "!<b>Lv 23–25 on entry</b> · Rest before the dock fight. If sleep or spell sealing caused a loss, check your protection and medicine first. Skip training while shorthanded.",
     "Zoom to Beran. Rest and save. Equip sleep protection and give every character Strong Medicine. Move anything you’ll need for travel off Caradoc.",
-    "!<b>Level 28 · Brute Bat</b> · It can act twice, put you to sleep and seal spells. Try Attack Attacker followed by Cattle Prod. Have Caradoc use Zapple or Lightning Slash and Peronel heal. Use the medicine if Fizzle lands.",
+    "!<b>Brute Bat · Around Lv 23</b> · It can act twice, put you to sleep and seal spells. Try Attack Attacker followed by Cattle Prod. Have Caradoc use Zapple or Lightning Slash and Peronel heal. Use the medicine if Fizzle lands.",
     { "id": "dq2.arbour.1", "text": "Speak to Caradoc on the southern dock and win the fight"},
     { "id": "dq2.arbour.kill241", "text": "Bestiary #241 · <b>Brute Bat</b>"},
     "#Cannock Castle and Beran inn",
@@ -4623,7 +4623,7 @@
    "title": "Northern coast · Shrine of Revelations and Midenhall",
    "lines": [
     "#Galenholm to the far NE islands",
-    "!<b>Lv 27–30</b> · Let the fourth member catch up during normal fights. Keep everyone equipped and skip long hunts if the weaker members survive a round.",
+    "!<b>Lv 23–25 on entry</b> · Compare the range with Midenhall. Let Matilda catch up in normal fights while you collect the coastal treasure.",
     "With four characters, Zoom to Galenholm and board. Sail east past the Shrine of Rain channel where you got the Gold Circlet. Round the north side of the forest where you found the two pots opposite the tower.",
     { "id": "dq2.revelations.1", "text": "Where the mountains divide the coast NW of Cave of the Lake · Musk ×2, Coagulant ×2 and Rabbit Tail", "sparkles": [ [ "53", 451, 157 ] ]},
     { "id": "dq2.revelations.2", "text": "Continue east past the cave’s longitude to the offshore ring · Discovery only", "spot": "22 · Sea rocks NE of Cave of the Lake", "secret": [ 23, 522, 144 ]},
@@ -4683,7 +4683,7 @@
    "title": "Zahan, Gaggle Rock and Shipwright’s Shrine",
    "lines": [
     "#Shipwright’s Shrine to Zahan",
-    "!<b>Lv 28–30</b> · Bring a group attack on more than one character. If packs are the problem, try changing weapons before grinding.",
+    "!<b>Lv 24–26 on entry</b> · Take the fights along the coast. Around 25 is a useful benchmark for the mermaid battles. Try group attacks before stopping to train.",
     "Zoom to Shipwright’s Shrine and board outside. Sail a short distance NE to the next island. Enter Zahan from the south.",
     { "id": "dq2.zahan.1", "text": "Enter the large central building for the meeting · Pot against the west wall · Tangleweb"},
     { "id": "dq2.zahan.2", "text": "Upstairs · SW room wall bag and SE room pot · 278 G and Seed of Stamina"},
@@ -4745,7 +4745,7 @@
    "title": "Burrowell and the Shrine of Flames · Sun Sigil",
    "lines": [
     "#Burrowell · Surface and upper shops",
-    "!<b>Lv 28–30</b> · No dedicated training needed if you handled the mermaid fights. Rest before the shrine.",
+    "!<b>Lv 25–27 on entry</b> · If the mermaid fights went smoothly, continue to Burrowell. Rest before the shrine. Around 26 is a useful target for the fight there.",
     "Zoom to Burrowell. If you arrive underground, take the stairs out to the surface first.",
     { "id": "dq2.sun.1", "text": "SW corner · Barrel beside the cart · Oaken Club"},
     { "id": "dq2.sun.2", "text": "Go north to the covered well · Pot · Dazzle-me-not"},
@@ -4798,7 +4798,7 @@
    "title": "Dirkandor · Royal trials and Moon Sigil",
    "lines": [
     "#Shrine of Flames to Dirkandor · Rear passage",
-    "!<b>Lv 29–31</b> · Try the trials rested. If you’re losing late in the sequence, conserve MP in the first two rounds. If basic hits are lethal, take a level outside town.",
+    "!<b>Lv 26–28 on entry</b> · Try the trials rested. Conserve MP in the early rounds. If the final round still overwhelms a healthy party, take one level outside town and retry.",
     "Return to the portals in the Shrine of Flames. Use the middle one. At the castle landing follow the passage north and then all the way west.",
     { "id": "dq2.dirkandor.scroll26", "text": "NW corner · Search both bookcases · <b>Service Call Scroll</b>"},
     { "id": "dq2.dirkandor.scroll27", "text": "Second bookcase in the same corner · <b>Muster Strength Scroll</b>"},
@@ -4831,7 +4831,7 @@
     { "id": "dq2.dirkandor.kill204", "text": "Bestiary #204 · <b>Hades Condor</b>"},
     { "id": "dq2.dirkandor.14", "text": "Round 2 · Two Smackanapes · Reduce incoming physical damage with Kabuff, then focus on one"},
     { "id": "dq2.dirkandor.kill135", "text": "Bestiary #135 · <b>Smackanape</b>"},
-    "!<b>Round 3 · Striking Sabrecat</b> · Wild Side can give it four attacks. Refresh Kabuff, lower its attack if possible and use Sap. Keep a second healer available during Wild Side.",
+    "!<b>Round 3 · Striking Sabrecat · Around Lv 28</b> · Wild Side can give it four attacks. Refresh Kabuff, lower its attack if possible and use Sap. Keep a second healer available during Wild Side.",
     { "id": "dq2.dirkandor.15", "text": "Win the final round and receive the <b>Moon Sigil</b>"},
     { "id": "dq2.dirkandor.kill244", "text": "Bestiary #244 · <b>Striking Sabrecat</b>"},
     "#Shrine of Rain and Gaggle Rock",
@@ -4862,7 +4862,7 @@
    "title": "Dreamer’s Lake and the Faerie Palace",
    "lines": [
     "#Dreamer’s Lake · Stone pier",
-    "!<b>Lv 30–32</b> · Fight the palace enemies while they’re available. If you’re already winning easily, finish the missing bestiary entries and move on.",
+    "!<b>Lv 27–29 on entry</b> · Take the palace encounters as you explore. If the party struggles to survive a round, fight near the palace entrance for one level before pushing upstairs.",
     "Zoom to Dreamer’s Lake, by the Cave of the Lake. Follow the stone pier to the far end with the Faerie Trumpet.",
     { "id": "dq2.faerie.1", "text": "Watch the scene and enter the Faerie Palace"},
     "!<b>Bestiary window</b> · Leave Holy Protection off until you’ve seen the enemies you want. Random encounters here stop after the throne-room battle. Check these four before you enter. Log kill also works on this page.",
@@ -4881,7 +4881,7 @@
     { "id": "dq2.faerie.6", "text": "Return to the outer passage and follow it around to the east junction. Enter the room on the left and climb. Walk all the way north · Search the purple flowers · Special Medicine"},
     { "id": "dq2.faerie.medal46", "text": "<b>Mini Medal #46</b> · Return to the stairs on 2F. Enter the room west of them and go south to climb again. At the far NW tip of 3F search by the brown grass between the trees"},
     "Return to the stairs and stop outside the throne room. Check your four palace kills and restore HP and MP.",
-    "!<b>Level 30 · Belial</b> · Put up Insulatle against breath, Magic Barrier against spells and Kabuff against hits as available. Oomph on Gawain gives him a steady damage source while the casters maintain protection and heal.",
+    "!<b>Belial · Around Lv 30</b> · Put up Insulatle against breath, Magic Barrier against spells and Kabuff against hits as available. Oomph on Gawain gives him a steady damage source while the casters maintain protection and heal.",
     { "id": "dq2.faerie.7", "text": "Enter the throne room, defeat Belial and obtain <b>Lorelei’s Harp</b>"},
     { "id": "dq2.faerie.kill245", "text": "Bestiary #245 · <b>Belial</b>"},
     { "id": "dq2.faerie.8", "text": "Walk behind the throne · Search the ground · Seed of Agility"},
@@ -4902,7 +4902,7 @@
    "title": "Gaggle Rock, Mersea and the Mermaid’s Sanctuary",
    "lines": [
     "#Gaggle Rock to Mersea",
-    "!<b>Lv 31–33</b> · Take the sanctuary fights as you explore. If you’re down to emergency healing early, leave to rest and use the first floor for one level.",
+    "!<b>Lv 29–31 on entry</b> · The sanctuary has several fights as you descend. Take the normal encounters between them. If you run short of healing early, rest and take one more pass through 1F.",
     "Zoom to Gaggle Rock and talk to the mermaids. Follow the scene underwater.",
     { "id": "dq2.mersea.1", "text": "In Mersea walk north from the ship. Turn west at the first junction · Pot outside the SW house on its south side · 24 G"},
     { "id": "dq2.mersea.2", "text": "Inside · North chest and west pot · Silver Tiara and 11 G"},
@@ -4950,7 +4950,7 @@
     { "id": "dq2.mersea.28", "text": "Head west and descend to B3. Go to the SE corner · Chest · Sage’s Elixir"},
     "#Sanctuary · B4 and Royal Square",
     "Head north down to B4. Pause before entering the room to the north. Put a Full Moon Ring on a healer, the Holy Talisman on another reviver and Moonwort Bulbs on the others.",
-    "!<b>Level 33 · Toadalitarian</b> · Venomolluscs can cast Whack. Use Multislice, Boom and Thin Air to thin the field. Finish the two Venomolluscs and two Woman O’ Wars before concentrating on Toadalitarian.",
+    "!<b>Toadalitarian · Around Lv 33</b> · Venomolluscs can cast Whack. Use Multislice, Boom and Thin Air to thin the field. Finish the two Venomolluscs and two Woman O’ Wars before concentrating on Toadalitarian.",
     { "id": "dq2.mersea.29", "text": "Enter the north room and win the five-enemy fight"},
     { "id": "dq2.mersea.kill248", "text": "Bestiary #248 · <b>Toadalitarian</b>"},
     { "id": "dq2.mersea.kill249", "text": "Bestiary #249 · <b>Woman O' War</b>"},
@@ -4976,7 +4976,7 @@
    "title": "Faerie Palace, Cannock and Midenhall · Blue locks",
    "lines": [
     "#Faerie Palace",
-    "!<b>Lv 32–34</b> · Use the key circuit to collect equipment. Try the new gear before taking extra battles.",
+    "!<b>Lv 31–33 on entry</b> · The Magic Key trip starts here and ends at 50 medals. No training between stops. Collect the equipment and try it before deciding whether you need more levels.",
     "Before leaving the palace, open the three blue chests. The Magic Key works on both blue doors and blue chests and stays in your inventory.",
     { "id": "dq2.blue.1", "text": "Tempest Shield"},
     { "id": "dq2.blue.2", "text": "Prayer Ring"},
@@ -5023,7 +5023,7 @@
    "title": "Burrowell, Zahan and Dirkandor · Island locks",
    "lines": [
     "#Burrowell and the two islands",
-    "!<b>Lv 32–34</b> · Skip sea fights that cost more MP than you can spare. The locked rooms are the priority.",
+    "!<b>Lv 31–33 on entry</b> · Skip sea fights that cost more MP than you can spare. The locked rooms are the priority.",
     "Zoom to Burrowell. Walk to the eastern house and open the blue door.",
     { "id": "dq2.blue-sea.1", "text": "Search the room · Tombola Ticket ×2"},
     "Board the ship. Sail SE from Burrowell to the ring of rocks.",
@@ -5067,7 +5067,7 @@
    "title": "Galenholm to Rimuldar · Blue locks and Quagmire Cave",
    "lines": [
     "#Galenholm and the Shrine of Rain",
-    "!<b>Lv 32–34</b> · Take the cave fights if anyone is catching up. Otherwise skip extra encounters on the return trips.",
+    "!<b>Lv 31–33 on entry</b> · Take the cave fights if anyone is catching up. Otherwise skip extra encounters on the return trips.",
     "Zoom to Galenholm. Start at the inn, then go to the port.",
     { "id": "dq2.blue-alf.1", "text": "Inn · Blue chest · Rabbit Ears"},
     { "id": "dq2.blue-alf.2", "text": "Port · Open the western room and check the dresser and room contents · Cat Suit and Tombola Ticket ×7"},
@@ -5118,7 +5118,7 @@
    "title": "Dragonlord’s Castle, Craggy Cave and Cantlin",
    "lines": [
     "#Dragonlord’s Castle · Two B2 branches",
-    "!<b>Lv 32–34</b> · No training stop needed here. Pick up the armour and compare it on everyone who can wear it.",
+    "!<b>Lv 31–33 on entry</b> · No training stop needed here. Pick up the armour and compare it on everyone who can wear it.",
     "Zoom to the castle. Walk down via B1 using the SW passage. On B2 check the east branch at the first wide intersection. Return and head west, then north at the split. Follow the bend east and check the east arm of the second wide intersection.",
     { "id": "dq2.blue-castle.1", "text": "Open both blue chests · Wasteband and Metal Slime Armour"},
     "#B6 · Treasure room",
@@ -5161,7 +5161,7 @@
    "title": "Moonahan and the inner sea · 50 medals",
    "lines": [
     "#Moonahan · West coast",
-    "!<b>Lv 32–34</b> · This is a short pickup run. Save your MP and skip repeat sea encounters if you like.",
+    "!<b>Lv 31–33 on entry</b> · This is a short pickup run. Save your MP and skip repeat sea encounters if you like.",
     "Zoom to Moonahan and board the ship. Follow the coastline west and turn south with it.",
     { "id": "dq2.inner.1", "text": "Coastal sparkle · Black Bandana, Boomerang and 122 G", "sparkles": [ [ "61", 582, 507 ] ]},
     "Sail west to the tiny island and land.",
@@ -5204,11 +5204,11 @@
    "title": "Deserted Village and Moonahan · Water Sigil",
    "lines": [
     "#Deserted Village · West house",
-    "!<b>Lv 32–34</b> · Rest before the first locked building. If sleep keeps costing you turns, equip protection before trying to gain levels.",
+    "!<b>Lv 32–34 on entry</b> · Start rested after the key circuit. If sleep costs you turns, change accessories first. If you still lose to raw damage, take one level on the familiar floors of the Mermaid’s Sanctuary and retry.",
     "Zoom to the Deserted Village. Unlock the blue door on the west side. Before taking the stairs, face the wall immediately south of them.",
     { "id": "dq2.water.1", "text": "Search along the south wall · Tangleweb ×3"},
     "#Den of Thieves",
-    "!<b>Lv 33 · Sleep protection</b> · Put a Rousing Ring on your healer if you have one. Give a second character a way to wake them. Heal, then go downstairs.",
+    "!<b>Sleep protection</b> · Put a Rousing Ring on your healer if you have one. Give a second character a way to wake them. Heal, then go downstairs.",
     "!<b>Wild Hog, Pillager and Surgical Spirit</b> · Focus on Wild Hog first. Sweet Breath sets up Surgical Spirit’s Persecutter. Wake sleeping allies promptly and use attacks that hit all three when available.",
     { "id": "dq2.water.2", "text": "Win the fight · Misplaced Key and Harmour"},
     { "id": "dq2.water.kill254", "text": "Bestiary #254 · <b>Wild Hog</b>"},
@@ -5223,7 +5223,7 @@
     "Zoom to Moonahan. Enter the central building, go downstairs and use the Misplaced Key on the north door.",
     { "id": "dq2.water.5", "text": "Walk up to the large fountain · Search the ground directly in front of the water · Seed of Magic"},
     "Heal and enter the room in the NE corner.",
-    "!<b>Sinister Minister and two Grimlins</b> · Cast Magic Barrier and Insulatle if available. Hit all three together and aim single-target attacks at the Minister. He can bring the Grimlins back with Kazing.",
+    "!<b>Sinister Minister and two Grimlins · Around Lv 35</b> · Cast Magic Barrier and Insulatle if available. Hit all three together and aim single-target attacks at the Minister. He can bring the Grimlins back with Kazing.",
     { "id": "dq2.water.6", "text": "Win the fight and finish the scene · <b>Water Sigil</b>"},
     { "id": "dq2.water.kill257", "text": "Bestiary #257 · <b>Grimlin</b>"},
     { "id": "dq2.water.kill258", "text": "Bestiary #258 · <b>Sinister Minister</b>"},
@@ -5250,7 +5250,7 @@
    "title": "Slewse · Two rivers, Snoop and town",
    "lines": [
     "#North of Beran · Eastern river",
-    "!<b>Lv 33–35</b> · Save before landing. This is an early detour. If groups are draining your supplies, use Padfoot and skip the hunts.",
+    "!<b>Lv 33–35 on entry</b> · Save before landing. This is an early detour. If groups are draining your supplies, use Padfoot and skip the hunts.",
     "Zoom to Beran and board the ship. Sail north across the open sea to the mountainous coast. Look for two river mouths on the south side of that landmass. Start at the eastern one.",
     { "id": "dq2.slewse.1", "text": "Land on the west bank at the river mouth · Forest by the mountain · Dazzle-me-not and Antidotal Herb", "sparkles": [ [ "83", 398, 879 ] ]},
     "Board again and sail upriver past the bridge. Land on the west bank by the desert and enter the clearing in the hills.",
@@ -5320,7 +5320,7 @@
    "title": "Eastern sea and the shallow seabed · Two living memories",
    "lines": [
     "#Midenhall to the Pillar of Winds",
-    "!<b>Lv 33–35</b> · Take normal fights in shallow water. The dangerous beach below is an exception. Flee if necessary and leave its hunts for later.",
+    "!<b>Lv 33–35 on entry</b> · Take normal fights in shallow water. The dangerous beach below is an exception. Flee if necessary and leave its hunts for later.",
     "Zoom to Midenhall and board the ship. Stay on the surface. Follow the west coast into the inlet.",
     { "id": "dq2.shallows.1", "text": "Water west of Midenhall · Silk Apron and Silver Tiara", "sparkles": [ [ "65", 934, 385 ] ]},
     { "id": "dq2.shallows.2", "text": "Follow the coast to the isolated beach west of Leftwyne · Land for Wayfarer’s Clothes, Rapier and Tombola Ticket ×6", "sparkles": [ [ "64", 767, 360 ] ]},
@@ -5393,7 +5393,7 @@
    "title": "Den of Iniquity · Soul Sigil and Faerie Palace",
    "lines": [
     "#Lighthouse to the underwater entrance",
-    "!<b>Lv 34–36</b> · Take the fights in both wings. If you need to heal after every attack, gain one level near the entrance and rest before trying the deeper rooms.",
+    "!<b>Lv 33–35 on entry</b> · Start with both wings. Take the fights as you explore. If a rested party can’t survive a full turn, fight near the entrance for one level and rest before trying again.",
     "From the sparkle north of the Lighthouse, stay submerged and head west to the dungeon NW of the tower. If returning by Zoom, sail NW from the Lighthouse and dive. Enter the opening and follow the passage NE into the furnished hall.",
     "#1F · West staircase",
     { "id": "dq2.iniquity.1", "text": "At the flowers left of the entrance search the metal floor grate immediately above them · Cower Ring"},
@@ -5435,7 +5435,7 @@
     { "id": "dq2.iniquity.kill122", "text": "Bestiary #122 · <b>Sail Serpent</b>"},
     "#1F · North door",
     "Use the east stairs to return to 1F. Go back to the entrance hall with the floor grate. Heal and restore MP before opening the north door with the three symbols.",
-    "!<b>Lv 35 · Mariella</b> · Keep Magic Barrier up and put your strongest physical attacks into Mariella even when she calls help. Use group damage to thin the reinforcements. Watch for Bounce before targeting her with spells.",
+    "!<b>Mariella · Around Lv 35</b> · Keep Magic Barrier up and put your strongest physical attacks into Mariella even when she calls help. Use group damage to thin the reinforcements. Watch for Bounce before targeting her with spells.",
     { "id": "dq2.iniquity.18", "text": "Defeat Mariella · <b>Soul Sigil</b>"},
     { "id": "dq2.iniquity.kill253", "text": "Bestiary #253 · <b>Mariella</b>"},
     "!<b>All five sigils</b> · The Soul Sigil raises maximum HP. Below half HP, hold the enhancement button shown in the battle menu to see stronger options and their MP costs.",
