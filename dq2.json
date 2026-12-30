@@ -4001,7 +4001,7 @@
    "title": "Galenholm · Northern Alefgard and Erdrick’s Hollow",
    "lines": [
     "#Rippleport to Galenholm",
-    "!<b>Lv 19–21</b> · The shore and the hollow should give enough experience. If you need several heals after each pack, stay close to Galenholm’s inn for one level.",
+    "!<b>Lv 18–19</b> · The shore and the hollow should give enough experience. If you need several heals after each pack, stay close to Galenholm’s inn for one level.",
     "Zoom to Rippleport. Sail out east and angle NE toward the continent above the port. Check the water just off its western side.",
     { "id": "dq2.galenholm.1", "text": "Sea sparkle east of Rippleport · Holy Water ×2, 82 G and Gold Mail", "sparkles": [ [ "35", 232, 347 ] ]},
     "Follow the coast north to Galenholm, the port at the NW corner of Alefgard. Dock and go into town. Leave the Grave of Galen until you can unlock the black doors.",
@@ -4070,7 +4070,7 @@
    "title": "Tantegel · Town, castle and the Rainbow Drop",
    "lines": [
     "#Tantegel · Shops, inn and church",
-    "!<b>Lv 20–22</b> · This is a good time to compare armour. If the hollow was manageable, continue without training.",
+    "!<b>Lv 18–19</b> · This is a good time to compare armour. If the hollow was manageable, continue without training.",
     "Evac from the hollow and walk south into Tantegel. Start at the crossed swords sign.",
     { "id": "dq2.tantegel.1", "text": "Pot beside the weapon shop · Chimaera Wing"},
     { "shop": "Equipment shop", "offers": [ [ "Iron Mask", 3600 ], [ "Steel Helmet", 2200 ], [ "Warrior’s Armour", 4100 ] ]},
@@ -4118,7 +4118,7 @@
    "title": "Kol, Quagmire Cave and Rimuldar",
    "lines": [
     "#Tantegel to Kol",
-    "!<b>Lv 20–23</b> · Take the cave fights on the way to Rimuldar. If your healer runs dry before you reach the far exit, rest in Kol and try one more pass.",
+    "!<b>Lv 18–20</b> · Take the cave fights on the way to Rimuldar. If your healer runs dry before you reach the far exit, rest in Kol and try one more pass.",
     "Leave Tantegel on foot. Follow the northern shore east toward the tower you saw across the channel. Enter the Shrine of Rain to register it for Zoom. Continue east along the coast to the hot spring village at the far NE end of Alefgard.",
     { "id": "dq2.kol.1", "text": "Go past the village to the trees east of Kol · Unsealant ×2, Seed of Defence and Seed of Stamina", "sparkles": [ [ "39", 480, 261 ] ]},
     "#Kol · Hot spring and well",
@@ -4196,7 +4196,7 @@
    "title": "Dragonlord’s Castle · Rainbow Bridge to the throne",
    "lines": [
     "#From Rimuldar to the Rainbow Bridge",
-    "!<b>Lv 22–25</b> · Start the descent if normal groups are manageable. If they consistently force a retreat, clear groups on the upper floors and rest in Rimuldar after one level.",
+    "!<b>Lv 18–20 on entry</b> · Start at 18 if ordinary fights are going smoothly. Take the fights on the way down. Only train if you repeatedly have to retreat despite starting rested.",
     "Rest and save in Rimuldar. Bring Magic Water and put healing items on more than one character. Head NW on the same landmass to the narrow gap facing the castle island.",
     { "id": "dq2.dragonlord.1", "text": "At the marker use the Rainbow Drop. Cross the bridge and follow the path into the castle"},
     "#1F · East stairs and west tiles",
@@ -4226,7 +4226,7 @@
     { "id": "dq2.dragonlord.13", "text": "Take the SE stairs to B2. Walk west and climb again · B1 chest · Battle Fork"},
     "#B4 · SE fight and B5",
     "Retrace all three stairs down to B4. Take the southern passage and follow the bottom edge east to the marker. Heal before approaching.",
-    "!<b>Midnight Manguini and Goyling</b> · Focus on Manguini first. It drains MP and dodges physical attacks. Try Zap and Boom if available.",
+    "!<b>Midnight Manguini and Goyling · Around Lv 20</b> · Focus on Manguini first. It drains MP and dodges physical attacks. Try Zap and Boom if available.",
     { "id": "dq2.dragonlord.14", "text": "Win the fight in the SE passage"},
     { "id": "dq2.dragonlord.kill236", "text": "Bestiary #236 · <b>Midnight Manguini</b>"},
     { "id": "dq2.dragonlord.kill237", "text": "Bestiary #237 · <b>Goyling</b>"},
@@ -4265,7 +4265,7 @@
    "title": "Shrine of Rain · The faeries and Echo Flute",
    "lines": [
     "#Shrine of Rain · 1F",
-    "!<b>Lv 24–26</b> · If the castle went smoothly, try the shrine now. If you can’t recover between hits, do the western Alefgard pickups next and return rested.",
+    "!<b>Lv 20–21</b> · If the castle went smoothly, try the shrine now. If you can’t recover between hits, do the western Alefgard pickups next and return rested.",
     "Zoom to the Shrine of Rain NE of Tantegel. Bring the Faded Blade. Go north to the scene and enter the tower.",
     { "id": "dq2.rain.1", "text": "At the four-way crossing go west · Two pots · 54 G and Seed of Defence"},
     { "id": "dq2.rain.2", "text": "Cross to the east arm · Chest · Rousing Ring"},
@@ -4309,7 +4309,7 @@
    "title": "Western Alefgard · Damdara and Cantlin",
    "lines": [
     "#South from Galenholm",
-    "!<b>Lv 23–26</b> · If you’re catching up for the shrine, take the fights in the ruins. If you’re already comfortable, just collect the treasure.",
+    "!<b>Lv 20–22</b> · If you’re catching up for the shrine, take the fights in the ruins. If you’re already comfortable, just collect the treasure.",
     "Zoom to Galenholm. Walk south with the western sea on your right. Follow the land south past the mountains to the open ground west of Damdara.",
     "!<b>Craggy Cave</b> · Leave the cave SW of Tantegel for the Magic Key circuit. The two accessible seed pots are on the same trip as the locked treasure.",
     { "id": "dq2.damdara.1", "text": "Sparkle on the approach from the west · Chimaera Wing, Tangleweb and 37 G", "sparkles": [ [ "42", 236, 419 ] ]},
@@ -4325,7 +4325,7 @@
     { "id": "dq2.damdara.7", "text": "Leave the house and look left of the pool to its NW · Pot · 17 G"},
     { "id": "dq2.damdara.8", "text": "Go around the house to the ruined building NE of it · Barrel across the purple ground · Care Riviere"},
     { "id": "dq2.damdara.scroll21", "text": "From the intact house go east through the ruins to the locked chest · Barrel next to it · <b>Demon Demeaner Scroll</b>"},
-    "!<b>Optional catch-up · Metal Slimes</b> · Walk short loops inside the ruins near the entrance. Focus everyone on one slime with Metal Slash or multi-hit attacks. If you’re already around Lv 25 or the slimes keep escaping, continue to Cantlin.",
+    "!<b>Optional catch-up · Metal Slimes</b> · Walk short loops inside the ruins near the entrance. Focus everyone on one slime with Metal Slash or multi-hit attacks. If the slimes keep escaping, continue to Cantlin.",
     { "id": "dq2.damdara.kill73", "text": "Bestiary #073 · <b>Metal Slime</b>"},
     "#Palm clearing and southern woods",
     "Leave Damdara SE and enter the ring around a palm tree.",
